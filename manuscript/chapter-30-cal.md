@@ -51,9 +51,21 @@ Monday 8:00 AM without your markup.
 Accept?
 ```
 
-Our general counsel does not ask for Sundays unless a number has moved. I typed *No. Monday.* The pre-read would go to eight people without my markup on it for the first time since 2019. I put the phone face down beside the plate.
+Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened it. Renewals in Europe were down four points, and the reason was in the second column. It was a price I had approved in June, one of forty-some things that day, set for the wrong country.
 
-Abby had watched me do it. She did not say anything. She put another piece of hard rice in her row.
+I typed four lines. *Roll the price back tonight. Credit every account that paid it, before they ask. Put it on page one of the pre-read with my name on it. No meeting.* Remy sent it to four people. The first answer came in under a minute. *Done.*
+
+On Monday eight people would read that the mistake was mine and that it had been fixed. I put the phone face down beside the plate.
+
+Abby had watched me do it. “Was that bad?” she said.
+
+“It was nineteen million dollars.”
+
+“Is it fixed?”
+
+“It is fixed.”
+
+She put another piece of hard rice in her row.
 
 Then she got down off the stool and took the tin. She went through the cards with one finger, the way I go through a stack of anything, and pulled out each one that had my 2 on it and laid them on the counter in a line.
 

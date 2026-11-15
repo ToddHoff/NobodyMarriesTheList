@@ -1,6 +1,6 @@
 # Nobody Marries the List: Standing rules
 
-Last updated: Thursday, November 12, 2026, 5:16 PM PST
+Last updated: Saturday, November 14, 2026, 4:39 PM PST
 
 Read this first. `handoff-current.md` is the log: open it only to look up the history of a line or a decision. This file was compiled on November 12 from the log's old Standing section and from its later entries marked standing, rule or lesson. Nothing here is new. When Todd sets a new standing rule, add it here and log it there.
 
@@ -70,3 +70,4 @@ These were written for the October setup. Check each one before relying on it.
 - Subagents cannot read the claude.ai project. (No subagents are used on this book anyway.)
 - The doc editing recipes and the chapter heading ids in the old Standing section.
 - Do not suggest rebuilding the Word file, and do not list it as a next step or a thing left undone. It is rebuilt only when Todd asks (Todd, November 13, 6:16 PM: "3 is only when i say so don't keep suggesting it").
+- Check a draft for AI lines before showing it, not after Todd finds one (Todd, November 14: "why are you presenting text that sounds like ai without checking and changing it first?"). Reread every new line and cut: a closer that explains what just happened ("I had not looked at the slide."), a narrator scoring his own feat ("It had taken ninety seconds."), a two-beat boast or aphorism ("I have never had to say so."), a phrase built to sound wise ("users who count two dollars"), a gesture that stands in for a feeling ("put my whole hand down"), and anything said twice. Say in the reply that the check was done.

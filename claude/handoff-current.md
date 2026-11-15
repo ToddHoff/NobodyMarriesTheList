@@ -1,8 +1,58 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 14, 2026, 10:37 AM
+Last updated: November 14, 2026, 4:40 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### New standing rule: check drafts for AI lines before showing (Saturday, November 14, 2026, 4:39 PM PST)
+
+Todd: "why are you presenting text that sounds like ai without checking and changing it first?" Rule added to standing.md with the patterns he caught today. The five cuts (a to e) are still waiting on his answer; Claude's suggestion is to cut all five.
+
+### "Does anything else sound like ai?" in the two new Cal scenes: all five cuts (a to e) APPLIED November 14, 2026, 4:40 PM, Todd picked 1; files, doc, Vellum (November 14, 2026, 4:37 PM, OPEN)
+
+Flagged, nothing applied. Ch 20: a "I had not looked at the slide." (explains the trick; cut, end on "He said I was right."). b "I have never had to say so." (the quiet-flex second beat; cut, keep "Nobody at that table can outvote me."). Ch 30: c "It had taken ninety seconds." (he scores his own feat; cut). d "before any of them knew to ask" repeats "before they ask" in the typed lines (end the sentence at "fixed"). Also still open: ch 20 "I kept my hand down until the quarter was over." (pick: cut).
+
+### Ch 20 board draft APPLIED November 14, 2026, 4:37 PM with sentence option 1 ("my mother would not have paid two dollars more for anything"); Todd picked 1; file, doc, Vellum. Still open: the "I kept my hand down" line. Earlier note: "who count two dollars" (November 14, 2026, 4:32 PM, OPEN)
+
+Todd: "who count two dollars, sound like AI". Options for that sentence, nothing applied: 1 (pick) "I told him two dollars was nine hundred and sixty million dollars a year, that my mother would not have paid two dollars more for anything, and that the answer was no." 2 "...that four million people would cancel over it, and that the answer was no." 3 "I told him two dollars was nine hundred and sixty million dollars a year and that the answer was no." The leftover "I kept my hand down" line is still undecided.
+
+### Ch 20: "whole hand down" cut (November 14, 2026, 4:29 PM)
+
+Todd: "Let's remove whole hand down, that's an aiism". Cut "I put my whole hand down on the table and kept it there." File, doc, Vellum. The paragraph now ends "Our general counsel was looking at my finger." OPEN: the next paragraph still ends "I kept my hand down until the quarter was over.", which pointed at the cut line. Options sent: 1 (pick) cut it too, so the paragraph ends "I did not know where to put that in a meeting." 2 replace with "I did not tap again." 3 leave. The board-table draft below is still open (4 apply, 5 changes); it would now go after "...looking at my finger."
+
+### Cal's power, second showing: ch 20 board table (OPEN: draft sent November 14, 2026, 4:28 PM)
+
+Todd agreed one more showing is wanted: "What would go good in chapter 20?" Draft, nothing applied. Two new paragraphs between "...I put my whole hand down on the table and kept it there." and "Somewhere in the revenue slides I was back in the water on Maui...":
+
+On the fourth slide our chief financial officer said the margin in Asia was twenty-two percent. "It is twenty-one point four," I said. "You counted the Osaka credit twice." He looked at his laptop. He said I was right. I had not looked at the slide.
+
+Then one of the eight asked, for the third time this year, whether we should raise the price of Remy by two dollars. He had a slide for it. I told him two dollars was nine hundred and sixty million dollars a year, that it would cost us four million users who count two dollars, and that the answer was no. Nobody at that table can outvote me. I have never had to say so. He went to his next slide.
+
+Arithmetic: 40 million users x $2 x 12 = $960 million. Claude's inventions: the CFO, Asia margin, Osaka credit, the price question, four million users, founder voting control.
+
+### Cal's power as a tech mogul: ch 30, the number that moved (APPLIED November 14, 2026, 4:23 PM, Todd picked 1; file, doc, Vellum; the two italic runs in Vellum are for Todd to set. Proposal sent November 14, 2026, 4:22 PM)
+
+Todd, 4:21 PM Nov 14: "I wanted a showing of cal's power and expertise as tech mogul. I don't think we accomplished that... a section where the board is called and that happens only when a number moves. Maybe we could repurpose that to show he's not as passive as he actually comes across in the book." Research: romance readers want the hero's competence shown on the page, not assumed (Wonkomance); they notice a CEO who only signs things (Smart Bitches); the money should not solve what matters (Laura Bloom, Nerd Daily). Real founder power is control and speed: supervoting shares, deciding without a meeting.
+
+Proposal (nothing applied). Ch 30, at the counter with Abby, replacing the paragraph "Our general counsel does not ask for Sundays ... face down beside the plate." and "Abby had watched me do it. She did not say anything.":
+
+Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened it. Renewals in Europe were down four points, and the reason was in the second column. It was a price I had approved in June, one of forty-some things that day, set for the wrong country.
+
+I typed four lines. *Roll the price back tonight. Credit every account that paid it, before they ask. Put it on page one of the pre-read with my name on it. No meeting.* Remy sent it to four people. The first answer came in under a minute. *Done.*
+
+It had taken ninety seconds. On Monday eight people would read that the mistake was mine and that it had been fixed before any of them knew to ask. I put the phone face down beside the plate.
+
+Abby had watched me do it. "Was that bad?" she said.
+
+"It was nineteen million dollars."
+
+"Is it fixed?"
+
+"It is fixed."
+
+She put another piece of hard rice in her row.
+
+Lost if applied: "I typed *No. Monday.*" and "without my markup on it for the first time since 2019". Claude's inventions: Europe renewals, the June price, four lines, nineteen million, Abby's two questions. Alternative place offered: the board meeting of ch 17/20.
 
 ### Cal's remaining Yes/No: which to cut (APPLIED November 14, 2026, 10:37 AM: Todd said "ok", read as cut all eleven; files, doc, Vellum. List sent November 14, 2026, 10:36 AM)
 

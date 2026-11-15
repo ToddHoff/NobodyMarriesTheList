@@ -36,9 +36,13 @@ Janice took her glasses down and folded them. She does that when she is pleased 
 
 Abby has told Janice things first since she was twelve. Janice tells me what she decides I need to know. I have never asked her what she leaves out.
 
-At nine I sat at the end of a table with eight people who wanted to talk about the quarter. Nobody asked about the volcano. On the second slide I found I was tapping the table with one finger. It was the song. Owen had played it from somewhere over the ocean until the fog. *Pancake. Make no mistake.* Our general counsel was looking at my finger. I put my whole hand down on the table and kept it there.
+At nine I sat at the end of a table with eight people who wanted to talk about the quarter. Nobody asked about the volcano. On the second slide I found I was tapping the table with one finger. It was the song. Owen had played it from somewhere over the ocean until the fog. *Pancake. Make no mistake.* Our general counsel was looking at my finger.
 
-Somewhere in the revenue slides I was back in the water on Maui with my arms out, Owen telling me not to do anything. I had sunk twice. Both times I had been helping. The third time I did nothing at all. The Pacific Ocean held me up for a minute and a half. Everything else that has held me up, I built or I pay. I did not know where to put that in a meeting. I kept my hand down until the quarter was over.
+On the fourth slide our chief financial officer said the margin in Asia was twenty-two percent. “It is twenty-one point four,” I said. “You counted the Osaka credit twice.” He looked at his laptop. He said I was right.
+
+Then one of the eight asked, for the third time this year, whether we should raise the price of Remy by two dollars. He had a slide for it. I told him two dollars was nine hundred and sixty million dollars a year, that my mother would not have paid two dollars more for anything, and that the answer was no. Nobody at that table can outvote me. He went to his next slide.
+
+Somewhere in the revenue slides I was back in the water on Maui with my arms out, Owen telling me not to do anything. I had sunk twice. Both times I had been helping. The third time I did nothing at all. The Pacific Ocean held me up for a minute and a half. Everything else that has held me up, I built or I pay. I did not know where to put that in a meeting.
 
 ***
 
