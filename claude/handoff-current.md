@@ -1,8 +1,16 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 14, 2026, 4:40 PM
+Last updated: November 14, 2026, 10:11 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Kindle description (draft sent November 14, 2026, 10:11 PM)
+
+Todd gave the five-part KU formula and asked for the description. Draft is in `claude/description.md`. Leads with the list, as the plan says (twelve lines, she fails eleven). Not approved; heat wording and "standalone" to confirm.
+
+### Logline (draft sent November 14, 2026, 10:08 PM)
+
+Todd gave a three-test method for loglines and asked for one. Draft and alternates are in `claude/logline.md`. Not yet approved.
 
 ### New standing rule: check drafts for AI lines before showing (Saturday, November 14, 2026, 4:39 PM PST)
 
