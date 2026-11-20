@@ -10,7 +10,7 @@ On the rock she had told me to say it again when my pulse was normal. At her hoo
 
 She had told me when to say it. I had said it when she told me to. What came after that, she had not said. I had nothing to work from.
 
-On Sunday at her counter I had read *skip Sept* in her handwriting under her NOV 2036. In July she had turned that statement around so I could read it right side up. On Sunday she turned it face down. Nineteen hundred dollars was not going on her house in September. She had not said why.
+On Sunday at her counter I had read *skip Sept* in her handwriting under her NOV 2036. In July she had turned that statement around so I could read it right side up. On Sunday she turned it face down. Nineteen hundred dollars was not going on her house in September.
 
 At 5:38 I carried Pancake up the last three steps. He put his chin on my shoulder while I did it, the way he does in the car.
 
@@ -18,17 +18,17 @@ I opened her thread again at 6:15 with my coffee, and at 7:40 in the car, and si
 
 Janice came in at 8:30 with a folder.
 
-“There's a charge from a shop in Carmel,” she said. “Saturday. A shirt, pants, a sweater, socks and a toothbrush. Delivered to Big Sur. And a bag of dog food.”
+“There's a charge from a shop in Carmel,” she said. “Saturday. A shirt, pants, a sweater, four pairs of socks and two toothbrushes. Delivered to Big Sur.”
 
 “It was a good Saturday.”
 
 She looked at me over the folder.
 
-“Nothing for her?”
+“Two toothbrushes.”
 
-“She does not let me send her things.”
+“She let me send her one. And the socks.”
 
-Janice put the folder on my desk. “You have a nine o'clock,” she said, and went.
+“Good for her,” Janice said. She put the folder on my desk. “You have a nine o'clock.” She went.
 
 At 11:52 Remy put a line on my screen.
 
@@ -66,6 +66,10 @@ Pancake had taken nine minutes at the post that morning.
 
 “Pancake cannot walk four miles anymore,” I said. “I will tell Owen myself.”
 
+“I can tell him.”
+
+“I know you can. I would like to.”
+
 She was quiet for a second. “Okay.”
 
 “How was your day?”
@@ -74,7 +78,7 @@ She was quiet for a second. “Okay.”
 
 “I sat at the end of a table with eight people for six hours. I opened your thread twenty-two times. Our general counsel noticed.”
 
-She laughed, low, with her mouth close to the phone. I was standing at my counter in the dark. I shut my eyes. I wanted her in my kitchen so much that I put my free hand on the stone.
+She laughed, low, with her mouth close to the phone. I was standing at my counter in the dark. I shut my eyes. I wanted her in my kitchen and I wanted her to say it back.
 
 “Lot two at Skyline College,” she said. “Bring water. Night, Cal.”
 
@@ -86,7 +90,7 @@ The call had lasted four minutes and twelve seconds.
 
 On Friday it would be month four.
 
-At 9:30 I sat down at the counter with my laptop. On Saturday she had let me get one night at Ventana. She had paid for Pancake herself, a hundred and fifty dollars on her own card. She had said yes to the room. It was the first thing she had let me pay for without Owen as the reason. I took it as a number I could build on.
+At 9:30 I sat down at the counter with my laptop. On Saturday she had let me get one night at Ventana. She had paid for Pancake herself. She had said yes to the room. It was the first thing she had let me pay for without Owen as the reason. I took it as a number I could build on.
 
 Kevin has Owen from Sunday. I worked it to the hour. We would leave on Tuesday the eleventh at nine. It is eleven hours to Tokyo going and about nine and a half coming back. The date line hands the day back on the way home. We would land at SFO on Friday the fourteenth at 10:40 in the morning. Abby comes to me at five.
 
@@ -118,7 +122,7 @@ Owen came around the truck with his backpack on both shoulders and shook my hand
 
 “He is at home,” I said. “He cannot walk four miles anymore. His back legs have been stiff since the beach.”
 
-Owen looked at me for some time. Then he unzipped his backpack and took out a mixing bowl. He looked at it. He put it back and zipped the pack and put it on again.
+Owen looked at me. Then he unzipped his backpack and took out a mixing bowl. He looked at it. He put it back and zipped the pack and put it on again.
 
 It was the bowl from the back of Jo's truck at Carmel.
 
@@ -164,7 +168,7 @@ He said it to the road.
 
 “You came, though.” He walked a few steps. “I don't have a volcano. This is where they found the bay. I got Remy to tell me all of it, so it'd be right.”
 
-“Thank you,” I said.
+“I have never been up here,” I said.
 
 “She's never been up here,” Owen said. “I asked her in June. She said she'd come when the house is paid. She's here now, so it counts.”
 
@@ -276,7 +280,7 @@ She had written it down before she dialed. I could hear her turn the page.
 
 The transmission had gone on the twenty-seventh. The next night she had lain on the slab in my mother's hall with her head against mine. On Thursday I had sat at her table until 2:41 reading reviews with her. She had driven me to Carmel and back with a truck down in her yard, and paid eighty-one fifty for our lunch, and made me coffee on Sunday with the statement face down beside my mug. In ten days she had not said one word about any of it.
 
-“I knew about the house,” I said. “I read it on her counter.”
+“I knew about the house,” I said. “I read her statement on her counter.”
 
 “So you know.”
 
@@ -288,7 +292,7 @@ The transmission had gone on the twenty-seventh. The next night she had lain on 
 
 “I didn't ask you to LIE. I asked you not to say I CALLED.”
 
-“Those are the same thing.”
+“Are those not the same thing?”
 
 The signal ticked for a while.
 
@@ -360,7 +364,9 @@ When the last one was on the stack Frank looked at it. There were forty-eight pa
 
 “You fold square,” he said.
 
-“Thank you.”
+“In May you asked her whether I could carry.”
+
+Frank looked across the yard at the office window. “Can't tell yet,” he said.
 
 He went to his chair and let himself down into it with both hands on the arms. The office light was still on when I drove out.
 
@@ -390,7 +396,7 @@ Janice was at my door at 10:19 with her glasses in her hand and nothing else.
 
 “It's a gift, Calvin,” she said. “You can't even deduct it.”
 
-“I am not trying to deduct it.”
+“That is not what I am trying to accomplish.”
 
 Janice paused before she answered. Most days she has my answers ready a day before I need them.
 
@@ -408,13 +414,13 @@ At 10:22 Remy put it back on my screen.
 
 *J. Louie declined to process. You can confirm it yourself. Confirm?*
 
-In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three. I was there for all of them.
+In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three days off. I was there for all of them.
 
-On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid. She went up it anyway, for one evening, because Owen was taking me. One evening was what Owen could get her. I could get her the rest of them.
+On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid. She went up it anyway, for one evening, because Owen was taking me. With the house paid she could go up any evening she wanted.
 
 On July 19 at her table she told me she would have a party in her driveway when it was paid. She would not invite the bank. She would be fifty-five. Owen would be nineteen. She could have it in August. She would be forty-four. Owen would be nine.
 
-In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. I had counted them ten days before. She was stubborn. Jo was stubborn too. I knew Jo's payment to the cent. I had run it in my head at her table before she could show me the spreadsheet. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I had wanted my mother to stop making a payment. I wanted Jo to have her party in August.
+In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. I had counted them ten days before. She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I had wanted my mother to stop making a payment. I wanted Jo to have her party in August.
 
 I had approved eleven gifts in fourteen years and could not have named one of them. Remy had picked every one. I knew this woman's loan number by heart.
 

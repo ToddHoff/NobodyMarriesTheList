@@ -173,7 +173,7 @@ I parked on West Remington Drive at 6:51 that morning. The sixteen-footer came a
 
 Vili backed the truck into the driveway in one pass. Jo parked across the street, behind my car, and sat in her cab for a minute before she got down.
 
-She had on a T-shirt and her work jeans and the boots. No fleece. Her hair was in its tie. She crossed the street with the clipboard against her chest and looked at the house the whole way. She did not look at me. My face went hot. I wanted her to look at me so much that I took a step toward her before I knew I had.
+She had on a T-shirt and her work jeans and the boots. No fleece. Her hair was in its tie. She crossed the street with the clipboard against her chest and looked at the house the whole way. She did not look at me. I wanted her to look at me so much that I took a step toward her before I knew I had.
 
 “Vili,” she said. “Back bedroom first. Then the hall bath.”
 
@@ -287,7 +287,7 @@ Vili and Manny leaned the door against the wall of my front hall at 2:40 that af
 
 “Will you tell her it came through?” I said. “And that I am grateful.”
 
-Vili looked at the pads. Then he looked at me for a while, the way he had looked at me in his mirror the first morning.
+Vili looked at the pads. Then he looked at me, the way he had looked at me in his mirror the first morning.
 
 “Tell her yourself,” he said. “Seven next Saturday.”
 
@@ -421,7 +421,7 @@ She tore the end off the bread.
 
 “I'm by myself now, Cal. I was lonelier married to you. I found that out on Thursdays.”
 
-The Thursdays were the counselor I had Janice book us. I went to two. Stephanie went to the rest by herself, in a room I had paid for, with a chair in it for me.
+The Thursdays were the counselor I had Janice book us. I went to two. Stephanie went to the rest by herself, in a room I paid for, with an empty chair for me.
 
 I asked her nothing else that night. I paid. In the car I typed what she had said into her contact, word for word, because I did not understand it and I wanted it exactly.
 
@@ -456,7 +456,7 @@ I have never said that sentence to anyone without the next thing after it, the t
 
 It had said *I know that now.* I had known it then. Janice had stood in my door that Friday morning and told me to ask her first. At 2:51 that afternoon I had typed *May I* to her and deleted it, because I knew what she would say. I sent the wire knowing.
 
-Stephanie had the house. She had sat in it till ten. If I sent this, Jo would have my face in her kitchen, saying what she needed to hear. I would be in Woodside. It was the counselor's room with my chair in it.
+Stephanie had the house. She had sat in it till ten. If I sent this, Jo would have my face in her kitchen, saying what she needed to hear. I would be in Woodside.
 
 I deleted it. It asked me to confirm. I confirmed it.
 
@@ -500,15 +500,7 @@ When I was finished she was quiet for long enough that I said her name.
 
 “You do not have to tell me it was wrong,” I said. “Last night my daughter told me I did it to my mother too.”
 
-“I wasn't going to tell you anything.” She drank. “I had a husband send roses to the courtroom once. The morning of the hearing. Case number on the card.”
-
-“Did she take them?”
-
-“The clerk took them home. Imelda.” She set the cup down. “He sat in his car across the street the whole hearing. I could see him from the window.”
-
-“I have been in the car since Wednesday,” I said.
-
-“I know,” Dawn said.
+“I wasn't going to tell you anything.” She drank.
 
 I looked at the door across the hall from me. It stood against my wall with its pads folded at its foot and the robe hanging on the back. Jo had sent it here without a word to me.
 
@@ -518,11 +510,11 @@ I looked at the door across the hall from me. It stood against my wall with its 
 
 “I deleted it.”
 
-“Why?”
+“A year ago you'd have sent it. Why didn't you?”
 
 “I realized I did not mean it.”
 
-Dawn said nothing for a while. I heard her breathe out through her nose.
+Dawn said nothing. I heard her breathe and drink and wait.
 
 “Remy wrote you a list tonight too,” I said. “Twelve lines. For the next one. I did not save it.”
 
@@ -554,7 +546,7 @@ Since Wednesday I had opened Jo's thread twenty-six times. A week ago Friday I h
 
 “And now?”
 
-“I want her to answer.”
+“I want her to answer.” And I wanted her to say it back to me.
 
 “Why haven't you sent her anything?”
 
@@ -576,7 +568,7 @@ I had the answer before she finished. In May I had brought three lunches. In Jul
 
 She let it sit. So did I.
 
-“Cal,” Dawn said. “Tell me about her. Your mother.”
+“Cal,” Dawn said. “I'm going to ask you about your mother again. I'm not taking the school this time.”
 
 I put my head back against the wall.
 
@@ -680,9 +672,9 @@ I played it again. Forty-seven seconds. Then I played it again.
 
 By the second time I could smell the pot roast. By the fourth time I knew where the cord hit the wall. By the sixth I could hear the car on Remington coming before she said *Okay*. On the ninth I heard something I had missed every time before it. Before *Calvin* she took a breath in, the way a person does before she knocks on a door.
 
-I played it until I lost the count. Remy would have the number. I did not ask.
+I played it until I lost the count.
 
-Pancake put his head in my lap. Each time she said *Calvin* and waited for me to answer. Each time the space she left was the same length. Nothing I had would fit in it.
+Pancake put his head in my lap. Each time she said *Calvin* and waited for me to answer. I did not know what to say.
 
 At 12:38 in the morning the screen lit in my hand.
 
@@ -694,4 +686,4 @@ No action queued.
 
 I read it. I had queued nothing.
 
-I left it there.
+I left it empty.

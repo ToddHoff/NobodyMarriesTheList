@@ -48,7 +48,7 @@ I looked at his feet. Boat shoes, brown leather and white soles, without a mark 
 
 “Those are the cleanest shoes that have ever been in this marina.”
 
-He looked down at them for a while.
+He looked down at them.
 
 My father's pickup came into the lot before five. He's early for everything. He parked next to Cal's car and sat for a minute with the engine off, looking at the fender. He'd have heard about the claim. I never told him I was looking at Cal in my mirror when I backed into it.
 
@@ -64,7 +64,7 @@ Cal went to meet him. I stayed by my truck.
 
 I'd known Cal would come up with something. In the car last night, when I told him about the boat, he'd had the look he gets right before he sends for a taco truck. I'd have bet money he'd ask me. He'd walked right past me and asked the man who owns the boat. I liked him for it more than I wanted to, at five in the morning, in front of my father.
 
-My father looked at him for a while. Then he looked over at me and back at Cal.
+My father looked at him. Then he looked over at me and back at Cal.
 
 “No,” he said. “You're my crew.”
 
@@ -92,7 +92,7 @@ Getting into the boat took my father a while. Cal and I looked at the water whil
 
 “Can you swim?”
 
-“I can swim,” Cal said. “I can float for a minute and a half, if no dolphins go by.”
+“I can swim like a turtle,” Cal said. “I can float for a minute and a half, if no dolphins go by.”
 
 I laughed. My father didn't. He held the life jacket out until Cal put it on. Then he reached up and pulled the strap at the waist tighter himself.
 
@@ -222,13 +222,13 @@ My father hadn't asked me. Nobody new has been to that dinner since she died.
 
 ***
 
-I washed the boat down. Fresh water goes on everything the bay touched. I coiled the lines clockwise, the way my father likes them, and hung each one on the cleat it belongs on. I bagged the jib. I put the cover on the main and wiped the salt off the compass with the hem of my shirt. All over the marina the halyards were slapping on the masts in the wind, a few hundred boats nobody had taken out on a Monday.
+I did a freshwater washdown on the boat, rinsing every bit of salt off the gear and hull. I coiled the lines clockwise, the way my father likes them, and hung each one on the cleat it belongs on. I bagged the jib. I put the cover on the main and wiped the salt off the compass with the hem of my shirt. All over the marina the halyards were slapping on the masts in the wind, a few hundred boats nobody had taken out on a Monday.
 
 The corner of the cockpit by the hatch was dry. Nobody had sat in it all morning.
 
 I sat down.
 
-The cushion was cold through my jeans. I've watched grown sons walk around their father's recliner for an hour rather than sit in it. I tell them it's a chair. It goes on the truck. Seven years I'd washed this boat and left my mother's corner dry.
+The cushion was cold through my jeans. Seven years I'd washed this boat and left my mother's corner dry.
 
 She'd have been in it this morning, green, asking my father how much longer. She'd have asked Cal about his shoes before I could.
 
@@ -244,7 +244,7 @@ He'd stood at the top of the gangway for forty minutes in a gray shirt that had 
 
 “You've got a company,” I said.
 
-“I have a call at two o'clock.”
+“I moved the board to two o'clock.”
 
 “My father asked you to dinner.”
 
@@ -284,11 +284,7 @@ Kevin came up the walk with the same bottle of wine he brings every year. He put
 
 Cal held on a second before he let go. He'd had that handshake before. My son gave it to him in June.
 
-“Owen says you sat with him,” Kevin said. “At the volcano.”
-
-“Yes.”
-
-“Thanks for that.”
+“Owen says you sat with him at the volcano,” Kevin said. “Thanks for that.”
 
 “I did not do anything,” Cal said. “I sat.”
 
@@ -364,7 +360,7 @@ Owen blew it out. He's done it every year since he was two.
 
 “Seventy,” Denise said. “She'd have HATED seventy.” She cut the first piece and put it in front of Cal. “Did he tell you why the bridge?”
 
-“No,” Cal said.
+“No,” Cal said. “I thought it was the tide. He had us under it at slack water.”
 
 “Mom got seasick in the BATHTUB. Twenty-five years he took her out on her birthday, and every single year she threw up over the side right under the Golden Gate Bridge. She said if she had to be sick she wanted to be sick someplace famous.”
 

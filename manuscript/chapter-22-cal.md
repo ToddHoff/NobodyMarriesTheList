@@ -24,7 +24,7 @@ My shirt from Saturday was on the floor with the card in the pocket. I put it on
 
 I walked Pancake down West Remington. He stopped at the school gate and read the post for a long time. I let him.
 
-Abby's going-away party was at five, at X's house in Menlo Park. Abby was leaving in twenty-three days. Janice had bought the present on Wednesday. It was on the table in my front hall in Woodside, with a card in it in my handwriting. Janice had written the card.
+Abby's going-away party was at five, at X's house in Menlo Park. Abby was leaving in twenty-three days. Janice had bought the present on Wednesday. It was on the table in my front hall in Woodside, with a card in it in my handwriting. Janice had written the card. She does my handwriting.
 
 I had meant to ask Jo to come. There had not been a minute on Saturday when she was not on a job, except the ones after eight. I had not used those for asking.
 
@@ -112,7 +112,7 @@ On Saturday she said she would take the train. She had never been in my car.
 
 She picked up the cooler.
 
-“Okay,” she said.
+“You win,” she said.
 
 Before she got in she looked at the front fender. It was still the way she had left it on June 6.
 
@@ -328,17 +328,15 @@ She took her plate and went. The card stayed where she had squared it.
 
 Jo kept my hand and looked out at the lawn. On the lawn Stephanie was fixing the back of Abby's collar for the picture. Jo watched her do it, then looked up at the oaks.
 
-My throat had shut. I kept my face toward the lawn. My watch was on the counter in Woodside. If I had been wearing it, it would have been tapping.
-
-I have hired twenty-six account managers. The best one I ever had knew every client's birthday and the name of every client's dog. Her clients sent her flowers. She worked from Boise. None of them had ever met her.
+I could not look at Abby. It hurt. I wanted to tell her she was wrong, and everything I had to say was a fourth thing.
 
 Last night in my old room Jo had asked me whether I still wanted a baby. I asked myself a third time, at the end of a table in Stephanie's yard, with her hand in mine and my daughter on the lawn holding still for a picture.
 
 It was still no. I had wanted to be at our kitchen table in 2010, when Abby counted to ten and skipped six.
 
-The child I could still sit at a table with was on the lawn with Jo's tape on her pocket. She was leaving in twenty-three days.
+The child I could still sit at a table with was on the lawn with Jo's tape on her pocket. I had twenty-three days before she left to come up with something that was not a fourth thing.
 
-I took my hand out of Jo's. She let it go.
+I took my hand out of Jo's and went to find my daughter.
 
 ***
 
@@ -354,7 +352,7 @@ She looked at me. Then she came. We stood by the side of the garage, where the t
 
 “I mean Friday the fourteenth to Sunday the sixteenth.”
 
-She looked at me for some time.
+She looked at me.
 
 “Who told you to ask me that?”
 
@@ -400,7 +398,7 @@ I had sat for four hours at the end of Stephanie's table, among people who knew 
 
 “Line nine is good family,” I said.
 
-She turned her head. She was quiet for a while.
+She turned her head.
 
 “We're movers,” she said.
 
@@ -410,7 +408,7 @@ She turned her head. She was quiet for a while.
 
 I knew why. The reason was across the street from my mother's house. I had walked past it with Pancake that morning.
 
-“I cannot tell you yet,” I said.
+“I cannot tell you,” I said. “Yet.”
 
 She looked at me in the dark for a long time. The card stayed in my shirt pocket.
 

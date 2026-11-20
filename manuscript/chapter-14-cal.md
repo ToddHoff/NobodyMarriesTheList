@@ -68,7 +68,7 @@ She came in and looked at my phone, which was face up on the bed beside the shir
 
 “What did you send her?”
 
-I turned the phone so she could read it. She read it and looked at me for some time.
+I turned the phone so she could read it. She read it and looked at me.
 
 “Did Janice write that?”
 
@@ -88,7 +88,7 @@ On Saturday morning the car said fifty-four degrees on Remington at 6:41, with n
 
 I had read it again on Friday night. If she sent Vili with the truck and stayed in San Bruno, the contract was kept. I had decided that if she did, I would say nothing about it to Vili. I would be on the same curb at seven the Saturday after.
 
-I had made my lunch at 5:35. I buttered both pieces of bread out to the edge, which I had been told to do, and put the tomato between them.
+I had made my lunch at 5:35. I buttered both pieces of bread out to the edge, which I had been told to do, and put the tomato in the middle, with turkey on both sides of it.
 
 Her truck turned onto Remington at 6:59. She was driving it herself, for the first time since my fender. She took it past the driveway and backed it in. It took one pass. I could see her face in the side mirror, not looking at me.
 
@@ -110,7 +110,7 @@ Jo came around the front of the truck and took the clipboard off the hook. She h
 
 “Good morning,” I said.
 
-“We'll see.”
+“Don't count on it.”
 
 She looked at the three bags in my hand. On the last Saturday she had opened mine at the curb and told me what was wrong with it. She did not open it.
 
@@ -184,7 +184,7 @@ She waited.
 
 “She told me she graduated in 1972. She asked me what I got on every test from the second grade on. She read every report card at the kitchen table before she signed it.” I was still holding the form. “I thought it was because she liked school.”
 
-Jo did not say anything for a while. She did not tell me what it meant.
+Jo did not say anything. She did not tell me what it meant.
 
 I was glad she did not. The reason I had always had for it was gone. I did not have another one yet. I wanted to be the one who found it.
 
@@ -194,7 +194,7 @@ I was glad she did not. The reason I had always had for it was gone. I did not h
 
 She took her time with it.
 
-“For about a year,” she said. “Then I had a crew to pay. Nobody's asked me that since.”
+“For about a year,” she said. “Then I had a crew to pay. Nobody's asked me since.”
 
 I had asked because I wanted to know, which is not my usual reason for a question. I wanted to ask her the rest. I did not. I did not want her to be sorry she had told me.
 

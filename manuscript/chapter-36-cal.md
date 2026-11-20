@@ -182,7 +182,7 @@ I gave it to her. She held it beside a green card in a box on the counter. It wa
 
 “It is makeup.”
 
-“Okay.” She slid a clipboard across the counter. “Sign him out. Time and reason.”
+“Picture day's not till October.” She smiled and slid a clipboard across the counter. “Sign him out. Time and reason.”
 
 Everybody above me on the sheet had written the hour and a word. *11, dentist. 10:30, sick.* I wrote *11:07* and *Fever, 101.6.*
 
@@ -360,7 +360,7 @@ He said it to the ceiling, as he says which dog is first.
 
 It was the first thing he had ever asked me for. In June he had come to my mother's house with eleven questions and a rule against asking me for anything. The questions had been allowed.
 
-“Yes,” I said.
+“Yes,” I said. “You can have a front row seat.”
 
 I got up off the floor. I have never given it sitting down.
 
@@ -496,7 +496,7 @@ I owe you 0:41.
 CAL
 ```
 
-Under it I drew a pufferfish. I have seen one only on a screen. In Hawaii Owen drew the circle one makes, in the sand, with a stick. I drew a circle and an eye and spines all the way around. It looked like a sea urchin. I looked at it for some time. I left it the way it was.
+Under it I drew a pufferfish. I have seen one only on a screen. In Hawaii Owen drew the circle one makes, in the sand, with a stick. I drew a circle and an eye and spines all the way around. It looked like a sea urchin. I left it the way it was.
 
 At 9:06 she called. I could hear the truck around her and the road under it.
 
@@ -516,7 +516,7 @@ After she hung up I put the card in my shirt pocket, behind the list. I sat down
 
 ***
 
-At 4:20 the next morning I carried Pancake down the three steps in the dark. He goes out at five. He did not hold it against me.
+At 4:20 the next morning I carried Pancake down the three steps in the dark. He did not hold it against me.
 
 At 4:58 I knocked on Jo's front door with one knuckle.
 
@@ -591,6 +591,46 @@ She turned the phone face down and kept her hand on it.
 “He finished it. He says he was slow.”
 
 “We got her whole house on the truck by six-thirty.” She rubbed her eyes with the heels of her hands. “Dad did forty-one teacups sitting down on her porch. Wouldn't let anybody else touch them.”
+
+“You were in a school yesterday,” she said. “Did you ever go back to your mother's?”
+
+“No. I sent a check.”
+
+“What check?”
+
+“Every June, from 2012. On the last day of school I bought a cashier's check at the bank on El Camino and mailed it to the district office myself.”
+
+“For what?”
+
+“The lunch accounts. Every child at her school whose balance was under zero. It paid them back to zero.”
+
+“Every year?”
+
+“Every June until 2020. After that the meals were free.”
+
+“Does Janice know?”
+
+“Janice never knew. She would have asked me why.”
+
+“So why?”
+
+“In seventh grade a boy ahead of me in line had charged as much as the district allowed. The rule was the tray went back. She gave him the tray.”
+
+“Good for her.”
+
+“The district sent a letter to the house. It said one more time and they would let her go. It sat on the kitchen table for a week. I read it every day after school.”
+
+“Did she stop?”
+
+“I doubt it. She was stubborn. In 2012 I sent the money. The check would cover her.”
+
+Jo laughed. “She never opened one of your boxes,” she said. “I'd have liked her.”
+
+“She was at the register on the last day of school,” I said. “Every year, until she retired.”
+
+“Did she know?”
+
+“I do not know. She never said. I never asked her.”
 
 She held out her hand.
 

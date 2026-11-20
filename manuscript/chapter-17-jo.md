@@ -16,7 +16,7 @@ I did the garage last. Everybody forgets the garage. There was a coffee can of s
 
 My bag was on the passenger seat too. I'd packed it that morning before work: a T-shirt to sleep in, a clean shirt for Wednesday, my toothbrush. I had taken the toothbrush out twice and put it back twice.
 
-The first time I took it out, I wasn't going. Jobs run long. I'd text him from the cab that Redwood City ran long. He'd write back *Yes*. Then I heard myself. When I asked Kevin what was wrong, he'd tell me what time he'd be home. I put the toothbrush back.
+The first time I took it out, I wasn't going. Jobs run long. I'd text him from the cab that Redwood City ran long. He'd write back *Yes*. Then I heard myself. The one time I asked Kevin what was wrong, he told me what time he'd be home. I put the toothbrush back.
 
 The second time, I was forty-four years old and arguing with a toothbrush in my own bathroom in the dark. I put it back and zipped the bag.
 
@@ -196,7 +196,7 @@ I left the towel on the edge and went in. The water was hot enough that I sucked
 
 He took his towel off without hurrying and without turning around. I watched him do it. Nobody had told me not to.
 
-He came in across from me. In what was left of the firelight I could see the gray over his ears and not much else.
+He came in across from me. In what was left of the firelight I could see the gray at his temples and not much else.
 
 He'd brought the Pinot over from the fire. He filled both glasses and held his up.
 
@@ -266,7 +266,7 @@ One limb went out low and long past the patio and set its elbow down in the gras
 
 “Her grandsons. It took them nine days.”
 
-“I'd have done it in two,” I said. “She'd have wanted the nine.”
+“I'd have done it in two,” I said. “That long in a house, they want the extra week.”
 
 “Did you ever try it?”
 
@@ -292,13 +292,17 @@ One limb went out low and long past the patio and set its elbow down in the gras
 
 “That is a sandwich.”
 
-“Call this the interest.”
+“Call this interest.”
 
 He set his shoes down on the stones.
 
-“She said you do not pull at the bark,” he said. “You lay your hand on it and leave it. You shut your eyes. You do not talk.”
+“She said rest your palm and fingertips gently against the bark,” he said. “Shut your eyes. Stay silent. Be still. Breathe slowly with the tree.”
 
-The bark was cut up into little gray blocks, deep in between. I put my palm on it. It was warmer than the air. The tree had held on to some of the afternoon.
+I looked at him.
+
+“Do not look at me. That is what she said.”
+
+The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I laid my palm and my fingertips on it, gently, the way she said. It was warmer than the air. The tree had held on to some of the afternoon.
 
 At the height of my shoulder there was a place the size of a hand where it had worn smooth.
 
@@ -306,7 +310,7 @@ At the height of my shoulder there was a place the size of a hand where it had w
 
 He put his hand beside mine. The edge of his little finger came against the edge of mine and stayed there.
 
-I shut my eyes.
+I closed my eyes.
 
 I could hear him breathing beside me. After a while we were breathing at the same time. I don't know which of us went over to the other one.
 
@@ -318,7 +322,7 @@ Mine was going up too. I could feel it in the tips of my fingers against the bar
 
 Then something came across from him.
 
-It came in where his little finger lay against mine. I don't have a word for it. It came in quiet, the way somebody comes into the kitchen while you're at the sink, and you know who it is without turning around.
+It came in where his little finger lay against mine, and every hair on my arm stood up. I don't have a word for it. It came in the way somebody comes into the kitchen while you're at the sink, and you know who it is without turning around.
 
 His breath caught. He didn't take his hand away.
 
@@ -360,7 +364,7 @@ At the top he turned around. “At nine weeks. He got away from Abby. The step h
 
 “May I ask you something?”
 
-“You can ask.”
+“Asking is free.”
 
 “Why the guest room?”
 
@@ -466,7 +470,7 @@ He opened the cupboard on the left, then the one on the right, then a drawer wit
 
 “It's always under the sink,” I said. “Even in Woodside.”
 
-He looked at it for a while.
+He looked at it.
 
 Rita had put it there with the label turned out, so whoever came looking would find it.
 

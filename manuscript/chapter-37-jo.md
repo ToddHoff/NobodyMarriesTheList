@@ -72,7 +72,7 @@ On the eighth of October, a year to the day, he'd played his mother's message on
 
 ***
 
-I parked the truck on Minna Street.
+I parked my pickup on Minna Street.
 
 The oak was still behind the bar.
 
@@ -80,7 +80,7 @@ I stopped inside the door. One tree on a gold hill, with the long limb going out
 
 It was his tree. I knew that limb.
 
-In July I'd stood under the loving tree in the dark with my palm on the bark and his beside it. Where his little finger touched mine, something had come across from him. I felt it come again in the doorway, in my fingertips, with my hands at my sides and nobody touching me. It came in quiet, the way it had the first time.
+I'd stood under the loving tree in the dark with my palm on the bark and his beside it. Where his little finger touched mine, a spark had come across from him. I hadn't had a word for it then. I felt it come again in the doorway, in my fingertips, with my hands at my sides and nobody touching me. Every hair on my arm stood up, the way it had the first time.
 
 Mrs. Hollis and her husband put their hands on the tree the night he proposed. They were married fifty-one years.
 
@@ -90,7 +90,7 @@ Cal was at the corner table with his phone at his ear. He stood up when he saw m
 
 “I'm here,” I said into mine, ten feet from him, and hung up.
 
-I walked the ten feet and he put his arms around me. I kissed him. He had on the gray shirt. The gray was coming in over his ears. I wanted my hands in it.
+I walked the ten feet and he put his arms around me. I kissed him. He had on the gray shirt. I trailed my fingertips lightly over his temples.
 
 He put his phone face down on the table. At my place there was a shrimp cocktail, six shrimp hung off a glass of ice around a cup of red sauce. Beside it a bottle of champagne sat sweating in a silver bucket.
 
@@ -138,13 +138,13 @@ He moved his glass a quarter inch.
 
 I laughed into my beer. “You thought about it.”
 
-“For about a minute.”
+“For less than a minute.”
 
 He had Stephanie's envelope on the seat beside him. He put it on the table between us. Abby's green tape was still across the flap, with DAD on it in her printing.
 
 Stephanie had put it on my desk last August. *If there's a ring,* she'd said, *it comes with this.* I'd told her that if he ever asked me anything, he could bring it himself.
 
-I looked at it a while before I opened it.
+I looked at him before I opened it. He'd brought it himself. I knew what that meant, and I wanted it.
 
 I turned to the last page. My printing was still there. He hadn't added a word to it. I got the pencil out of my purse and drew a line through *plus what I owe on it*.
 
@@ -214,9 +214,9 @@ He stood up. I got up too.
 
 “Come down here,” I said.
 
-He came down. I put my hands in the gray over his ears and kissed him in front of all of them.
+He came down. I put my hands in the gray at his temples and kissed him in front of all of them.
 
-When I let him go he turned around to the room. “Dinner is on the house tonight,” he said, in the voice from the billboard. They loved him for it.
+When I let him go he turned around to the room. “Dinner is on the house tonight,” he said, in the voice from the billboard. A roar went up through the crowd, and they clapped harder than they had for the ring.
 
 He sat down next to me and was the one with the card again.
 

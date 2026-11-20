@@ -298,7 +298,7 @@ I did not step back. Neither did he. My heart was going, but I was not going to 
 
 I had stood on a curb in a dress for that line. I had made him get the number right.
 
-Nine seconds. I can build a box in less.
+Nine seconds. Less time than it takes to build a box.
 
 I hung the clipboard back on its hook with the sheet on it, facing out, where I would see it every time I pulled that door.
 

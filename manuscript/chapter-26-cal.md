@@ -40,7 +40,7 @@ She came back with a paper bag and set it on my knees. The bag was hot through m
 
 “A waterfall.”
 
-I put it under the half a linguiça sandwich I had owed her since May 16. At the winery she had carried her own bag. At SFO she had carried hers and Owen's and let me carry Owen. Three hours before, across her tailgate, she had made me put my name in every place hers was. *Mutual. Or nothing.* Her own books ran only one way.
+I added it to the half a linguiça sandwich I had owed her since May 16. At the winery she had carried her own bag. At SFO she had carried hers and Owen's and let me carry Owen. Three hours before, across her tailgate, she had made me put my name in every place hers was. *Mutual. Or nothing.* Her own books ran only one way.
 
 We ate on her tailgate in the lot, with the bikes ticking beside us. The Hog came apart in my hands. Jo ate the Harley bent over the paper so whatever fell would land in it. When she was done she wiped her fingers on my jeans.
 
@@ -72,13 +72,13 @@ She stopped at section four and put the point of the pencil on it.
 
 The line said *Calvin Brennan, Recall Technologies, and the agent known as Remy*.
 
-“It knows more about me than anyone alive.”
+“It knows more about me than anyone.”
 
 “Does it sign?”
 
 “I sign for it.”
 
-She looked at me for a while. Then she went back to the page.
+She looked at me. Then she went back to the page.
 
 Section five was where I had copied her people onto my side. *Jo Silveira will see to it that her employees, agents and family members do the same. Calvin Brennan will see to it that his employees, agents and family members do the same.* The pencil stopped on *family members* and stayed there.
 
@@ -108,7 +108,7 @@ She wrote 42 in the margin.
 
 “That's forty-two months on my house,” she said.
 
-I knew her payment. I had run it at her table in July, principal and interest and the nineteen hundred she put on top. I ran it again on the tailgate. It came to forty-two months and two weeks. I had written the same number on both sides and called it the same.
+I knew her payment. I ran it again on the tailgate. It came to forty-two months and two weeks. I had written the same number on both sides and called it the same.
 
 She drew a line through the number. Then she turned the page sideways and wrote along the margin in her capitals, with the pencil flat so it would take.
 
@@ -136,11 +136,13 @@ She sat on the tailgate and pushed one foot into a shoe.
 
 “They are supposed to pinch.”
 
-“Huh,” she said. She took it off and put it back in the box.
+“They'll be all right by October,” she said. She took it off and put it back in the box.
 
-“What's that?” she said. “A mattress?”
+On the first Saturday she had given my boots until August. They were all right by July.
 
-“It is a crash pad. It is what you land on when you come off.”
+“What's that?” she said. “A mattress? Out here? You usually ask first.”
+
+“It is a crash pad. It is what you land on when you come off the rock.” I waited. “May I bring it?”
 
 It folds in half and has shoulder straps. It weighs ten pounds. I had the pie in the shoe bag and was reaching for the pad when she lifted it off the seat and got her arms through the straps.
 
@@ -174,6 +176,10 @@ I showed her the lowest problem on the north side, a short wall with good pocket
 
 She put her right foot into a pocket and pressed it before she trusted it. She does that on a ramp. Then she went up.
 
+“How's the view?” she said, to the rock.
+
+“A spotter watches the hips,” I said. “It is the best view in the park.”
+
 She did not hurry. Every time she moved one hand she had the other three set. Her forearms stood out. There was chalk on the back of her jeans where she had wiped her hand. I kept my hands two inches from her back. I wanted them on it. My pulse was up. She was the one climbing.
 
 She reached the top of the wall, looked over it, and came back down the same way. At the last hold she let go and dropped onto the pad. She landed on her feet. My hands were still up.
@@ -190,7 +196,7 @@ For about a second she leaned back into them. Then she stepped off the pad.
 
 “You had me,” she said.
 
-She put her right foot back in the pocket, pressed it, and went up. She got it on her third.
+She put her right foot back in the pocket, pressed it, and went up. She got it on her third try.
 
 ***
 

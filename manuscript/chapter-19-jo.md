@@ -14,7 +14,7 @@ He was looking past me at the refrigerator. Owen's volcano was up there under a 
 
 I smiled at him over my glasses.
 
-“He does,” I said. “For his birthday he wanted a cake that erupted. I put baking soda in the middle. It went all over the counter. He made me do it twice.”
+“Since he was little,” I said. “For his birthday he wanted a cake that erupted. I put baking soda in the middle. It went all over the counter. He made me do it twice.”
 
 “In June he told me he was going to do volcanoes first, before the dogs. He said you cannot meet one around here.”
 
@@ -52,7 +52,7 @@ He told me in order, with times in it. A plane on Monday at nine. A house on Mau
 
 “A blimp has nothing inside it to hold its shape. This one has a frame. It is a zeppelin.”
 
-I looked at him for a while.
+I looked at him.
 
 “You picked the zeppelin.”
 
@@ -84,7 +84,7 @@ I don't count the two days I took when my mother died, or the one I take every y
 
 “That's not the point.”
 
-He waited. He's gotten good at waiting.
+He waited. He's good at waiting.
 
 I thought about Vili running both trucks in Burlingame, and Denise on the phone with the client when he ran late. I thought about my son at the window of a zeppelin. I thought about three days.
 
@@ -98,13 +98,13 @@ I thought about Vili running both trucks in Burlingame, and Denise on the phone 
 
 “For the crew too. All of them.”
 
-“I know.”
+“I picked the place,” he said. “Whoever picks the place feeds the crew.”
 
-“And you ask Owen,” I said. “You asked me first. You can ask him.”
+“You're flying it. I'm feeding it.”
 
 ***
 
-He came back that afternoon, after Kevin's car had gone, and asked my son in my front room. Owen stood with his hands at his sides and heard him out before he said anything.
+He came back that afternoon, after Kevin's car had gone, and told my son in my front room. Owen stood with his hands at his sides and heard him out before he said anything.
 
 “Is it erupting?”
 
@@ -196,7 +196,7 @@ Out on the lanai a bed hung from the beams on four ropes, facing the water, made
 
 “Nobody's been in it,” Gil said.
 
-The pool had no far edge. The water ran to a stone lip and went over. Past the lip was the ocean, so from the house it looked like one water.
+An infinity pool. The water ran to a stone lip and went over. Past the lip was the ocean, so from the house it looked like one water.
 
 “Where's it go?” I said.
 
@@ -280,7 +280,7 @@ Gil had left masks and fins on the sand, and a stack of vests. Cal put one on an
 
 “I am a buoy. That is the idea.”
 
-The ocean at home is fifty-five degrees and the color of primer. This one was warm all the way down. I put my face in it. The whole reef was crackling, like bacon in a pan. Light came down through the water and lay on the sand in nets that moved. There were yellow fish, hundreds of them, turning all at once. There was a black one with a white stripe that came right up to my mask and looked in.
+The ocean at home is as cold as a San Francisco summer. It's a deep blue-green, dark enough to hide sea monsters and other nightmares. This one was warm all the way down. I put my face in it. The whole reef was crackling, like bacon in a pan. Light came down through the water and lay on the sand in nets that moved. There were yellow fish, hundreds of them, turning all at once. There was a black one with a white stripe that came right up to my mask and looked in.
 
 Owen came up next to me, pulled his snorkel out and said a word. It was the one from Sunday night. It had twelve vowels. He got through every one of them.
 
@@ -344,7 +344,7 @@ We ate at the kitchen counter, sausage and eggs on sweet bread, because nobody w
 
 Then we went out on the lawn in the dark, on beach towels, and looked up.
 
-I'm from San Bruno. We have the planes. I'd heard about the Milky Way. I'd never seen it. There it was, across the whole sky, thick, like somebody had spilled sugar on a black counter and not wiped it up. There were so many stars I couldn't find the ones I knew.
+I'm from San Bruno. We have planes. I'd heard about the Milky Way. I'd never seen it. There it was, across the whole sky, thick, like somebody had spilled sugar on a black counter and not wiped it up. There were so many stars I couldn't find the ones I knew.
 
 “Which one's that?” Owen said, pointing.
 
@@ -418,11 +418,11 @@ It had come over on a ship. Flying it over the park had taken a waiver from the 
 
 This was a zeppelin in a cow pasture at first light, and a scientist with forty-one volcanoes giving her Tuesday to a nine-year-old, and four men holding ropes so my son could meet a volcano.
 
-The airship never sat down. It hung on its engines a foot off the grass with a little set of stairs under the door. Every time two of us went up the stairs, the men on the ground took two bags of lead shot off, to keep it even. It was the cleanest load-in I've ever watched.
+The airship never truly lands. It hung on its engines a foot off the grass with a little set of stairs under the door. The stairs hung from the ship, not the ground. When the wind leaned on it they rose a few inches and came back down. Sometimes they slid to one side. I don't trust a step that moves. It was like walking up a ramp somebody was still carrying. I put Owen in front of me and kept a hand on his back. The bottom step came up under my boot before I was ready. Every time two of us got on, the men on the ground took off two bags of lead shot to keep it even. It was the cleanest load-in I've ever watched.
 
 Then the men let go of the lines. The ground went down.
 
-That was all. Nobody pushed back in a seat. Nothing roared. I looked out. The truck was a toy. The men were looking up at us with their hands over their eyes. I'd missed the part where we left. Our shadow went across the pasture over a fence and into the trees.
+That was all. Nobody pushed back in a seat. Nothing roared. If every plane took off like this, the sky over San Bruno would be blissfully quiet. I looked out. The truck was a toy. The men were looking up at us with their hands over their eyes. I'd missed the part where we left. Our shadow went across the pasture over a fence and into the trees.
 
 Inside it was one long room with windows down both sides and a big curved one around the back. One window on each side opened. Owen had his open before the pilot finished telling us we could, and put his whole head out. I held his belt. I'd have held it if he were thirty.
 
@@ -439,6 +439,8 @@ We went out over Hilo with the bay on one side, flat and silver, and the town on
 A shower came across the bay ahead of us with the sun at our backs. Owen yelled. The rainbow wasn't an arch. It was a whole circle, hanging in the rain below us, with our shadow in the middle.
 
 “You only get the whole circle from up here,” Dr. Okamura said. “The ground cuts off the bottom.”
+
+So every rainbow I'd ever seen had a bottom half, down under the street where nobody could look at it. I stared at that circle like a kid. It stayed with us all the way across the bay. I didn't want the rain to stop. I looked back for Cal. He was already smiling. I smiled at him with my whole face. I didn't care who saw.
 
 Then we turned down the coast. The green went on for miles, so green it looked wet. Then it stopped.
 
@@ -524,7 +526,7 @@ I sat down next to him. I tried not to laugh. I laughed.
 
 “It is the steadiest thing that flies,” I said. “You're sick in your own zeppelin.”
 
-“It is not mine,” he said with his eyes shut. “It is leased.”
+“I own it,” he said with his eyes shut. “It does not know that.”
 
 “You've been in two of these now. You haven't seen a thing out of either one.”
 
@@ -538,7 +540,7 @@ I'd packed Dramamine for Owen. My mother got sick on my father's boat every year
 
 He opened them. He found the line where the ocean met the sky and held on to it.
 
-After a few minutes some of the gray went out of his face. “I feel better,” he said. “It is still the steadiest thing that flies.”
+After a few minutes some of the gray went out of his face. “I feel better,” he said. “I may have been wrong about the steadiest thing that flies.”
 
 I stayed on the bench with him. He'd had the zeppelin put on a ship and sent across an ocean so I could ride in it. I put my shoulder against his, so there'd be one thing on board that held still. After a minute he leaned on it. Out the big window the crater was going by. I told him what was in it, front to back, like I was reading him an inventory, until it was behind us.
 
@@ -692,7 +694,7 @@ Before we left I walked it one more time. I always walk a house at the end. Ther
 
 I went to strip the beds. Gil stopped me in the hall.
 
-“Leave it,” he said. “I'll do them.”
+“I'll handle it,” he said. “It's my job.”
 
 ***
 
@@ -714,7 +716,7 @@ He looked down at Owen. “He is asleep on my arm.”
 
 I didn't ask him who wanted that one. Not on an airplane.
 
-I knew how that card worked by now. Every line he'd explained to me had somebody under it. If I asked about eight, he'd tell me. I'd have to hear it with my son asleep on his arm.
+I knew how that card worked by now. Line six was there because of Abby. Line five was his mother. If I asked about eight, he'd tell me. I'd have to hear it with my son asleep on his arm.
 
 On the lanai I'd found the piano I'd been looking for since May. It was the money. I hadn't thought to look on the card for a second one.
 

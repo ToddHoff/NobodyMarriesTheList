@@ -144,7 +144,7 @@ She did not laugh. She took it as an estimate to be worked out.
 
 “It would not change anything. I would not notice that it had arrived.”
 
-She looked at me for a while. She did not have an answer ready and did not hurry one.
+She looked at me. She did not have an answer ready and did not hurry one.
 
 “Ten million's my house and a fourth truck,” she said. “For you it's what, a Tuesday?”
 

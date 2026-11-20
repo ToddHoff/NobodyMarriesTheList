@@ -12,9 +12,9 @@ It is an Eichler on West Remington Drive, a wide street with old trees down both
 
 My grandfather bought it new in 1960 for $21,500. I own a watch that costs more. They sell for three million now. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
 
-My mother worked the cafeteria line at that school for thirty years. Every day she handed me my tray, I thanked her exactly as I thanked the woman next to her.
+My mother worked the cafeteria line and the register at that school for thirty years. Every day she handed me my tray, I thanked her exactly as I thanked the woman next to her.
 
-In 1990 she took a loan against it. She paid $612 a month on that until 2012, when I paid it off. I never asked her what the money had been for. I had considered that the end of the subject.
+In 1990 she took a loan against the house. She paid $612 a month on that loan until 2012, when I paid it off. I never asked her what the money had been for. I had considered that the end of the subject.
 
 At 6:21 my phone rang. It was Dawn Pruitt.
 
@@ -58,7 +58,7 @@ I looked at the house. From the car I could see the front door and the edge of t
 
 “Is that why you left out the laughing?”
 
-“I did not think I was allowed.”
+“I did not think it was allowed.”
 
 “You're allowed, Cal.”
 
@@ -90,7 +90,7 @@ Dawn waited. I heard what I had done a second after she did. I did not go back a
 
 She did not ask again.
 
-“When my mother died,” Dawn said, “I cleared her garage myself. I gave the house to a mover and kept the garage. Every Saturday for a month. One Saturday, under a bag of potting soil, I found the dish she brought to every Thanksgiving. I sat down on the concrete and cried so hard I couldn't see it.”
+“When my mother died,” Dawn said, “I hired a mover for the house and did the garage myself. Every Saturday for a month. One Saturday, under a bag of potting soil, I found the dish she brought to every Thanksgiving. I sat down on the concrete and cried so hard I couldn't see it.”
 
 “What did the mover do?” I said.
 
@@ -124,7 +124,7 @@ I did not see how that followed. I filed it.
 
 “Janice could find something.”
 
-“Janice sends things,” Dawn said. “I don't. Your file stays open. Go in when she gets there.”
+“Not this time,” Dawn said. “Your file stays open. Go in when she gets there.”
 
 The line went quiet. She had hung up.
 
@@ -188,7 +188,7 @@ She looked down at herself. She took in the knees of the jeans and then the boot
 
 “You are the only one of us who is.”
 
-I had not meant it to be funny. She laughed, one short breath through her nose, and held out her hand.
+She had laughed at the bar when I said something that was only true. I had just tried it again. She laughed, one short breath through her nose, and held out her hand.
 
 “Card.”
 
@@ -264,7 +264,7 @@ She tried the knob once and looked at me.
 
 “I do not gamble.”
 
-“Smart,” she said, and wrote it down.
+“Smart. You'd lose this one,” she said, and wrote it down.
 
 In the hall she stopped at the photographs. There were nine frames. Six held Abby. One held me at a podium. Two held people I did not know, a couple laughing on a beach and a boy with a kite.
 
@@ -288,7 +288,7 @@ They were brown boxes, all one size, with the same label.
 
 “Thank you. They should have stopped in October.”
 
-“Don't thank me. Your mother was the kindest woman on this street. She took my mail in for forty years.”
+“Don't thank me. Your mother was the kindest woman on this street. She looked after my mail for four decades.”
 
 “I called the number on the label,” she said. “A very pleasant voice asked if I would like to leave you a message.” She considered me. “I said I didn't think I would.”
 

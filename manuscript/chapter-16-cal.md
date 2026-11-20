@@ -294,7 +294,7 @@ The dog went into the winery ahead of us and lay down in what looked to be his f
 
 The man behind the bar owned the place. He did not know who I was. He poured the Chardonnay and pointed the bottle out the door at the vines below the deck.
 
-“Mount Eden cuttings,” he said. “I put them in in 1981. Straight in the ground, no rootstock.”
+“Mount Eden cuttings,” he said. “I planted them in 1981. Straight in the ground, no rootstock.”
 
 He had bought the ridge in 1979. The earthquake in 1989 had started six miles south of us and knocked his winery down. He built it again.
 
@@ -320,13 +320,13 @@ We ate the tri tips at the table with the bay in front of us. The sandwiches had
 
 After the sandwiches she broke the cookie in half on the bag. One half came out bigger. She gave me that one.
 
-The dog found me again and lay down across my feet, on the side of the table away from her. Jo looked at him for a while.
+The dog found me again and lay down across my feet, on the side of the table away from her. Jo looked at him.
 
 “Pancake's going to smell him on you,” she said.
 
 “I will tell him it was for you.”
 
-Jo drank her Chardonnay. I tasted mine.
+Jo sipped her Chardonnay. I tasted mine.
 
 “What do you get?” she said.
 
@@ -446,7 +446,7 @@ She smiled at me, tilting her head the way she does when a client swears a box i
 
 “Isn't that the same clock you marked blue?”
 
-“It is.” I watched the gray dog take its ball back up the fence. “The clock can go. I do not know yet about seven.”
+“It is.” I watched the gray dog take its ball back up the fence. “The clock can go. I do not know yet about line seven.”
 
 “Until then it stays on.”
 

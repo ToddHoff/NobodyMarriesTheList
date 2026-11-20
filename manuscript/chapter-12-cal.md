@@ -22,7 +22,7 @@ He read them off his phone.
 
 “That's right,” Owen said.
 
-He was checking whether I did. I have run interviews that way since the company had four people.
+He already knew. He was checking whether I did. I have run interviews that way since the company had four people.
 
 Pancake walked him twice around the yard. Owen held the leash in both hands, as I had shown him, with his back to the house, where his mother was.
 
@@ -192,7 +192,7 @@ She looked down the floor and took in the desks and the stairs.
 
 “We are here through 2031.”
 
-“It's a habit. I do it in restaurants.”
+“It's a habit. I do it everywhere.”
 
 “Calvin,” Janice said. “Ms. Silveira is giving me a number for my office.”
 
@@ -310,7 +310,7 @@ Jo turned to Janice.
 
 “They don't keep,” Janice said. “I thought you would rather not owe him a vase.”
 
-Jo named them in the order they had come. Then she did not say anything for a while.
+Jo named them in the order they had come. Then she did not say anything.
 
 She held the clipboard flat against her chest with both arms over it. I wanted to say something into the quiet. Every sentence I had ready was one Janice would have written better.
 

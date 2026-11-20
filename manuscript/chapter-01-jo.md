@@ -28,7 +28,7 @@ I keep a clean one behind the seat in a dry-cleaning bag. People will let you in
 
 At the door I texted my sister, Denise.
 
-*Going in. The Oak, on New Montgomery. Cal Brennan.*
+*Going in. Oak, on New Montgomery. Cal Brennan.*
 
 *THE BILLBOARD??*
 
@@ -40,7 +40,7 @@ At the door I texted my sister, Denise.
 
 Vili is my crew lead. He's six foot four and can carry a refrigerator up a flight of stairs by himself.
 
-The place is called the Oak, for the painting behind the bar. I'd put it at sixteen feet. It's one oak on a gold hill, wider than it is tall, with nothing around it but two cows lying in its shade. If the cows are to scale, the trunk is eight feet through. One limb goes out low and long and sets its elbow down in the grass before it goes back up. Whoever painted it sat in that grass a long time.
+The place is called the Oak, for the painting behind the bar. I'd put it at sixteen feet. It's one oak on a gold hill, wider than it is tall, with nothing around it but two cows lying in its shade. If the cows are to scale, the trunk is seven feet in diameter. One limb goes out low and long and sets its elbow down in the grass before it goes back up. Whoever painted it sat in that grass a long time.
 
 I was twenty minutes late. I slowed down anyway.
 
@@ -48,13 +48,13 @@ He was at the corner table, reading something in his lap.
 
 I'd have bet on a phone. It was an index card.
 
-He stood when he saw me and, for a second, did nothing else. I know the look. I got it more at twenty-five, but I still get it, mostly from men who haven't seen the boots yet. Then the card went into his back pocket and the gray shirt came up to eye level. I had assumed the shirt was a costume for the ads. It was just his shirt. Nothing off a rack fits a man like that.
+He stood when he saw me and, for a second, did nothing else. I know the look. I got it more at twenty-five, but I still get it, mostly from men who haven't seen the boots yet. Then the card went into his back pocket. When I got to the table I was eye level with the gray shirt. I had assumed the shirt was a costume for the ads. It was just his shirt. Nothing off a rack fits a man like that.
 
-I'd been counting on the billboard to have exaggerated. It hadn't. It had left out the gray coming in over his ears and a front tooth that sat a little behind its neighbor. He had gotten to his feet for a woman in work boots.
+I'd been counting on the billboard to have exaggerated. It hadn't. It had left out the gray coming in at his temples and a front tooth that sat a little behind its neighbor. He'd seen the boots by then. I was still getting the look.
 
 My stomach dropped the way it does when the truck tops a hill I'd forgotten was there. I'm forty-four. I hadn't felt that since before I was married. I didn't care to start again in a restaurant, over a man with a list.
 
-He put out his hand. Mine has a tape-gun callus across the palm and had, that day, a cardboard cut on the thumb. His was warm and dry. He held on a half second longer than a handshake takes, looking at the cut.
+He put out his hand. Mine has a tape-gun callus across the palm and had, that day, a cardboard cut on the thumb. His was warm and dry. He held on half a second too long, looking at the cut.
 
 “You are Joanna,” he said.
 
@@ -64,7 +64,7 @@ He put out his hand. Mine has a tape-gun callus across the palm and had, that da
 
 “I had a widow and a recliner.”
 
-He looked at my boots, then at his watch, doing the subtraction where I could see it. It looked like the plain steel kind my father wears. It wasn't. I've packed up enough dead men's dressers to know what a watch costs when it doesn't want you to ask.
+He looked at my boots, then at his watch, doing the subtraction where I could see it. His watch looked like the plain steel kind my father wears. It wasn't. I've packed up enough dead men's dressers to know what a watch costs when it doesn't want you to ask.
 
 “You have twenty-five minutes,” he said.
 
@@ -124,9 +124,9 @@ I write a card like that for every house I walk. Stairs, elevator, piano, who si
 
 “Somebody should. She's going to be disappointed in you.”
 
-“She usually is.”
+“She usually is. That is why I pay her.”
 
-I unzipped my purse. It holds a twenty-five-foot tape, a roll of green tape, and a flat red carpenter's pencil I sharpen with a box knife. I took out the pencil.
+I unzipped my purse. It holds a twenty-five-foot measuring tape, a roll of green masking tape, and a flat red carpenter's pencil I sharpen with a box knife. I took out the pencil.
 
 “Is that a pencil?”
 
@@ -208,7 +208,7 @@ He took his time with that.
 
 “One line,” I said. “Off the list. In the ten minutes I've got left, I'd like to know one thing I'm not.”
 
-He looked at the ceiling. Then he looked at me.
+He looked at my face. I think he was deciding whether I meant it.
 
 “Five foot eight or taller.”
 
@@ -246,7 +246,7 @@ That was the second reason. It went in the wrong column.
 
 We sat down. My face was warm. I blamed the walk from Minna Street. His ears were red again. He'd only come around the table.
 
-I'd changed my shirt in the cab thinking this would be the easiest beer I'd had all year. I could still feel where his hand had been. I told myself a quarter to nine was good news.
+I'd changed my shirt in the cab thinking this would be the easiest beer I'd had all year. I could still feel where his hand had been. I told myself it was good news he'd be gone at a quarter to nine.
 
 I picked up his card and turned it over. On the back I wrote *5'8″ or taller* in carpenter's pencil. Then I drew a line through it.
 
@@ -264,7 +264,7 @@ He tried it with his thumb, which came away gray. The line stayed.
 
 “Carpenter's pencil,” I said. “You'd have to sand it.”
 
-He looked at the line for a while. Then he laid the card down with that side up and squared it to the edge.
+He looked at the line. Then he laid the card down with that side up and squared it to the edge.
 
 “Are you going to eat those?” I said.
 
@@ -274,7 +274,7 @@ He looked at the line for a while. Then he laid the card down with that side up 
 
 “I meet everyone here. It is the same table, same order. That way the only thing that changes is the person.”
 
-“Like a taste test.”
+“Like a science experiment.”
 
 “It is a controlled one.”
 
@@ -294,7 +294,7 @@ He ate it braced, like my son with anything green. He chewed it for a while.
 
 He pushed the glass across the table to me.
 
-I wondered how many women had sat in this chair across from six shrimp nobody ate. I hadn't been in it long enough to finish a beer. I'd already written on his card and fed him. Denise would want every word by morning. I knew I wasn't going to give her any.
+I wondered how many women had sat in this chair across from six shrimp nobody ate. I hadn't been in it long enough to finish a beer. I'd already written on his card and fed him. Denise would want every word by morning.
 
 A woman from the bar was standing at his elbow with her phone held against her chest.
 
@@ -354,7 +354,7 @@ It rang a second later. He let it ring.
 
 “You have a nine o'clock,” I said.
 
-“No.”
+“Remy does. I do not.”
 
 “Your phone says you do.”
 
@@ -365,8 +365,6 @@ It rang a second later. He let it ring.
 “Every one so far.”
 
 That was what I had come in for. One beer and a man who would stand up at a quarter to nine and go. I got my purse into my lap, so I'd be the one standing first.
-
-Most men play hard to want. This man plays hard to get. He has his phone do it.
 
 He looked at the phone, then at the folder. Then he looked at me with the look from the tape measure. I had a shrimp tail in my fingers and my eyes were still running from the sauce.
 

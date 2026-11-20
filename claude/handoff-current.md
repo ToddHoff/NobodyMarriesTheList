@@ -1,8 +1,1585 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 14, 2026, 10:11 PM
+Last updated: November 20, 2026, 1:02 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Proposal: Cal uses contractions in ch 37, 38 and the epilogue as growth (November 20, 2026, 1:02 PM; DONE, Todd picked 2: one contraction, "I still haven't made you...", in the epilogue file, Vellum and the manuscript doc; standing.md notes it as deliberate)
+
+Opinion and choices in `claude/proposals-cal-contractions-at-the-end-2026-11-20.md`: against wholesale (voice separation, his exactness is not the flaw, it will not register over about 43 lines); for a single contraction in his last line of the book. Choices: 1 leave, 2 one only ("I still haven't made you..."), 3 as proposed. Pick 2. Nothing changed.
+
+### Ch 30: Cal's "My face went hot." is Jo's tell (outside note) (November 20, 2026, 12:02 PM; DONE, Todd picked 2, sentence cut; chapter file, Vellum, manuscript doc; rule added to standing.md)
+
+Checked the tells: face hot is Jo's in eight chapters, ears hot is Cal's in three; ch 30 is the one crossover. Opinion: agree. Choices in `claude/proposals-ch30-face-went-hot-2026-11-20.md`: 1 "My ears went hot.", 2 cut the sentence (the next one states the feeling), 3 leave. Pick 2. Nothing changed.
+
+### Three outside notes: ch 37 temples, ch 31 "sounded afraid", ch 27 "I got it" (November 20, 2026, 12:01 PM; DONE, Todd picked 1: ch 31 and ch 27 changed in the chapter files, Vellum and the manuscript doc; ch 37 fingertips line kept)
+
+Opinions and proposed wording in `claude/proposals-three-notes-2026-11-20.md`: keep ch 37 (his line); ch 31 to "His voice was higher than I'd ever heard it. He sounded afraid."; ch 27 to "I've got it". Choices: 1 apply those two and keep ch 37, 2 only ch 27, 3 item by item. Nothing changed.
+
+### Ch 37: "It was electric" (outside note: worn word, echo ch 17) (November 20, 2026, 11:58 AM; DONE, Todd picked 2: "Every hair on my arm stood up, the way it had the first time."; chapter file, Vellum, manuscript doc)
+
+Opinion: the reviewer's echoes (warm bark, kitchen) are the quiet ones Todd rejected on November 19, but the word is worn; ch 17's "every hair on my arm stood up" (added November 19) can carry it. Choices in `claude/proposals-ch37-electric-2026-11-20.md`: 1 keep, 2 "Every hair on my arm stood up, the way it had the first time." Pick 2. Nothing changed.
+
+### Ch 34 hutch line raised again by a second outside note (November 20, 2026, 11:57 AM; CLOSED, kept. Todd: "Good, I like that line.")
+
+Note: "carry our lives together" is sentimental and explained; alternative “You told me to carry mine. I am still learning where the middle is.” Opinion: keep, as decided at 11:26 AM. This alternative is better than the last (no contraction, stays with the hutch), but it is a line the reader has to decode (his no-riddle rule), it drops "together", and it no longer does what the setup sentence asks for, an explanation of his helping that she will not take as her failure. Choices: 1 keep, 2 take the alternative. Pick 1. Nothing changed.
+
+### Ch 34: "I was ashamed." (outside note: cut it) (November 20, 2026, 11:55 AM; DONE, Todd picked 2: "My hands were not steady." cut, "I was ashamed." kept; chapter file, Vellum, manuscript doc)
+
+Opinion given: keep the plain feeling (his rule for Cal); the repeated sentence is "My hands were not steady." (also ch 18, ch 24). Choices in `claude/proposals-ch34-i-was-ashamed-2026-11-20.md`: 1 keep all, 2 cut the hands sentence, 3 the reviewer's cut. Pick 2. Nothing changed.
+
+### Ch 34: cut "I've changed the names to protect the guilty," (November 20, 2026, 11:53 AM; DONE)
+
+Todd's cut. Jo's reply to “You should not be telling me.” is now only “I'm telling you.” (the "she said" between the two halves went with the cut; the next line, "She looked at me when she said it.", carries the attribution; told him). Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.902155). Header 11:53 AM.
+
+### Ch 22 and 36: handwriting "contradiction" raised a second time (outside note) (November 20, 2026, 11:52 AM; CLOSED, Todd picked 1, leave both chapters as they stand)
+
+Same point as the 11:35 AM note, written against the text before today's fix ("She does my handwriting." added in ch 22 at 11:36 AM). Opinion: already answered in ch 22; she imitates his hand and slips on the sevens, on purpose; ch 36 ("For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better.") reads correctly once ch 22 says it. Choices: 1 leave as it now stands; 2 also make ch 36 "in her copy of my handwriting". Pick 1. Nothing changed.
+
+### Ch 31: “Has he stopped texting you?” / “No.” (outside note: muddled; reword Dawn's question) (November 20, 2026, 11:51 AM; CLOSED, Todd picked 1, keep; second time this “No.” has been kept, do not raise it again)
+
+Opinion given: keep. Jo's “No.” is true (the last text is his; she is the one who stopped) and it is the reflex Dawn named a page earlier (“you would tell me no before I've finished asking”), which Todd chose to keep on November 19. The next paragraph untangles it in three short sentences. Rewording Dawn's question to “Who sent the last text?” removes the reflex. Choices: 1 keep; 2 keep and end the next paragraph with "I was the one who'd stopped."; nothing changed.
+
+### Ch 35: the shiver line does not make sense where it is (November 20, 2026, 11:49 AM; DONE, Todd picked 1: "I heard Cal stop behind me, and I shivered."; chapter file, Vellum, doc block m939yffkf2q.1121287)
+
+Todd corrected my reading of his 11:48 note: the sentence itself does not make sense in that spot (she let Cal in and knows he is behind her; the shiver cannot be how she knows). His line from 11:46 is in the text for now. Options in `claude/proposals-ch35-shiver-2026-11-20.md`, pick 1 ("I heard Cal stop behind me, and I shivered."). Nothing further changed.
+
+### Ch 35: "I knew Cal was behind me because I shivered." (November 20, 2026, 11:48 AM; DONE)
+
+Todd sent the line at 11:46 AM with “Jo,” he said. selected and no range; asked where. At 11:48 AM he selected "I know Cal's close when I shiver" and wrote "This doesn't work here". Read together: his line replaces it. Applied and shown to him. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1121287). Header 11:48 AM. Ch 38's "I shivered" (Cal, at the piano) still answers it.
+
+### Ch 35: "I know Cal's close when I shiver." (November 20, 2026, 11:45 AM; DONE)
+
+Todd selected "he's" and wrote "Cal's". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1121287). Header 11:45 AM.
+
+### "for a while" / "for some time" overused (outside note) (November 20, 2026, 11:40 AM; OPEN: Todd picked 1; the pass file `claude/for-a-while-pass-2026-11-20.md` has a call on each of the 56 (cut the phrase in 31, drop a short sentence in 2, keep 23); shown to him). 11:42 AM: DONE. He approved all 33; applied in the chapter files (33 replacements, 23 left), Vellum (29 replace-texts with matchCase, 33 matches) and the manuscript doc (33; duplicates done with nth 1 in sequence, which works within one update). standing.md has the new overused-phrase rule.
+
+Counted in the 38 chapters and epilogue (about 151,000 words): "for a while" 42, "for some time" 14, "a long time" 34, "after a while" 14. About 30 of the first 56 are someone looking at someone "for a while". Opinion: the note is right, and most should be cut, not swapped for a count (November 19 rule: do not say how long every time). Asked: 1 a pass file on the 56 with a call on each (cut, keep, replace) for him to approve by number; 2 the same on all 104; 3 leave. Pick 1. Nothing changed.
+
+### Ch 17: "Then something came across from him." (outside note: replace "something" with a weight) (November 20, 2026, 11:38 AM; CLOSED, Todd picked 1, keep)
+
+Opinion given: keep. "Something" is deliberate: two lines on she says "I don't have a word for it", and ch 37 pays it ("a spark had come across from him. I hadn't had a word for it then."). A weight or "something heavy" fights the spark and the "electric" Todd asked for on November 19, and the next paragraph has a weight leaving her, not arriving. Choices: 1 keep, 2 he wants options anyway. Nothing changed.
+
+### Ch 7: "I never figured it out." pronoun (outside note) (November 20, 2026, 11:37 AM; DONE, Todd picked 1, “I never found that.”; chapter file, Vellum, manuscript doc)
+
+Opinion: the ambiguity is real, but "figured him out" changes the meaning (she was looking for her own fault; Vili asks “Did you find it?”). Options in `claude/proposals-ch07-vacuum-bag-2026-11-20.md`, pick 1 (“I never found that.”). Nothing changed.
+
+### Ch 22: card "in my handwriting. Janice had written the card." reported as a contradiction (November 20, 2026, 11:36 AM; DONE, Todd picked 1, "She does my handwriting." added; chapter file, Vellum, manuscript doc)
+
+Checked: deliberate (Abby catches the crossed seven later in ch 22; ch 36 "For fourteen years she wrote Abby's birthday cards in my handwriting."). Opinion: not a slip, but it reads like one at first mention. Options in `claude/proposals-ch22-janice-handwriting-2026-11-20.md`, pick 1 (add "She does my handwriting."). Nothing changed.
+
+### Ch 20: "Her sister had said the other one." reported as reversed (November 20, 2026, 11:35 AM; DONE, Todd picked 1: "Jo had said the other one."; chapter file, Vellum, manuscript doc)
+
+Outside note via Todd: Cal hears Denise say “Six years of MILK.” and thinks "Her sister had said the other one"; the reviewer says that is backwards. Checked: Jo says “Six years of milk,” to Cal on Maui (ch 19, on the towel); in ch 20 Denise says it. The line means Denise's sister, Jo, so the facts are right, but "Her" reads as Jo and then "her sister" reads as Denise. Opinion: fix the pronoun. Choices: 1 "Jo had said the other one.", 2 leave. Nothing changed.
+
+### Fiction-craft skill: "Line notes" block proposed (November 18, 2026, 12:48 PM)
+
+Todd asked whether the rules are general or for this book, then picked 1 (move the general ones). A propose_skills card adds a "Line notes" block after the Critique paragraph of the fiction-craft skill. It takes effect only when Todd saves the card; he hit a "You already have a skill named fiction-craft" error and was told to reload and save again.
+
+### "I'd lain awake over what he would give my son": something like "I'd been up half the night" (November 20, 2026, 11:33 AM; DONE, ch 11, Todd picked 2; chapter file, Vellum, doc block m939yffkf2q.424277)
+
+Three options in `claude/proposals-lain-awake-2026-11-20.md`, pick 2 ("working out"). Nothing changed.
+
+### Ch 02: "most every night" to "almost every night" (November 20, 2026, 11:31 AM; DONE)
+
+Todd selected "most" and wrote "almost". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.413639). Header 11:31 AM.
+
+### Outside critique, five items (hutch line and four "keep" notes) (November 20, 2026, 11:26 AM; CLOSED, Todd picked 1: the ch 34 hutch line stays; no changes from this critique)
+
+Todd pasted five notes from another reviewer working from an .rtf (its chapter numbers are off: its "ch 25" line is in ch 34, its "ch 35" bag line is in ch 16).
+1. Replace “You told me to carry mine. I think this is us learning to carry our lives together.” (ch 34) with “You told me to carry mine. I'm trying to carry my half.” Opinion given: keep. It is the one return of the hutch, placed by Todd (standing rule); the setup line says Cal needs a way to explain his helping, and "learning to carry our lives together" is that explanation, while "carry my half" claims the opposite of what he did (paying her house was lifting her half, as she has just said); and Cal would not say "I'm". Choices given: 1 keep, 2 replace with the no-contraction form “I am trying to carry my half.” Nothing changed.
+2. Ch 26 "square capitals, JS": keep, add nothing. Agreed; nothing to do.
+3. Ch 17 “I've got it.” / Rita's hand: keep, add nothing. Agreed.
+4. “I carry my own bag.” / “I know.” (ch 16): keep, add nothing. Agreed.
+5. Ch 35 “I need you to stay.” / “Both of you...”: keep unchanged. Agreed.
+
+### Ch 2: “They were chosen.” (outside note: interesting but abstract; the evasiveness may be worth keeping) (November 20, 2026, 11:17 AM; CLOSED, Todd picked 1, keep)
+
+Opinion given: keep, no alternative offered. The passive is Cal hiding who chose (his office), and Jo's next two lines dig at exactly that (“By who?” / “Someone good at choosing.” / “You assume.”). Choices: 1 keep, 2 he wants options anyway. Nothing changed.
+
+### Ch 2: "I put my hand in my lap." (outside note) (November 20, 2026, 11:16 AM; DONE, Todd picked 2; chapter file, Vellum, doc block m939yffkf2q.33560)
+
+Opinion given (half right: it does not say which hand or why; he is hiding the dial, not retreating from the watch) and options in `claude/proposals-ch02-hand-in-lap-2026-11-20.md`, pick 2 ("I put my watch hand in my lap, where she could not read it."). Nothing changed.
+
+### Ch 2: outside note "Deliberately unusual construction. Keep if it is a consistent feature of Cal's voice." (November 20, 2026, 11:15 AM; CLOSED, Todd picked 1, keep "I cannot not.")
+
+The selected block was Jo's “Both of them.” with no range; taken to mean "I cannot not." three paragraphs on (said so). Search: "cannot not" is in the book once; "I ran it" is the recurring feature (ch 2, 6, 12, 18, 26, 34). Opinion: keep. Choices: 1 keep, 2 "I cannot help it.", 3 "I always do." Nothing changed.
+
+### Ch 2: "The odds of anyone ever asking her about that money were zero." (November 20, 2026, 11:13 AM; DONE)
+
+Todd's replacement for "The odds that anyone ever asks her about that money are zero." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.34910). Header 11:13 AM.
+
+### Ch 2: name the watch in "It had done it twice. I could guess the number without it." (November 20, 2026, 11:13 AM; DONE, Todd picked 1; chapter file, Vellum, doc block m939yffkf2q.413528)
+
+Outside note. Opinion: agree (three "it"s). Options in `claude/proposals-ch02-name-the-watch-2026-11-20.md`, pick 1 ("The watch had tapped me twice. I could guess the number without it."). Nothing changed.
+
+### Ch 2: "wide mouth" (outside note: a more particular observation) (November 20, 2026, 11:12 AM; CLOSED, Todd picked 1, leave it)
+
+Opinion given (leave it; the clause after it is the particular) and choices in `claude/proposals-ch02-wide-mouth-2026-11-20.md`: 1 leave, 2 "a wide mouth, up at one corner, that had not decided...", 3 "a mouth that went up at one corner and had not decided...". Pick 1. Nothing changed.
+
+### Ch 1: "He held on half a second too long, looking at the cut." (November 20, 2026, 11:10 AM; DONE, Todd picked 2; chapter file, Vellum, doc block m939yffkf2q.28350. Ch 2's "I held on longer than a handshake takes. I meant to." no longer echoes a ch 1 phrase; it stands on its own.)
+
+Todd selected "He held on a half second longer than a handshake takes, looking at the cut." and sent "He held on half a second too long." Asked first, because the replacement drops "looking at the cut" and the phrase "longer than a handshake takes", which ch 2 answers from Cal's side ("I held on longer than a handshake takes. I meant to."). Choices: 1 his line as sent, 2 his line plus ", looking at the cut", 3 leave. My pick 3. Nothing changed. (Doc rev moved 6546 to 6550 by his own edits in block m939yffkf2q.28126; text matches the file.)
+
+### Ch 1: "His was warm and dry." (outside note) (November 20, 2026, 11:08 AM; CLOSED, Todd picked 1, leave it)
+
+Note passed on by Todd: the possessive is "slightly detached"; "His hand was warm and dry" is clearer, less economical. Opinion given: keep it. "Mine has... His was..." is a matched pair one sentence apart, and naming the hand again makes hand, hand, handshake in four sentences. Choices: 1 leave, 2 change to "His hand was warm and dry." Nothing changed.
+
+### Ch 1: "the gray shirt came up to eye level", make the action clearer (November 20, 2026, 11:07 AM; DONE, Todd picked 1; chapter file, Vellum, doc block m939yffkf2q.19711)
+
+Todd passed on a note ("Consider whether the physical action can be clearer without losing Jo's perspective."). Opinion given (the note is right: he is already standing, so "came up" reads as a second rise) and three options in `claude/proposals-ch01-gray-shirt-eye-level-2026-11-20.md`, pick 1. Nothing changed yet.
+
+### Ch 03: "or haul" to "or haul to the dump" (November 20, 2026, 10:59 AM; DONE)
+
+Todd selected "haul" in Jo's green and blue speech and wrote "haul to the dump". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.51143). Header 10:59 AM.
+
+### Ch 03: "a foot in the gap" to "a foot in the door" (November 20, 2026, 10:58 AM; DONE)
+
+Todd selected "gap" and wrote "door". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.393839). Header 10:58 AM.
+
+### Ch 3: "before the first truck was out" misread by a beta reader (November 20, 2026, 10:56 AM; DONE, Todd picked 3: "before any of my trucks had left the yard"; chapter file, Vellum, doc block m939yffkf2q.46626)
+
+Same phrase in ch 25 ("My phone went before the first truck was out. Denise saw the name before I did."), found when the doc find matched twice. Asked Todd at 10:56 AM whether to change it to match; he went on to the next note without answering, so it is closed and ch 25 stays. Do not raise it again.
+
+Three options in `claude/proposals-ch03-first-truck-2026-11-20.md`, pick 1 ("before the first truck had left the yard"). Nothing changed yet.
+
+### Ch 2: "both struck" to "both struck out" (November 20, 2026, 10:53 AM; DONE)
+
+Todd selected "struck" and wrote "struck out". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.41951). Header 10:53 AM. (The doc rev had moved 6534 to 6536 by his own edits in block m939yffkf2q.41371; its text still matches the chapter file.)
+
+### Ch 2: "We were on 280 before I turned the phone over." confusing to a beta reader (November 20, 2026, 10:52 AM; DONE, Todd picked 1; chapter file, Vellum, doc block m939yffkf2q.41163)
+
+Three options in `claude/proposals-ch02-on-280-2026-11-20.md`, pick 1 ("The car was on 280 before I turned my phone face up."). Nothing changed yet.
+
+### Ch 2: "My sister didn't need your picture. She drives under your billboard." (November 20, 2026, 10:50 AM; DONE)
+
+Todd selected “She didn't need the picture. She drives under it.”: "beta reader said this was unclear. Add sister and billboard". Applied with the two nouns named and "the picture" made "your picture"; wording shown to him. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.40512). Header 10:50 AM.
+
+### Ch 2: cut "She came off the waitlist." (November 20, 2026, 10:48 AM; DONE)
+
+Todd: "This isn't relevant to the story: She came off the waitlist. remove it everywheerre". Searched "wait?list" in the manuscript, the character sheet and the plan: one hit in the book (ch 2) and one in the plan. Cut from ch 2 (“She is eighteen. Her name is Abby. She got into Cal Poly for architecture.”) in the chapter file, Vellum and the manuscript doc (block m939yffkf2q.37971); plan entry noted. Header 10:48 AM.
+
+### Ch 2: cut "in fourteen years" (November 20, 2026, 10:47 AM; DONE)
+
+Todd selected "in fourteen years" and wrote "cut". Now: "I had nothing to file that under." Chapter file, Vellum (replace-text, one match in the book) and manuscript doc (block m939yffkf2q.36513). Header 10:47 AM. The character sheet still quotes the old wording as a voice sample; left.
+
+### Ch 2: "Not another one." moved before "I waited for the rest." (November 20, 2026, 10:46 AM; DONE)
+
+Todd selected "Not another one." and wrote "Move this to before: I waited". The paragraph is now "Not another one. I waited for the rest." Chapter file, Vellum (replace-text on the now-unique paragraph) and manuscript doc (block m939yffkf2q.107316). Ch 4's "I waited for the rest. I had lived eighteen years" confirmed intact in Vellum by a no-op replace (the zip decode does not show ch 4 text at that spot, so the zip check is not reliable for every chapter).
+
+### Ch 2: add "Not another one." (November 20, 2026, 10:46 AM; DONE)
+
+Todd, with the block selected: "add: No another one." Read as "Not another one." (typo) and told him. The paragraph is now "I waited for the rest. Not another one." Chapter file, Vellum and manuscript doc (block m939yffkf2q.107316). Header 10:46 AM. Vellum slip, fixed: "I waited for the rest." is also in ch 3 and ch 4, and the first replace-text hit all three; undone, redone, then the added words removed from ch 3 and ch 4 by their following text; zip check shows one "Not another one." in the book. Lesson: run the uniqueness count before the Vellum call, not in the same batch.
+
+### Ch 02: cut "I had heard the rest at minute thirty-one." (November 20, 2026, 10:45 AM; DONE)
+
+Todd selected the sentence and wrote "cut". The paragraph is now "I waited for the rest." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.107316). Header 10:45 AM.
+
+### Ch 2: "rehoming Pancake" to "rehoming my dog" (November 20, 2026, 10:42 AM; DONE)
+
+Todd selected "Pancake" and wrote "my dog". Jo has not heard the name yet; he gives it eight lines later (“His name is Pancake.”), so this is not against the "says Pancake" rule. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.35983). Header 10:42 AM.
+
+### Ch 1: “Like a taste test.” is the wrong comparison (November 20, 2026, 10:41 AM; DONE, Todd picked 2: “Like a science experiment.”; chapter file, Vellum, doc block m939yffkf2q.24915)
+
+Todd: "It's not like a taste test". Three options in `claude/proposals-ch01-taste-test-2026-11-20.md`, pick 1 (“Like a lineup.”). Nothing changed yet.
+
+### Ch 1: "a roll of green masking tape" (November 20, 2026, 10:39 AM; DONE)
+
+Todd selected "tape" in "a roll of green tape" (the purse line) and wrote "masking tape". This is the first mention; every later mention stays "green tape". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.21710). Header 10:39 AM.
+
+### Ch 1: "I told myself a quarter to nine was good news." is unclear (November 20, 2026, 10:38 AM; DONE, Todd picked 1, applied in the chapter file, Vellum and the doc block m939yffkf2q.392711)
+
+Three options in `claude/proposals-ch01-quarter-to-nine-2026-11-20.md`, pick 1 ("it was good news he'd be gone at a quarter to nine"). Nothing changed yet.
+
+### Ch 1: "twenty-five-foot measuring tape" (November 20, 2026, 10:37 AM; DONE)
+
+Todd selected "tape" in the purse line and wrote "measuring tape". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.21710). Header 10:37 AM.
+
+### Ch 1: "It looked like" to "His watch looked like" (November 20, 2026, 10:35 AM; DONE)
+
+Todd selected "It" and wrote "His watch". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.20253). Header 10:35 AM.
+
+### The gray is "at his temples" everywhere (November 20, 2026, 10:34 AM; DONE)
+
+Todd, on ch 1 "over his temples": "It should be: at his temples. Change everywhere in the book". Searched bare "temple": seven hits. Changed four: ch 1 "the gray coming over his temples" to "the gray coming in at his temples" ("in" added so it reads; shown to him); ch 3, ch 17 and ch 37 ("I put my hands in the gray...") "the gray over his temples" to "the gray at his temples". Already "at": ch 21, ch 27. Left: ch 37 "I trailed my fingertips lightly over his temples." (his own line of November 19; "over" there is her fingers moving, not the gray). Chapter files, Vellum (two replace-texts) and manuscript doc. Character sheet ("Gray starting at his temples") and standing.md updated. Header 10:34 AM.
+
+### Ch 1: Jo's text, "The Oak" to "Oak" (November 20, 2026, 10:32 AM; DONE)
+
+Todd selected "The Oak" in *Going in. The Oak, on New Montgomery. Cal Brennan.* and wrote "It is just Oak, so it should be lower case t". The T was capital only because it began a sentence (the one "The Oak" in the book; all others are "the Oak"). Offered: 1 "Going into the Oak, ...", 2 "Going in. Oak, on New Montgomery. Cal Brennan.", 3 leave. He picked 2. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.19193). Header Friday, November 20, 10:32 AM.
+
+### Lessons for the next book (November 19, 2026, 6:34 PM)
+
+Todd asked for the lessons, wins, losses and how to cut the work. Answered in chat (not saved as a doc; offered). Main points: write the rules file and voice sheets before chapter 1 and carry this book's banned list forward; draft three sample chapters, take his line pass on them and turn every note into a rule before drafting the rest; settle structure (chapters, narrators, epilogue form) up front; keep one master copy until the text is locked and build Vellum once at the end; line pass per chapter, notes batched; feeling stated plainly before facts or gestures; one defended version, and offer the cut after two misses.
+
+### Epilogue: take the paradise exchange off the phone (November 19, 2026, 6:31 PM; DONE, applied as proposed in `manuscript/epilogue.md`, Vellum (set-element-text, labels bold) and the doc)
+
+Todd: "I think you can rewrite this so they aren't on line through these quesitons. It's awkward". One version in `claude/proposals-epilogue-off-the-phone-2026-11-19.md`; choices 1 apply, 2 change. Nothing changed yet.
+
+### Epilogue: why quotes on the last two lines? (November 19, 2026, 6:29 PM; DONE: Todd picked 1; quotes dropped on the last two turns in the file, Vellum and the doc)
+
+Todd asked. Answered: the quotes mark what was said aloud on the night of Dawn's call, as against the turns told to the reader; on the last two turns (Cal's sandwich line, Jo's "We have time.") they are not needed because each is a whole labeled turn. Choices: 1 drop the quotes on those two, 2 keep them. Pick 1. Nothing changed yet.
+
+### Epilogue: "Our wedding was a year ago this month." (November 19, 2026, 6:27 PM; DONE)
+
+Todd selected "That" in Cal's first turn and wrote "Our wedding". File `manuscript/epilogue.md`, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1150447). Header 6:27 PM.
+
+### Epilogue: is "I said" needed with the labels? (November 19, 2026, 6:26 PM; DONE: Todd picked 2, all five "I said" tags dropped in the file, Vellum and the doc; the epilogue ends **Jo:** “We have time.”)
+
+Todd asked. Answered: not where a turn opens with the spoken line. Choices: 1 drop it from the last three turns (Jo “I'll eat to that.”, Cal's sandwich line, Jo “We have time.”) and keep it on the two quotes that follow narration (“Find him the one who isn't on it,” I said. and “Eating a sandwich anywhere with you,” I said.); 2 drop all five; 3 leave. Pick 1. Nothing changed yet.
+
+### Epilogue: cut "It was the low one." (November 19, 2026, 6:24 PM; DONE)
+
+Todd selected "It was the low one. " in Cal's second-to-last turn and wrote "cut". The turn is now **Cal:** “I still have not made you a linguiça sandwich without breaking the yolk,” I said. File `manuscript/epilogue.md`, Vellum (replace-text, so the held epilogue version is stale) and manuscript doc (block m939yffkf2q.1153788). Header 6:24 PM.
+
+### Epilogue from both Cal and Jo (November 19, 2026, 6:19 PM; DONE)
+
+Applied round 2 (Todd: "1"). File: `manuscript/epilogue-cal.md` renamed `manuscript/epilogue.md`, heading "## Epilogue", "**Cal and Jo**", 30 paragraphs with bold **Cal:** / **Jo:** tags. Vellum: element `id04777DB4-9A58-4880-A10E-B387E40CC932` text replaced, tags bold, *Leave it to me* italic, subtitle "Cal and Jo". Doc: 21 old blocks deleted, 30 new ones after the label block `m939yffkf2q.1149925` (now "Cal and Jo"); header 6:19 PM. standing.md and book-plan.md updated. History of the question follows.
+
+Todd: "Now, I must insist the epilogue is from both cal and jo." Asked which structure, three choices in `claude/proposals-epilogue-both-voices-2026-11-19.md`, pick 1 (Jo half then Cal half, ending unchanged). 6:18 PM: he rejected labeled halves ("I should be more of conversation back and forth"). A full back-and-forth draft is in the proposals file as round 2, shown to him; choices 1 apply, 2 change. Nothing applied. Also: the doc Jump-to block is now `m939yffkf2q.1149944`.
+
+### Epilogue split out of ch 38 (November 19, 2026, 6:13 PM; DONE)
+
+Todd selected the last section of ch 38 and asked "should this be an epilogue?" Answered yes (a year's jump, present tense, every thread tied off; ch 38 then ends on the pencil in his pocket). He picked 1. Done:
+- Files: `manuscript/epilogue-cal.md` (## Epilogue / **Cal** / 21 paragraphs, 640 words); `chapter-38-cal.md` now ends at "behind the old card." with the `***` gone.
+- Vellum: new element `id04777DB4-9A58-4880-A10E-B387E40CC932`, type epilogue, after ch 38, subtitle Cal, text set, *Leave it to me* italic (version 930b5c1b... before the subtitle). Ch 38 tail (runs 223 to 268) deleted; trailing space trimmed; ch 38 version now `8f154d1948223a1caadab6a37683002d7a74049bc112ed02e8e26b3642b14681`.
+- Doc: the `***` block replaced by heading "Epilogue" (`m939yffkf2q.1149916`) and a bold Cal line; Jump-to block rebuilt with an Epilogue link; header now "Chapters 1 to 38, the epilogue and the back matter", 6:13 PM.
+- `claude/standing.md` and `claude/book-plan.md` updated.
+- Not touched: `claude/build-vellum-docx.js` still matches `epilogue-jo` and says "Chapters 1 to 36" (Word file is rebuilt only when Todd asks). The project docs manuscript/README.md was not checked.
+
+### Ch 38: cut "The low man calls the lift." (November 19, 2026, 6:11 PM; DONE)
+
+Todd selected the sentence and wrote "cut". After Abby's “On three,” the paragraph is now "I lifted on three." The rule is still stated in ch 7, 15, 34 and 37 (the proposal), so the carrying thread is intact; told him. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1104418). Header 6:11 PM.
+
+### Ch 38: Denise crying "with her mouth open" is odd (November 19, 2026, 6:10 PM; DONE)
+
+Todd selected "with her mouth open" and wrote "odd". Options in `claude/proposals-ch38-denise-crying-2026-11-19.md`; he picked 2: "Denise was crying and laughing." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1102932). Header 6:10 PM.
+
+### Ch 38: "I felt her more." (November 19, 2026, 6:07 PM; DONE)
+
+Todd selected "her" in "With every note Abby played I felt her." and wrote "her more". Now: "With every note Abby played I felt her more. I missed her." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:07 PM.
+
+### Ch 38: "I felt my mother in the music." (November 19, 2026, 6:06 PM; DONE)
+
+Todd: change "I felt my mother there with us. She was in the music." to "I felt my mother in the music". The paragraph now reads: "She played it at about two-thirds of the tempo on the page. I shivered. I felt my mother in the music. With every note Abby played I felt her. I missed her." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:06 PM.
+
+### Ch 38: cut "I did not want Abby to stop." (November 19, 2026, 6:05 PM; DONE)
+
+Todd sent "cut" at 6:04 PM with a zero-width cursor inside "I missed her."; asked which. He answered: cut "I did not want Abby to stop." The passage now ends "With every note Abby played I felt her. I missed her." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:05 PM.
+
+### Ch 38: cut "until she was standing beside me" (November 19, 2026, 6:04 PM; DONE)
+
+Todd's cut (comma went with it). The passage now reads: "I shivered. I felt my mother there with us. She was in the music. With every note Abby played I felt her. I missed her. I did not want Abby to stop." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:04 PM.
+
+### Ch 38: cut "come closer" (November 19, 2026, 6:03 PM; DONE)
+
+Todd selected "come closer" and wrote "cut". Now: "With every note Abby played I felt her, until she was standing beside me." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:03 PM.
+
+### Ch 38: cut "She missed the same note twice, in the same bar, and went on both times." (November 19, 2026, 6:02 PM; DONE)
+
+Todd's cut. The paragraph now runs: "She played it at about two-thirds of the tempo on the page. I shivered. I felt my mother there with us. ..." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 6:02 PM. (Doc rev had moved 6455 to 6462 by his own edits; text was unchanged.)
+
+### Ch 38: fill out his mother's presence while Abby plays (November 19, 2026, 6:01 PM; DONE, round 2 applied: "I shivered. I felt my mother there with us. She was in the music. With every note Abby played I felt her come closer, until she was standing beside me. I missed her. I did not want Abby to stop." Chapter file, Vellum, manuscript doc block m939yffkf2q.1098973)
+
+Todd: "now really fill this out with him feeling his mom's presences through abby playing." One version in `claude/proposals-ch38-mother-presence-2026-11-19.md` (shiver at sixty-eight degrees; she listened every summer, he is hearing it for the first time; she is behind him, he does not turn around). Choices 1 apply, 2 apply plus the Janice line, 3 another pass. Nothing changed yet. 6:01 PM: rejected ("too much useless factual data. Just say what i asked for"). Round 2 in the file is the feeling only. Lesson: when he asks for a feeling filled out, fill out the feeling; do not bring in backstory facts or a number.
+
+### Ch 38: cut "I had not known whether she could still play." (November 19, 2026, 5:58 PM; DONE)
+
+Todd selected the sentence and wrote "cut". The paragraph now ends: "...and went on both times. I shivered. I felt my mother there with us." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 5:58 PM.
+
+### Ch 38: Cal shivers, feels his mother in Abby's playing (November 19, 2026, 5:57 PM; DONE)
+
+Todd on "had not known whether she could still play.": "something like I shivered, it's like I felt my mom's presence through her playing." Options in `claude/proposals-ch38-abby-plays-2026-11-19.md`. Todd: "3, but you whimped out. Feel her there with them". Applied: "I had not known whether she could still play. I shivered. I felt my mother there with us." Lesson: when he names the feeling, say it outright; "in the way Abby played" was a hedge. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1098973). Header 5:57 PM.
+
+### Ch 38: Abby's “Yes,” to “You're Joanna's girl?” (November 19, 2026, 5:51 PM; DONE)
+
+Todd: "Maybe: Today I am". Three options in `claude/proposals-ch38-joannas-girl-2026-11-19.md`; he picked 1, his own: “Today I am,” Abby said. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1093362). Header 5:51 PM.
+
+### Ch 37: roar and more clapping after "Dinner is on the house tonight" (November 19, 2026, 5:48 PM; DONE)
+
+Todd on "They loved him for it.": "A roar should go up through the crowd and even more clapping". Options in `claude/proposals-ch37-roar-2026-11-19.md`; he picked 1: "A roar went up through the crowd, and they clapped harder than they had for the ring." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1086913; its straight quotes made curly). Header 5:48 PM.
+
+### Ch 37: Jo looks at the envelope; should look at him, knowing (November 19, 2026, 5:44 PM; DONE)
+
+Todd on "I looked at it a while before I opened it.": "She should look at him in anticipation, knowing what this means". Three options in `claude/proposals-ch37-envelope-look-2026-11-19.md` (my pick was 1). He picked 3: "I looked at him before I opened it. He'd brought it himself. I knew what that meant, and I wanted it." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1083465). Header 5:44 PM.
+
+### Ch 37: “For less than a minute.” (November 19, 2026, 5:42 PM; DONE)
+
+Todd selected "about a " in Cal's “For about a minute.” (after "You thought about it.") and wrote "less than". Applied as “For less than a minute.” (kept "a"). Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1064163; its straight quotes made curly). Header 5:42 PM.
+
+### Ch 37: "I trailed my fingertips lightly over his temples." (November 19, 2026, 5:41 PM; DONE)
+
+Todd selected "skim his temples" and wrote "trailed her fingertips lightly over his temples". Applied in first person as the whole sentence: "I trailed my fingertips lightly over his temples." (her to my; "let my fingertips" dropped so the fingertips are not said twice). Shown to him. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1133731). Header 5:41 PM.
+
+### Ch 37: "I let my fingertips skim his temples." (November 19, 2026, 5:40 PM; DONE)
+
+Todd sent the line at 5:39 PM with two blocks selected and no range; asked which words. At 5:40 PM he selected "The gray was coming in over his temples. I wanted my hands in it." His line replaces both sentences: "He had on the gray shirt. I let my fingertips skim his temples." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1133731). Header 5:40 PM.
+
+### Ch 17: "It came in quiet" at the loving tree, to agree with ch 37 (November 19, 2026, 5:36 PM; DONE)
+
+Three options in `claude/proposals-ch17-came-in-quiet-2026-11-19.md`. Todd picked 1: "It came in where his little finger lay against mine, and every hair on my arm stood up. I don't have a word for it. It came in the way somebody comes into the kitchen while you're at the sink, and you know who it is without turning around." Chapter file, Vellum (replace-text) and manuscript doc.
+
+### Ch 37: "It came in quiet" to electric (November 19, 2026, 5:36 PM; DONE)
+
+Todd: "I don't think quiet is right. It should have been electric like something special happened". Options in `claude/proposals-ch37-came-in-quiet-2026-11-19.md`; he picked 1: "It was electric, the way it had been the first time." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1088998). Header 5:36 PM.
+
+### Ch 37: fill out ", a spark" (November 19, 2026, 5:34 PM; DONE)
+
+Todd selected ", a spark" and wrote "fill it out a little". Three options in `claude/proposals-ch37-a-spark-2026-11-19.md` (my pick was 1). Todd picked 3: "Where his little finger touched mine, a spark had come across from him. I hadn't had a word for it then." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1088998). Header 5:34 PM.
+
+### Ch 37: "something had come across from him" to "a spark" (November 19, 2026, 5:32 PM; DONE)
+
+Todd selected "something had come across from him" in the loving tree paragraph and wrote "a spark". Now: "Where his little finger touched mine, a spark." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1088998). Header 5:32 PM.
+
+### Ch 37: "the truck" to "my pickup" on Minna Street (November 19, 2026, 5:31 PM; DONE)
+
+Todd selected "the" in "I parked the truck on Minna Street." and wrote "my pickup". Applied as "I parked my pickup on Minna Street." (dropped "truck" too: the book calls hers "my pickup" throughout, e.g. ch 17 "I parked my pickup on his gravel", and "the truck" is the box truck). Told him. Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1133608). Header 5:31 PM.
+
+### Ch 37: cut "In July" (November 19, 2026, 5:30 PM; DONE)
+
+Todd selected "In July" at the head of the loving tree paragraph and wrote "cut". The paragraph now opens "I'd stood under the loving tree in the dark". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1088998). Header 5:30 PM.
+
+### Ch 36: cut "a cheese sandwich and" (November 19, 2026, 5:27 PM; DONE)
+
+Todd selected "a cheese sandwich and" in the lunch-line paragraph and wrote "cut". Now: "The rule was the tray went back." Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1015149). Header 5:27 PM.
+
+### chapter-36: "charged as far as" to "charged as much as" (November 19, 2026, 5:26 PM; DONE)
+
+Todd selected "far" in the lunch-line paragraph (“In seventh grade a boy ahead of me in line had charged as much as the district allowed.”) and wrote "much". Chapter file, Vellum (replace-text) and manuscript doc (block m939yffkf2q.1015149). Header 5:26 PM.
+
+### Ch 36: cut "He goes out at five." (November 19, 2026, 5:22 PM; DONE)
+
+Todd selected "He goes out at five. " in the 4:20 morning paragraph and wrote "cut". The paragraph now reads: "At 4:20 the next morning I carried Pancake down the three steps in the dark. He did not hold it against me." Chapter file, Vellum (replace-text, so the held ch 36 version 2d047cfe is stale) and manuscript doc (block m939yffkf2q.964301, rev 6422). Header 5:22 PM.
+
+### Ch 36: Cal's “Yes,” to Owen's “Can you do the rest?” (November 19, 2026, 5:19 PM; DONE)
+
+Options in `claude/proposals-ch36-can-you-do-the-rest-2026-11-19.md`. Todd gave the line: “Yes,” I said. “You can have a front row seat.” Chapter file, Vellum, manuscript doc (that doc paragraph had straight quotes; now curly). Vellum ch 36 is element id04949DBE-95B5-41AD-923B-FE3690BE30B3; full read needed for the bare “Yes,” I said.; set on run 371; version from that set is in this session only and stale after any replace-text.
+
+### Ch 36: Mrs. Fonoti's “Okay.” after “It is makeup.”, say something funny (November 19, 2026, 5:14 PM; DONE)
+
+Options in `claude/proposals-ch36-makeup-2026-11-19.md`. Todd picked 1: “Picture day's not till October.” She slid a clipboard across the counter. “Sign him out. Time and reason.” Chapter file, Vellum, manuscript doc. (That doc paragraph had straight double quotes; it now has curly ones like the rest.) At 5:15 PM Todd: "She smile or laugh and slide"; now "She smiled and slid a clipboard across the counter." ("smiled" chosen by Claude, shown to him; all three places).
+
+### Ch 35: cut the last two sentences of the chapter (November 19, 2026, 5:09 PM; DONE)
+
+Todd: cut "Cal walked up the middle of the street beside me with nothing in his hands. He didn't know what to do with them." The chapter now ends "...went back up my street the way he'd come, slow, with me on the end of the leash." At 5:10 PM Todd: "Make them arm in arm". Added as the last sentence (wording Claude's, shown to him): "I put my other arm through Cal's." Jo does it, since leaning is her arc. At 5:11 PM Todd: "they need to walk arm in arm". The last sentence is now "Cal and I walked behind him arm in arm." (all three places). Lesson: when he names the picture ("arm in arm"), use his words; do not turn it into a gesture. Chapter file, Vellum (set, run 344), manuscript doc.
+
+### Ch 35: a toast after “He's off the truck.” (November 19, 2026, 5:05 PM; DONE)
+
+Todd: "They should toast with wine to that". Added (wording Claude's, shown to him): “He's off the truck.” I held my juice glass out across the table. / He touched his to it. We drank. Jo starts it; the glasses are the juice glasses of vinho verde from earlier in the scene. "He nodded once. Then he took the card..." follows unchanged. At 5:06 PM Todd: "she's not a college studient. It's not a juice glass"; the toast now says "my glass". The scene's earlier "took down two juice glasses" is now "two wine glasses" (Todd picked 1, 5:06 PM; all three places). Ch 36 keeps the juice glass for Owen's water. Lesson: Jo is 44 with a house; her wine goes in wine glasses. Chapter file, Vellum (set, run 194 split in two; later ch 35 run ids are +2), manuscript doc.
+
+### Ch 35: “I have never had it.” becomes “It is good.” (November 19, 2026, 5:04 PM; DONE)
+
+Todd selected Cal's line about the caldo verde and wrote "It's good". Written without the contraction, since it is Cal's (told him). Chapter file, Vellum (set, run 176; ch 35 version in this session only), manuscript doc.
+
+### Ch 35: “I am sorry,” / "I waited for the rest of it.", "should there be more?" (November 19, 2026, 5:02 PM; CLOSED, no change)
+
+Opinion and options in `claude/proposals-ch35-i-am-sorry-2026-11-19.md`. Todd chose to leave it. Jo's own sorry for going quiet was offered and declined; do not offer it again.
+
+### Ch 35: "My eyes went too." becomes "My eyes filled too." (November 19, 2026, 5:01 PM; DONE)
+
+Todd selected "went" and wrote "went isnt a thing". "filled" is Claude's word, from "Then his eyes filled." four lines up; shown to him. This is her one cry (ch 35). Chapter file, Vellum (set, run 144; ch 35 version now in this session only), manuscript doc.
+
+### Ch 35: Jo's “Yes,” to “May I pay off your house?”, "reveal character" (November 19, 2026, 5:00 PM; DONE)
+
+Options in `claude/proposals-ch35-yes-2026-11-19.md`. Todd picked 1: “Yes,” I said. “I could use the help.” Chapter file, Vellum, manuscript doc. Vellum ch 35 is element idD75070B5-905C-4D48-A028-B9F7CBEADE10; full read needed (“Yes,” I said. is a whole paragraph in five chapters); set on run 130; the version from that set is in this session only and stale after any replace-text.
+
+### Ch 34: “We'll talk later.” added before “Go say hi to Pancake for me,” (November 19, 2026, 4:47 PM; DONE)
+
+Todd selected "Go" and wrote "We'll talk later." Read as an insertion before it ("Go" kept; shown to him). Chapter file, Vellum, manuscript doc.
+
+### Ch 34: "left her off the list", "what list" (November 19, 2026, 4:45 PM; DONE)
+
+Options in `claude/proposals-ch34-off-the-list-2026-11-19.md`. Todd: "1, but without I had not counted her". Applied: "She had held me up for thirty-six years." Chapter file, Vellum, manuscript doc.
+
+### Ch 34: cut "else" from "everything else that had ever held me up" (November 19, 2026, 4:44 PM; DONE)
+
+Todd: "cut: else" (the July-ocean paragraph near the end of the hearth scene). Chapter file, Vellum, manuscript doc. He had also touched "I kept my mouth shut and stood there." in the doc himself; its text matches the file.
+
+### Ch 34: add "any solution makes it worse" after "another thing I had sent." (November 19, 2026, 4:37 PM; DONE)
+
+Options in `claude/proposals-ch34-makes-it-worse-2026-11-19.md`. At 4:36 PM Todd asked to refer to the earlier time he called it rare: ch 6, "Every fix made it worse, a property I do not often meet in a problem." Round 2 pick: "Every fix made it worse. In May I had called that a property I do not often meet in a problem. This was twice in three months." Todd: "1, but shorter". Applied: "Every fix made it worse. I do not often meet that in a problem. This was twice since May." (shortening is Claude's, shown to him). Chapter file, Vellum, manuscript doc.
+
+### Ch 34: "There was nothing to fix." becomes "I ran it." (November 19, 2026, 4:34 PM; DONE)
+
+Todd selected the sentence and wrote "I ran it." The paragraph now: "I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent." (Shown to him, since his words replaced the sentence.) Chapter file, Vellum, manuscript doc.
+
+### Ch 34: “You're definitely on the low end, no piano man,” (November 19, 2026, 4:30 PM; DONE)
+
+Todd selected "on" and wrote "definitely on". Chapter file, Vellum, manuscript doc.
+
+### Ch 34: "whether" cut from "I did not know whether she could play." (November 19, 2026, 4:28 PM; DONE)
+
+Todd selected "whether " and wrote "cut". Now: "I did not know she could play. I did not know whether she still could." Chapter file, Vellum (replace-text; ch 34 version stale), manuscript doc.
+
+### Ch 34: Jo's “I know.” becomes “I knew.” at the piano (November 19, 2026, 4:26 PM; DONE)
+
+Todd selected "know" and wrote "knew" (her answer to “I did not know. I have not been in here since 2003.”). Chapter file, Vellum, manuscript doc. Vellum notes: ch 34 is element id9253CEBD-2AF6-46E9-A687-DABAEB844E7B; version after this set 55... see the call (stale after any replace-text). Found today: replace-text DOES match across a paragraph break when the find has a newline at the break, but the replacement's newline becomes a line feed inside one merged paragraph, so it cannot be used for a one-paragraph change (tried, undone). A non-unique one-line paragraph still needs a full read for a version.
+
+### Ch 34: “Next time leave it.”, "?" (November 19, 2026, 4:24 PM; DONE)
+
+"it" is the yolk. Options in `claude/proposals-ch34-leave-it-2026-11-19.md`; Todd picked 2: “Next time don't break it.” Chapter file, Vellum, manuscript doc.
+
+### Ch 33: cut "He sat down." (November 19, 2026, 4:18 PM; DONE)
+
+Todd selected "He sat down." and the *** after it and wrote "cut". Cut the sentence; kept the scene break (told him). The scene now ends on “Yes,” Denise said. “Sit down.” Chapter file, Vellum (set-element-text, runs 535 and 536; later ch 33 run ids are now minus 2), manuscript doc.
+
+### Ch 33: Jo's “Yes,” to “Did you love him before he paid?”, "reveal character" (November 19, 2026, 4:13 PM; DONE)
+
+Options in `claude/proposals-ch33-yes-before-he-paid-2026-11-19.md`. Round 1 pick “Before I wanted to.” rejected at 4:11 PM ("1 is over used. I'd like 2 with something more than the conclusion"). Answered "why did it scare her" (her belief since seven; told to Cal in ch 34, so not said here). Round 2 (the fog) not taken. At 4:13 PM Todd: "Maybe I knew before he said it first". Applied: “Yes,” I said. “I knew before he said it. It scared me.” (his idea). Chapter file, Vellum, manuscript doc. At 4:15 PM he cut "It scared me."; the line is now “Yes,” I said. “I knew before he said it.” At 4:14 PM Denise's next line became “So say it.” (his words; all three places; ch 33 Vellum version now dfa6af30...c741). Vellum ch 33 is element id5F5CA496-024A-4DF7-99B7-387F5EFC2C4D; “Yes,” I said. is in seven chapters, so it took a full read and a set-element-text on run 511 (version from that set is stale after any replace-text). Lessons: "Before I wanted to." is the kind of turned phrase he calls overused; a feeling stated needs the fact under it, and he may supply the fact himself.
+
+### Ch 33: Denise, "before he paid it" becomes "before he paid" (November 19, 2026, 4:08 PM; DONE)
+
+Todd selected " it" and wrote "cut". Chapter file, Vellum, manuscript doc.
+
+### Ch 33: "nothing he could buy with it", the its are confused (November 19, 2026, 4:07 PM; DONE)
+
+Options in `claude/proposals-ch33-buy-with-it-2026-11-19.md`. Todd picked 1: "If I never said it, I never had to let him buy me anything. Not a truck. Not a sandwich." Chapter file, Vellum, manuscript doc.
+
+### Ch 33: "Every time, I shut my mouth on it.", "odd" (November 19, 2026, 4:05 PM; DONE)
+
+Options in `claude/proposals-ch33-shut-my-mouth-2026-11-19.md`. Todd picked 1: "Every time, I didn't say it." Chapter file, Vellum, manuscript doc. At 4:06 PM he changed "didn't" to "refused to": "Every time, I refused to say it." (all three places). "shut my mouth on" is now a phrase he has flagged twice (ch 29, ch 33); do not write it again. It remains in ch 27 (kept by him) and ch 31 (not raised).
+
+### Ch 33: cut "Where he can see it." from Denise (November 19, 2026, 4:01 PM; DONE)
+
+Todd selected the sentence and wrote "cut". Her line now ends “Pay him back, then.” Chapter file, Vellum, manuscript doc.
+
+### Ch 33: "looked at his hands", too much hands (November 19, 2026, 3:50 PM; DONE)
+
+Options in `claude/proposals-ch33-his-hands-2026-11-19.md`. Round 1 rejected at 3:49 PM ("looked at the picture has now emotion or intent"). Todd picked it: "Then I picked it up again and looked at him. I missed him." Chapter file, Vellum, manuscript doc. Lesson: a look at a thing is not a fix for a look at a hand; the sentence needs the feeling or the intent. At 3:51 PM Todd: "She should useher fingers to zoom in on his face". Now: "Then I picked it up again and spread two fingers on the screen until his face filled it. I missed him." (wording Claude's, shown to him; all three places).
+
+### Ch 33: "I didn't know what you say to..." becomes a question (November 19, 2026, 3:47 PM; DONE)
+
+Todd selected "I didn't know what" and wrote "What". Now: "What do you say to an eighteen-year-old who has taken your number out of her father's phone?" ("do" and the question mark are Claude's, shown to him.) Chapter file, Vellum, manuscript doc.
+
+### Ch 32: “They were.”, he should wonder whether love is the right word (November 19, 2026, 3:40 PM; DONE)
+
+Options in `claude/proposals-ch32-more-in-love-2026-11-19.md`. Todd picked 2, the spoken version: “I do not know that love is the right word,” I said. / “What word would you use?” / I did not have one. / “They were,” I said. Chapter file, Vellum (set-element-text on run 462, split into four paragraphs; later run ids in ch 32 are now +6; version 6532bf5d...dc24, stale after any replace-text), manuscript doc.
+
+### Ch 32: Cal's “Yes.” to “Did you play it?”, "reveal character" (November 19, 2026, 3:37 PM; DONE)
+
+Options in `claude/proposals-ch32-did-you-play-it-2026-11-19.md`. Todd picked 1: “Yes. It was not eleven words.” Chapter file, Vellum, manuscript doc. Not offered: quoting *You, Calvin. Not Janice.* to Dawn, because he first says that sentence to Jo at the hearth in ch 34 (lesson: search forward as well as back before offering a line). Vellum: seven undos back to version 356a2525, then all seven replace-texts plus this one redone in one set-element-text with range guards; new ch 32 version 7e10f373...34ec, stale after any replace-text.
+
+### Ch 32: "wanted to say it again" becomes "needed to say it again" (November 19, 2026, 3:29 PM; DONE)
+
+Todd selected "wanted" and wrote "needed" (Cal, about the beach). Chapter file, Vellum, manuscript doc.
+
+### Ch 32: “I did not see it,” sounds AI (November 19, 2026, 3:27 PM; DONE)
+
+Options in `claude/proposals-ch32-did-not-see-it-2026-11-19.md`. Round 1 pick: “I objected,”. At 3:26 PM Todd asked "What did he look like to cal" (the book never says). Todd picked it: “To me he looked like a biscuit,” I said. “I lost. She was seven and she was sure.” Chapter file, Vellum, manuscript doc. Lesson: when a line says a character "did not see it", ask what he did see.
+
+### Ch 32: “They have not told me.” becomes “I have not talked to them yet.” (November 19, 2026, 3:24 PM; DONE)
+
+Todd's words, for Cal's answer to Jo's “Is he hurting?” Chapter file, Vellum, manuscript doc.
+
+### Ch 32: cut three sentences from the carry to the car (November 19, 2026, 3:22 PM; DONE)
+
+Todd: cut "He is sixty-four pounds. Every morning I carry him up the last three steps from the gate, because he cannot do them anymore. I had never carried him farther than that." Chapter file, Vellum, manuscript doc. (He had edited that paragraph in the doc himself just before, a split and rejoin; the text matched the file.) The three steps from the gate are still in ch 30 ("I carried him up the last three") and later in ch 32 ("climbed the three steps").
+
+### Ch 32: Pancake's heart "going fast" (November 19, 2026, 3:21 PM; DONE)
+
+Todd: "dogs beat faster, so just say fast". "His heart was going faster than mine." is now "His heart was going fast." The next sentence ("Mine was going faster than I have seen it on my watch.") stays. Chapter file, Vellum, manuscript doc.
+
+### Ch 32: cut "He was ashamed of it." (November 19, 2026, 3:20 PM; DONE)
+
+Todd selected the sentence (Pancake sick on the rug) and wrote "cut". Chapter file, Vellum, manuscript doc.
+
+### Ch 32: "the tape" becomes "this tape" (November 19, 2026, 3:18 PM; DONE)
+
+Todd selected "the" in Abby's “Jo gave Mom the tape for me.” and wrote "this". Chapter file, Vellum (replace-text; ch 32 version now stale), manuscript doc.
+
+### Ch 32: Cal's “Why?” to “Mom went to Jo's yard today,”, "reveal character" (November 19, 2026, 3:16 PM; DONE)
+
+Options in `claude/proposals-ch32-why-moms-visit-2026-11-19.md`. Todd picked 1: “Did Jo talk to her?” and Abby's reply now opens “Mom asked her to let it end before I leave.” Chapter file, Vellum, manuscript doc. Vellum ch 32 is element id5A554AF2-9EC5-4BE9-91F5-915A5152D702; a full read was needed because “Why?” is not unique (the version from this set is stale after any replace-text; run ids are in this session only). Tip that worked: a run id can be computed from the chapter file (2 per paragraph, +2 per italic stretch inside one, 2 per *** break), but a version still needs a read.
+
+### Ch 31: "the glass in my fist" becomes "the sea glass in my fist" (November 19, 2026, 3:04 PM; DONE)
+
+Todd selected "glass" and wrote "be specific". "sea glass" is Claude's choice of words, shown to him. Chapter file, Vellum, manuscript doc. Same minute, the chapter's last exchange: "His voice was wrong." became "His voice was afraid.", then at 3:05 PM "His voice sounded afraid." (his words; all three places).
+
+### Ch 31: Frank's “Five-thirty,”, "?" (November 19, 2026, 3:03 PM; DONE)
+
+Explained (the yard's start time; he is still driving tomorrow). Options in `claude/proposals-ch31-five-thirty-2026-11-19.md`; Todd picked 1: “Five-thirty tomorrow,” he said, and went to his truck. Chapter file, Vellum, manuscript doc.
+
+### Ch 31: "how her marriage ended" becomes "how her marriage died" (November 19, 2026, 2:59 PM; DONE)
+
+Todd selected "ended" (Jo's narration after “What's it going to cost me?”) and wrote "died". Dawn's own question “You know how my marriage ended?” is unchanged. Chapter file, Vellum, manuscript doc.
+
+### Ch 31: “No.” stays (November 19, 2026, 2:59 PM; CLOSED, no change)
+
+Todd selected "No" in Jo's “No.” (to Dawn's “Has he stopped texting you?”) and wrote "Not yet". Asked first, because Dawn says a page earlier “you would tell me no before I've finished asking” and Jo's “No.” / "I said it before she'd finished asking. Then I heard it." pays that off. Todd chose to keep “No.”
+
+### Ch 31: "mine" (November 19, 2026, 2:57 PM; NOT APPLIED)
+
+Zero-width cursor before "and from the husbands" with the note "mine". Asked whether it replaces "one" in "Then I watched one do it a little at a time."; he moved on without answering (told him twice it is unapplied). Do not raise again; apply only if he sends it again.
+
+### Ch 31: add "stories from both sides" to Dawn (November 19, 2026, 2:57 PM; DONE)
+
+Options in `claude/proposals-ch31-both-sides-2026-11-19.md`. Todd picked 1: “... Joanna. Fifteen years I heard it from the wives and from the husbands. Then I watched one do it a little at a time.” Chapter file, Vellum, manuscript doc.
+
+### Ch 31: "how you get it" becomes "how you get cancer" (November 19, 2026, 2:51 PM; DONE)
+
+Todd selected "it" and wrote "cancer" (Dawn, the wig speech). Chapter file, Vellum, manuscript doc.
+
+### Ch 31: cut "I got sick." from Dawn (November 19, 2026, 2:49 PM; DONE)
+
+Todd selected "I got sick. " and wrote "cut". Now: “You never asked,” Dawn said. “Breast cancer, the year after my mother died. I was forty-four.” Chapter file, Vellum, manuscript doc.
+
+### Ch 31: “Give her this,” becomes “Give Abby this,” (November 19, 2026, 2:45 PM; DONE)
+
+Todd selected "her" and wrote "Abby" (the green tape, to Stephanie). Chapter file, Vellum, manuscript doc.
+
+### Ch 31: "Around the fourth.", "fourth waht?" (November 19, 2026, 2:43 PM; DONE)
+
+Options in `claude/proposals-ch31-around-the-fourth-2026-11-19.md`. Todd picked 1: "Around the fourth month." Chapter file, Vellum (replace-text, so the ch 31 version is stale), manuscript doc. Same minute, same paragraph: "on the seventh of May" became "in early May" (his words; all three places).
+
+### Ch 31: cut "It took eleven minutes." (November 19, 2026, 2:40 PM; DONE)
+
+Todd selected the one-sentence paragraph (Owen on the step) and wrote "cut". Chapter file, Vellum, manuscript doc. Vellum: replace-text does not match across a paragraph break (tried, no match), so this took a full read of ch 31 (element idF1EE0222-16DF-4151-87A4-8FF41A165DF8) and a set-element-text; the new version is in that call's result and is stale after any replace-text. Run ids after 99 are the read's ids minus 2.
+
+### Ch 31: add to “Thank you for the necklace.” (November 19, 2026, 2:39 PM; DONE)
+
+Options in `claude/proposals-ch31-necklace-2026-11-19.md`. Todd picked 1: “Thank you for the necklace. It's beautiful.” Chapter file, Vellum, manuscript doc.
+
+### Ch 30, last line: "I left it there." becomes "I left it empty." (November 19, 2026, 2:34 PM; DONE)
+
+Todd selected "there" and wrote "empty". Chapter file, Vellum, manuscript doc. Vellum note: "I left it there." is in eight chapters, so replace-text could not be used. Undid the six replace-texts made since the last set-element-text (restoring version a5d20bcb...), then redid all six plus this one in a single set-element-text with range guards; ch 30 run ids after 543 are the full-read ids minus 8. New ch 30 version e64a9d70...2797 (stale after any replace-text). This saved a 50k-token read.
+
+### Ch 30: "the space she left ... Nothing I had would fit in it." still AI (November 19, 2026, 2:33 PM; DONE)
+
+Options in `claude/proposals-ch30-space-she-left-2026-11-19.md`. Todd gave the line: "I did not know what to say." It replaces the last two sentences. Chapter file, Vellum, manuscript doc.
+
+### Ch 30: cut "Remy would have the number. I did not ask." (November 19, 2026, 2:31 PM; DONE)
+
+Todd selected the two sentences and wrote "cut". The paragraph is now "I played it until I lost the count." Chapter file, Vellum, manuscript doc.
+
+### Ch 30: “Tell me about her. Your mother.”, "Did someone ask this earlier" (November 19, 2026, 2:26 PM; DONE)
+
+Yes: Dawn, ch 4 (“Tell me about her,” / “About your mother.” / “What was her name?”; he gives what the students called her and not the name). Ch 30 repeats it on purpose and he says "Darlene" this time. At 2:25 PM Todd: "It needs a different entry that ackkwledges the previous ask that she wants more this time". Options in `claude/proposals-ch30-tell-me-again-2026-11-19.md`; Todd picked 2: “I'm going to ask you about your mother again. I'm not taking the school this time.” Chapter file, Vellum, manuscript doc.
+
+### Ch 30: a thought added after “I want her to answer.” (November 19, 2026, 2:23 PM; DONE)
+
+Todd: "Add a thought but not to dawn. And I want her to say it back to me." Added as narration in the same paragraph, past tense: “I want her to answer.” And I wanted her to say it back to me. (Claude's choices, shown to him: narration, not italics; same paragraph.) Chapter file, Vellum, manuscript doc.
+
+### Ch 30: "breathe out through her nose" becomes "breathe and drink" (November 19, 2026, 2:20 PM; DONE)
+
+Todd selected " out through her nose" and wrote "and drink". At 2:21 PM he added "and wait". Now: "I heard her breathe and drink and wait." Chapter file, Vellum (replace-text, so the ch 30 version a5d20bcb... is stale), manuscript doc.
+
+### Ch 30: Dawn's “Why?” after “I deleted it.”, "say something like That sound like growth" (November 19, 2026, 2:20 PM; DONE)
+
+Options in `claude/proposals-ch30-growth-2026-11-19.md`. Todd picked 1: “A year ago you'd have sent it. Why didn't you?” Chapter file, Vellum (set-element-text, run 552), manuscript doc.
+
+### Ch 30: Dawn's roses story, "not sure how it relates" (November 19, 2026, 2:18 PM; DONE, story cut)
+
+Options in `claude/proposals-ch30-roses-2026-11-19.md`. Round 1 (keep the roses, add a line) rejected at 2:07 PM: "the one doesn't match". Round 2 (the Mercedes) rejected at 2:09 PM: "How is that helping cal? ... What is dawn trying to teach him". Round 3 offered: the angry wife Dawn sent home; the finished ones were polite; “Jo did not thank me.” Lesson: a story a helper tells must help the listener; work out what she is teaching from the rest of the scene first. Round 3 (the angry wife sent home) rejected at 2:12 PM: "It needs to be deeper... The husband was vain. Cal isn't. He is trying to help honestly." Round 4 offered: the night nursing degree, the Camaro, ‘I'll never know if I could have done it.’ Round 4 (nursing degree, Camaro) rejected at 2:15 PM: the husband naming the money is not good, and a married couple is not the same (a husband expects teamwork). Round 5 offered: a matchmaking client, four months in, buys the house her daycare rents; ‘Now I owe him a house.’; married five years; “He called me at midnight.” Round 5 (matchmaking client buys the daycare house) rejected at 2:18 PM: "This is the same story. I don't think anyting is going to work. just leave “I wasn't going to tell you anything.” She drank. and cut the story". Cut: the roses, “Did she take them?”, Imelda and the car, “I have been in the car since Wednesday,” and “I know,” Dawn said. The scene goes from "She drank." to "I looked at the door across the hall from me." CLOSED: do not offer a story here again. Vellum ch 30 element id23D61901-1D05-4E55-BA2E-18077BFA69F4, version after this set 8da877a9...bb89 (stale after any replace-text). The character sheet still lists "the courtroom roses" / "Imelda's roses" among Dawn's stories; that is now off the page. Lesson: five rounds of substitute anecdotes all failed for the same reason, each was Cal's own act retold with other people; when a second round fails on "it doesn't match", offer the cut.
+
+### Ch 30: "It was the counselor's room with my chair in it." sounds AI (November 19, 2026, 2:02 PM; DONE)
+
+Options in `claude/proposals-ch30-counselors-room-2026-11-19.md`. Todd picked 1: sentence cut; the paragraph ends "I would be in Woodside." Chapter file, Vellum, manuscript doc.
+
+### Ch 30: "had" cut from "in a room I had paid for" (November 19, 2026, 1:59 PM; DONE)
+
+Todd selected "had" and wrote "cut". Chapter file, Vellum, manuscript doc. Same minute: "a chair in it for me" became "an empty chair for me" (his words; all three places).
+
+### Ch 29: “I was wrong then too.” is too strong (November 19, 2026, 1:11 PM; DONE)
+
+Options in `claude/proposals-ch29-wrong-then-too-2026-11-19.md`. Todd picked 1: “Yes. I did not ask her either.” Chapter file, Vellum, manuscript doc. At 1:12 PM Todd cut "Yes."; the line is now “I did not ask her either.” (all three places). Lesson: in ch 29 Cal admits the fact, not the verdict; he does not call the payoff wrong until ch 30.
+
+### Ch 29, line twelve: "I'd shut my mouth on it." sounds AI (November 19, 2026, 1:07 PM; DONE)
+
+Options in `claude/proposals-ch29-shut-my-mouth-2026-11-19.md`. Todd picked 1: "I hadn't said." Chapter file, Vellum, manuscript doc. Ch 27 "I shut my mouth on both of them." stays (Todd, 1:08 PM: leave it; closed, do not raise again).
+
+### Ch 29, line eleven: "so neither of us did" becomes "so my dad didn't" (November 19, 2026, 1:05 PM; DONE)
+
+Todd: "This is not true. It's just a mortage. She still has to work, but her dad does not." Now: "On Friday afternoon he'd fixed it so my dad didn't." Fact to keep: paying the mortgage frees Frank from working, not Jo. Chapter file, Vellum, manuscript doc. (The entry below was stamped 1:13 PM from Claude's clock; Todd's message for it was 1:04 PM.)
+
+### Ch 29, line eleven: "so I didn't" becomes "so neither of us did" (November 19, 2026, 1:13 PM; DONE)
+
+Todd selected "I didn't" and wrote "neither of us". Now: "On Friday afternoon he'd fixed it so neither of us did." ("did" added for grammar; shown to him.) Chapter file, Vellum, manuscript doc.
+
+### Ch 29, line seven: the San Carlos wife named and tied to "looked after" (November 19, 2026, 1:12 PM; DONE)
+
+Todd, on "In April I'd made up a bed in a one-bedroom by the freeway in Redwood City.": "What does this refer to", then "What does that have to do with being looked after". Answered (the San Carlos wife, 250 lines up; she was the looked-after wife with no pay stubs). He picked 1: "Seven. *Comfortable being looked after.* The wife in San Carlos was looked after for nineteen years. In April I moved her into a one-bedroom by the freeway and made up her bed." Chapter file, Vellum (replace-text), manuscript doc. Lesson: a callback to a person has to name the person and say how she fits the line it is hung on.
+
+### Ch 28, "I had run it in my head at her table…" cut (November 19, 2026, 1:08 PM; DONE)
+
+Todd selected the sentence in the 2012 paragraph and wrote "cut". Now: "…I knew Jo's payment to the cent. I had told her I loved her, on a rock and across the hood of her truck." Chapter file, Vellum (run 425), manuscript doc. Then "I knew Jo's payment to the cent." cut too (1:09 PM, all three places). The run is now "…She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck."
+
+### Ch 28, the "one evening / the rest of them" pair becomes one plain sentence (November 19, 2026, 1:06 PM; DONE)
+
+Todd: "sounds like AI". Todd picked 1: "With the house paid she could go up any evening she wanted." Chapter file, Vellum (run 421), manuscript doc. Proposals file closed.
+
+### Ch 28, "In Hawaii she took three." becomes "three days off" (November 19, 2026, 1:01 PM; DONE)
+
+Todd: "Three what?" He picked 1. Chapter file, Vellum (run 419), manuscript doc.
+
+### Ch 28, “I am not trying to deduct it.” becomes Todd's line (November 19, 2026, 1:00 PM; DONE)
+
+Todd: "that's just a repeat of facts, something like: That's not what I'm trying to accomplish." Applied in Cal's form (no contractions): “That is not what I am trying to accomplish.” Chapter file, Vellum (run 401), manuscript doc.
+
+### Ch 28, Cal's “Thank you.” to Frank becomes the carry question; Frank: “Can't tell yet,” (November 19, 2026, 12:56 PM; DONE)
+
+Todd: "reveal character". Two options in `claude/proposals-ch28-fold-square-2026-11-19.md`, built on ch 6 (“Can he carry?” / “He builds a square box.” / “Didn't ask that.” / “Can't tell yet.”). Todd picked 1: “In May you asked her whether I could carry.” / “Can't tell yet,” Frank said. Chapter file, Vellum (run 369), manuscript doc. Proposals file closed. Frank now says "Can't tell yet" three times (ch 6, 23, 28). Then Todd: "Frank should look towards his daughter so he means carrying jo, not weight". Now: Frank looked across the yard at the office window. “Can't tell yet,” he said. (12:58 PM, all three places; wording Claude's, shown.)
+
+### Ch 28, “Those are the same thing.” made a question (November 19, 2026, 12:49 PM; DONE)
+
+Todd: "Make it a question". Cal to Denise: “Are those not the same thing?” (no contraction). Chapter file, Vellum (run 297), manuscript doc.
+
+### Ch 28, "I read it on her counter" becomes "I read her statement on her counter" (November 19, 2026, 12:48 PM; DONE)
+
+Todd selected "it" and wrote "say what it is". Cal to Denise: “I knew about the house,” I said. “I read her statement on her counter.” Wording Claude's (shown to him). Chapter file, Vellum (run 285), manuscript doc. The question about cutting "I had never stood up here." at the top of the ridge was not answered; not asked again.
+
+### Ch 28, Cal's “Thank you,” to Owen becomes “I have never been up here,” (November 19, 2026, 12:46 PM; DONE)
+
+Todd: "reveal character". Todd picked 1. Chapter file, Vellum (run 171), manuscript doc. Proposals file closed. ASKED in the same reply: the narration at the top ("…I had never stood up here.") now says it twice; cut that sentence or leave it.
+
+### Ch 28, ", a hundred and fifty dollars on her own card" cut (November 19, 2026, 12:39 PM; DONE)
+
+Todd selected it and wrote "cut". Now: "She had paid for Pancake herself." Chapter file, Vellum (run 93), manuscript doc.
+
+### Ch 28, the hand on the stone becomes Todd's line (November 19, 2026, 12:38 PM; DONE)
+
+Todd: "This another hands on something AI thing". Two options in `claude/proposals-ch28-hand-on-stone-2026-11-19.md`; he wrote his own: "I wanted her in my kitchen and I wanted her to say it back." Chapter file, Vellum (run 81), manuscript doc. Proposals file closed. Standing: a hand put on a thing to show a feeling is an AI tell to him; say the want.
+
+### Ch 28, Jo's “Okay.” earned: “I can tell him.” / “I know you can. I would like to.” (November 19, 2026, 12:32 PM; DONE)
+
+Todd: "reveal character". Round 1 options 2 and 3 (“Tell him in the lot. Not at the top.”) rejected: "At the top makes no sense. Pancake wouldn't be there already". Lesson: check an instruction against what the other person will see anyway. Round 2, he picked 1: the two lines go in before "She was quiet for a second. “Okay.”" Chapter file, Vellum (ch 28 read in full, insertAfter run 67), manuscript doc. Proposals file closed. VELLUM FINDING: replace-text-in-book cannot make a paragraph. A newline in the replacement is stored as a line feed inside the paragraph (checked in the .vellum file, where real breaks are U+2029), and a U+2029 typed into the call arrives as a space. Both tries were undone. A new paragraph still needs set-element-text. The .vellum file is a zip; `content.vellumcontent` is a binary plist with UTF-16 text, which device_bash can read to check a result.
+
+### Ch 27 and 28, the bag of dog food is out; the hotel feeds Pancake both meals (November 19, 2026, 12:16 PM; DONE)
+
+Todd: "So why buy dog food when the hotel could provide it again. I find it confusing". Three options; he picked 2 (take the bag out). Ch 27: the delivery is "two shopping bags from a store in Carmel."; "Cal set the dog food by the bowl for the morning." cut; breakfast now "Pancake had eaten his chicken and rice again at seven and lay on my bare feet." Ch 28: "And a bag of dog food." cut from Janice's list, and her opening put back to “There's a charge from a shop in Carmel,” (the plural was only there for the dog food; told Todd). This removes his October 15 "And dog food." addition, at his direction. Chapter files, Vellum, manuscript doc; plan noted.
+
+### Ch 28, Janice: "a charge from a shop in Carmel" becomes "charges from Carmel" (November 19, 2026, 12:13 PM; DONE)
+
+Todd: "Wasn't the dog food provided by the hotel?" Answer: the hotel's dog menu was dinner (on Jo's card); the bag of dog food came with the Carmel delivery (his October 15 addition). One shop would not sell clothes and dog food, so he picked 1: “There are charges from Carmel,” she said. Chapter file, Vellum, manuscript doc.
+
+### Ch 28, "She had not said why." cut (November 19, 2026, 12:11 PM; DONE)
+
+Todd: "cut: She had not said why." The paragraph now ends "Nineteen hundred dollars was not going on her house in September." Chapter file, Vellum, manuscript doc.
+
+### Ch 27, "the truck's seven foot ten" becomes "my pickup's" (November 19, 2026, 12:10 PM; DONE)
+
+Todd: "This is her pickup?" Yes. He picked 1: "…told him my pickup's seven foot ten with the rack." Chapter file, Vellum, manuscript doc.
+
+### Ch 27 and 28, the toothbrush: Jo lets him send her something (November 19, 2026, 12:08 PM; DONE)
+
+Todd: "He should ask Do you have a tooth brush? And she should agree to have some things sent for her. This is here softening a little." One draft in three places (Nepenthe exchange, the delivery paragraph, Janice in ch 28) in `claude/proposals-ch27-toothbrush-2026-11-19.md`. Todd picked 1 (all three). Ch 27 Nepenthe: “Do you have a toothbrush?” / “I've got a tape measure.” / He waited with the phone in his hand. / “A toothbrush,” I said. “And socks.” / “Thank you,” he said. Ch 27 delivery: one bag his, one hers (a toothbrush and three pairs of socks), "two toothbrushes"; she still gets her own shirt from the truck. Ch 28: Janice, “Two toothbrushes.” / “She let me send her one. And the socks.” / “Good for her,” Janice said. Chapter files, Vellum (ch 27 by set-element-text, version from that call; ch 28 id `id9096F096-4EB1-466B-BBC3-26EBAC079C40` by four replace-text calls, so the ch 27 saved version is now stale), manuscript doc. Proposals file closed. TO DO in the plan and sheet: ch 27/28 entries still say she refused ("She had a shirt behind her seat.").
+
+### Ch 27, Cal's “Understood.” after “Pancake's on me.” becomes “It is a deal.” (November 19, 2026, 12:00 PM; DONE)
+
+Todd: "Do we have a standard here for them, like it's a deal". Answer: “That is our deal.” (ch 16, ch 25), both meaning he asks first; kept for that. Here he picked 1: “It is a deal.” Chapter file, Vellum (run 430), manuscript doc. "Understood" is in the book ten times, once as Remy's screen (ch 16).
+
+### Ch 27, "the check got stopped" becomes "Hillsborough stopped her check" (November 19, 2026, 11:58 AM; DONE)
+
+Todd: "which check stopped". Answer: Hillsborough's $4,860 check, stopped Friday (Denise, at the yard). Proposed: 1. "That was before Hillsborough stopped her check." 2. leave. Todd picked 1. Chapter file, Vellum (run 380), manuscript doc.
+
+### Ch 27, the Nepenthe wait: "forty" becomes "thirty" (November 19, 2026, 11:55 AM; DONE)
+
+Todd selected "forty" and wrote "thirty". Now: "The girl at the stand said thirty minutes." Chapter file, Vellum (run 358), manuscript doc.
+
+### Ch 27, "Cal was on my left. I hadn't seen him get there." cut (November 19, 2026, 11:54 AM; DONE)
+
+Todd's "cut" arrived as two whole blocks with no range; asked; he picked 1 (this paragraph only, at Bixby). Chapter file, Vellum (runs 352 and 353), manuscript doc. Note: the style guide's "Places at full size" section and the plan entry for 27 still cite "Cal on her left at Bixby" as an example; it is no longer on the page.
+
+### Ch 27, "Yes. " cut from Cal's guide line (November 19, 2026, 11:52 AM; DONE)
+
+Todd selected "Yes. " and wrote "cut". Cal's answer to “Are you going to read me the whole thing?” is now “You read every page of a contract.” Chapter file, Vellum (run 316), manuscript doc.
+
+### Ch 27, "I wanted both my hands there." becomes the billboard line (November 19, 2026, 11:51 AM; DONE)
+
+Todd: "Just say how good he looked or something than another hands on phrase". Todd picked 1: "He looked better in a wet shirt than he does on that billboard." Chapter file, Vellum (run 270), manuscript doc. Proposals file closed. The Point Lobos line ("All the way up the slope at the beach I'd wanted my hands on his back.") is unchanged.
+
+### New standing rule: do not quote a change back after making it (November 19, 2026, 11:47 AM)
+
+Todd: "would it take less credits to stop repeating the change after making it? I can see the changes. Stop if it would". Answer: yes, a little. Added to standing.md, with the exceptions (an ambiguous note, a change beyond his words, options).
+
+### Ch 27, Jo's “Why?” becomes “I've been married. What were you afraid of?” (November 19, 2026, 11:45 AM; DONE)
+
+Todd: "reveal character". Round 1 pick liked in idea ("some variation of 1. \"do to you\" is awkward"); round 2, he picked 3. Chapter file, Vellum (two undos to recover the ch 27 version, then the "about a minute" cut, this line and the temple fix redone in one set-element-text; version now from that call), manuscript doc. Proposals file closed.
+
+### Ch 27, "in about a minute" cut (November 19, 2026, 11:33 AM; DONE)
+
+Todd selected it and wrote "cut". Now: “Line ten,” he said. “*Never married.* Remy put it there because I was divorced at twenty-seven. I agreed with it.” Chapter file, Vellum, manuscript doc. Ch 26 still has "I had approved it in April in about a minute." (his narration), unchanged. Todd, 11:27 AM: "we don't need to say how long every time." Taken as the reason for the cut and as a standing rule (added to standing.md); ch 26 keeps its one mention.
+
+### Ch 27, glass noticed twice stays; "the gray over his ear" becomes "at his temple" (November 19, 2026, 11:32 AM; DONE)
+
+Todd on the two light-through-the-glass lines (beach and kitchen sill): "3. See glass is beautiful. It's ok to notice it twice". Both stay; closed. Also applied his November 18 standing edit ("change it everywhere") to the one place it had missed, at Nepenthe: "The sun was on the side of his face and on the gray at his temple." Chapter file, Vellum, manuscript doc. A search finds no other "gray over his ear" in the book.
+
+### Ch 27, the log: why she brings up Kevin now, three sentences added (November 19, 2026, 11:30 AM; DONE)
+
+Todd: "This section still has me concerned. I don't know why she says this now in this place at this time." Answer and one proposed fix (three sentences of her narration, two places) in `claude/proposals-ch27-why-kevin-now-2026-11-19.md`; Todd picked 1. Added after "I put my hand on his wet back.": "He'd stepped between me and that dog before I could ask. I had his fleece on. I wanted to say it back, right there on that log." Added after "It wasn't what I'd opened my mouth to say.": "But he ought to know it before I said it back." Chapter file, Vellum (ch 27 read in full; runs 178 and 184), manuscript doc. Proposals file closed. RAISED WITH TODD IN THE SAME REPLY (one question): the chapter's last scene already has "The sun came through it blue onto the faucet.", which now doubles the beach line added this morning. STILL TO RAISE: ch 27 "the gray over his ear" at Nepenthe.
+
+### Ch 27, "for" becomes "to say" (November 19, 2026, 11:19 AM; DONE)
+
+Todd selected "for" and wrote "to say". Now: "It wasn't what I'd opened my mouth to say." Chapter file, Vellum, manuscript doc. (This selection arrived correctly, in a paragraph Claude had not touched.)
+
+### Ch 27, the blue glass held up to the light before the pocket (November 19, 2026, 11:14 AM; DONE)
+
+Todd: "She should not[e] the sparkle in the sunlight". Told him: no sun at that moment (fog), and the glass is frosted, so it glows and does not sparkle. Three options in `claude/proposals-ch27-glass-in-sun-2026-11-19.md`. Todd: "1, but do it before she puts in her pocket. Theres not reason for two". Applied at the pocket line, reworded for the fog (told him): "I took it and held it up to the bright place in the fog where the sun was. The light came through it, blue. Then I put it in the front pocket of my jeans." Chapter file, Vellum, manuscript doc. Proposals file closed. Then Todd, with "blue" selected (it reached Claude as a zero-width cursor at 53): "blues the bay", read as "blue as the bay". Now: "The light came through it, blue as the bay." (11:16 AM, all three places.) The fog was flagged to him once; his call. SELECTIONS: Todd asked why they are not coming through. Seen so far: ranges are lost or wrong mostly on a paragraph Claude has just rewritten or created (new block ids 1145582, 602630); selections in untouched paragraphs arrive fine. Typing the words in the note always works. TO RAISE AFTER THIS IS ANSWERED: ch 27 line 397 still has "the gray over his ear" (his gray is at his temples, November 18).
+
+### Ch 27, "now" becomes "too" (November 19, 2026, 11:06 AM; DONE)
+
+Todd selected "now" and wrote "too". Now: “Are you a beach glass expert too?” Chapter file, Vellum, manuscript doc. Then "cut: too" in Cal's answer (11:07 AM, all three places): “…You can tumble glass in one, so I read about glass.” Standing rules reread after the hour's break.
+
+### Ch 27, "I counted ten." cut (November 19, 2026, 10:18 AM; DONE)
+
+Todd selected it and wrote "cut" (counting is Cal's). Now: "…and nobody holding a leash. I stood at the top of the slope with my truck keys in my fist." Chapter file, Vellum, manuscript doc.
+
+### Ch 27, "Carmel" named at the beach (November 19, 2026, 10:17 AM; DONE)
+
+Todd: "Should probably say Carmel somewhere" (the arrival paragraph only said Ocean Avenue). Now: "I parked in Carmel, in the lot at the bottom of Ocean Avenue, where everybody parks." Wording is Claude's, the smallest change; told Todd. Chapter file, Vellum, manuscript doc.
+
+### Ch 27, "Should she almost cry?": a plain line added, no tears (November 19, 2026, 10:15 AM; DONE)
+
+Opinion (no: it would repeat ch 13 and spend ch 35) and three options in `claude/proposals-ch27-almost-cry-2026-11-19.md`. Todd picked 1. Now: "I went and sat in my own truck. Denise was right. I didn't have an answer for Monday or for his knees." Chapter file, Vellum, manuscript doc. Proposals file closed. Keep: Jo almost cries in ch 13 and 17 and cries once, in ch 35; do not add more.
+
+### Ch 27, "My throat was tight." becomes "I'd saved nine hundred dollars." (November 19, 2026, 10:09 AM; DONE)
+
+Todd: "We don't need a physical sign, someting better". Todd picked 1. New number: nine hundred dollars for three days of a temp driver (about $27 an hour locally plus an assumed 40 percent agency markup). Chapter file, Vellum (replace-text), manuscript doc. Proposals file closed.
+
+### Ch 27, cushion sentence cut (November 19, 2026, 10:02 AM; DONE)
+
+Todd: 'cut: It was the one off his chair on the dock, the one I bought in May because of a message.' Now: "His cushion was on the driver's seat. He'd taken it off his chair and sat on it for three days of Burlingame and San Mateo and Pacifica, until it went flat in the middle." Chapter file, Vellum (replace-text; ch 27 id `id93315E35-1C44-42CE-BCC7-0D9BB348C505`), manuscript doc.
+
+### Ch 27, Frank's “You always do,” becomes “I know, kid,” (November 19, 2026, 10:00 AM; DONE)
+
+Todd selected "You always do" and wrote "I know kid". Now: “I know, kid,” he said. (comma added for the address). Chapter file, Vellum (replace-text), manuscript doc. Flagged once: Frank calls her "kid" nowhere else in the book. Todd, 9:47 AM: "I think he's feeling especially old so kid is the contrast". It stays; meant as a one-time word. CLOSED.
+
+### Ch 26, “How's the view?” / “A spotter watches the hips… I have a good view.” added (November 19, 2026, 9:47 AM; DONE)
+
+Todd: "In here say something like: I had a good view. Teasing". Two options in `claude/proposals-ch26-good-view-2026-11-19.md` (spoken or narrated), built on the real spotting rule (watch the hips). Todd picked 1, spoken: after "Then she went up." come “How's the view?” she said, to the rock. / “A spotter watches the hips,” I said. “It is the rule. I have a good view.” Chapter file, Vellum (undo of the "third try" replace to recover the version, then both edits in one set-element-text), manuscript doc. Proposals file closed. Then Todd: "Needs to be more playful"; round 2 (two rule-based lines) rejected: "neither". He gave the line himself at 9:40 AM: “It is the best view in the park,” I said. Applied in all three places (9:55 AM); the spotting rule is out. Lesson: for playful, Cal says one short plain thing aimed at her (like ch 16 “I would rather look at you.”); do not explain the joke with a rule. WRONG AGAIN: Todd, 9:41 AM: "no, undo. Just replace the section i highlighted". He meant only "I have a good view." The rule sentence is back. Final (9:57 AM, all three places): “A spotter watches the hips,” I said. “It is the rule. It is the best view in the park.” The viewer state had the block selected with no range; with no range, ask which words before replacing a whole line. Then Todd cut "It is the rule." (9:42 AM; his first "cut" came with no selection, so Claude asked). FINAL (9:58 AM, all three places): “A spotter watches the hips,” I said. “It is the best view in the park.”
+
+### Ch 26, "third" becomes "third try" (November 19, 2026, 9:42 AM; DONE)
+
+Todd selected "third" and wrote "third try". Now: "She got it on her third try." Chapter file, Vellum (replace-text, so the saved ch 26 version is stale), manuscript doc.
+
+### Ch 26, the mattress tease: “You usually ask first.” / “May I bring it?” (November 19, 2026, 9:41 AM; DONE)
+
+Todd: "Is there a better tease? And he should respond". Todd picked 1. Now: “What's that?” she said. “A mattress? Out here? You usually ask first.” / “It is a crash pad. It is what you land on when you come off the rock.” I waited. “May I bring it?” The next paragraph (she lifts the pad onto her own back) is unchanged. Chapter file, Vellum (runs 162 and 164), manuscript doc. Proposals file closed.
+
+### Ch 26, “You made plans?” is Jo's, on the mattress line (November 19, 2026, 9:36 AM; DONE)
+
+Todd, with “What's that?” she said. “A mattress?” selected: "Add You made plans?" Added as Cal's line before it, so her mattress question is now her changing the subject: “You made plans?” I said. Chapter file, Vellum (insertAfter run 160), manuscript doc. WRONG: Todd, 9:28 AM: "No, undo. I want her. to tease about brining a mattress to have sex out in nature". Cal's line removed in all three places; the words went onto her line instead: “What's that?” she said. “A mattress? You made plans?” Lesson: a block selected with no range and an "add" means add to that block; ask before giving the words to the other speaker.
+
+### Ch 26, “Huh,” becomes “They'll be all right by October,” (November 19, 2026, 9:32 AM; DONE)
+
+Todd: "reveal character". Options in `claude/proposals-ch26-huh-2026-11-19.md`, built on ch 4's “They'll be all right by August.” Todd picked 1 on the first round. Now: “They'll be all right by October,” she said. She took it off and put it back in the box. / On the first Saturday she had given my boots until August. They were all right by July. New fact: his boots were broken in by July. "Huh" is no longer in the book. Chapter file, Vellum (run 158; ch 26 id `id77F4509B-6B14-41ED-A760-0D32AC3E7DCC`), manuscript doc. Proposals file closed. What worked: the whole-book search before writing anything.
+
+### Ch 26, "I had run it at her table in July…" sentence cut (November 19, 2026, 9:22 AM; DONE)
+
+Todd selected the sentence and wrote "cut". Now: "I knew her payment. I ran it again on the tailgate. It came to forty-two months and two weeks. I had written the same number on both sides and called it the same." Chapter file, Vellum, manuscript doc. Flagged once: "again" now has nothing before it; offered to drop the word. Todd, 9:21 AM: "he ran in her house so again fits". "again" stays. CLOSED. The doc showed two edits of his between rev 6133 and 6142 that netted to no change.
+
+### Ch 26, "alive" cut from “It knows more about me than anyone alive.” (November 19, 2026, 9:20 AM; DONE)
+
+Todd selected "alive" and wrote "cut". Now: “It knows more about me than anyone.” Chapter file, Vellum, manuscript doc.
+
+### Ch 26, "I put it under" becomes "I added it to" (November 19, 2026, 9:16 AM; DONE)
+
+Todd selected "I put it under" and wrote "I added it to". Now: "I added it to the half a linguiça sandwich I had owed her since May 16." Chapter file, Vellum (replace-text-in-book), manuscript doc. `claude/standing.md` reread before answering (first note of the day).
+
+### Ch 25, “Paperwork.”: Jo's anger said outright (November 18, 2026, 11:54 PM; DONE)
+
+Todd: "she should show anger". Round 1 (“Paperwork. Step back.”) rejected: "needs to. be more evident". Round 2, he picked 1: after “Paperwork.” comes "I was so mad my voice shook."; after Denise's question comes “The kind I'm taking back to him.” (Claude's addition, flagged, accepted). Checked: nobody swears in the book. Chapter file, Vellum (runs 403 and 405), manuscript doc. Proposals file closed. Lesson: when he asks for a feeling to show, say it plainly first; an order in her crew voice was too quiet. Then Todd selected "I'm taking back to him" and wrote "he needs to answer for". Now: “The kind he needs to answer for.” (11:55 PM, all three places; Vellum run 409.) Then Todd, on "I was so mad my voice shook.": "Maybe that's too much"; he picked 1, cut (11:58 PM, all three places). Final: “Paperwork.” / “From HIM? What kind of paperwork?” / “The kind he needs to answer for.” / I started the truck.
+
+### Ch 25, Jo's thought "Because that's what I do." added before “Everybody who writes about us…” (November 18, 2026, 11:40 PM; DONE)
+
+Todd: "Maybe add something like: because that's what I do". Round 1 (spoken) withdrawn: "It should be a thought. Not said". Round 2, he picked 1: the thought sits between “May I ask why?” and her spoken answer, which still ends on "I sign it." (ch 26). Chapter file, Vellum (insertAfter run 123), manuscript doc. Proposals file closed.
+
+### Ch 25, "No, " cut from “No, I'll handle it.” (November 18, 2026, 11:36 PM; DONE)
+
+Todd selected "No, " and wrote "cut". Jo to Cal on the phone is now “I'll handle it.” Chapter file, Vellum (run 121), manuscript doc.
+
+### Ch 25, Jo's “That's a lie,” I said. added after “Burlingame's flat.” (November 18, 2026, 11:34 PM; DONE)
+
+Todd: "Add that's a lie" (cursor at the start of "I drank my coffee and let him sit there."). Asked spoken or thought; he picked 1, spoken. Chapter file, Vellum (insertAfter run 111), manuscript doc. Then Todd, with the new line selected: "not true". Now: “Not true,” I said. (11:35 PM, all three places; Vellum run 113.)
+
+### Ch 25, "I couldn't tell which." becomes "If I'd moved them, I owed them an answer." (November 18, 2026, 11:32 PM; DONE)
+
+Todd selected it and asked for an alternative. Todd picked 1. Chapter file, Vellum (run 97; ch 25 version now from this edit), manuscript doc. Proposals file closed.
+
+### Ch 25, “I don't know.” becomes “How can I tell?” (November 18, 2026, 11:28 PM; DONE)
+
+Todd's line edit (Jo to Denise, after “Is she lying? Or is she a ROBOT?”). Chapter file, Vellum (run 95, set-element-text), manuscript doc. It sets up her midnight ask: “Tell. All of them. Which ones are people.” Flagged once: the next line ends "I couldn't tell which." Ch 25 Vellum id `idA7D65207-D77B-46FE-84AC-7E30E2BF1ADC`.
+
+### Character sheet still says "went cold" is told in ch 34 (November 18, 2026, 11:28 PM; LEFT FOR LATER)
+
+The word "cold" is not in chapter 34. The sheet says it is told there in four places (Cal's wound, two ch 34 rows, Darlene's section), and has Jo's step line about it. "Went cold" is still in ch 17 and 32. Todd picked 2: leave it for later. Do not raise it again unless he does; before writing any line about Darlene from the sheet, check the chapter.
+
+### Character sheet, ch 34 row for line twelve brought up to the November 13 version (November 18, 2026, 11:27 PM)
+
+Todd picked 1. The "Who knows what" row had the report-card version; it now matches the chapter ("Nothing, Calvin. I have everything I need."). No book text changed.
+
+### Rules and procedures brought current after compaction (November 18, 2026, 11:30 PM)
+
+Todd: "Make sure all the rules and procedures are current after compaction". Reread in full: `claude/standing.md`, the style guide, the character sheet, the project preferences. Added to standing.md: twenty-one lessons from November 16 to 18 that were only in this log, the per-note procedure, and the verified Vellum and doc tool notes. Fixed a contradiction: the style guide (two lines) and the sheet (one line) still said Cal does not know he is funny; they now carry the November 17 rule.
+
+### Ch 25, “I will not touch anything of yours without asking you first.” becomes “I will not. That is our deal.” (November 18, 2026, 11:24 PM; DONE)
+
+Todd: "I think something like That's our deal would be better". Todd picked 1. Echoes ch 16 “That is our deal.” Written to the chapter file, the Vellum book and the manuscript doc. Proposals file closed.
+
+### Ch 24, "Her mouth had gone flat." becomes "She did not like them." (November 18, 2026, 11:21 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "I looked at Jo. Her eyes were on the two words. She did not like them." Proposals file closed. History:
+
+Todd: "sounds like ai". Two options in `claude/proposals-ch24-mouth-gone-flat-2026-11-18.md`; nothing changed yet.
+
+### Clock correction (November 18, 2026, 11:16 PM, real time)
+
+The times written on today's entries ran ahead of the real clock, by a few minutes in the morning and by up to fifty minutes by late evening (two entries below are stamped "November 19, 12:00 AM" and "12:06 AM"; the real time was about 11:13 to 11:15 PM on Wednesday, November 18). The order of the entries is right; the clock times on them are not. From here on, take the time from the timestamp on Todd's message, not from the previous entry plus a guess. The manuscript doc header was corrected to 11:16 PM.
+
+### Ch 24, "She knew what the envelopes were." replaced (November 19, 2026, 12:06 AM; DONE)
+
+Todd picked 1 of round 2. In the chapter file, Vellum and the manuscript doc the paragraph now opens "She knew why my mother had filled those envelopes. I could see that in her face." and ends "Her face had looked the same." Proposals file closed. History:
+
+Todd: "Didn't we just open them so of course she knew". Two options in `claude/proposals-ch24-knew-what-envelopes-were-2026-11-18.md`; nothing changed yet. Round 1 rejected: "there's to many its and thems". Lesson: in a passage about objects, repeat the noun. Round 2 offered.
+
+### Ch 24, “I'd have made it too,” becomes “I'd have kept paying too,” (November 18, 2026, 11:56 PM; DONE)
+
+Todd picked 2. All three places now read: “I'd have kept paying too,” she said. Proposals file closed. History:
+
+Todd selected "it" and wrote "unclear". Two options in `claude/proposals-ch24-made-it-too-2026-11-18.md`; nothing changed yet.
+
+### Ch 24, Pancake "with his legs out behind him" cut (November 18, 2026, 11:48 PM; DONE)
+
+Todd picked 1. All three places now read: "Pancake went to the slab and lay down." The phrase stays once, in ch 20. Proposals file closed. History:
+
+Todd: "I think this might be over used". It is in ch 20 and ch 24. Two options in `claude/proposals-ch24-legs-out-behind-2026-11-18.md`; nothing changed yet.
+
+### Ch 23, Kevin at the car: left as it is (November 18, 2026, 11:40 PM; CLOSED, no change)
+
+Todd picked 1. The scene stays. Do not trim it later: ch 27 ("You heard him." / "He was right"), ch 31 (Kevin's line and the six days) and ch 33 ("That Tuesday") all depend on it. History:
+
+Todd: "Is this a good place for this? Don't we cover it later?" Checked ch 21, 27, 31 and 33; answer and two options in `claude/proposals-ch23-kevin-at-the-car-2026-11-18.md`; nothing changed yet.
+
+### Ch 23, Cal's “No,” to “Did he tell you why the bridge?” (November 18, 2026, 11:28 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: “No,” Cal said. “I thought it was the tide. He had us under it at slack water.” Proposals file closed. History:
+
+Todd: "reveal character". Two options in `claude/proposals-ch23-cal-no-bridge-2026-11-18.md`; nothing changed yet.
+
+### Ch 23, Kevin and Cal at the door: four lines become two (November 18, 2026, 11:18 PM; DONE)
+
+Todd selected the four lines (“Owen says you sat with him,” Kevin said. “At the volcano.” / “Yes.” / “Thanks for that.” / “I did not do anything,” Cal said. “I sat.”) and wrote "These could be two sentences". Read as: one line for Kevin, one for Cal, with the bare “Yes.” gone. All three places now read: “Owen says you sat with him at the volcano,” Kevin said. “Thanks for that.” / “I did not do anything,” Cal said. “I sat.”
+
+Vellum: ch 23 element is id96164E6B-88B4-4D08-A20D-4E76A987627E; done with one set-element-text after a full read (two paragraphs deleted by emptying each text run and its break). Version after the edit is in the tool result.
+
+### Ch 23, “I have a call at two o'clock.” becomes “I moved the board to two o'clock.” (November 18, 2026, 11:12 PM; DONE)
+
+Todd picked 1. All three places. New fact: on Monday, July 27 Cal moved a board call to two o'clock to sail with Frank. Proposals file closed. History:
+
+Todd: "It should indicate that the call is with the board or something important". Two options in `claude/proposals-ch23-call-at-two-2026-11-18.md`; nothing changed yet.
+
+### Ch 23, the "father's recliner" sentences cut (November 18, 2026, 11:04 PM; DONE)
+
+Todd picked 1 of round 2. In the chapter file, Vellum and the manuscript doc the paragraph is now: "The cushion was cold through my jeans. Seven years I'd washed this boat and left my mother's corner dry." Lesson: do not leave a private moment for a comparison from her job; if the lines around it carry the point, the comparison is explaining. Proposals file closed. History:
+
+Todd: "does thi make sense if it's moms chair". Opinion and three options in `claude/proposals-ch23-fathers-recliner-2026-11-18.md`; nothing changed yet. Todd: "I don't really understand what it does". Explained it and offered to cut the three sentences (round 2).
+
+### Ch 23, "everything the bay touched" replaced with Todd's sentence (November 18, 2026, 10:52 PM; DONE)
+
+Todd gave his own wording in place of both offered options. In the chapter file, Vellum and the manuscript doc: "I did a freshwater washdown on the boat, rinsing every bit of salt off the gear and hull." It replaces "I washed the boat down. Fresh water goes on everything the bay touched." Proposals file closed. History:
+
+Todd: "sounds like AI". Two options in `claude/proposals-ch23-the-bay-touched-2026-11-18.md`; nothing changed yet.
+
+### Ch 23, "I can swim" becomes "I can swim like a turtle" (November 18, 2026, 10:46 PM; DONE)
+
+Todd selected "I can swim" in Cal's line on the boat and wrote "like a turtle". Read as an addition. All three places now read: “I can swim like a turtle,” Cal said. “I can float for a minute and a half, if no dolphins go by.” It calls back the turtle on Maui in ch 19.
+
+### Ch 22, "yet" split off for emphasis (November 18, 2026, 10:42 PM; DONE)
+
+Todd selected " yet" in “I cannot tell you yet,” I said. (line nine, in the car on 280) and wrote "split the yet off to add emphasis". All three places now read: “I cannot tell you,” I said. “Yet.” The doc had moved from rev 6080 to 6084 by Todd's own edits; a sinceRev read showed only this block touched, with its text unchanged.
+
+### Ch 22, "I took my hand out of Jo's. She let it go." replaced (November 18, 2026, 6:21 PM; DONE)
+
+Todd picked 3 of round 2. In the chapter file, Vellum and the manuscript doc the scene now ends: "I took my hand out of Jo's and went to find my daughter." Proposals file closed. History:
+
+Todd: "Is this the best we can do?" Opinion given (no) with two options in `claude/proposals-ch22-hand-out-of-jos-2026-11-18.md`; nothing changed yet. Round 1 pick rejected: "she wouldn't ask where he was going, it's a party". Lesson: check a "did not" line against the setting; if nobody would do the thing there, not doing it shows nothing. Round 2 offered.
+
+### Ch 22, twenty-three days to find something that is not a fourth thing (November 18, 2026, 6:10 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "The child I could still sit at a table with was on the lawn with Jo's tape on her pocket. I had twenty-three days before she left to come up with something that was not a fourth thing." Proposals file closed. History:
+
+Todd: "Maybe he should say he had 23 days to come up with something that wasn't a fourth thing". Two options in `claude/proposals-ch22-twenty-three-days-2026-11-18.md`; nothing changed yet.
+
+### Ch 22, "I kept my face toward the lawn" becomes "I could not look at Abby." (November 18, 2026, 6:02 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "I could not look at Abby. It hurt. I wanted to tell her she was wrong, and everything I had to say was a fourth thing." Proposals file closed. Vellum ch 22 version: see the latest set-element-text result. History:
+
+Todd: "Maybe say he avoided meeting abbys eyes". Two options in `claude/proposals-ch22-abbys-eyes-2026-11-18.md`; nothing changed yet.
+
+### Ch 22, the "twenty-six account managers" paragraph cut (November 18, 2026, 5:55 PM; DONE)
+
+Todd picked 1. The paragraph is gone from the chapter file, Vellum and the manuscript doc. "It hurt... a fourth thing." now runs straight into "Last night in my old room Jo had asked me whether I still wanted a baby." Proposals file closed.
+
+Vellum method for deleting a whole paragraph (verified): in one set-element-text, empty the text run AND the paragraph-break run after it. No empty paragraph is left and the next paragraph gains no leading space (checked with a dry-run range test). Here the stale version was recovered by `undo` of the last replace-text-in-book, then one call redid that change and made the cut. Ch 22 version now: efaf75cbae3bcc9ac07f820134cda0c9c7771d2239394e2dcb19b8379e3ee75c.
+
+History:
+
+Todd: "This doesn't move this part of the story along". Two options in `claude/proposals-ch22-account-managers-2026-11-18.md`; nothing changed yet.
+
+### Ch 22, an honest emotion in place of the watch tap (November 18, 2026, 5:43 PM; DONE)
+
+Todd: "1, but delete My throat had shut." In the chapter file, Vellum and the manuscript doc the paragraph is now: "I kept my face toward the lawn. It hurt. I wanted to tell her she was wrong, and everything I had to say was a fourth thing." Proposals file closed. Lesson: when Cal is hit, say the feeling in plain words; no watch, no throat. Vellum: the handle had closed ("No open document"); reopened the book (same handle name) and used replace-text-in-book; today's earlier Vellum edits were confirmed still present. All saved set-element-text versions are void after a reopen. History:
+
+Todd: "Maybe he should have an honest emotion rather than a watch tap". Two options in `claude/proposals-ch22-honest-emotion-2026-11-18.md`; nothing changed yet.
+
+### Ch 22, Jo's “Okay,” becomes “You win,” (November 18, 2026, 5:32 PM; DONE)
+
+Todd selected "Okay" in Jo's answer to “I will drive you home,” (the first of two “Okay,” she said. lines in ch 22; the second is Abby's and is unchanged) and wrote "You win". All three places now read: “You win,” she said.
+
+Vellum: ch 22 element is id563986B4-395F-45C2-AE57-45FBA62D4927. The line is not unique in the book (ch 22 twice, ch 34 once), so it took a full read and set-element-text on run 112. Version after the edit is in the tool result; it stays good only while ch 22 is edited with set-element-text.
+
+### Ch 21, "I didn't go back for it." cut (November 18, 2026, 5:24 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc the paragraph ends "Somewhere in there I lost count." Proposals file closed. History:
+
+Todd: "sounbds like ai". Two options in `claude/proposals-ch21-lost-count-2026-11-18.md`; nothing changed yet.
+
+### Ch 21, Jo's reaction to the kiss and the ice (November 18, 2026, 5:16 PM; DONE)
+
+Todd picked 1. The paragraph now ends, in the chapter file, Vellum and the manuscript doc: "...kept his hand on it till it was gone. The water ran down my back inside my shirt. I kept my hair up a while after there was no reason to." Proposals file closed. History:
+
+Todd: "she should have some sort of reaction". Two options in `claude/proposals-ch21-ice-reaction-2026-11-18.md`; nothing changed yet.
+
+### Ch 21, the ice: he kisses her neck first (November 18, 2026, 5:09 PM; DONE)
+
+Todd: "1, but he did ask May I and she did say yes". Applied option 1 without "That wasn't what he'd asked for.", which his note makes false. In the chapter file, Vellum and the manuscript doc: "I held my hair up off my neck. He kissed me there first. Then he put the ice where his mouth had been and kept his hand on it till it was gone." Offered once: adding "I let the yes count for both." Proposals file closed. History:
+
+Todd: "He should kiss her neck first". Two options in `claude/proposals-ch21-kiss-her-neck-2026-11-18.md`; nothing changed yet.
+
+### Ch 21, "Manny was asleep" becomes "Manny would be asleep" (November 18, 2026, 5:00 PM; DONE)
+
+Todd picked 1. All three places now read: "He went. Manny would be asleep against the window before they got to the corner." Lesson: a first-person narrator can only report what she can see or already knows. Proposals file closed. History:
+
+Todd: "How would she know". Three options in `claude/proposals-ch21-manny-asleep-2026-11-18.md`; nothing changed yet.
+
+### Ch 21, Vili's “Behind,” becomes “Behind what?” (November 18, 2026, 4:54 PM; DONE)
+
+Todd picked 1. All three places now read: “Behind what?” he said. Proposals file closed. History:
+
+Todd selected "Behind" and wrote "odd". Two options in `claude/proposals-ch21-vili-behind-2026-11-18.md`; nothing changed yet.
+
+### Ch 21, "before they spent money on me" replaced (November 18, 2026, 4:46 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "He'd asked me on Sunday about a volcano. Now he was asking about air. I'd made him promise at his sink. He'd kept it both times." Proposals file closed. History:
+
+Todd: "this does not sound true". Two options in `claude/proposals-ch21-asked-before-spending-2026-11-18.md`; nothing changed yet.
+
+### Ch 20, last line: "I held it lower." becomes "I did not disappoint her." (November 18, 2026, 4:35 PM; DONE)
+
+Todd selected the chapter's last line and wrote "I did not dissapoint her". All three places now end: “Lower,” she said. / I did not disappoint her.
+
+### Ch 20, "I'm done growing." becomes "I'm grown up." (November 18, 2026, 4:30 PM; DONE)
+
+Todd selected "done growing" in Abby's answer at the bathroom door and wrote "gorwn up". All three places now read: “I'm eighteen. I'm grown up.” Then (4:32 PM) Todd selected the "m" and wrote "ve": all three places now read “I'm eighteen. I've grown up.” Vellum ch 20 version: see the latest tool result for run 552.
+
+### Ch 20, Abby's "I know." cut (November 18, 2026, 4:27 PM; DONE)
+
+Todd: "cut", then "Just \"I know\" is selected". All three places now read: “That is not me.” / “I'm keeping him anyway.” Note: the doc viewer sent the block with no character range even though words were selected, so a block-only selection can still be a partial one; ask.
+
+### Ch 20, "Abby looked at me." replaced with the kite boy exchange (November 18, 2026, 4:24 PM; DONE)
+
+Todd picked 1 of round 2. In the chapter file, Vellum and the manuscript doc, after “Blue,” I said.: Abby still had the kite boy in her hands. / “Then this is the only one of you left,” she said. / “That is not me.” / “I know. I'm keeping him anyway.” Proposals file closed.
+
+Vellum method worth keeping: after a set-element-text gave a version and a later replace-text-in-book made it stale, `undo` took the replace back, the old version worked again, and one set-element-text applied both changes (the glass line on run 512 and these four paragraphs on run 520). No full re-read needed. Ch 20 version now: 18675a59b01c98f5981e525e54bb59b7d5043fb6b4498fa76abce77757231bfa. To keep it usable, make ch 20 Vellum edits with set-element-text, not replace-text-in-book.
+
+History:
+
+Todd: "THis adds nothing to the story". Two options in `claude/proposals-ch20-abby-looked-at-me-2026-11-18.md`; nothing changed yet. Round 1 was wrong on a fact of meaning: Todd, "isn't the one of the other kit with the kite". The kite boy is the other picture "of" Cal. Round 2 offered, built on Abby holding it.
+
+### Ch 20, "If I had, she would have had to answer me." replaced (November 18, 2026, 4:05 PM; DONE)
+
+Todd picked 1 of round 4. In the chapter file, Vellum and the manuscript doc: "I did not say anything. A dog put eleven stitches in that leg, and she was on her knees protecting Pancake." Proposals file closed. History:
+
+Todd: "This is weak". Two options in `claude/proposals-ch20-glass-silence-2026-11-18.md`; nothing changed yet. Todd: "1, but it isn't clear". Round 2 offered: the scar, the dog and what she is doing now, said in order. Rejected: "No, that's reexplaining everything. It's too much". Lesson: fix the unclear words, do not add explanation. Round 3 offered, one sentence. Rejected: "beside mine is a fact without purpose. Protecting the dog was the right direction". Round 4 offered: "...and she was on her knees protecting Pancake."
+
+### Ch 20, Abby's “Not really.” becomes “Not so much.” (November 18, 2026, 3:43 PM; DONE)
+
+Todd, cursor before "really", wrote "so much". Read as replacing "really". All three places now read: “Not so much.” Vellum ch 20 version after this edit is in the tool result for run 490 (stale once replace-text-in-book touches ch 20).
+
+### Ch 20, Abby's “No.” becomes “Not really.” (November 18, 2026, 3:40 PM; DONE)
+
+Todd selected "No" in Abby's answer to Jo's “Did you want to know?” (how computers think) and wrote "Not really". All three places. Vellum: a bare “No.” is not unique, so this needed a full read of ch 20 and set-element-text on run 490. Vellum tool note: find-text-in-book matches across a paragraph break when the two paragraphs are written with a space between them; do not use that for replacing.
+
+### Ch 20, "is the only reason" becomes "saved the day" (November 18, 2026, 3:36 PM; DONE)
+
+Todd, cursor in the line, wrote "saved the day". Read as replacing "is the only reason". All three places now read: “That was the truth,” I said. “It was close. Your Dramamine saved the day.”
+
+### Ch 20, Cal adds to "That was the truth," (November 18, 2026, 3:34 PM; DONE)
+
+Todd picked 2. In the chapter file, Vellum and the manuscript doc: “That was the truth,” I said. “It was close. Your Dramamine is the only reason.” Proposals file closed. History:
+
+Todd: "Did he feel queezy or something? I feel like he should add to it in honesty". Two options in `claude/proposals-ch20-went-gray-honest-2026-11-18.md`; nothing changed yet.
+
+### Ch 20, "I put this one under it." becomes "I added this one to it." (November 18, 2026, 3:26 PM; DONE)
+
+Todd selected "put this one under it" and wrote "added this one to it." All three places now read: "I already owed her half a linguiça sandwich. I added this one to it."
+
+### Ch 20, "I went gray," becomes "That was the truth," (November 18, 2026, 3:24 PM; DONE)
+
+Todd selected Cal's “I went gray,” (his answer to Jo's “You went gray.” in the hall) and wrote "That was the truth". All three places now read: “That was the truth,” I said.
+
+### Ch 20, Dawn's "Get out of the car." becomes "Go figure it out." (November 18, 2026, 3:21 PM; DONE)
+
+Todd selected the line and wrote "Go figure it out". All three places. It now echoes Denise's “Figure it out,” at her car and Cal's report of it to Dawn earlier in the call.
+
+### Ch 20, "I am asking now." becomes "I did not care before." (November 18, 2026, 3:18 PM; DONE)
+
+Todd selected Cal's “I am asking now.” (to Dawn, after “You've never asked. Every time, you asked me what to send.”) and wrote "I didn't care before". Applied without the contraction, since it is Cal: “I did not care before.” All three places.
+
+### Ch 20, "say the word" becomes "say that word" (November 18, 2026, 3:15 PM; DONE)
+
+Todd selected "the" and wrote "that". All three places now read: "I had never heard any of them say that word to anybody."
+
+### Ch 19, "had somebody under it" replaced (November 18, 2026, 3:12 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "I knew how that card worked by now. Line six was there because of Abby. Line five was his mother. If I asked about eight, he'd tell me." Proposals file closed. History:
+
+Todd selected "under it" and wrote "sounds like ai". Two options in `claude/proposals-ch19-somebody-under-it-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, Gil's line, final form (November 18, 2026, 3:03 PM; DONE)
+
+Todd: "Sorry, replace Leave it with I'll handle it." All three places now read: “I'll handle it,” he said. “It's my job.” Offered once and not answered, so closed: switching to "I've got it", which is Jo's phrase in ch 1, 16, 17, 27 and 28.
+
+### Ch 19, Gil and the beds (November 18, 2026, 3:00 PM; DONE)
+
+Todd chose his own wording: "I like I'll handle it because echos what jo says to everyone else". In the chapter file, Vellum and the manuscript doc: “Leave it,” he said. “I'll handle it. It's my job.” Proposals file closed. Lesson: an echo of the lead's own phrase in another mouth can outrank the speaker's usual clipped voice. History:
+
+Todd on “Leave it,” he said. “I'll do them.”: "Maybe: I'll handle it. It' smy job". Two options in `claude/proposals-ch19-gil-beds-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, "It is still the steadiest thing that flies." becomes a doubt (November 18, 2026, 2:54 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: “I feel better,” he said. “I may have been wrong about the steadiest thing that flies.” Proposals file closed. History:
+
+Todd: "Might he have doubt now?" Opinion given (yes) with three options in `claude/proposals-ch19-still-the-steadiest-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, the zeppelin is his, not leased (November 18, 2026, 2:45 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: “I own it,” he said with his eyes shut. “It does not know that.” Jo's next line is unchanged. `claude/book-plan.md` ch 19 entry updated. Fact for the rest of the book: Cal owns the airship. Proposals file closed. History:
+
+Todd: "It should be his. And let's come up with something better here" on “It is not mine... It is leased.” Three options in `claude/proposals-ch19-his-zeppelin-2026-11-18.md`; nothing changed yet. When applied, also change the ch 19 entry in `claude/book-plan.md`, which quotes "It is leased."
+
+### Ch 19, Jo and Cal share the rainbow (November 18, 2026, 2:32 PM; DONE)
+
+Todd picked 1. The rainbow paragraph now ends, in the chapter file, Vellum and the manuscript doc: "I didn't want the rain to stop. I looked back for Cal. He was already smiling. I smiled at him with my whole face. I didn't care who saw." Keep Cal from being shown watching the view anywhere on this flight; "You haven't seen a thing out of either one" depends on it. Proposals file closed. History:
+
+Todd: "Maybe she and cal can lock eyes and smile at the wonder of it all." Opinion given (yes, if Cal is not shown watching the rainbow) with three options in `claude/proposals-ch19-rainbow-shared-look-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, Jo's wonder at the circle rainbow added (November 18, 2026, 2:25 PM; DONE)
+
+Todd picked 1. New paragraph after Dr. Okamura's “The ground cuts off the bottom.” in the chapter file, Vellum and the manuscript doc: "So every rainbow I'd ever seen had a bottom half, down under the street where nobody could look at it. I stared at that circle like a kid. It stayed with us all the way across the bay. I didn't want the rain to stop." Proposals file closed. Vellum ch 19 version after this edit: 806b7e2dfd31a41b72812c4ed6cd52a85b71fd9fd71bfb8967fa927cd67d7ced (stale as soon as replace-text-in-book touches the chapter). Vellum note: to add a paragraph, set-element-text insertAfter the text run with the new text starting with a newline. History:
+
+Todd: "She should say be in wonder too. I didn't know this either. It's amazing. I'd love to see it". Read as the rainbow just before the selected paragraph. Two options in `claude/proposals-ch19-rainbow-wonder-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, boarding the airship rewritten (November 18, 2026, 2:15 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc the paragraph now runs: "The airship never truly lands. It hung on its engines a foot off the grass with a little set of stairs under the door. The stairs hung from the ship, not the ground. When the wind leaned on it they rose a few inches and came back down. Sometimes they slid to one side. I don't trust a step that moves. It was like walking up a ramp somebody was still carrying. I put Owen in front of me and kept a hand on his back. The bottom step came up under my boot before I was ready. Every time two of us got on, the men on the ground took off two bags of lead shot to keep it even. It was the cleanest load-in I've ever watched." Proposals file closed. History:
+
+Todd: "Actually loading a zepplin is little more interesting than that. I've done it and felt sketchy." Two versions of the paragraph in `claude/proposals-ch19-boarding-the-airship-2026-11-18.md`; nothing changed yet.
+
+### Ch 19, San Bruno added to the lift-off (November 18, 2026, 2:02 PM; DONE)
+
+Todd picked 3, his own wording. In the chapter file, Vellum and the manuscript doc: "Nothing roared. If every plane took off like this, the sky over San Bruno would be blissfully quiet. I looked out." Proposals file closed. Note: "It was quiet." still opens a paragraph three paragraphs on; mentioned to Todd once. History:
+
+Todd: "Add something about if this was how airflight was then the skys over san bruno would be blissfully quiet". Two options in `claude/proposals-ch19-san-bruno-sky-2026-11-18.md`; nothing changed yet. Round 1 rejected: "hum isn't the thing. It's the constant roar. It's throughout the book. it intrudes instead of being quiet". Checked: the planes' roar is not on the page before ch 19 (ch 18 has one jet and a humming window); told Todd. Round 2 offered. CORRECTION (1:58 PM): that claim was wrong. Todd: "They are always noticing the planes. it's not because they are pretty". The grep had required 110+ characters of context on both sides of the match, so it skipped short lines. A clean search finds the planes in ch 17, 18 (three times), 21, 23, 28, 29, 33, 34, 35, 36 and 38: they stop talk, ring the glasses, hum the windows, and the locals do not look up. Lesson: never put a minimum-context pattern in a search used to say "the book does not have this"; search the bare word, then print context. Round 3 offered. Todd: "It's not left it's taking off"; round 3 reworded with "took off" (a plane takes off; it does not "leave").
+
+### Ch 19, "never truly landed" becomes "never truly lands" (November 18, 2026, 1:43 PM; DONE)
+
+Todd selected "landed" and wrote "lands". All three places now read: "The airship never truly lands. It hung on its engines a foot off the grass..." Flagged once, not changed: the first sentence is now present tense and the next is past; "An airship never truly lands." would make it a general fact.
+
+### Ch 19, "never sat down" becomes "never truly landed" (November 18, 2026, 1:19 PM; DONE)
+
+Todd selected "sat down" and wrote "truly landed". All three places now read: "The airship never truly landed."
+
+### Ch 19, "We have the planes." loses "the" (November 18, 2026, 1:16 PM; DONE)
+
+Todd selected "the " and wrote "cut". All three places now read: "I'm from San Bruno. We have planes."
+
+### Ch 19, "fifty-five degrees" becomes "as cold as a San Francisco summer" (November 18, 2026, 1:14 PM; DONE)
+
+Todd picked 1. In the chapter file, Vellum and the manuscript doc: "The ocean at home is as cold as a San Francisco summer. It's a deep blue-green, dark enough to hide sea monsters and other nightmares." Proposals file closed. History:
+
+Todd: "And 55 deegree is cal speaking. It should be cold as a san francisco summer or something". Two options in `claude/proposals-ch19-fifty-five-degrees-2026-11-18.md`; nothing changed yet. Rule restated: temperatures in degrees are Cal's, not Jo's.
+
+### Ch 19, "the color of primer" becomes Todd's line (November 18, 2026, 1:08 PM; DONE)
+
+Todd selected "primer" and wrote "this doesn't work". Three gray options offered (truck ramp, gray, wet cement); all rejected: "Non of those are correct. It's a deep blue-green, dark enough to hide sea monsters and other nightmares." His sentence applied word for word in the chapter file, Vellum and the manuscript doc: "The ocean at home is fifty-five degrees. It's a deep blue-green, dark enough to hide sea monsters and other nightmares." Proposals file closed.
+
+Lesson: the ocean off the San Mateo coast is deep blue-green and dark, not gray. Ch 23's "gray water" is one overcast morning, not the standing color. Check a color against the real place, not only against another chapter.
+
+### Ch 19, "The pool had no far edge." becomes "An infinity pool." (November 18, 2026, 12:59 PM; DONE)
+
+Todd: "better as an infinity pool?" Opinion given (yes) with three options; he picked 1. Now in the chapter file, Vellum and the manuscript doc: "An infinity pool. The water ran to a stone lip and went over. Past the lip was the ocean, so from the house it looked like one water." Proposals file closed.
+
+### Why rounds 1 and 2 on "I know." failed (November 18, 2026, 12:24 PM)
+
+Todd: "we gone over this and over this. That is not how to write. That is not how I told you to write. Why is that how you continue to write?" Cause: the session was continued from a summary and `claude/standing.md` was not reopened. Its November 10 rule ("Reveal character": an exchange where two beliefs meet, with a payoff later) and November 13 rule (a reveal is not a flat fact) describe exactly what round 3 did and what rounds 1 and 2 did not. Fix written into `claude/standing.md`: reread the whole file after any break or summary; no short path for short notes.
+
+### Ch 19, "I know." becomes the ch 8 rule turned on Jo (November 18, 2026, 12:21 PM; DONE)
+
+Todd picked 1 of round 3. In the chapter file, Vellum and the manuscript doc the kitchen scene now ends: “For the crew too. All of them.” / “I picked the place,” he said. “Whoever picks the place feeds the crew.” / “You're flying it. I'm feeding it.” Proposals file closed.
+
+Vellum lesson (corrects an older note): emptying a text run with set-element-text does NOT remove its paragraph break. The "And you ask Owen" cut left an empty paragraph in ch 19 for about fifteen minutes; it is gone now because Jo's new line was inserted into it. After deleting a whole paragraph in Vellum, read the element back and check for a doubled paragraphBreak. Ch 19 version after this edit: 5a2cf4d6c9e511700bf9ab0e9497f84f5158f3fb2ebbe72179d90a332fd5ccf2.
+
+History of this note:
+
+Todd: "reveal character". Three options in `claude/proposals-ch19-i-know-2026-11-18.md`; nothing changed yet.
+
+Round 1 rejected: "1 is really really bad." (the line was "I know. I will not offer to pay for the bread.") Lesson: Cal must not announce what he has learned; that is speaking narration, and it reads cute. Show him by what he does or knows. Round 2 offered. Round 2 rejected too: "have you given up trying to write intersting dialogue? Those are boring and reveal nothing." Lesson: a line that only supplies information is not character. Before offering dialogue, search the book for what these two have already said to each other on the subject and let one of them use it against the other. Round 3 offered, built on ch 8's "Whoever picks the place feeds the crew."
+
+### Ch 19, the "And you ask Owen" line is cut (November 18, 2026, 12:06 PM; DONE)
+
+Todd: "This doesn;t make sense. Of course he asked the parent first", then "Just cut the sentence. There's no reason to ask own. It's a parent's decision." His selection was the whole paragraph. Cut in the chapter file, Vellum (run 98 of ch 19) and the manuscript doc: “And you ask Owen,” I said. “You asked me first. You can ask him.” The scene now ends on “I know.” Proposals file closed.
+
+Follow-up (12:08 PM, Todd picked 1): the next scene now opens "He came back that afternoon, after Kevin's car had gone, and told my son in my front room." All three places.
+
+Lesson: whether a child goes on a trip is the parent's decision. Do not write Jo handing that decision to Owen.
+
+### "He's gotten good at waiting." becomes "He's good at waiting." (November 18, 2026, 11:54 AM; applied)
+
+Todd selected "gotten" and wrote "cut" (manuscript/chapter-19-jo.md). Chapter file, Vellum, manuscript doc.
+
+### Ch 19, Jo's "He does," becomes "Since he was little," (November 18, 2026, 11:52 AM; CLOSED: option 1 applied)
+
+Todd: "Something like: since was little or for as long as i can remember". Three options in `claude/proposals-ch19-he-does-2026-11-18.md`; he picked 1. Chapter file, Vellum, manuscript doc.
+
+### Ch 18, Cal's "Yes." to "You want to see the spreadsheet?" becomes "Always." (November 18, 2026, 11:46 AM; applied)
+
+Todd's own word (typed "Akways"). Chapter file, Vellum, manuscript doc.
+
+### Ch 18, Jo's "You still owe me." becomes "Good. I like it that way." (November 18, 2026, 10:17 AM; CLOSED: Todd's wording applied)
+
+Todd: "reveal character". Three options in `claude/proposals-ch18-you-still-owe-me-2026-11-18.md`; he took the first and reworded it himself. Chapter file, Vellum, manuscript doc.
+
+### Ch 17, Jo's "You can ask." becomes "Asking is free." (November 18, 2026, 10:15 AM; applied)
+
+Todd's own line, her answer to Cal's "May I ask you something?" Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "I shut my eyes." becomes "I closed my eyes." (November 18, 2026, 10:13 AM; applied)
+
+Todd selected "shut" and wrote "closed". Chapter file, Vellum, manuscript doc. Only chapter 17's; "I shut my eyes." in 27 and 28 is unchanged (Vellum's replace touched all three, and the other two were put back and checked). Cal's "Shut your eyes." in the rule above it is unchanged.
+
+### Ch 17, "the way he'd said" becomes "the way she said" (November 18, 2026, 10:10 AM; applied)
+
+Todd selected "he'd" and wrote "she" (Mrs. Hollis's rule, not Cal's). Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "I put my palm on it." becomes "I laid my palm and my fingertips on it, gently, the way he'd said." (November 18, 2026, 10:08 AM; CLOSED: option 2 applied)
+
+Todd: "more reverence". Three options in `claude/proposals-ch17-palm-reverence-2026-11-18.md`; he picked 2. Chapter file, Vellum, manuscript doc.
+
+### Ch 17, the bark makes patterns the way clouds make shapes (November 18, 2026, 10:02 AM; CLOSED: option 2 applied)
+
+Todd: "say the bark makes patterns like clouds make shapes". Three wordings in `claude/proposals-ch17-bark-patterns-2026-11-18.md`; he picked 2. Now: "The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I put my palm on it. ..." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "Do not talk." becomes "Stay silent. Be still." (November 18, 2026, 9:56 AM; applied)
+
+Todd's own wording. Now: "She said rest your palm and fingertips gently against the bark," he said. "Shut your eyes. Stay silent. Be still. Breathe slowly with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 1, "Most men play hard to want. This man plays hard to get. He has his phone do it." cut (November 18, 2026, 9:53 AM; applied)
+
+Todd wrote "cut" with no selection attached; asked; he confirmed the paragraph. Chapter file, Vellum, manuscript doc. Also asked, not answered: whether "the gray over her left ear" (ch 2, 8) should become "temple" too.
+
+### His gray moves from "ears" to "temples" everywhere (November 18, 2026, 9:50 AM; CLOSED: applied)
+
+Todd, after the ch 1 change below: "ears isn't something people say, whereas temples is romantic. So change it everywhere." Changed: ch 3 "The sun found the gray over his temples."; ch 17 "the gray over his temples and not much else"; ch 21 "the gray at his temples"; ch 37 "The gray was coming in over his temples." and "I put my hands in the gray over his temples and kissed him". Chapter files, Vellum, manuscript doc; attraction-details and the character sheet updated. Not changed: hers, "the gray over her left ear" (ch 2, 8), a different phrase; told him. Standing lesson: his gray is at his temples.
+
+### Ch 1, "the gray coming in over his ears" becomes "the gray coming over his temples" (November 18, 2026, 9:42 AM; applied)
+
+Todd selected "in over his ears" and wrote "over his temples". Applied as typed in ch 1 (chapter file, Vellum, manuscript doc). Flagged to him: the gray over his ears is a repeated detail, still "ears" in ch 3 ("The sun found the gray over his ears"), 17 ("the gray over his ears and not much else"), 21 ("the gray at his ears"), 37 twice ("The gray was coming in over his ears"; "I put my hands in the gray over his ears"), and it pairs with "the gray over her left ear" in ch 2 and 8; attraction-details and the character sheet also say ears. Asked whether to change the others to temples, leave them, or put ch 1 back. Also noted the selection took "in" with it.
+
+### Ch 17, "Breathe with the tree." becomes "Breathe slowly with the tree." (November 18, 2026, 9:38 AM; applied)
+
+Todd selected "with" and wrote "slowly with". Now: "She said rest your palm and fingertips gently against the bark," he said. "Shut your eyes. Do not talk. Breathe slowly with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "She said you rest your palm" becomes "She said rest your palm" (November 18, 2026, 9:36 AM; applied)
+
+Todd selected "you" and wrote "cut". Now: "She said rest your palm and fingertips gently against the bark," he said. "Shut your eyes. Do not talk. Breathe with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "lay your hand on it and leave it" becomes "rest your palm and fingertips gently against the bark" (November 18, 2026, 9:34 AM; applied)
+
+Todd's own wording. Now: "She said you rest your palm and fingertips gently against the bark," he said. "Shut your eyes. Do not talk. Breathe with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "You breathe with the tree." becomes "Breathe with the tree." (November 18, 2026, 9:31 AM; applied)
+
+Todd selected the third "You" and wrote "cut". Now: "She said you lay your hand on it and leave it," he said. "Shut your eyes. Do not talk. Breathe with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "You do not talk." becomes "Do not talk." (November 18, 2026, 9:29 AM; applied)
+
+Todd selected the second "You" and wrote "cut". Now: "Shut your eyes. Do not talk. You breathe with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "You shut your eyes." becomes "Shut your eyes." (November 18, 2026, 9:28 AM; applied)
+
+Todd selected "You" and wrote "cut". Now: "She said you lay your hand on it and leave it," he said. "Shut your eyes. You do not talk. You breathe with the tree." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "You breathe with the tree." added, with Jo's look and his answer (November 18, 2026, 9:26 AM; applied)
+
+Todd: "Add Breath with the tree. She looks at him funny. He says don't look at me that's what she said." Applied in Cal's voice (no contractions): his rules now end "You do not talk. You breathe with the tree." / I looked at him. / "Do not look at me. That is what she said." It pays off eight lines on: "After a while we were breathing at the same time." Chapter file, Vellum, manuscript doc.
+
+### Ch 17, "She said you do not pull at the bark," dropped (November 18, 2026, 9:20 AM; CLOSED: option 3 applied)
+
+Todd: "Nobody pulls at bark". Three options in `claude/proposals-ch17-pull-at-the-bark-2026-11-18.md`; he picked 3 (no first rule). Now: "She said you lay your hand on it and leave it," he said. "You shut your eyes. You do not talk." Chapter file, Vellum, manuscript doc.
+
+### "Call this the interest." becomes "Call this interest." (November 18, 2026, 9:14 AM; applied)
+
+Todd selected "the" and wrote "cut" (manuscript/chapter-17-jo.md). Chapter file, Vellum, manuscript doc.
+
+### Ch 17, Jo's "She'd have wanted the nine." becomes "That long in a house, they want the extra week." (November 18, 2026, 9:12 AM; CLOSED: option 3 applied)
+
+Todd: "Doesnt sound like jo". Three options in `claude/proposals-ch17-wanted-the-nine-2026-11-18.md`; he picked 3. Chapter file, Vellum, manuscript doc. Lesson: Jo says what she knows about people as trade knowledge ("they"), not as a turn on someone else's phrase.
+
+### Ch 16, "I do not know yet about seven." becomes "...about line seven." (November 17, 2026, 11:12 PM; CLOSED: option 1 applied)
+
+Todd: "seven what?" (line seven of the list, named eighteen lines up). Three options in `claude/proposals-ch16-seven-2026-11-17.md`; he picked 1. Chapter file, Vellum, manuscript doc.
+
+### "Jo drank her Chardonnay." becomes "Jo sipped her Chardonnay." (November 17, 2026, 11:05 PM; applied)
+
+Todd selected "drank" and wrote "sipped" (manuscript/chapter-16-cal.md). Chapter file, Vellum, manuscript doc.
+
+### Ch 14, "Nobody's asked me that since." becomes "Nobody's asked me since." (November 17, 2026, 11:03 PM; applied)
+
+Todd selected "that" and wrote "cut" (manuscript/chapter-14-cal.md). Chapter file, Vellum, manuscript doc.
+
+### Ch 14, Jo's "We'll see." to "Good morning" becomes "Don't count on it." (November 17, 2026, 11:01 PM; applied)
+
+Todd's own line. Chapter file, Vellum, manuscript doc. (Ch 11 still has her "Today he makes his own lunch. We'll see."; different line, left alone.)
+
+### Ch 14, Cal's lunch gets turkey (November 17, 2026, 10:58 PM; CLOSED: option 2 applied)
+
+Todd, on "and put the tomato between them.": "this is a crappy sandwitch" (bread, butter and tomato as written). Three options in `claude/proposals-ch14-sandwich-2026-11-17.md`; he picked 2. Now: "I buttered both pieces of bread out to the edge, which I had been told to do, and put the tomato in the middle, with turkey on both sides of it." Turkey is new in 14 and matches the sandwich Jo makes him in 30. Chapter file, Vellum, manuscript doc.
+
+### Ch 13, "I can build a box in less." becomes "Less time than it takes to build a box." (November 17, 2026, 10:50 PM; applied)
+
+Todd: "It would make more sense as: Less time than it takes to build a box". The old line had the box quicker than Remy's nine seconds, which made the nine seconds sound long; his makes the machine's nine seconds the short thing. Now: "Nine seconds. Less time than it takes to build a box." Chapter file, Vellum, manuscript doc.
+
+### Ch 12, "I do it in restaurants." becomes "I do it everywhere." (November 17, 2026, 10:46 PM; applied)
+
+Todd selected "in restaurants" and wrote "everywhere". Now: "It's a habit. I do it everywhere." (manuscript/chapter-12-cal.md). Chapter file, Vellum, manuscript doc.
+
+### Ch 12, "He was checking whether I did." becomes "He already knew. He was checking whether I did." (November 17, 2026, 10:44 PM; CLOSED: option 2 applied)
+
+Todd selected "whether I did": "doesn't quite fit" ("did" had no verb to stand for). Three options in `claude/proposals-ch12-whether-i-did-2026-11-17.md`; he picked 2. Chapter file, Vellum, manuscript doc.
+
+### Ch 9, Jo's "And then I put on a dress." becomes "And I look good in the dress." (November 17, 2026, 10:38 PM; applied)
+
+Todd's own line, her answer to Cal's "And then you put on a dress." Chapter file (manuscript/chapter-09-jo.md), Vellum, manuscript doc.
+
+### Ch 36, timeline check on the moved lunch checks and the card (November 17, 2026, 10:28 PM; nothing changed)
+
+Todd selected the end of the lunch checks through the card scene in 36 and asked: "Is all this still timeline accurate". Checked and told him yes: September 15, 2026 is a Tuesday and the kitchen is Wednesday at five, so "You were in a school yesterday" holds; the cafeteria is told in 34 (August 22), before this; the plant in 30 says June 2020 and the story says "Every June until 2020"; Janice retired August 28 and "Janice never knew" still reads right; the card has nine struck at the end of 34, Jo counts nine in 35 and strikes line seven, so "Ten lines ... with ten lines through them" in 36 is right and eleven is the one she writes there; 5:09 to 5:52 leaves room for the talk. Nothing in 35, 37 or 38 refers to the checks as already told.
+
+### Ch 34, Jo's "And nine?" cut; Cal's two lines joined (November 17, 2026, 10:23 PM; applied)
+
+Todd selected "And nine?" and wrote "cut". That left two quoted paragraphs in a row from Cal, which reads as a change of speaker, so Claude joined them into one and told him: "She handed me a tray five days a week for three years. In the line I called her ma'am, like everybody else. I put it on the list so I would stop being the lunch lady's son." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I will tell you why." cut (November 17, 2026, 10:20 PM; applied)
+
+Todd selected it and wrote "cut". Now: "Line nine is *good family*," I said. / She sat back down. Chapter file, Vellum, manuscript doc.
+
+### Ch 34, Cal's opening on nine now names it (November 17, 2026, 10:18 PM; CLOSED: option 2 applied)
+
+After the cut below, Todd: "You have to say what nine is". Claude had said the chapter heading and the card were enough; wrong. Now: "Line nine is *good family*," I said. "I will tell you why." (was "Nine," I said. "I will tell you nine."). Chapter file, Vellum (italic set on "good family"), manuscript doc. Lesson: a heading does not stand in for the scene saying the thing.
+
+### Ch 34, the repeated "Line nine is good family." / "We're movers." cut (November 17, 2026, 10:13 PM; CLOSED: choice 1 applied)
+
+Todd: "we've done the "We're movers" already. Would it be better back there?" Claude: keep the telling in 34 (22's "I cannot tell you yet" is the promise it pays), cut the two lines repeated from 22. He picked that. Now: "Nine," I said. "I will tell you nine." / She sat back down. / "She handed me a tray five days a week for three years..." Choices in `claude/proposals-ch34-line-nine-2026-11-17.md`. Chapter file, Vellum, manuscript doc.
+
+### Ch 34, Cal's "All right." to "There's more." becomes narration, "I did not say anything." (November 17, 2026, 10:03 PM; CLOSED: option 2 applied)
+
+Todd: "I waited or something similar". "I waited." is already in the scene fifteen lines up, so three options were given (`claude/proposals-ch34-all-right-2026-11-17.md`); he picked 2. Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "The statute of limitations ran out" becomes "I've changed the names to protect the guilty" (November 17, 2026, 9:57 PM; applied)
+
+Todd's own line, on Jo's answer to "You should not be telling me." Now: "I've changed the names to protect the guilty," she said. "I'm telling you." Chapter file, Vellum, manuscript doc. Flagged to him: she gives no names in the story.
+
+### Ch 34, Cal's "No." to "I thought you were done with me." becomes "I can see how you would think that." (November 17, 2026, 9:54 PM; CLOSED: option 1 applied)
+
+Todd: "somrething like: I can see how you might think that". Three options in `claude/proposals-ch34-done-with-me-2026-11-17.md`; he picked 1. Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I did not look." cut from Cal's Remy line (November 17, 2026, 9:48 PM; applied)
+
+Todd wrote "cut" with the cursor in the line and nothing selected; asked which; he answered "cut: I did not look." Now: "Remy sent the presents and Remy answered the notes. That is not an excuse. I am responsible." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I had known it at 3:12 in the afternoon on August 7." cut (November 17, 2026, 9:46 PM; applied)
+
+Todd selected the sentence and wrote "cut". Now: "She was right. I had sent it anyway. I was right too." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "Go home and say hi to Pancake for me" becomes "Go say hi to Pancake for me" (November 17, 2026, 9:44 PM; applied)
+
+Todd selected "home and" and wrote "cut". Chapter file, Vellum, manuscript doc. Also: he said no to converting chapter 36's straight quotes in the doc; closed.
+
+### The lunch checks move from ch 34 to ch 36 (November 17, 2026, 9:40 PM; CLOSED: applied)
+
+Todd, on "Did you ever go back?" through "I never asked her." in 34: "This section is getting thick. Is there another place to put this?" Four places offered (`claude/proposals-ch34-lunch-checks-move-2026-11-17.md`); he picked 36. Claude had named the September 3 card scene without reading 36 through; that scene is a flashback between two buzzes of his phone in the keynote and could not take it. Told Todd; offered Jo's kitchen table at five the next morning instead; he said yes.
+
+Now in 36, after "Dad did forty-one teacups sitting down on her porch. Wouldn't let anybody else touch them." and before "She held out her hand.": new way in, "You were in a school yesterday," she said. "Did you ever go back to your mother's?" / "No. I sent a check." then the section unchanged from "What check?" to "I do not know. She never said. I never asked her." (Jo's "She never opened one of your boxes. I'd have liked her." went with it). Dropped: "I looked at the roof of the school."
+
+In 34: the section is out and "She held on to the card." is cut; "Jo turned the card over in her hands." now follows the struck line nine. 34 is about 6,740 words, 36 about 5,730.
+
+Chapter files, Vellum (34 and 36), manuscript doc (blocks moved, so the doc keeps their history). The plan and character sheet lines that said "told to Jo in 34" now say 36. Noticed: chapter 36 in the manuscript doc uses straight double quotes where the rest uses curly; the moved lines are curly. Lesson: read the destination chapter before recommending a move.
+
+### Ch 34, "I never recorded it." cut from Cal's answer (November 17, 2026, 9:11 PM; applied)
+
+Todd selected it and wrote "cut". Now: "Remy made it," I said. "That is what she would have heard." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I never recorded it. Remy made it." moves from narration into Cal's answer (November 17, 2026, 9:10 PM; applied)
+
+Todd selected the narration line and wrote "cut and replace it in the No in the second sentence later". The narration paragraph is cut; Cal's reply to "Is that you?" was "No," I said. "That is what she would have heard." and is now "I never recorded it. Remy made it," I said. "That is what she would have heard." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, Jo's "I wasn't going to." cut (November 17, 2026, 9:07 PM; applied)
+
+Todd selected it and wrote "cut". The paragraph now starts: She was looking at me hard. "I sat in my kitchen for a week thinking I was supposed to. I thought you were done with me." Chapter file, Vellum, manuscript doc. He did not answer the question about "one" in "I was not expecting one."; left as he wrote it.
+
+### Ch 34, Cal's "No." after "I didn't thank you for the house." becomes "I was not expecting one." (November 17, 2026, 9:05 PM; applied)
+
+Todd's own line. Chapter file, Vellum, manuscript doc. Flagged to him: "one" has no noun to point at now that her line is "I didn't thank you for the house" (it fit the old "thank-you note"); offered "I was not expecting you to." or "I was not expecting thanks."
+
+### Ch 34, Jo's thank-you note lines become thanking him for the house (November 17, 2026, 9:03 PM; CLOSED: option 2 applied)
+
+Todd, on "I didn't write you a thank-you note.": "Is this for paying off the mortage? She doesn't write notes". Also "note" was doing two jobs (the loan note later in the scene). Now: "I didn't thank you for the house." / "No." / "I wasn't going to." She was looking at me hard. (rest unchanged). Chapter file, Vellum, manuscript doc. Lesson: Jo does not write notes; say what the line is about.
+
+### Ch 34, "Yes." / "I didn't write you one." (November 17, 2026, 8:57 PM; CLOSED: applied)
+
+Todd: "This is confusing". Round 1 had Cal owning the pattern ("That is how it went. Eleven times."); Todd: "But he didn't really. He didn't even know. Remy wrote them". Round 2, option 1, with his addition ("he should say that's not an excuse, he is responsible"). Now: "Remy sent the presents and Remy answered the notes. I did not look. That is not an excuse. I am responsible." / "I didn't write you a thank-you note." Proposals in `claude/proposals-ch34-thank-you-note-2026-11-17.md`. Chapter file, Vellum, manuscript doc. Flagged to Todd: nine lines later the narration says the sentence he says is "That is on me. I will fix it." and that he keeps his mouth shut; he has now said the first half aloud in other words. Lesson: Cal did not run the eleven; Remy did, he found out in ch 26, and his fault is not looking.
+
+### Ch 34, Cal's "Yes." to "I'd have said no." becomes "That is why I did not ask." (November 17, 2026, 8:45 PM; CLOSED: Todd's line applied)
+
+Todd: "reveal character"; three options given (`claude/proposals-ch34-yes-said-no-2026-11-17.md`); he then wrote "yes isn't right. Maybe: That's why I didn't ask." Applied with Cal's no-contractions rule: "That is why I did not ask." Chapter file, Vellum, manuscript doc. Lesson: the "Yes." was wrong because it agreed and gave nothing; he wanted Cal's reason.
+
+### Ch 34, "But I was right too." becomes "I was right too." (November 17, 2026, 8:38 PM; applied)
+
+Todd wrote "cut" with the cursor after "anyway." and nothing selected; asked which of three cuts he meant; he picked cutting "But". Now: "She was right. I had known it at 3:12 in the afternoon on August 7. I had sent it anyway. I was right too." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "But I was right too." added (November 17, 2026, 8:36 PM; applied)
+
+Todd: "Maybe add: But I was right too." Claude agreed (both of them right is the knot the scene ends on) and offered end of paragraph or its own paragraph; he picked end of paragraph. Now: "She was right. I had known it at 3:12 in the afternoon on August 7. I had sent it anyway. But I was right too." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I put it on the list so I could not do that to anyone again." (November 17, 2026, 8:33 PM; CLOSED: round 2, option 3 applied)
+
+Todd: "unclear", then "what is it in it on the list" (it was line twelve, named eight lines earlier). Two rounds in `claude/proposals-ch34-line-twelve-2026-11-17.md`. Now: "That is why line twelve is on the list. I did not want to guess again what someone I loved wanted." Chapter file, Vellum, manuscript doc. Lesson: name the thing again when the pronoun is more than a line or two from it.
+
+### Ch 34, "I had never recorded it." becomes "I never recorded it." (November 17, 2026, 8:27 PM; applied)
+
+Todd selected "had" and wrote "cut". Now: "I never recorded it. Remy made it." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "Remy had made it." becomes "Remy made it." (November 17, 2026, 8:26 PM; applied)
+
+Todd selected "had" and wrote "cut". Now: "I had never recorded it. Remy made it." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "what she would have gotten" becomes "what she would have heard" (November 17, 2026, 8:25 PM; applied)
+
+Todd selected "gotten" and wrote "heard". Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "Then my own voice said," becomes "Then my voice said," (November 17, 2026, 8:24 PM; applied)
+
+Todd selected "own" and wrote "cut". Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "Remy had made it out of me." becomes "Remy had made it." (November 17, 2026, 8:22 PM; applied)
+
+Todd selected "out of me" and wrote "cut". Now: "I had never recorded it. Remy had made it." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "carry a life together" becomes "carry our lives together" (November 17, 2026, 8:20 PM; applied)
+
+Todd selected Cal's hutch line and wrote "our lives". Now: "You told me to carry mine. I think this is us learning to carry our lives together." Chapter file, Vellum, manuscript doc.
+
+### Ch 34, "I did not have a sentence ready. I had two words." (November 17, 2026, 8:18 PM; CLOSED: round 4, option 1 applied)
+
+Todd: "I think he does. This is unusual for him so i think he should have considered it some so it sounds real". Four rounds in `claude/proposals-ch34-sentence-ready-2026-11-17.md`. Thrown out: "I had a third sentence" ("doesn't make sense. How would he know before he says it?"); lines that only said he had thought about the hutch ("it doesn't show any thought or growth"). He then gave the content: Cal had been trying to find a way to explain his helping her that she would not see as failure. Applied: the line is now "I had two words." and, after "She did not wipe them." and before "Do you remember the hutch?": "For ten days I had been trying to find a way to explain my helping her that she would not see as her failure. The only one I had found was the hutch." Chapter file, Vellum, manuscript doc. Lessons: Cal does not number or announce a sentence before he says it; "he thought about it" is not thought, the narration has to hold what he was working on.
+
+### "The blisters were mine, one on each heel." becomes "The blisters were mine." (November 17, 2026, 10:45 AM; applied)
+
+Todd selected ", one on each heel." and wrote "cut" (manuscript/chapter-06-cal.md). Chapter 4 already has "I had a blister on each heel from the walk to the car." Chapter file, Vellum, manuscript doc. A stray underline on "e," in the doc (from his own keystroke) was cleared with the edit.
+
+### Ch 34, the hutch comes back at "Thank you." (November 17, 2026, 7:57 PM; CLOSED: applied)
+
+The one late echo of ch 7's "Stop lifting my half." / "Carry yours." Six rounds in `claude/proposals-my-half-echo-2026-11-17.md`. Todd threw out five of Claude's ("I tipped it" and "I should have carried mine": "doesn't make sense", the dialogue did not show them working to lift a life together; the hearth exchange: "I honestly don't understand"; "This time I'm letting you": she is not letting him lift everything). He then chose the place and the content himself: Cal says it at "Thank you." Applied, after "She did not wipe them." and before her "Okay... Okay.":
+
+    "Do you remember the hutch?" I said.
+    "You kept lifting my half."
+    "You told me to carry mine. I think this is us learning to carry a life together."
+
+Chapter file, Vellum, manuscript doc. Lessons: the book's core, in Todd's words, is the two of them learning to lift/carry a life together; an echo of it has to show two people on one load, not blame and not one of them doing all of it; and he wanted it said outright by Cal.
+
+### Ch 7, "Stop lifting my half." / "I am trying to help." / "You're tipping it. Carry yours." is core (November 17, 2026, 7:35 PM; nothing changed)
+
+Todd: "This is in some way core to the book. Both of them try to figure out how to lift a life together". Recorded in `claude/standing.md` as a passage to protect. Where the carrying already runs: "The heavy end" (1), "You take an end. Palms up." (6), the hutch and "Low man calls the lift" (7), Vili calling it (15), Frank's corners (28), "You ever let anybody take the heavy end?" (31), the piano and "I will call it" (34), "Low man calls the lift." (37), "I want him on the low end. Every time." (38). The three lines themselves are not called back anywhere; asked Todd whether he wants options for one late echo. Also noticed: in the doc, "the " is in italics in "Not one person has ever said green to the bread ties." (his keystroke since the last write); not copied to the file or Vellum until he says it is meant.
+
+### Ch 7, "cried for about four minutes" (November 17, 2026, 7:29 PM; CLOSED: option 1 applied)
+
+Todd: "She wouldn't say this" (timing things to the minute is Cal's). Three options given in chat; he picked 1. Now: "I got back in the cab and cried until the windows fogged." Chapter file, Vellum, manuscript doc.
+
+### Ch 7, "He was." gets Todd's presage (November 17, 2026, 4:03 PM; CLOSED: option 2 applied)
+
+Todd's own idea: "Maybe add something like: And i never had to ask him and let it trail off into thought". Three placements given in chat; he picked 2. Now: "He was. And I never had to ask him." I drove on that for a mile. Then the Moffett hangar paragraph. Chapter file, Vellum, manuscript doc. This is the presage for chapter 33, in his words.
+
+### Ch 7, presaging why Kevin went quiet (November 17, 2026, 3:58 PM; CLOSED: nothing added)
+
+After the cut, Todd asked "Is there a way we presage this?" Three rounds in `claude/proposals-ch07-presage-2026-11-17.md`: the water heater as a boast ("a word for word repeat of later"), a spoken "not one thing" exchange ("not subtle enough. It needs to be more of a musing"), and two musings (the second chair, the umbrella). Todd: "3. None of these work". Nothing is added. The offer is closed; do not raise it again. Lessons: anything that reuses a later scene's material reads to him as a repeat, and a presage has to be subtler than a line built to be noticed.
+
+### Ch 7, five paragraphs cut: "So what was he quiet about?" through the porch light (November 17, 2026, 3:51 PM; CLOSED: applied)
+
+Todd: "This doesn't go with the previous section. It said I never figured it out and here she has a reason", then "Maybe just cut it". He picked the five-paragraph cut: Vili's question, "I never asked him for anything... Eleven years.", "Vili waited for more.", the water heater paragraph and the porch light paragraph. The scene now goes from "He was." to the Moffett hangar. The cut text is saved in `claude/cut-ch07-quiet-about-2026-11-17.md`. Chapter file, Vellum, manuscript doc. Follow-on: chapter 23 is now the first telling of the water heater; the character sheet's Jo's-ladder and chapter notes that mention ch 7's "never asked" blurt are out of date on that point.
+
+### Ch 7, "I never found that." becomes "I never figured it out." (November 17, 2026, 3:46 PM; applied)
+
+Todd selected "found that" and wrote "figure it out". Applied in the past tense. Flagged to him: after the wedding ring sentence, "it" can be read as the ring; "I never figured that out" would point back at Kevin. Chapter file, Vellum, manuscript doc.
+
+### Ch 7, "I go through houses for a living, Vili. I figured I could go through one week." cut (November 17, 2026, 3:44 PM; CLOSED: option 1 applied)
+
+Todd: "sounds ai". Three options given in chat; he picked 1, cut both. Her speech now ends "Whether I'd been short with his mother." Chapter file, Vellum, manuscript doc.
+
+### Ch 7, "Went looking for it." becomes "Went looking for what I did wrong." (November 17, 2026, 3:43 PM; applied)
+
+Todd selected "it" and wrote "what I did wrong". Chapter file, Vellum, manuscript doc.
+
+### Jo asked Kevin what was wrong ONCE: ch 7 and ch 17 fixed (November 17, 2026, 3:43 PM; CLOSED: option 1 applied)
+
+Todd, on ch 7's "I'd ask him what was wrong": "Didn't we say she asked him once?" Yes: ch 27's narration says "I'd asked him once." Details in `claude/proposals-asked-kevin-once-2026-11-17.md`. Now, ch 7 (to Vili): "I asked him once what was wrong. He told me what time he'd be home Thursday." Ch 17 (narration): "The one time I asked Kevin what was wrong, he told me what time he'd be home." Ch 27 is unchanged: she tells Cal "I'd ask him what was wrong" and the narration corrects it. Chapter files, Vellum, manuscript doc. Book fact from here on: she asked Kevin what was wrong once.
+
+### Ch 6, "I did not have many promises out to her." (November 17, 2026, 3:38 PM; CLOSED: option 1 applied)
+
+Todd selected "promises out to her": "sounds ai". Three options given in chat; he picked 1. Now: "I had made her one promise. I was not going to break it in her yard with her father on the dock." Checked: the only promise so far is ch 3's "I will not ask you again." Chapter file, Vellum, manuscript doc.
+
+### Ch 6, "My watch had reported four. I did not want to go." (November 17, 2026, 3:35 PM; CLOSED: option 1 applied)
+
+Todd: "four what? Go where?" Three options given in chat; he picked 1. Now: "I had been wrong three times. I did not want to leave." The watch sentence is cut. Chapter file, Vellum, manuscript doc.
+
+### Ch 6, Jo's "This one did." (November 17, 2026, 10:44 AM; CLOSED: applied)
+
+Todd: "Maybe something more revealing built around the debt?" Options in `claude/proposals-ch06-this-one-did-2026-11-17.md`. He took 3 with "one of your sandwiches" from 1. Now, to Frank's "Clients bring lunch now?": "He's paying off half of one of your sandwiches. He's behind." Chapter file, Vellum, manuscript doc.
+
+### Ch 4, "I did not think I was allowed." becomes "it was allowed" (November 17, 2026, 10:38 AM; applied)
+
+Todd selected "I" and wrote "it". Now: "I did not think it was allowed." Dawn's reply, "You're allowed, Cal.", is unchanged. Chapter file, Vellum, manuscript doc.
+
+### Ch 1, the Oak painting: "eight feet through" becomes "eight feet in diameter" (November 17, 2026, 10:26 AM; applied)
+
+Todd selected "through": "this isn't a word people use: in diameter". Chapter file, Vellum, manuscript doc. Checked the rest of the manuscript for the same usage. Then Todd: "change it to 7 feet, 8 is a lot" (November 17, 2026, 10:27 AM). Now: "the trunk is seven feet in diameter." No other chapter, the plan or the character sheet gives the trunk a size.
+
+### Ch 5, Cal likes the laugh (November 17, 2026, 9:22 AM; CLOSED: option 1 applied)
+
+Todd: "He should like the laugh somehow". Three options given in chat; he picked 1. Now, in front of the senator line: "He looked up fast, like Owen when I laugh at one of his, and kept going." Chapter file, Vellum, manuscript doc. Then Todd changed "one of his" to "one of his jokes" (November 17, 2026, 9:23 AM).
+
+### Ch 5, a small laugh before "Who else has he picked?" (November 17, 2026, 9:18 AM; CLOSED: option 1 applied)
+
+Todd: "She should laugh a little" (after Cal's "I have asked him. He has not said."). Three options given in chat; he picked 1. Now: That got half a laugh out of me. "Who else has he picked?" Kept small so the full laugh four lines later (the one Vili heard at the truck, ch 7) is still the big one. Chapter file, Vellum, manuscript doc.
+
+### Ch 4, Pat's "She took my mail in for forty years." (November 17, 2026, 9:08 AM; CLOSED: Todd's line applied)
+
+Todd: "took my mail in is ai. Something like: She looked after my mail for four decades." Three options given in chat; Claude picked a version with "since 1974"; Todd took his own. Now: "She looked after my mail for four decades." Chapter file, Vellum, manuscript doc.
+
+### Ch 4, the garage bet: "Smart" (November 17, 2026, 9:05 AM; CLOSED: option 1 applied)
+
+Todd: "Add something like: you would lose this one". Three options given in chat; he picked 1. Now: "Smart. You'd lose this one," she said, and wrote it down. Chapter file, Vellum, manuscript doc.
+
+### Ch 4, "I had not meant it to be funny." (November 17, 2026, 8:58 AM; CLOSED: option 1 applied; ch 8 OPEN)
+
+Todd: "We are making him a little too much on the spectrum. Maybe have him try to remember what she finds funny". Options in `claude/proposals-ch04-not-meant-funny-2026-11-17.md`; he picked 1. Now: "She had laughed at the bar when I said something that was only true. I had just tried it again. She laughed, one short breath through her nose, and held out her hand." Chapter file, Vellum, manuscript doc. Standing direction from this: Cal is not to read as on the spectrum; where he is funny, lean toward him noticing what she likes and doing it on purpose. Open: chapter 8's "Jo laughed. I had not been trying to be funny. That made twice." has the same problem; flagged to Todd, not changed.
+
+### Ch 4, Dawn's "Janice sends things" becomes "Not this time" (November 17, 2026, 8:44 AM; applied)
+
+Todd selected "Janice sends things," and wrote "Not this time". Applied as his line edit. "I don't." had to go with it, since it only answered "Janice sends things"; flagged to him. Now: "Not this time," Dawn said. "Your file stays open. Go in when she gets there." Chapter file, Vellum, manuscript doc.
+
+### Ch 4, Dawn's "I gave the house to a mover and kept the garage." (November 17, 2026, 8:43 AM; CLOSED: option 1 applied)
+
+Todd selected "and kept the garage.": "sounds like ai". Options in `claude/proposals-ch04-garage-2026-11-17.md`; he picked 1. Her speech now opens: "I hired a mover for the house and did the garage myself. Every Saturday for a month." The rest is unchanged. Chapter file, Vellum, manuscript doc.
+
+### Ch 4, "a loan against it" becomes "a loan against the house" (November 17, 2026, 8:38 AM; applied)
+
+Todd selected "it": "be specific". Only one reading, so applied without options. Chapter file, Vellum, manuscript doc.
+
+### Ch 4, "on that" becomes "on the loan" (November 17, 2026, 8:38 AM; CLOSED: option 1 applied)
+
+Todd selected "on that": "be specific". Now: "She paid $612 a month on the loan until 2012, when I paid it off." Chapter file, Vellum, manuscript doc. Then Todd changed "the" to "that" (November 17, 2026, 8:39 AM): "on that loan".
+
+### Ch 4, the register planted (November 17, 2026, 8:35 AM; CLOSED: option 1 applied)
+
+Todd, on "Every day she handed me my tray,": "she also worked the register". Chapter 34 has "She was at the register on the last day of school" and nothing earlier put her there. Options in `claude/proposals-ch04-register-2026-11-17.md`; he picked 1. Now: "My mother worked the cafeteria line and the register at that school for thirty years." The tray sentence is unchanged. Chapter file, Vellum, manuscript doc. Not changed: ch 5 ("She worked the lunch line at the school across the street") and ch 14 (the middle school cafeteria); the character sheet's Darlene entry already has both the line and the register.
+
+### Ch 3, "You can count them over the phone." becomes "You can hear them" (November 16, 2026, 4:44 PM; applied)
+
+Todd selected "count": Jo is not a counter; "hear". Now: "You can hear them over the phone." (Dawn's half cups of coffee.) Chapter file, Vellum, manuscript doc. Reminder of the standing rule: counting is Cal's. Then Todd: with "hear" it duplicates "I heard her pour." He picked 1 (November 16, 2026, 4:47 PM): the sentence is cut. The paragraph is now "I heard her pour. Dawn only drinks coffee hot, so she pours half a cup at a time." CLOSED.
+
+### Ch 3, "It was right" becomes "It sounded right" (November 16, 2026, 4:42 PM; applied)
+
+Todd selected "was" and wrote "sounded". Now: "It sounded right, which is the thing I don't trust." (Jo reading the card on the sweet peas.) Chapter file, Vellum, manuscript doc.
+
+### Ch 2, "The reservoir was going by on the right, flat and black." (November 16, 2026, 4:16 PM; CLOSED: applied)
+
+Todd: "Rather than flat, the wind creating ripples"; then "not poetic", "Roughing it up is actually horrible"; then "I would like it to be a metaphor for how he is feeling"; then "Engineers is not romantic". Four rounds in `claude/proposals-ch02-reservoir-2026-11-16.md`. Now: "The reservoir was going by on the right, dark and stirred by the wind. It had been still for as long as I could remember. So had I." Chapter file, Vellum, manuscript doc. Checked: Thursday, May 7, 2026, about midnight; moon a waning gibbous, about 72 percent, so no moonlight is claimed on the water. Chapter 9's mirror line ("The reservoir went by on my left, flat and black.") is left as it is; Todd has not ruled on it. Lessons: for a landscape line in this book he wants an image that carries the narrator's feeling and says so, in romantic terms; no reports, no work language.
+
+### Ch 2, "My mouth went dry." (November 16, 2026, 4:06 PM; CLOSED: applied)
+
+Todd: "Maybe something like: a sudden, quiet panic or hands instantly go cold". Three rounds in `claude/proposals-ch02-mouth-dry-2026-11-16.md`. Thrown out: "It read as panic" ("doesn't make sense"; it was a plain word dressed in Cal's work language). Todd allowed "quiet" for this line. Now: "I felt a sudden, quiet panic. I put it down to the third drink." Chapter file, Vellum, manuscript doc.
+
+### Ch 2, at the truck: "where it had been" and "I could still feel her hair in my palm." (November 16, 2026, 3:58 PM; CLOSED: applied)
+
+Todd selected "where it had been": "be specific". Two options in `claude/proposals-ch02-hand-back-2026-11-16.md`; Claude picked 1 ("on top of her head"). Todd cut "I could still feel her hair in my palm." from the paragraph before and took 2. Now: "...because I had put my hand on her hair to find out." then "I wanted to put my hand back on her hair. I put it in my pocket instead, on the watch." Chapter file, Vellum, manuscript doc.
+
+### Ch 2, Cal's "Yes." to "With the same woman." (November 16, 2026, 3:48 PM; CLOSED: applied)
+
+Todd: "reveal character". Four rounds in `claude/proposals-ch02-same-woman-2026-11-16.md`. Thrown out: "Yes. Call off Remy." (Todd: Janice could not call off Remy; right, Remy answers to Cal), "There is only the one." (Todd: "literal but that's lazy, it reveals nothing"), and the card line. He then gave the direction himself ("you sound surprised, or why not") and picked it. Now: "You sound surprised." Chapter file, Vellum, manuscript doc. Lessons: literal and dry is Cal's manner, not a reveal; what Todd wanted here was attitude toward the person he is talking to; and check that a line asks nothing a character could not do.
+
+### Ch 2, Cal's "No." to "Calvin. Are you hurt?" (November 16, 2026, 3:37 PM; CLOSED: option 1 applied)
+
+Todd: "reveal character". Options in `claude/proposals-ch02-are-you-hurt-2026-11-16.md`; he picked 1. Now: "Not that I can find." Chapter file, Vellum, manuscript doc.
+
+### Ch 2, "Someone good at it chose them." becomes "Someone good at choosing." (November 16, 2026, 3:31 PM; applied)
+
+Todd selected "it chose them." and wrote "choosing". Applied as his line edit. Chapter file, Vellum, manuscript doc. Flagged to him: it is a sentence fragment, and Cal's rule is whole sentences; the whole-sentence form would be "Someone good at choosing chose them."
+
+### Ch 2, "I had specified against all of it. Sitting there, I could not have told you why." (November 16, 2026, 3:21 PM; CLOSED: option 2 applied)
+
+Todd: "This sounds like AI. Maybe something like: She did [not] match my list at all. Something". Three options in `claude/proposals-ch02-specified-2026-11-16.md`; he picked 2. Now: "She did not match my list at all. I was starting to suspect the list." Chapter file, Vellum, manuscript doc. One fewer "could not have told you" in the book.
+
+### Ch 2, "I looked at them more than at anything else in the bar." (November 16, 2026, 3:19 PM; CLOSED: option 3 applied)
+
+Todd selected "the bar": "maybe: recent memory or something similar". Three options in `claude/proposals-ch02-in-the-bar-2026-11-16.md`; he picked 3. Now: "I looked at them longer than I look at anything that is not a screen." Chapter file, Vellum, manuscript doc.
+
+### Ch 2, "The woman across from me fit none that I could see." (November 16, 2026, 3:15 PM; CLOSED: option 2 applied)
+
+Todd: "awkward". Three options in `claude/proposals-ch02-fit-none-2026-11-16.md`; he picked 2. Now: "The woman across from me failed every line I could check from my chair." Chapter file, Vellum, manuscript doc.
+
+### Ch 2, "It is a test condition." becomes "It is a test." (November 16, 2026, 3:07 PM; CLOSED)
+
+Todd selected "condition": "cut". Chapter file, Vellum, manuscript doc. Open: chapter 26 has "I had tried *test condition*, and *anomaly*, and *the evening I did not want to end*", which echoed the chapter 2 phrase. Todd picked 1 (November 16, 2026, 3:08 PM): leave chapter 26 as it is.
+
+### Ch 2 opening, "It was 8:45 on a Thursday night in May." (November 16, 2026, 3:06 PM; CLOSED: applied)
+
+Todd's line: "It was at 8:45 last night". Claude agreed and flagged one ripple; Todd picked 1 in `claude/proposals-ch02-last-night-2026-11-16.md`. Now: "It was at 8:45 last night." and, two paragraphs on, "A woman at the bar had called it she." (was "at the bar that night"). Chapter file, Vellum, manuscript doc. "Thursday" and "May" are no longer in chapter 2's opening; chapter 3 still has "a Friday in May".
+
+### Ch 1, Cal's "No." to "You have a nine o'clock" (November 16, 2026, 2:10 PM; CLOSED: applied)
+
+Todd: "reveal character". Two rounds in `claude/proposals-ch01-no-2026-11-16.md`. He rejected Claude's first pick ("No. The car takes me home.": "doesn't make sense and it's boring") and the second round, and chose round one's option 3. The line is now: "Remy does. I do not." The two lines after it are unchanged. Chapter file, Vellum, manuscript doc. Lesson: he took the short line with bite that sets him against his own machine; the lines that left the point for the reader to work out were the ones he threw out.
+
+### Ch 1, "I knew I wasn't going to give her any." (November 16, 2026, 2:04 PM; CLOSED: cut)
+
+Todd: "Not jo". Two rounds of options in `claude/proposals-ch01-denise-2026-11-16.md`; he rejected both ("2 doesn't make any sense"; "These aren't good, just cut it"). The sentence is cut. The paragraph now ends "Denise would want every word by morning." Chapter file, Vellum, manuscript doc. Lesson: the valet line was a riddle; do not offer a line the reader has to decode.
+
+### Ch 1, "He looked at the ceiling. Then he looked at me." (November 16, 2026, 1:54 PM; CLOSED: option 1 applied)
+
+Todd: "Doesn't reveal anything. Maybe he studies her face to see if she's real". Three options in `claude/proposals-ch01-ceiling-2026-11-16.md`; Claude picked 2, Todd picked 1. The line is now: "He looked at my face for a while. I think he was deciding whether I meant it." Chapter file, Vellum, manuscript doc.
+
+### Ch 1, Cal's "She usually is." (November 16, 2026, 1:27 PM; CLOSED: applied)
+
+Todd selected the line and offered "That's what the money is for". Claude: right idea, wrong words (Don Draper's line from Mad Men's "The Suitcase", a contraction, cold toward Janice, a "what X is for" line). Four options in `claude/proposals-ch01-she-usually-is-2026-11-16.md`. Todd: "3, but That is why I pay her." The line is now: "She usually is. That is why I pay her." Chapter file, Vellum, manuscript doc. Note: "I pay people to check them" later in the scene is now the second pay line. Todd then asked whether the pay line should start Jo's count of reasons not to like him. Claude: no (the count starts fifty lines earlier at "arithmetic"; it would collide with the "noted" count; Jo pays seven people and would not hold it against him). CLOSED November 16, 2026, 1:30 PM: Todd picked 1, the count is left alone and the line carries no tag.
+
+### Outside critique: "questions end in periods throughout" (November 16, 2026, 11:14 AM; nothing changed)
+
+The premise is wrong. Counted in the chapter files: about 568 spoken questions end in a question mark; eight are a question with a period. The critic's three examples all carry question marks in the book ("What is the ask?" ch 1 and 11, "What do you want to build?" ch 8, "Where's your dish soap?" ch 17). The eight flat ones: "Are your shirts numbered." and "Does Remy write your texts." (12), "Is that what he is." (16), "What about it." (21), "What happened." (23), "What others." (29), "Where are you." (31 and 32). CLOSED November 16, 2026, 11:14 AM: Todd picked 1, leave the eight as they are. Do not raise them again.
+
+### Outside critique, item 1 (Hawaiian diacritics in ch 19) (November 16, 2026, 11:12 AM; nothing changed)
+
+The critic saw Klauea, Haleakal, Khei, Kamaehuakanaloa and Halemaumau. Checked: the chapter file, the Vellum book and the manuscript doc all have Kīlauea, Haleakalā (twice), Kīhei, Kamaʻehuakanaloa and Halemaʻumaʻu, and Dogs I Have Met has Kīlauea. The characters were lost in whatever file the critic read, not in the book. Open: look at those words in Vellum's preview and the print PDF, in case the book font lacks ī, ā or the ʻokina.
+
+### Outside critique, items 2 to 5 (production) (November 16, 2026, 11:05 AM; CLOSED: 1, 2, 3 applied, One More Thing left as is)
+
+Opinion in `claude/review-production-critique-2026-11-16.md`. Todd: "ok" to Claude's picks.
+- Vellum copyright page: disclaimer is now "This is a work of fiction. Names, characters, businesses, places, events and incidents are either the products of the author's imagination or used fictitiously. Any resemblance to actual persons, living or dead, or to actual events is coincidental." The double space in "by  Possibility Outpost Inc." is fixed. (The copyright page is only in Vellum.)
+- Ch 16: "I put them in in 1981." is now "I planted them in 1981." Chapter file, Vellum, manuscript doc.
+- One More Thing stays in Jo's voice, unchanged.
+- No byline change: the Vellum book has a Title Page element and the author is Wendy Garrity.
+- Still open before publishing: the review link points at ASIN_TBD (Vellum and back-00-review.md).
+
+### Ch 1, "He had gotten to his feet for a woman in work boots." (November 16, 2026, 11:03 AM; CLOSED: option 2 applied)
+
+Todd: "chapter 1, sounds bad: had gotten to his feet". Four options in `claude/proposals-ch01-feet-2026-11-16.md`; he picked 2. The sentence is now: "He'd seen the boots by then. I was still getting the look." It pays "mostly from men who haven't seen the boots yet" in the paragraph before. Written to the chapter file, the Vellum book and the manuscript doc. `attraction-details.md` item 1 under Jo no longer quotes "a woman in work boots".
 
 ### Kindle description (draft sent November 14, 2026, 10:11 PM)
 

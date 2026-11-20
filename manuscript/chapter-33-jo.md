@@ -36,7 +36,7 @@ Then:
 
 I read that three times.
 
-I didn't answer her. I didn't know what you say to an eighteen-year-old who has taken your number out of her father's phone. I put the phone face down on the counter and finished the top cabinet. Then I picked it up again and looked at his hands.
+I didn't answer her. What do you say to an eighteen-year-old who has taken your number out of her father's phone? I put the phone face down on the counter and finished the top cabinet. Then I picked it up again and spread two fingers on the screen until his face filled it. I missed him.
 
 ***
 
@@ -404,7 +404,7 @@ Denise looked at me. “You did that in your head.”
 
 “Last Wednesday. At my counter.”
 
-“You paid Kevin's mother back with interest, and she never asked you to.” She put the check down square on the burn mark. “Pay him back, then. Where he can see it.”
+“You paid Kevin's mother back with interest, and she never asked you to.” She put the check down square on the burn mark. “Pay him back, then.”
 
 She got up and came back with a yellow pad and her good pen, and put them in front of me.
 
@@ -494,17 +494,17 @@ Denise pulled out the chair across from me and sat down. She pushed the calculat
 
 “And if you love him, it's a house.” She put her hand on the pad, on his fifty-eight ninety-one. “So?”
 
-I'd had it in my mouth on that rock. I'd had it in the dark at Carmel, and in Janice's office with her tape gun going behind me. Every time, I shut my mouth on it. I'd told myself I was waiting to be sure. I wasn't waiting. If I never said it, there was nothing he could buy with it. Not a truck. Not a sandwich.
+I'd had it in my mouth on that rock. I'd had it in the dark at Carmel, and in Janice's office with her tape gun going behind me. Every time, I refused to say it. I'd told myself I was waiting to be sure. I wasn't waiting. If I never said it, I never had to let him buy me anything. Not a truck. Not a sandwich.
 
 Now there was a house. If I said it, it would sound like the house.
 
-“Did you love him before he paid it?” Denise said.
+“Did you love him before he paid?” Denise said.
 
 I thought about my table at one in the morning in July. Him reading three hundred reviews with his whole face still, so I could find nine people, and a spot under his jaw he'd missed shaving. He'd left at twenty to three because I had Millbrae at seven.
 
-“Yes,” I said.
+“Yes,” I said. “I knew before he said it.”
 
-“Say it.”
+“So say it.”
 
 “Not to you.”
 
@@ -525,8 +525,6 @@ Rob came to the door with the dish towel still on his shoulder. He looked at the
 “Do I want to know?” he said.
 
 “Yes,” Denise said. “Sit down.”
-
-He sat down.
 
 ***
 

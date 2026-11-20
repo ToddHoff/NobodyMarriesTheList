@@ -335,13 +335,13 @@ I'd never seen it. I'd struck eight of its lines in pencil on the back of his ca
 
 I didn't pick it up. I'd read line one before I knew what I was reading. After that I couldn't stop.
 
-Seven. *Comfortable being looked after.* In April I'd made up a bed in a one-bedroom by the freeway in Redwood City.
+Seven. *Comfortable being looked after.* The wife in San Carlos was looked after for nineteen years. In April I moved her into a one-bedroom by the freeway and made up her bed.
 
-Eleven. A week ago, on top of Sweeney Ridge with his arms around me, he'd asked me if I really needed to work this much. I'd said my dad still has to work. On Friday afternoon he'd fixed it so I didn't.
+Eleven. A week ago, on top of Sweeney Ridge with his arms around me, he'd asked me if I really needed to work this much. I'd said my dad still has to work. On Friday afternoon he'd fixed it so my dad didn't.
 
 *I said I would fix it.* He'd said that to the water at Carmel, about his wife, with his thumb on the corner of the card.
 
-Twelve. On the log at Carmel, when he asked me what I wanted, I'd shut my mouth on it. In the margin beside it somebody had checked it off in ink and written my name and a date. *Joanna, May 4.*
+Twelve. On the log at Carmel, when he asked me what I wanted, I hadn't said. In the margin beside it somebody had checked it off in ink and written my name and a date. *Joanna, May 4.*
 
 Nobody but Dawn Pruitt calls me plain Joanna. May fourth was three days before she sent me to that bar. She'd sent me on one line of his list. She hadn't told me.
 
@@ -381,7 +381,7 @@ He took his time.
 
 “You said that about Mrs. Bautista.”
 
-“Yes. I was wrong then too.”
+“I did not ask her either.”
 
 “She got to think it was him. I know it was you.”
 

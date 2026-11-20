@@ -56,9 +56,9 @@ She squared the envelope to the edge of the table.
 
 I stood in the doorway with my keys in my hand.
 
-“Why?”
+“Did Jo talk to her?”
 
-“To ask her to let it end before I leave.” She did not look up from the envelope. “Quietly. Like the others.”
+“Mom asked her to let it end before I leave.” She did not look up from the envelope. “Quietly. Like the others.”
 
 “What did Jo say?”
 
@@ -92,7 +92,7 @@ Green goes with the owner.
 
 “Does your mother know you have this?” I said.
 
-“She will.” Abby held up the roll. “Jo gave Mom the tape for me. With good luck.”
+“She will.” Abby held up the roll. “Jo gave Mom this tape for me. With good luck.”
 
 She put the tape in her bag.
 
@@ -142,15 +142,15 @@ His eyes were going. Both of them, side to side, fast, the way a man reads a lin
 
 I got down on the floor. I said his name. His tail moved once on the boards.
 
-Then he was sick on the rug. He was ashamed of it. He tried to get up and away from it and fell again.
+Then he was sick on the rug. He tried to get up and away from it and fell again.
 
 Golden retrievers live ten to twelve years. I had read that the week Abby named him. He was eleven in March.
 
 I was sure it was his brain.
 
-I had a hand on his side. His heart was going faster than mine. Mine was going faster than I have seen it on my watch.
+I had a hand on his side. His heart was going fast. Mine was going faster than I have seen it on my watch.
 
-I carried him down the stairs and out to the car. He is sixty-four pounds. Every morning I carry him up the last three steps from the gate, because he cannot do them anymore. I had never carried him farther than that. At the bottom of the stairs he was sick again, down the front of my shirt. I put him on the back seat beside Abby's lamp, on the towels Rita keeps in the hall closet. He lay with his head tipped and his eyes going and looked at the roof of the car.
+I carried him down the stairs and out to the car. At the bottom of the stairs he was sick again, down the front of my shirt. I put him on the back seat beside Abby's lamp, on the towels Rita keeps in the hall closet. He lay with his head tipped and his eyes going and looked at the roof of the car.
 
 The fog had come over the ridge. It was on my windshield in drops.
 
@@ -178,7 +178,7 @@ I told her. The nails on the floor. The legs going out to the left, twice the sa
 
 “Is he hurting?”
 
-“They have not told me.”
+“I have not talked to them yet.”
 
 She looked at the door. Her face was gray in that light. I did not know what mine was.
 
@@ -230,7 +230,7 @@ Jo had her chin on her knees.
 
 Jo turned her head on her knees and looked at me.
 
-“I did not see it,” I said. “I lost. She was seven and she was sure.”
+“To me he looked like a biscuit,” I said. “I lost. She was seven and she was sure.”
 
 Her mouth moved at one corner. I had not seen it do that since the ridge. I looked at it as long as I could without her seeing me look. Under my shirt my pulse went up to a number I could not have given.
 
@@ -240,7 +240,7 @@ Her mouth moved at one corner. I had not seen it do that since the ridge. I look
 
 “You told me.”
 
-“I know. I wanted to say it again.”
+“I know. I needed to say it again.”
 
 She looked back at the door.
 
@@ -360,7 +360,7 @@ There was music behind her, the kind with a beat and nothing else, and somewhere
 
 “Did you play it?”
 
-“Yes.”
+“Yes. It was not eleven words.”
 
 “How many times?”
 
@@ -456,7 +456,13 @@ I had wanted to ask her since the bar. I had never asked.
 
 “Which of you was more in love?”
 
-“They were.”
+“I do not know that love is the right word,” I said.
+
+“What word would you use?”
+
+I did not have one.
+
+“They were,” I said.
 
 “If it was you on that floor tonight,” Dawn said, “who would Abby call?”
 

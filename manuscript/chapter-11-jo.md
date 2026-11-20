@@ -194,7 +194,7 @@ Showing isn't asking. He got that from me. I don't ask anybody for a job. I put 
 
 “That alphabetical isn't an order. It's just the alphabet.”
 
-Cal looked at my son for a while.
+Cal looked at my son.
 
 “May I see it?”
 
@@ -368,7 +368,7 @@ That left the two of us in the hall where he had held up his grandmother's hutch
 
 “May he hold the leash? In the back yard. I will be on the other end. I am asking you first.”
 
-I'd lain awake over what he would give my son, so I could pay for it ahead of time. He hadn't offered Owen a thing.
+I'd been up half the night working out what he would give my son, so I could pay for it ahead of time. He hadn't offered Owen a thing.
 
 “The back yard,” I said. “You stay on the leash with him.”
 

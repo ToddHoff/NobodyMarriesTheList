@@ -82,7 +82,7 @@ She ate it before she opened her own bag. She ate it in four bites, looking at t
 
 “I have not made one before.”
 
-“Next time leave it.” She took the fourth bite. “It runs into the bread.”
+“Next time don't break it.” She took the fourth bite. “It runs into the bread.”
 
 *Next time.* I held the foil in both hands and looked at the gravel. I could feel my pulse in my thumbs.
 
@@ -158,7 +158,7 @@ Jo put her hand over her mouth. For a second I thought she would laugh. She took
 
 “I did not know,” I said. “I have not been in here since 2003.”
 
-“I know.”
+“I knew.”
 
 Vili was in the doorway with Manny behind him. Jo did not look at them.
 
@@ -188,7 +188,7 @@ Abby had come every summer until she was fourteen. She had sat at this bench wit
 
 In May I had told Jo that my mother did not hide things.
 
-I did not know whether she could play. I did not know whether she still could.
+I did not know she could play. I did not know whether she still could.
 
 I looked up from the notebook.
 
@@ -208,7 +208,7 @@ It had not been on her estimate. On any other job she would have had the paper o
 
 “Put me on the low end.”
 
-“You're on the low end, no piano man,” she said. “With Vili.”
+“You're definitely on the low end, no piano man,” she said. “With Vili.”
 
 Vili looked at her. He had been on the low end of everything I had watched him carry for three months. He looked at me before he went and got the dolly.
 
@@ -330,23 +330,23 @@ She said it before I could.
 
 “I'd have said no.” She said it straight at me. “Before you got to the end of the question.”
 
-“Yes.”
+“That is why I did not ask.”
 
 “I say it to everybody. I said it to my dad in July. I let him drive the sixteen-footer for a week on those knees.” She stopped. “That one's on me. But it was my house. I get to be wrong about my own house.”
 
-She was right. I had known it at 3:12 in the afternoon on August 7. I had sent it anyway.
+She was right. I had sent it anyway. I was right too.
 
 “Janice said you always give a present before the end.” Her chin came up. “Stephanie came to my yard. She said they get a present at about four months, and they write you a thank-you note, and your office answers it, and that's the last of them.”
 
-“Yes.”
+“Remy sent the presents and Remy answered the notes. That is not an excuse. I am responsible.”
 
-“I didn't write you one.”
+“I didn't thank you for the house.”
 
-“No.”
+“I was not expecting one.”
 
-“I wasn't going to write you one.” She was looking at me hard. “I sat in my kitchen for a week thinking I was supposed to. I thought you were done with me.”
+She was looking at me hard. “I sat in my kitchen for a week thinking I was supposed to. I thought you were done with me.”
 
-“No.”
+“I can see how you would think that.”
 
 “I thought that's what the five hundred and twenty-one thousand was. The last present.”
 
@@ -356,7 +356,7 @@ She was right. I had known it at 3:12 in the afternoon on August 7. I had sent i
 
 The sentence I say is *That is on me. I will fix it.* I have said it to boards and to a reporter and to Stephanie. I had it in my mouth. I had the second half ready.
 
-There was nothing to fix. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent.
+I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. I do not often meet that in a problem. This was twice since May.
 
 I kept my mouth shut and stood there.
 
@@ -408,7 +408,7 @@ She was quiet for a second. Then she said, “My dad said in the truck, what you
 
 “You should not be telling me.”
 
-“The statute of limitations ran out,” she said. “I'm telling you.”
+“I'm telling you.”
 
 She looked at me when she said it. I did not look away.
 
@@ -418,7 +418,7 @@ I thought of line seven. *Comfortable being looked after.*
 
 “There's more,” she said. “I've never told this one to anybody. Not Denise. Denise was five.”
 
-“All right.”
+I did not say anything.
 
 “The winter I was eight, my dad hurt his knee on a job. The truck sat. He sat in a chair in our front room till spring with his leg up on a kitchen stool.” She said it fast.
 
@@ -458,11 +458,19 @@ I would have signed it on the hood of her truck. It would have let me give her t
 
 I have sat across tables from people telling me yes since I was twenty-three. I know what they do with their hands when they mean it. She had both of hers at her sides, open.
 
-I did not have a sentence ready. I had two words.
+I had two words.
 
 “Thank you.”
 
 She stood very still. Then she put her face in her hands, once, quickly, and took them away. Her eyes were wet. She did not wipe them.
+
+For ten days I had been trying to find a way to explain my helping her that she would not see as her failure. The only one I had found was the hutch.
+
+“Do you remember the hutch?” I said.
+
+“You kept lifting my half.”
+
+“You told me to carry mine. I think this is us learning to carry our lives together.”
 
 “Okay,” she said. Her voice was not steady. “Okay.”
 
@@ -494,15 +502,13 @@ It was dead. I plugged the stand into the outlet beside the hearth. It had its o
 
 I pressed it.
 
-It rang twice. Then my own voice said, “You have reached the office of Calvin Brennan. He is in a meeting. I can take a message for him, or I can find you a time.”
-
-I had never recorded it. Remy had made it out of me.
+It rang twice. Then my voice said, “You have reached the office of Calvin Brennan. He is in a meeting. I can take a message for him, or I can find you a time.”
 
 “Is that you?” Jo said.
 
-“No,” I said. “That is what she would have gotten.”
+“Remy made it,” I said. “That is what she would have heard.”
 
-I ended the call. My hands were not steady. I was ashamed. I had built that, and I had sent it to my mother.
+I ended the call. I was ashamed. I had built that, and I had sent it to my mother.
 
 “Blue,” I said. Then: “All three. Blue.”
 
@@ -526,7 +532,7 @@ She came and sat down on the hearth next to me, with the boxes between us and th
 
 “Mothers are like that.”
 
-“She fed four hundred children a day. She did not ask for one thing. After a while I stopped asking her. I sent things. I kept hoping one of them would be what she wanted.” I looked at the boxes with the blue tape on them. “By the end I think I just gave up. I put it on the list so I could not do that to anyone again.”
+“She fed four hundred children a day. She did not ask for one thing. After a while I stopped asking her. I sent things. I kept hoping one of them would be what she wanted.” I looked at the boxes with the blue tape on them. “By the end I think I just gave up. That is why line twelve is on the list. I did not want to guess again what someone I loved wanted.”
 
 Jo looked down at her hands, at the tape-gun callus across the palm of the left one.
 
@@ -568,65 +574,15 @@ She put it in my hands. It was lighter than I expected. It smelled like the kitc
 
 I held it on my knees.
 
-“Nine,” I said. “I will tell you nine.”
+“Line nine is *good family*,” I said.
 
 She sat back down.
 
-“Line nine is *good family.*”
-
-“We're movers.”
-
-“She handed me a tray five days a week for three years. In the line I called her ma'am, like everybody else.”
-
-“And nine?”
-
-“I put it on the list so I would stop being the lunch lady's son.”
+“She handed me a tray five days a week for three years. In the line I called her ma'am, like everybody else. I put it on the list so I would stop being the lunch lady's son.”
 
 “Can I see the card?” she said.
 
 I gave it to her. The corners had gone soft. She turned it over to the back, where eight of my lines were in her capitals with a line through each one. She took the pencil from behind her ear and wrote *GOOD FAMILY* under ten and drew the line through it.
-
-She held on to the card.
-
-“Did you ever go back?” she said.
-
-“No.” I looked at the roof of the school. “I sent a check.”
-
-“What check?”
-
-“Every June, from 2012. On the last day of school I bought a cashier's check at the bank on El Camino and mailed it to the district office myself.”
-
-“For what?”
-
-“The lunch accounts. Every child at her school whose balance was under zero. It paid them back to zero.”
-
-“Every year?”
-
-“Every June until 2020. After that the meals were free.”
-
-“Does Janice know?”
-
-“Janice never knew. She would have asked me why.”
-
-“So why?”
-
-“In seventh grade a boy ahead of me in line had charged as far as the district allowed. The rule was a cheese sandwich and the tray went back. She gave him the tray.”
-
-“Good for her.”
-
-“The district sent a letter to the house. It said one more time and they would let her go. It sat on the kitchen table for a week. I read it every day after school.”
-
-“Did she stop?”
-
-“I doubt it. She was stubborn. In 2012 I sent the money. The check would cover her.”
-
-Jo laughed. “She never opened one of your boxes,” she said. “I'd have liked her.”
-
-“She was at the register on the last day of school,” I said. “Every year, until she retired.”
-
-“Did she know?”
-
-“I do not know. She never said. I never asked her.”
 
 Jo turned the card over in her hands. “You still owe me one,” she said. “From the sixth course. Your robot. What's it for?”
 
@@ -672,7 +628,7 @@ Jo waited.
 
 “She knew whose name it was,” Jo said. “She called it every night anyway.”
 
-In July I had lain on the ocean and decided that everything else that had ever held me up, I built or I paid. I did not build that dog. I did not pay for him. My mother drove to the county shelter and got him. She bought me materials for all my projects without asking why. She bought me a rock tumbler when I was nine. She bought my daughter a piano at a hundred dollars a month and never told me. I had left her off the list for thirty-six years.
+In July I had lain on the ocean and decided that everything that had ever held me up, I built or I paid. I did not build that dog. I did not pay for him. My mother drove to the county shelter and got him. She bought me materials for all my projects without asking why. She bought me a rock tumbler when I was nine. She bought my daughter a piano at a hundred dollars a month and never told me. She had held me up for thirty-six years.
 
 Jo looked at the back of the card. There were nine lines on it now, in her capitals, struck. Twelve was not one of them.
 
@@ -696,7 +652,7 @@ Then she took hold of my shirt, over the pocket with the card in it, and pulled 
 
 My heart was going again. I waited.
 
-“Go home and say hi to Pancake for me,” she said.
+“We'll talk later. Go say hi to Pancake for me,” she said.
 
 ***
 

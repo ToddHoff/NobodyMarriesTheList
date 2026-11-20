@@ -100,7 +100,7 @@ I got down on my kitchen floor. I had his head in both hands. He breathed out th
 
 I got up and filled my big mixing bowl at the tap and set it on the floor by the table. He drank with his head over. Half went on my floor.
 
-I know he's close when I shiver.
+I heard Cal stop behind me, and I shivered.
 
 “Can I give him a piece of the linguiça?” I said, with my back to the door.
 
@@ -130,7 +130,7 @@ I turned the burner off. I turned around. I put both hands behind me on the edge
 
 Pancake breathed on my floor. A plane went out over the hill.
 
-“Yes,” I said.
+“Yes,” I said. “I could use the help.”
 
 I let go of the counter.
 
@@ -144,7 +144,7 @@ I waited for the rest of it.
 
 There wasn't a rest.
 
-My eyes went too.
+My eyes filled too.
 
 “Glasses are by the sink,” I said. “There's vinho verde in the fridge. Pour two.”
 
@@ -162,7 +162,7 @@ I didn't move. If he opened it I'd have to say something. I had nothing.
 
 He held it shut in both hands, the way I'd held his mother's. He didn't turn it over to read the bottom. He stood at my sink with it against his chest.
 
-Then he put it back on the second shelf, square to the edge, and shut the cupboard. He opened the one on the left and took down two juice glasses.
+Then he put it back on the second shelf, square to the edge, and shut the cupboard. He opened the one on the left and took down two wine glasses.
 
 He didn't ask. He got the bottle out of my refrigerator and filled both glasses. He drank half of his and set mine by the stove.
 
@@ -176,7 +176,7 @@ Cal ate two bowls. He had the first one down before I'd got the sausage out of t
 
 “Caldo verde.”
 
-“I have never had it.”
+“It is good.”
 
 “My father's. He makes it when it rains.”
 
@@ -194,7 +194,9 @@ He ate the second one slower. Pancake was under the table on my feet, asleep.
 
 “He is off the truck,” he said.
 
-“He's off the truck.”
+“He's off the truck.” I held my glass out across the table.
+
+He touched his to it. We drank.
 
 He nodded once. Then he took the card out of his shirt pocket and laid it on my table with the pencil side up and squared it to the edge.
 
@@ -338,4 +340,4 @@ I held out my hand for the leash.
 
 Cal looked at my hand. Then he put the loop in my palm and let go.
 
-Pancake finished with the post. He turned around and went back up my street the way he'd come, slow, with me on the end of the leash. Cal walked up the middle of the street beside me with nothing in his hands. He didn't know what to do with them.
+Pancake finished with the post. He turned around and went back up my street the way he'd come, slow, with me on the end of the leash. Cal and I walked behind him arm in arm.

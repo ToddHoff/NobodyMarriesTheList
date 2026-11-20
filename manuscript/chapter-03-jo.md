@@ -46,13 +46,13 @@ They were sweet peas. It was a bunch the size you would buy for yourself, in bro
 
 *Thank you for the three hours. Sweet peas do not keep. Cal*
 
-I read it in the yard with a clipboard under my arm. I read it again. It was right, which is the thing I don't trust. A hundred roses I could have sent back. A vase I'd have had to return. These would be dead by Wednesday, so I wouldn't owe him a thing.
+I read it in the yard with a clipboard under my arm. I read it again. It sounded right, which is the thing I don't trust. A hundred roses I could have sent back. A vase I'd have had to return. These would be dead by Wednesday, so I wouldn't owe him a thing.
 
 Somebody had thought that through. I didn't want to like him for it.
 
 I put the sweet peas in a coffee can.
 
-Dawn Pruitt called before the first truck was out. She knows what time I'm up. She watched me carry her mother's dresser.
+Dawn Pruitt called before any of my trucks had left the yard. She knows what time I'm up. She watched me carry her mother's dresser.
 
 “Joanna. How was it?”
 
@@ -70,9 +70,9 @@ Dawn Pruitt called before the first truck was out. She knows what time I'm up. S
 
 “No.”
 
-I said it fast. It's how I turn down a customer who wants a hundred off, before he gets a foot in the gap. I didn't want to hear what I'd say if I waited.
+I said it fast. It's how I turn down a customer who wants a hundred off, before he gets a foot in the door. I didn't want to hear what I'd say if I waited.
 
-I heard her pour. Dawn only drinks coffee hot, so she pours half a cup at a time. You can count them over the phone.
+I heard her pour. Dawn only drinks coffee hot, so she pours half a cup at a time.
 
 “Is that no to him?”
 
@@ -158,7 +158,7 @@ He had on the gray shirt. It could have been the same one or one of its brothers
 
 I have met a great many people at the curb of a dead parent's house. Most of them are looking at the house. He was looking at the street.
 
-In daylight he was worse. The sun found the gray over his ears. He looked like he'd slept about as much as I had. I'd said no to Dawn an hour before.
+In daylight he was worse. The sun found the gray at his temples. He looked like he'd slept about as much as I had. I'd said no to Dawn an hour before.
 
 “Your machine called my machine at midnight,” I said.
 
@@ -274,7 +274,7 @@ There was more arm there than I expected from a man who types for a living. I le
 
 Inside the truck the pads were folded in stacks and the straps hung on the rail. On a hook by the door there was a roll of green tape and a roll of blue. I took them both down.
 
-“This is the whole method. Green goes with you. Blue goes with me, to sell or give away or haul. Nothing leaves a room without one or the other on it.”
+“This is the whole method. Green goes with you. Blue goes with me, to sell or give away or haul to the dump. Nothing leaves a room without one or the other on it.”
 
 “Who decides which?”
 

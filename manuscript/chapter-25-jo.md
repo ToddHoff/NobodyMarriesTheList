@@ -30,7 +30,7 @@ He was holding still to ask it.
 
 “I've been Silveira's mover for twenty years.”
 
-He didn't say anything for a while. Out in the driveway the sixteen-footer had my father's name on both doors. I pay for the paint now.
+He didn't say anything. Out in the driveway the sixteen-footer had my father's name on both doors. I pay for the paint now.
 
 “I can have them take the caption down,” he said.
 
@@ -60,7 +60,7 @@ I didn't say any of that. It was his.
 
 “Don't touch it.”
 
-“I will not touch anything of yours without asking you first.”
+“I will not. That is our deal.”
 
 His hand came across the slab and found mine without looking. His fingers were cold. I held on to them.
 
@@ -94,9 +94,9 @@ She scrolled. “‘Five stars. Get it, girl.’ That's Kimberly from Rob's offi
 
 “Is she lying? Or is she a ROBOT?”
 
-“I don't know.”
+“How can I tell?”
 
-Some of them read like people I could have moved. I couldn't tell which.
+Some of them read like people I could have moved. If I'd moved them, I owed them an answer.
 
 I looked at the street. There was nobody on it, no van, no camera. Denise had already looked twice.
 
@@ -112,15 +112,19 @@ I went over with my coffee. He turned a page in the tide book.
 
 “Burlingame's flat.”
 
+“Not true,” I said.
+
 I drank my coffee and let him sit there.
 
 My phone went before the first truck was out. Denise saw the name before I did. Her eyebrows went up into her hair.
 
 “Good morning,” Cal said. “Remy can report the reviews that were not written by customers. Most of them would be gone by tomorrow. Do you want that?”
 
-“No, I'll handle it.”
+“I'll handle it.”
 
 “May I ask why?”
+
+Because that's what I do.
 
 “Everybody who writes about us gets an answer from me. I sign it.”
 
@@ -296,7 +300,7 @@ I read it twice. *Silveira Moving,* she'd written. My father's name. She'd spell
 
 Most of the four hundred and three had his name in them somewhere. I took my glasses off and pressed my thumb and finger into the bridge of my nose until I could see the screen again.
 
-I didn't say anything for a while. Cal left the laptop facing me and waited.
+I didn't say anything. Cal left the laptop facing me and waited.
 
 I wrote Rowena back. It took me longer than any of the others.
 
@@ -383,6 +387,8 @@ Denise knocked on the window. I rolled it down an inch.
 “Paperwork.”
 
 “From HIM? What kind of paperwork?”
+
+“The kind he needs to answer for.”
 
 I started the truck.
 

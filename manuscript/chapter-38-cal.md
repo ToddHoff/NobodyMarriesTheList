@@ -26,7 +26,7 @@ At 8:40 we stopped at the parish hall in San Bruno for the chairs. There were a 
 
 “You're Joanna's girl?”
 
-“Yes,” Abby said.
+“Today I am,” Abby said.
 
 She did not look at me. She took the clipboard from Vili and signed under his name.
 
@@ -118,7 +118,7 @@ At four o'clock Abby sat down at the piano.
 
 It stood in the mouth of the garage on its dolly, with the door run all the way up. She had her grandmother's book open on the stand. She did not look at it. She played the bridal chorus from *Lohengrin*. Wagner wrote it for an opera first performed in 1850. In the opera the bride asks the one question he has told her never to ask. He leaves her. I did not mention this to anyone.
 
-She played it at about two-thirds of the tempo on the page. She missed the same note twice, in the same bar, and went on both times. I had not known whether she could still play.
+She played it at about two-thirds of the tempo on the page. I shivered. I felt my mother in the music. With every note Abby played I felt her more. I missed her.
 
 Jo came out the front door on her father's arm. It was 4:03. On the first night she had been twenty minutes late.
 
@@ -188,7 +188,7 @@ She held out her hand to her father. He put the tongs in it.
 
 Behind me Pat Dolan said, “Oh, we did that in 2004.” She said it to Janice. “Out in the driveway. My husband cried.”
 
-Jo held the note over the coals. The corner went brown. Then it caught. She held it there until the whole sheet was burning, with her feet set wide and her face lit orange from underneath. She was grinning at it. Owen held up his phone and took the picture. Denise was crying with her mouth open. Nobody said anything until it was ash.
+Jo held the note over the coals. The corner went brown. Then it caught. She held it there until the whole sheet was burning, with her feet set wide and her face lit orange from underneath. She was grinning at it. Owen held up his phone and took the picture. Denise was crying and laughing. Nobody said anything until it was ash.
 
 Jo shook the tongs off over the grill and handed them back to her father.
 
@@ -206,7 +206,7 @@ By eight the street had folded its lawn chairs and gone home with its dishes. Ev
 
 “On three,” Abby said.
 
-The low man calls the lift. I lifted on three.
+I lifted on three.
 
 When the truck was gone, Jo and I sat in the driveway in two lawn chairs from her garage, with Pancake asleep across both our feet. The coals in her father's kettle had gone gray. Planes went over every two or three minutes, climbing out toward the ocean with their lights on. I did not count them.
 
@@ -223,47 +223,3 @@ I turned it over. The last number it had for me was at 4:03. It was a hundred an
 “The driveway is longer.”
 
 She laughed. She took a red pencil from behind her ear and gave it to me. I put it in my shirt pocket, behind the old card.
-
-***
-
-That was a year ago this month.
-
-Pancake sleeps at the bottom of Frank's ramp in the afternoons, where the sun is. In Owen's app he is number one of four hundred and twelve dogs. Owen gives him extra for the head tilt. I asked Owen once what he thought of Remy. He said it was fine but slow. I said I would look into it.
-
-Abby is in her third year at Cal Poly. Her second-year studio project was a cafeteria for the middle school across from my mother's house. The kitchen has the glass wall. In June Abby asked me whether it could be built. I said I would find out. I have met four times with the woman who runs facilities for the district. Abby comes to the meetings and does the talking. She still calls on Sundays.
-
-In November Jo put a paper in front of Denise. Silveira Moving & Estate, two owners, half and half. Denise ran every number on it twice on the old calculator before she signed it on the hood of the white truck. The doors say what they always said. Denise says they read different now.
-
-The same week Jo gave Vili the sixteen-footer to run with his own crew, and every Saturday off. He whistled his two notes and called his mother.
-
-Frank has his chair on the dock and his cushion on the chair. In the spring he took the boat out twice with Owen and came back both times with no fish and a sunburn on his left side only. The second time he asked me to come. I held the net. There was nothing in it.
-
-Janice calls me on my birthday. She does not send anything. She and Pat Dolan have lunch in Sunnyvale on the first Tuesday of every month and, as far as I can find out, discuss me.
-
-I sold my mother's house in the spring to a couple with two children at the school across the street. Pat waters their maple. The billboard at Oyster Point came down in March. Jo drives under a mattress company now. She says she misses me.
-
-Stephanie and I took Abby to dinner in San Luis Obispo on her birthday. We both arrived seven minutes early and sat in our cars until the other one went in.
-
-Remy waits on hold for forty-four million people. Beside Jo's name in its settings it says *Leave it to me*. It has not asked me anything about her since.
-
-Kevin still brings the salt. Jo says I will understand it when I am older.
-
-We live in San Bruno. The house in Woodside is dark most nights. Rita has stopped leaving the lights on.
-
-Dawn Pruitt has a new client. He came up her stairs in Jackson Square in September with a list. It had nine lines. She called Jo that night to ask what she should do with him. Jo put her on the speaker and went on stirring.
-
-“Find him the one who isn't on it,” Jo said.
-
-“I gave my client a new question tonight,” Dawn said. “What's paradise to you?”
-
-I gave it some thought. I own a house on Maui. People call that paradise. What I thought of was a bench in my mother's atrium on May 16, and half of a linguiça sandwich. I thought of two tri tips gone warm in her truck, with Monterey Bay in front of us. She broke the cookie and gave me the bigger half.
-
-“Eating a sandwich anywhere with you,” I said.
-
-“I'll eat to that,” Jo said.
-
-Over the speaker I heard Dawn pour half a cup. Jo laughed, the low one.
-
-“I still have not made you a linguiça sandwich without breaking the yolk,” I said.
-
-“We have time,” she said.

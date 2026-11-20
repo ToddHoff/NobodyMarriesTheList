@@ -50,7 +50,7 @@ He looked at the thermostat. Then he looked at me.
 
 He'd asked.
 
-He'd asked me on Sunday about a volcano. Now he was asking about air. Until him I don't think anybody in my life had asked me before they spent money on me.
+He'd asked me on Sunday about a volcano. Now he was asking about air. I'd made him promise at his sink. He'd kept it both times.
 
 I know what seventy-two by three o'clock looks like. I've seen it at estate sales in Atherton. Spot coolers on dollies, hoses run out the sliders, a man in a company shirt walking around with a meter. By three you'd have to shout to tell a man green or blue.
 
@@ -84,7 +84,7 @@ After lunch Vili pulled the door down on the truck and came up the walk wiping h
 
 Vili looked down the hall. The frames were done, the hall was swept twice, and Cal's room was half packed. We were ten minutes ahead, because Abby had taken the kite boy and saved me a box.
 
-“Behind,” he said.
+“Behind what?” he said.
 
 “Take the truck. Drop the load at the yard. I'll get the train.”
 
@@ -108,7 +108,7 @@ He whistled his two notes. Then he looked at Cal in the doorway.
 
 “Desk stays till the fifteenth,” I said. “Go home.”
 
-He went. Manny was asleep against the window before they got to the corner.
+He went. Manny would be asleep against the window before they got to the corner.
 
 I'd packed that cooler at five that morning. My lunch, and then two turkey sandwiches, two plums, two bottles of water I'd frozen solid so they'd last. I hadn't told myself who the second of everything was for. I'd just made two.
 
@@ -200,7 +200,7 @@ We ate on the bench in the atrium with the cooler between us. He took the second
 
 He took a piece out of the cooler and held it up. “May I?”
 
-I held my hair up off my neck. He put the ice there and kept his hand on it till it was gone.
+I held my hair up off my neck. He kissed me there first. Then he put the ice where his mouth had been and kept his hand on it till it was gone. The water ran down my back inside my shirt. I kept my hair up a while after there was no reason to.
 
 After that we worked. Once I told him how many boxes and what size, he built them on the hall floor and taped every bottom in an H without my saying so. I packed his closet. He brought me boxes before I ran out and set each one down where I'd reach for it. Nobody had to call anything. We didn't talk much.
 
@@ -312,11 +312,11 @@ He didn't say Owen. He could have. It would have been easy. If he'd said he didn
 
 He took it out of his shirt pocket and got up on his knees and handed it to me. I turned on the lamp clamped to the desk. We both squinted. On the back, in my pencil, there were six lines, all struck. Seven wasn't on it. He still couldn't tell me why. I wrote eight at the bottom. *No kids. Wants them.* Then I drew the line through it.
 
-I handed it back. He looked at it for a while before he put it away.
+I handed it back. He looked at it before he put it away.
 
 I turned the lamp off.
 
-He was still on his knees by the bed. In the dark he was mostly shoulders and the gray at his ears, where the hall light got it.
+He was still on his knees by the bed. In the dark he was mostly shoulders and the gray at his temples, where the hall light got it.
 
 “What do you need?” he said.
 
@@ -338,7 +338,7 @@ He didn't say anything at all for a long time. His watch was face down on the de
 
 I didn't tell him what I wanted this time. Last time I had, in plain words. I'd liked that fine. This time I let him take as long as he took. It was a long time. His hands were careful until they weren't. My shirt went somewhere. His went on the floor with the card in the pocket. The air through the slider was cool on my skin where his mouth had just been. Every time I noticed it, he put his mouth back. He got my jeans off. When he was inside me he went still and looked at me for a long time. I was the one who couldn't wait.
 
-I kept count at first. I always do. What he'd given me, what I'd give back, how to even it. Somewhere in there I lost count. I didn't go back for it.
+I kept count at first. I always do. What he'd given me, what I'd give back, how to even it. Somewhere in there I lost count.
 
 The bed hit the wall. The empty shelf over it rattled where the ribbons had been. His elbow found the wall twice. The second time he said my name into my hair, just my name. When it came for me it came up from my feet. I held on to his back with both hands, the way I'd wanted to since Thursday in the fog. I didn't let go.
 

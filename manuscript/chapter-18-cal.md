@@ -72,7 +72,7 @@ We ate at her table, which had three chairs. One had a phone charger hanging off
 
 “I still owe you.”
 
-“You still owe me.”
+“Good. I like it that way.”
 
 I had owed her half a linguiça sandwich since May 16. Anything else I owe, Janice has paid before I know about it. I had carried this one for nine weeks. I was in no hurry to put it down.
 
@@ -110,7 +110,7 @@ I had asked Rita myself, in my own kitchen. On June 27 a car had waited at her c
 
 “She asked whether I was ill.”
 
-Jo laughed with her mouth full and had to put a hand over it. Then she looked at me over the hand for some time. She picked her sandwich back up and finished it.
+Jo laughed with her mouth full and had to put a hand over it. Then she looked at me over the hand. She picked her sandwich back up and finished it.
 
 I have sat across tables from that look since I was twenty-four. It belongs to people deciding whether they have been handled. Most of them take a week and send the answer through a lawyer. She did it in under a minute with her mouth full. I did not breathe much while she did.
 
@@ -230,7 +230,7 @@ I read it right. I ran it, nineteen hundred a month extra at seven percent, from
 
 “You want to see the spreadsheet?”
 
-“Yes.”
+“Always.”
 
 “Too bad.” She took the statement back. “I'll be fifty-five. Owen'll be nineteen. Party in the driveway.”
 
@@ -264,7 +264,7 @@ No prior instances since 2019.
 
 “I average five hours and eleven minutes.”
 
-She looked at me over her glasses for a while. Then she hooked the leg of the chair beside her with her bare foot and pulled it out from the table. It was the chair by the back door.
+She looked at me over her glasses. Then she hooked the leg of the chair beside her with her bare foot and pulled it out from the table. It was the chair by the back door.
 
 “Sit down,” she said.
 

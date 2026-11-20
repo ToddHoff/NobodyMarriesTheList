@@ -66,7 +66,7 @@ Her phone went. She looked at it and answered.
 
 “I'm going.” She took her coffee and left mine. At the door she turned around. “What did he DO?”
 
-“Thank you for the necklace.”
+“Thank you for the necklace. It's beautiful.”
 
 She looked at me a second longer. Then she went.
 
@@ -101,8 +101,6 @@ His face shut. He didn't argue. He looked at the dots on his screen.
 I sat down on the step next to my son and put my hand on his back.
 
 A man went by with a stroller. The sprinkler came on across the street. Owen's back went up and down under my hand. The screen went dark in his hand. He didn't touch it awake.
-
-It took eleven minutes.
 
 He got up and went in and hung his backpack on its hook.
 
@@ -174,7 +172,7 @@ She shifted the bag on her arm.
 
 She said it in order, without any heat. She'd had it ready a long time.
 
-Around the fourth. We'd had a beer at the Oak on the seventh of May. The wire went in on the tenth of August. *He always gives a present before the end,* Janice had said, with her tape gun on the desk.
+Around the fourth month. We'd had a beer at the Oak in early May. The wire went in on the tenth of August. *He always gives a present before the end,* Janice had said, with her tape gun on the desk.
 
 He'd never taken me to Napa. He'd taken me to a dog park in Los Gatos. I'd driven him to Carmel in my truck.
 
@@ -232,7 +230,7 @@ She took it then. She held it against her chest.
 
 “Yesterday he wanted to send him a picture of a meteor. I said no.”
 
-She looked at me for a while.
+She looked at me.
 
 “Will you let it end?”
 
@@ -252,7 +250,7 @@ That stopped her.
 
 I took a roll of green tape off the corner of the desk and held it out.
 
-“Give her this,” I said. “Tell her good luck from me.”
+“Give Abby this,” I said. “Tell her good luck from me.”
 
 Stephanie looked at the tape a long time. Then she took it.
 
@@ -360,7 +358,7 @@ She put the pen down. “You know how my marriage ended?”
 
 “You never said.”
 
-“You never asked,” Dawn said. “I got sick. Breast cancer, the year after my mother died. I was forty-four.”
+“You never asked,” Dawn said. “Breast cancer, the year after my mother died. I was forty-four.”
 
 It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
 
@@ -372,9 +370,9 @@ It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
 
 “I told myself we'd talk when I was through treatment,” she said. She laughed, not much. “I was declared cancer free in March. He moved out in February.”
 
-“I went back to work in a wig. The first week a man across the table fought for a set of dining chairs. I thought, this is what did it. Half a lifetime in that room. My doctor said that isn't how you get it. I left the firm anyway.” She touched the back of her head. “It grew in this color.”
+“I went back to work in a wig. The first week a man across the table fought for a set of dining chairs. I thought, this is what did it. Half a lifetime in that room. My doctor said that isn't how you get cancer. I left the firm anyway.” She touched the back of her head. “It grew in this color.”
 
-“I know what a man looks like when he's going, Joanna. I watched one do it a little at a time.”
+“I know what a man looks like when he's going, Joanna. Fifteen years I heard it from the wives and from the husbands. Then I watched one do it a little at a time.”
 
 “Why'd you check twelve?” I said.
 
@@ -410,7 +408,7 @@ Dawn let me sit there with it, the way I'd sat in my truck for ten minutes in he
 
 “What's it going to cost me?”
 
-She'd just told me how her marriage ended. I'd asked her for a price.
+She'd just told me how her marriage died. I'd asked her for a price.
 
 Dawn went on as if I'd said yes.
 
@@ -490,7 +488,7 @@ I didn't know what he wanted. He'd never held his hand out to me for anything bu
 
 I took it and pulled. He came up out of the chair on it, all his weight, and stood. He let go when the knee would take him.
 
-“Five-thirty,” he said, and went to his truck.
+“Five-thirty tomorrow,” he said, and went to his truck.
 
 I sat on the dock with my boots over the edge.
 
@@ -508,12 +506,12 @@ On the terrace at Ventana he'd turned his hand palm up under mine and held on, a
 
 I took my phone into the bedroom. I didn't open his thread. I plugged it in on the nightstand face up and turned the ringer all the way up.
 
-I lay down in his fleece with the glass in my fist and left the lamp on.
+I lay down in his fleece with the sea glass in my fist and left the lamp on.
 
 Sometime after two the phone went off on the nightstand. It said CAL.
 
 I had it before the second ring.
 
-“It is Pancake,” he said. His voice was wrong. “I did not know who else to call.”
+“It is Pancake,” he said. His voice was higher than I'd ever heard it. He sounded afraid. “I did not know who else to call.”
 
 “Where are you.”

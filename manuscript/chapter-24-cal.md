@@ -32,7 +32,7 @@ I knew what they would be a count of.
 
 I parked on West Remington Drive at 6:31 on Tuesday evening. Jo had said seven. I did not sit in the car.
 
-I let myself in with my key, turned on my mother's oven and put the meat loaf in it to warm. The kitchen was nearly empty. The table was still there, and the coffee maker, because Jo says everybody needs the coffee maker till the end. The house had held the heat of the afternoon. The hall said seventy-nine. Pancake went to the slab and lay down on it with his legs out behind him.
+I let myself in with my key, turned on my mother's oven and put the meat loaf in it to warm. The kitchen was nearly empty. The table was still there, and the coffee maker, because Jo says everybody needs the coffee maker till the end. The house had held the heat of the afternoon. The hall said seventy-nine. Pancake went to the slab and lay down.
 
 I stood in the hall and looked at the closet door. I could have opened it at 6:40, before she came. I wanted her in the hall when I did.
 
@@ -224,9 +224,9 @@ I knew how many envelopes there were, and what was in each one, and the month sh
 
 “She was stubborn,” I said.
 
-Jo looked at me for a long time. “I'd have made it too,” she said. She looked down at the clipboard and wrote it out in her square capitals, the number of envelopes and the number of dollars, and turned the board around and held it out with her pencil.
+Jo looked at me for a long time. “I'd have kept paying too,” she said. She looked down at the clipboard and wrote it out in her square capitals, the number of envelopes and the number of dollars, and turned the board around and held it out with her pencil.
 
-She knew what the envelopes were. I could see it in her face. She had known since I opened November, maybe since she saw the years on the boxes. She did not tell me. I had watched her decide not to tell me something before, in June, with the recipe tin in both hands. It looked the same.
+She knew why my mother had filled those envelopes. I could see that in her face. She had known since I opened November, maybe since she saw the years on the boxes. She did not tell me. I had watched her decide not to tell me something before, in June, with the recipe tin in both hands. Her face had looked the same.
 
 I signed the found sheet under her line. It was called, seen and signed for. It went green.
 
@@ -250,6 +250,6 @@ It had been posted at 9:20 to a page that puts up pictures of people like me. It
 
 I liked it.
 
-I looked at Jo. Her eyes were on the two words. Her mouth had gone flat.
+I looked at Jo. Her eyes were on the two words. She did not like them.
 
 She took the phone back out of my hand and put it face down on the slab between us.

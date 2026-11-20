@@ -198,9 +198,9 @@ Cal tore a corner off his half and tossed it across the atrium. My father's ling
 
 “I have asked him. He has not said.”
 
-“Who else has he picked?”
+That got half a laugh out of me. “Who else has he picked?”
 
-“He picked a senator last fall. The man is allergic. He had on a navy suit.”
+He looked up fast, like Owen when I laugh at one of his jokes, and kept going. “He picked a senator last fall. The man is allergic. He had on a navy suit.”
 
 “What did the senator do?”
 

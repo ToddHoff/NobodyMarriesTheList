@@ -28,7 +28,7 @@ He nodded. “Five-thirty.”
 
 He looked at me. Then he looked at the white truck against the back fence with its hood up.
 
-“You always do,” he said.
+“I know, kid,” he said.
 
 He went to his chair by the office door, in the shade, and sat down. There wasn't any cushion on it.
 
@@ -38,13 +38,13 @@ I didn't have it. With Vili on the big truck in Daly City Monday, somebody had t
 
 Fridays I do the trucks myself. Mileage, fuel, tires, and whatever's rolling around loose in the cab. I climbed up into the sixteen-footer with the clipboard.
 
-His cushion was on the driver's seat. It was the one off his chair on the dock, the one I bought in May because of a message. He'd taken it off his chair and sat on it for three days of Burlingame and San Mateo and Pacifica, until it went flat in the middle.
+His cushion was on the driver's seat. He'd taken it off his chair and sat on it for three days of Burlingame and San Mateo and Pacifica, until it went flat in the middle.
 
 His tide book was on the dash, open to the week. Down the margin, next to the tides, he'd written his loads in pencil. Wednesday, three. Thursday, two. Friday, two. He keeps the tides because he's a sailor. I don't know why he kept the loads. I've never seen him write down a load in my life.
 
 The fuel receipt was under the visor, where we both keep them. A hundred and ninety-one miles since Wednesday morning. Front tires fine. The big bottle of ibuprofen from his kitchen was in the door pocket with the cap off, half gone. I put the cap on it. I left it in the door.
 
-I wrote the mileage on the clipboard. I sat a minute in his seat, on his cushion, with my hands on the wheel at ten and two where his had been, while the wind rocked the truck on its springs. The cab smelled like his coffee and like the menthol rub he puts on his knees and says he doesn't. That was three days of my loads on his knees, so I wouldn't have to pay a temp driver on top of the transmission. My throat was tight.
+I wrote the mileage on the clipboard. I sat a minute in his seat, on his cushion, with my hands on the wheel at ten and two where his had been, while the wind rocked the truck on its springs. The cab smelled like his coffee and like the menthol rub he puts on his knees and says he doesn't. That was three days of my loads on his knees, so I wouldn't have to pay a temp driver on top of the transmission. I'd saved nine hundred dollars.
 
 I took the cushion down, and the tide book. He saw me coming with them. He put both hands on the seat of the chair and lifted himself up off it so I could get the cushion under him. He sat back down and opened the tide book.
 
@@ -82,7 +82,7 @@ Denise wrote it down. “Vili says thank you, by the way. He's got his Saturday.
 
 “Who's driving Monday?” she said. I didn't answer. “Who's paying for Dad's KNEES?”
 
-I went and sat in my own truck.
+I went and sat in my own truck. Denise was right. I didn't have an answer for Monday or for his knees.
 
 On Thursday Cal had said he loved me, twice. I hadn't said it back.
 
@@ -130,11 +130,11 @@ I drove. Past Pescadero and Davenport, and through Santa Cruz before it was awak
 
 ***
 
-I parked in the lot at the bottom of Ocean Avenue, where everybody parks. From the asphalt it's a straight shot down a slope of sand to the water. People stood at their tailgates with coffee. He had the fleece over his arm.
+I parked in Carmel, in the lot at the bottom of Ocean Avenue, where everybody parks. From the asphalt it's a straight shot down a slope of sand to the water. People stood at their tailgates with coffee. He had the fleece over his arm.
 
 The sand on the slope was white even with no sun on it. The fog was down on the water. The cypress on the bluff were black against it. Out past where the waves broke, surfers in black wetsuits sat on their boards waiting. I could hear them talking to each other in the fog.
 
-There were dogs everywhere, jumping down out of back seats all over the lot and coming out of the fog in twos, and nobody holding a leash. I counted ten. I stood at the top of the slope with my truck keys in my fist.
+There were dogs everywhere, jumping down out of back seats all over the lot and coming out of the fog in twos, and nobody holding a leash. I stood at the top of the slope with my truck keys in my fist.
 
 Cal knelt and unclipped Pancake. “Go on,” he said.
 
@@ -156,13 +156,13 @@ Cal stopped and bent down at the edge of the wet sand. He rinsed something in th
 
 “It is blue,” he said. “Blue is rare. About one piece in two hundred and fifty is blue.”
 
-“Are you a beach glass expert now?”
+“Are you a beach glass expert too?”
 
-“My mother bought me a rock tumbler when I was nine. You can tumble glass in one, so I read about glass too.”
+“My mother bought me a rock tumbler when I was nine. You can tumble glass in one, so I read about glass.”
 
 On a job, blue means it goes on my truck. I stood there with my sneakers in one hand and looked at it.
 
-I took it and put it in the front pocket of my jeans.
+I took it and held it up to the bright place in the fog where the sun was. The light came through it, blue as the bay. Then I put it in the front pocket of my jeans.
 
 A black dog about the size of a washer came out of the fog at a lope, straight at me.
 
@@ -178,11 +178,13 @@ I was shaking a little. I took the fleece off his arm and put it on. It came dow
 
 At the north end, where the beach runs out under a bluff, there was a driftwood log. We sat on it. Pancake came back soaked and lay down in the sand against my left leg, on the scar, which is where he lies. I put my hand on his wet back.
 
+He'd stepped between me and that dog before I could ask. I had his fleece on. I wanted to say it back, right there on that log.
+
 I opened my mouth. Cal turned his whole head.
 
 “Kevin used to go quiet,” I said.
 
-It wasn't what I'd opened my mouth for.
+It wasn't what I'd opened my mouth to say. But he ought to know it before I said it back.
 
 Cal waited.
 
@@ -202,15 +204,15 @@ Cal didn't say anything.
 
 “Every job's got something nobody put on the estimate,” I said. “Mine is I don't ask. I'm telling you before you sign anything else.”
 
-I didn't tell Cal when the quiet started. Owen was five weeks old. Kevin used to come home and stand in the kitchen looking to help. I'd tell him to sit down, I got it. He'd been teaching all day.
+I didn't tell Cal when the quiet started. Owen was five weeks old. Kevin used to come home and stand in the kitchen looking to help. I'd tell him to sit down, I've got it. He'd been teaching all day.
 
 Cal had said he loved me on Thursday. It was Saturday.
 
 He took the card out of his shirt pocket. The corners had gone soft.
 
-“Line ten,” he said. “*Never married.* Remy put it there because I was divorced at twenty-seven. I agreed with it in about a minute.”
+“Line ten,” he said. “*Never married.* Remy put it there because I was divorced at twenty-seven. I agreed with it.”
 
-“Why?”
+“I've been married. What were you afraid of?”
 
 “A woman who had been married would ask me how mine ended.”
 
@@ -262,7 +264,7 @@ Cal looked up at the edge of the bluff, then at my arm.
 
 “All right.”
 
-It was a long walk back down the beach to the slope, on soft sand now that the tide had come in. Pancake walked in front of Cal the whole way, slow, with his head down. Halfway up the slope he stopped and shook on both of us. I came up behind them with my sneakers in my hand. Cal's shirt was stuck to his back between the shoulders where Pancake had got him. I wanted both my hands there.
+It was a long walk back down the beach to the slope, on soft sand now that the tide had come in. Pancake walked in front of Cal the whole way, slow, with his head down. Halfway up the slope he stopped and shook on both of us. I came up behind them with my sneakers in my hand. Cal's shirt was stuck to his back between the shoulders where Pancake had got him. He looked better in a wet shirt than he does on that billboard.
 
 At the top Cal clipped the leash on. I dropped my tailgate. I'd put a towel back there, a gallon of water, a mixing bowl out of my kitchen and a bag of soft dog treats. He's old. I didn't know what his teeth were like.
 
@@ -308,7 +310,7 @@ The trail out on the point runs between two wires on posts, with a sign that say
 
 “Are you going to read me the whole thing?”
 
-“Yes. You read every page of a contract.”
+“You read every page of a contract.”
 
 Where the trail came out of the trees at the edge of the point, I stopped walking.
 
@@ -344,15 +346,13 @@ I walked out to the edge. The arch went across in one piece, so thin from the si
 
 Every load I'd ever run south on 101, this was over the hill on my right the whole time.
 
-Cal was on my left. I hadn't seen him get there.
-
 Past the bridge the road climbs to a point where the wind came across so hard it rocked the truck on its springs. Cal brought his arm in. The lighthouse at Point Sur went by on top of its own rock, white, out in the water. Down in the Big Sur valley the road went into the redwoods along the river, cold and dark after all that light, and came up out of them into the sun.
 
 At Nepenthe I parked in the shade at the edge of the lot. Cal lifted Pancake down and walked him along the fence. Pancake sniffed every post before he picked one. Cal set him back on the seat, rolled all four windows down, felt the back seat and then the dash, and filled the water bowl. Pancake lay down on my seat covers and looked at us.
 
 The terrace hangs eight hundred feet over the water. I went to the rail before I went to the stand. The mountains come straight down into the ocean there, one ridge behind another, going south as far as I could see, each one a little bluer than the last. The water at the bottom was so far down the waves broke white without making any sound. I've stood on a lot of decks in Hillsborough that thought they had a view.
 
-The girl at the stand said forty minutes. We sat on the built-in benches by the fire pit with the sun on us. Twelve minutes in, he went down to the truck. He came back up.
+The girl at the stand said thirty minutes. We sat on the built-in benches by the fire pit with the sun on us. Twelve minutes in, he went down to the truck. He came back up.
 
 “He is asleep. It is cooler in the truck than it is up here.”
 
@@ -374,7 +374,7 @@ The man put his phone away. When I sat back down, Cal took his hand off his knee
 
 We didn't get a table on the edge till after two. I'd walked the beach and the point on coffee at five and nothing since. Cal had been looking at the burgers at the next table since we sat down. I read the menu from the right-hand side.
 
-On Thursday I'd bought him the Hog and a slice of pie. That was before the check got stopped.
+On Thursday I'd bought him the Hog and a slice of pie. That was before Hillsborough stopped her check.
 
 “What can I get you?” the waiter said.
 
@@ -394,7 +394,7 @@ He looked at me a second longer. “I will have the same.”
 
 Two burgers and two beers came to eighty-one fifty before the tax. I could do eighty-one fifty.
 
-The burger came on a French roll with their sauce on it. I ate it with both hands. The juice ran down to my wrist. I didn't stop for it. The beer was cold enough to hurt my teeth. The sun was on the side of his face and on the gray over his ear. He ate his in bites all the same size. A jay came down on the rail, bluer than the glass in my pocket, with a black crest, and looked at our plates. Cal set a piece of his roll out on the rail for it.
+The burger came on a French roll with their sauce on it. I ate it with both hands. The juice ran down to my wrist. I didn't stop for it. The beer was cold enough to hurt my teeth. The sun was on the side of his face and on the gray at his temple. He ate his in bites all the same size. A jay came down on the rail, bluer than the glass in my pocket, with a black crest, and looked at our plates. Cal set a piece of his roll out on the rail for it.
 
 When the plates were empty he picked up the menu again.
 
@@ -424,17 +424,25 @@ It was one room, one night. Checkout was at eleven. Pancake had been asleep in m
 
 “Pancake's on me.”
 
-“Understood.”
+“It is a deal.”
 
 He took his phone back out. “I am having clothes sent down from Carmel. May I have some sent for you?”
 
 “I've got a shirt behind my seat.”
 
-“All right.”
+“Do you have a toothbrush?”
+
+“I've got a tape measure.”
+
+He waited with the phone in his hand.
+
+“A toothbrush,” I said. “And socks.”
+
+“Thank you,” he said.
 
 ***
 
-The hotel is up a long drive off the highway, higher than Nepenthe. A boy in a vest held his hand out for my keys. I gave him the keys and told him the truck's seven foot ten with the rack.
+The hotel is up a long drive off the highway, higher than Nepenthe. A boy in a vest held his hand out for my keys. I gave him the keys and told him my pickup's seven foot ten with the rack.
 
 At the desk Cal gave them his card for the room. I gave them mine for Pancake. The girl ran them both.
 
@@ -444,7 +452,7 @@ There was a menu for dogs. Cal read it to him. “Chicken and rice, twelve dolla
 
 “Chicken,” I said. “On my card.”
 
-That evening the boy in the vest knocked with two shopping bags from a store in Carmel and a bag of the old-dog kind of dog food. Inside the shopping bags were a shirt, a pair of pants, socks, a sweater and a toothbrush, each one folded in tissue with a sticker holding it shut. Somebody had driven fifty minutes down 1 with a toothbrush. Cal set the dog food by the bowl for the morning. I went down to the truck and got my shirt out from behind the seat.
+That evening the boy in the vest knocked with two shopping bags from a store in Carmel. One bag was his: a shirt, a pair of pants, socks, a sweater and a toothbrush, each one folded in tissue with a sticker holding it shut. The other was mine. A toothbrush and three pairs of socks, in the same tissue, with the same sticker. Somebody had driven fifty minutes down 1 with two toothbrushes. I went down to the truck and got my shirt out from behind the seat.
 
 We ate our dinner on the terrace with Pancake under the table. Dinner came with the room. I'd said yes to the room. Cal ordered the wine without showing me the list, a Pinot from the Santa Lucia Highlands, on the other side of the mountains behind us. It was dark red and tasted like cherries and smoke. I didn't ask what it cost. I could guess. I had a second glass anyway.
 
@@ -474,7 +482,7 @@ I shut my mouth against his shoulder and kept my hand where it was until he was 
 
 In the morning the menu on the desk had no prices on it. Breakfast came with the room. I'd never ordered off a menu without reading the prices first.
 
-It came on a cart. The waiter set it out on our deck with the coffee in a pot and the orange juice with pulp on the side of the glass. We ate it in the hotel's robes. Below the deck the fog was still down in the canyons, white and flat, with the ridges standing up through it in the sun. Past the last ridge the ocean had started to come out blue. Something in the oaks under us sang the same three notes over and over. Pancake had eaten out of the new bag at seven and lay on my bare feet.
+It came on a cart. The waiter set it out on our deck with the coffee in a pot and the orange juice with pulp on the side of the glass. We ate it in the hotel's robes. Below the deck the fog was still down in the canyons, white and flat, with the ridges standing up through it in the sun. Past the last ridge the ocean had started to come out blue. Something in the oaks under us sang the same three notes over and over. Pancake had eaten his chicken and rice again at seven and lay on my bare feet.
 
 I had eggs and bacon, and the lox on a bagel because it was there, and a warm roll out of a basket under a napkin. Cal had the same as me. Under the table he gave Pancake a piece of bacon and looked up to see if I'd seen.
 

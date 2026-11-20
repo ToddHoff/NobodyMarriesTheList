@@ -62,11 +62,11 @@ Asking him whether the four-wheel dolly was on the truck would have ended it. Bu
 
 “He never said?”
 
-“I'd ask him what was wrong, and he'd tell me what time he'd be home Thursday.”
+“I asked him once what was wrong. He told me what time he'd be home Thursday.”
 
 “So what did you do, Tuesday to Sunday?”
 
-“Went looking for it. Whether a job ran long and I'd missed something at his school. Whether I'd been short with his mother. I go through houses for a living, Vili. I figured I could go through one week.”
+“Went looking for what I did wrong. Whether a job ran long and I'd missed something at his school. Whether I'd been short with his mother.”
 
 “Did you find it?”
 
@@ -82,17 +82,7 @@ I didn't remember saying it. It sounded like me.
 
 “Kevin was at every one of Owen's games, though,” Vili said. “Every one.”
 
-“He was.”
-
-“So what was he quiet about?”
-
-“I never asked him for anything.” It came out before I had looked at it. “Eleven years.”
-
-Vili waited for more. There wasn't any.
-
-I tried to think of one thing I had asked him for. What came was the water heater. It went one morning after he'd left for school. I had a plumber whose mother I'd moved put a new one in by three. I paid him. When Kevin got home the shower was hot. I didn't mention it. I used to tell that one at my father's table as a funny story.
-
-When a job ran late, the porch light was on when I pulled in. Kevin left it on for me. I never turned it on for him.
+“He was. And I never had to ask him.” I drove on that for a mile.
 
 The big hangar at Moffett was coming up on the left, the one they built for an airship before my father was born. For years it stood there with the siding off, nothing but frame. They'd finished putting its skin back on that winter. Years ago a zeppelin flew out of there and sold rides. I used to watch it from this seat.
 
@@ -122,7 +112,7 @@ Manny woke up at the Fremont Avenue exit and said something about his neck in tw
 
 It wasn't the end of it for me. I drove the last mile with both hands on the wheel, building the case against Vili. He had met the man twice. He was twenty-nine. He had never been married, or paid a mortgage, or sat across a kitchen table from somebody who was in the room and gone. I had it finished by Bernardo: a good case.
 
-The trouble was, Vili was right. Six years ago on 280, in the rain, on the Thursday of one of Kevin's quiet weeks, I pulled over for a load with nothing wrong with it. I got out and put my hand on every strap. They were all tight. I got back in the cab and cried for about four minutes. Then I drove to Los Altos and did the job. I had not thought about it since.
+The trouble was, Vili was right. Six years ago on 280, in the rain, on the Thursday of one of Kevin's quiet weeks, I pulled over for a load with nothing wrong with it. I got out and put my hand on every strap. They were all tight. I got back in the cab and cried until the windows fogged. Then I drove to Los Altos and did the job. I had not thought about it since.
 
 ***
 

@@ -1,13 +1,13 @@
 # Nobody Marries the List: Standing rules
 
-Last updated: Saturday, November 14, 2026, 4:39 PM PST
+Last updated: Friday, November 20, 2026, 1:02 PM PST
 
 Read this first. `handoff-current.md` is the log: open it only to look up the history of a line or a decision. This file was compiled on November 12 from the log's old Standing section and from its later entries marked standing, rule or lesson. Nothing here is new. When Todd sets a new standing rule, add it here and log it there.
 
 ## The book
 
 - A Kindle Unlimited romance, pen name Wendy Garrity. First person, past tense. Jo has the odd chapters and Cal the even ones. Heat 3 of 5.
-- 38 chapters: 1 to 36, then The Proposal (37, Jo) and The Wedding (38, Cal). All drafted. Back matter is `manuscript/back-00` to `back-04`.
+- 38 chapters and an epilogue: 1 to 36, then The Proposal (37, Jo), The Wedding (38, Cal) and the Epilogue (Cal and Jo taking turns, each turn tagged **Cal:** or **Jo:**, a year after the wedding; split out of 38 on November 19, file `manuscript/epilogue.md`). All drafted. Back matter is `manuscript/back-00` to `back-04`.
 
 ## Where the book lives
 
@@ -30,7 +30,7 @@ Read this first. `handoff-current.md` is the log: open it only to look up the hi
 - Before drafting: read the plan entry, the style guide, the character sheet and the two chapters before. Use the fiction-craft skill.
 - No subagents on this book, for drafting, review or sweeps (October 20). The reason: a reviewer given the rules in a brief missed what Todd caught in seconds. Every check is done in the main session with the guide, the sheet and the chapters open.
 - When Todd asks about a line, give options and a pick. Change nothing until he chooses (October 21). Show only the replacement line, not the line before it.
-- His own line edits ("cut", a word swap): apply them and quote the new line.
+- His own line edits ("cut", a word swap): apply them and confirm in a line. Do not quote the changed text back after making a change; he can see it in the doc (Todd, November 19, 11:33 AM, to save credits). Still quote when a note was ambiguous and Claude had to choose, when something beyond his words was changed, and when offering options.
 - Outside critiques: give an opinion first. Change nothing until he says so.
 - When he asks a question, answer it before changing anything.
 - An offer he declines is closed. Do not offer it again.
@@ -55,12 +55,63 @@ The style guide carries the rules. These came later and are not in it yet:
 - For a line meant to hit: get to the turn fast and let the reader do the arithmetic. No joke before the blow.
 - When Todd asks for depth, find the fear in what the character has already lived on the page, and give one version.
 - Every line comes from the character. Before proposing any line or exchange, read that person's entry in `claude/character-sheet.md` (core, the lie, how they sound) and the earlier scene the line answers. Do this first, not after a draft is rejected. A line that sums up, builds a contrast or lands on a closing line is not Jo (Todd, November 12: "Everything has to be based off her character").
+- No short path for short notes (November 18: "That is not how to write. That is not how I told you to write."). A two-word note such as "reveal character" gets the same work as a scene: the character sheet entry, then a search of the whole book for what these people have already said and done about the subject of the line, then the line. On November 18 two rounds for ch 19 were written from the lines around the selection and both were rejected; the search of the book produced the line Todd took. No option is offered to fill out a list. The cause that day: the session had been continued from a summary and this file was not reopened, so the November 10 and November 13 "reveal character" rules above were not in front of Claude. After any break or summary, read this whole file again before answering the next note.
 - A reveal is not a flat fact (Todd, November 13: "I'm not sure why it always has to be a fact. That's not showing anything about the character and it's boring."). The sheet's voice notes (short statements, numbers, facts said flat) say how she talks, not what the line carries. A "reveal character" line shows the want or the fear she will not say out loud. A fact the reader already has shows nothing.
 - A feeling can be told plainly (Todd, November 13: "We don't always need show not tell. Maybe: That gave me hope"). Offer the plain statement as an option before reaching for a gesture or a device.
 - One question per reply, with numbered choices (Todd, November 13: "don't offer two suggestion where the anwer is yes. I need to be able to indicate which choice"). Never ask two things that both take "yes". If there are two matters, number every choice across both, or hold the second until the first is answered.
 - "Quiet", "quietly", "stopped talking" and "in the file" are overused in this book (Todd, November 13). Do not add more.
+- Cal has exactly one contraction in the book, on purpose: his last line of the epilogue, "I still haven't made you a linguiça sandwich without breaking the yolk." (Todd, November 20: a sign of growth; he chose one over changing the last chapters). Do not "fix" it, and do not add another.
+- Cal must not read as on the spectrum (Todd, November 17: "We are making him a little too much on the spectrum"). Do not write him as unable to tell when he is funny. He notices what she laughs at, remembers it and does it on purpose.
+- Protect the hutch carry in chapter 7 ("Stop lifting my half." "I am trying to help." "You're tipping it. Carry yours."). Todd, November 17: "This is in some way core to the book. Both of them try to figure out how to lift a life together." Do not reword it, and keep the carrying thread (the heavy end, low man calls the lift, the low end) intact when editing other chapters. It comes back once, in chapter 34 at "Thank you." ("Do you remember the hutch?" ... "I think this is us learning to carry our lives together."); do not add other echoes. The ch 34 line itself stays as written: two outside notes on November 20 proposed replacing it and Todd kept it both times ("Good, I like that line.").
 - When a line refers to Pancake, it says Pancake.
 - ", and" joins: the style guide's pre-filing check has the rule (reworded November 12).
+
+### Added November 18, 11:30 PM, from the log of November 16 to 18
+
+Each of these came from a line Todd rejected. They were in the log and not yet here.
+
+- Search the bare word first, then print context. Never put a minimum-context pattern in a search used to say "the book does not have this" (the planes: Claude said the roar was not in the book; it is in thirteen chapters).
+- Offer only lines Claude would defend. A rejected round means the method was wrong: go back to the search, do not reword the same idea.
+- Cal must not announce what he has learned ("I will not offer to pay for the bread"). He does not number or announce a sentence before he says it. Show him by what he does or knows.
+- A line that only supplies information is not character. Literal and dry is Cal's manner, not a reveal.
+- When Todd says a line is unclear, fix the unclear words. Do not add explanation ("that's reexplaining everything").
+- In a passage about objects, repeat the noun ("too many its and thems"). Name the thing again when the pronoun is more than a line or two from it.
+- A first-person narrator reports only what she can see or already knows.
+- Check a "did not" line against the setting. If nobody would do the thing there, not doing it shows nothing.
+- When Cal is hit, say the feeling in plain words ("It hurt."). No watch tap, no throat.
+- Do not leave a private moment for a comparison from her job.
+- Whether a child goes on a trip is the parent's decision. Jo does not hand it to Owen.
+- Degrees are Cal's, like clock times and counting. Jo says "cold as a San Francisco summer".
+- Check a color or a fact of a place against the real place, not only against another chapter. The ocean off San Mateo is a deep blue-green, dark.
+- A plane takes off. The planes over San Bruno are a constant roar that intrudes; the locals do not look up.
+- The tells stay separate: Jo's face goes hot; Cal's ears go hot or red. Never give Cal "My face went hot" (the one crossover, ch 30, was cut on November 20).
+- His gray is "at his temples", never "over his temples" and never over his ears (Todd, November 20: "It should be: at his temples. Change everywhere in the book").
+- Jo says what she knows about people as trade knowledge ("they"), not as a turn on someone else's phrase. Jo does not write notes.
+- A chapter heading does not stand in for the scene saying the thing ("You have to say what nine is").
+- No riddle lines. Do not offer a line the reader has to decode.
+- Remy wrote the list and ran the eleven. Cal approved without looking; his fault is not looking, and he never says a line was his.
+- An echo of a lead's own phrase can outrank a speaker's usual voice (Gil's “I'll handle it”; ch 25 “That is our deal.” from ch 16).
+- Kevin's scene at the car in ch 23 stays; ch 27, 31 and 33 depend on it.
+- "For a while" and "for some time" are overused (pass of November 20: 56 found, 33 cut, 23 kept where the length of time is the content; list in `claude/for-a-while-pass-2026-11-20.md`). Do not add more; "looked at me" needs no duration.
+- Do not say how long a thing took every time (Todd, November 19: "we don't need to say how long every time", after cutting "in about a minute" from ch 27; ch 26 already says it once). One mention of a duration is enough; do not repeat it when the fact comes up again, and do not add new ones by habit.
+
+## Procedure for each note (verified November 18)
+
+1. Read the selected block in the manuscript doc and work out the exact words from the range in the viewer state (0-indexed characters). If the viewer's rev or edits number is higher than the last write, read the changes since that rev first.
+2. A "cut" or a change with no selection, a zero-width cursor or no range: ask which, with numbered choices. An "add" with a block selected means add to that block, in that speaker's mouth (November 19: “You made plans?” was Jo's, not Cal's). A replacement line sent with a block selected and no range: ask which words it replaces; do not replace the whole block (November 19, the "best view" line). When a typed replacement would delete something that matters, ask first.
+3. His own edit: apply it and confirm in one line, without quoting it back (November 19). Cal's lines lose contractions; say so when that changed his words.
+4. A question, "maybe" or "something like": write `claude/proposals-chNN-topic-DATE.md` (Last updated, Status OPEN) and an OPEN entry in the log, then give numbered options with a pick and why. Change nothing until he picks. On apply, mark both DONE or CLOSED.
+5. Every accepted change goes to the chapter file, the Vellum book and the manuscript doc, then the doc's one "Last updated" header and a log entry, newest first.
+6. Take the time for the log and the header from the timestamp on Todd's message. Claude's own clock drifted 50 minutes ahead on November 18.
+7. Reply with the manuscript link. Say the AI-tell check was done and what facts were checked.
+
+## Tools, verified November 18
+
+- Folder: `$HOME/mnt/NobodyMarriesTheList` through device_bash. Edit with a short python read-modify-write and `assert s.count(old)==1`. Chapter files use straight apostrophes, curly double quotes, `*italics*`, `***` breaks.
+- Vellum: open `/Users/toddhoff/NobodyMarriesTheList/Nobody Marries the List.vellum`; the handle is `nobody-marries-the-list-1`. If a call says "No open document for handle", open again (same handle; undo history and saved versions are then void).
+- Vellum, a unique string: `find-text-in-book` to confirm one match, then `replace-text-in-book` (curly quotes and apostrophes in the replacement). It matches across a paragraph break written as a space; do not replace across one.
+- Vellum, paragraphs (`set-element-text`, version from `get-element-text` or the last set result): to add a paragraph, insertAfter the text run with text that begins with a newline; to delete one, empty the text run and its following paragraph-break run in the same call (emptying only the run leaves an empty paragraph). Run ids shift by 2 per paragraph. A replace-text call makes a saved version stale; `undo` brings the old version back. `get-element-text` costs about 45k tokens a chapter, so use it only when a bare line is not unique. `replace-text-in-book` cannot make a paragraph (November 19: a newline in it becomes a line feed inside the paragraph, and U+2029 arrives as a space). To check a result without a full read, device_bash can unzip the .vellum file and search `content.vellumcontent` as UTF-16; real paragraph breaks there are U+2029.
+- Manuscript doc: container `{"kind":"project","id":"53ef291e-6290-46bd-b8c9-7af207a7e1f0"}`, ref node `c805f203-b28b`, engine `prose`. Each op needs `"op"` (not "kind"): `{"op":"replace","target":{"kind":"find","text":…},"with":{"from":{"kind":"inline","content":…},"as":"text"}}`. Whole blocks: target `{"kind":"blocks","ids":[id]}` with `ifHash`, `"as":"markdown"`. The header block is `m939yffkf2q.96631`. Doc text has straight apostrophes and curly double quotes.
 
 ## Tool notes to re-test
 

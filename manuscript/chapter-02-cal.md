@@ -4,15 +4,15 @@
 
 ~~2. Age 30 to 36~~
 
-I have turned my phone face down on a table once in my life. It was 8:45 on a Thursday night in May. I wanted another forty-five minutes with her.
+I have turned my phone face down on a table once in my life. It was at 8:45 last night. I wanted another forty-five minutes with her.
 
-The forty-five minutes is not rudeness. It is a test condition. Same bar, same table, same order, same length. By minute forty I know. At forty-five Remy sends the car and a nine o'clock that does not exist, which hurts nobody, because nobody is told.
+The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At forty-five Remy sends the car and a nine o'clock that does not exist, which hurts nobody, because nobody is told.
 
-Remy wrote the list too. A woman at the bar that night had called it she. Our users split about evenly between she and he. I built it, so I call it it.
+Remy wrote the list too. A woman at the bar had called it she. Our users split about evenly between she and he. I built it, so I call it it.
 
 In April I asked it to read fourteen years of my history and describe the woman I would choose. It took nine seconds and came back with twelve lines. I read them. They were right. I approved them.
 
-The woman across from me fit none that I could see.
+The woman across from me failed every line I could check from my chair.
 
 She was beautiful. The list never used the word. It asked for tall and thirty-six and well dressed, which I had assumed added up to it. She had dark hair tied back for work and coming loose from it, brown eyes that went straight at whatever she was looking at, and a wide mouth that had not decided yet whether I was funny. She had been in the sun. She wore no makeup that I could find. I looked.
 
@@ -40,13 +40,13 @@ I did not have an answer. Remy does not show its work unless you ask. I had not 
 
 I was forty-one. My daughter was eighteen. The bottom of the range was halfway between us, to within six months.
 
-She slid the card back with two lines on it, both crossed out. She was forty-four. She had gray coming in over her left ear that she had done nothing about and lines at the corners of her eyes from years of looking at things in full sun. On a billboard we take those out first. When she smiled, they went deeper. I looked at them more than at anything else in the bar. I had specified against all of it. Sitting there, I could not have told you why.
+She slid the card back with two lines on it, both crossed out. She was forty-four. She had gray coming in over her left ear that she had done nothing about and lines at the corners of her eyes from years of looking at things in full sun. On a billboard we take those out first. When she smiled, they went deeper. I looked at them longer than I look at anything that is not a screen. She did not match my list at all. I was starting to suspect the list.
 
 My watch tapped my wrist. *Heart rate 104. No workout detected.*
 
 It looked like a conventional steel watch. Two hands, silver dial, no visible complications. The case was machined from a single block of titanium, and the movement was something our hardware group had spent two years developing. The dial was a layered sapphire display, invisible until Remy needed it. Then the hands moved aside, and information appeared beneath the surface, suspended inside the watch. It ran on a combination of wrist-generated energy and a miniature reserve cell. I had never plugged it in. I did not even know where the charging port was.
 
-I put my hand in my lap.
+I put my watch hand in my lap, where she could not read it.
 
 At 8:31 she had corrected my card in pencil. She had been right about every line she touched. I did not know what she would do with my pulse.
 
@@ -86,13 +86,13 @@ She frowned at me. It was the first time that night she had not followed somethi
 
 “Back to who? It was hers.”
 
-I ran it anyway. I cannot not. A dead man's coat. An envelope nobody living knew about. No camera, and a crew that works for her. The odds that anyone ever asks her about that money are zero. Of the great many people I know, several of them on my board, I could not name five who would have skipped the calculation.
+I ran it anyway. I cannot not. A dead man's coat. An envelope nobody living knew about. No camera, and a crew that works for her. The odds of anyone ever asking her about that money were zero. Of the great many people I know, several of them on my board, I could not name five who would have skipped the calculation.
 
 She had not skipped it. She had never run it.
 
 My watch tapped me again. I took it off and put it in my pocket.
 
-It had done it twice. I could guess the number without it.
+The watch had tapped me twice. I could guess the number without it.
 
 “Does that happen often?” I said. “I mean the money.”
 
@@ -110,7 +110,7 @@ By then she had put a second twenty on the table. A third came later. Nobody bri
 
 “The last one. What did she do?”
 
-“She asked whether I would consider rehoming Pancake.”
+“She asked whether I would consider rehoming my dog.”
 
 “On a first date!”
 
@@ -124,7 +124,7 @@ I did not tell her that he can no longer manage the last three steps to my door,
 
 “I'm not good with dogs,” Jo said. “I got bit on a job when I was twenty-six. Keep him behind a railing.”
 
-I waited for the rest. I had heard the rest at minute thirty-one.
+Not another one. I waited for the rest.
 
 “You would have asked what she asked.”
 
@@ -132,7 +132,7 @@ I waited for the rest. I had heard the rest at minute thirty-one.
 
 The woman at minute thirty-one had told me she loved dogs. She had two. She wanted mine gone because he is old and he sheds.
 
-I had nothing in fourteen years to file that under.
+I had nothing to file that under.
 
 “The things you sent your mother,” she said. “What were they?”
 
@@ -140,7 +140,7 @@ I had nothing in fourteen years to file that under.
 
 “By who?”
 
-“Someone good at it chose them.”
+“Someone good at choosing.”
 
 “Where are they now?”
 
@@ -170,7 +170,7 @@ She did not say anything kind. I was grateful. People say kind things to me and 
 
 “You'll want to pick that one up yourself.”
 
-I went through who I could send. My assistant would have a firm by nine the next morning. It would be a good one. It would pack a kitchen in an afternoon. I tried to think what I would tell it to keep. I had lived in that house for eighteen years and eaten dinner in that kitchen most every night. I could not name one dish.
+I went through who I could send. My assistant would have a firm by nine the next morning. It would be a good one. It would pack a kitchen in an afternoon. I tried to think what I would tell it to keep. I had lived in that house for eighteen years and eaten dinner in that kitchen almost every night. I could not name one dish.
 
 I looked at the card. I squared it to the edge of the table. She watched me do it.
 
@@ -188,7 +188,7 @@ She was smiling when she said it. I had been waiting since minute thirty-eight t
 
 “The daughter who named Pancake,” she said. “How old is she now?”
 
-“She is eighteen. Her name is Abby. She got into Cal Poly for architecture. She came off the waitlist.”
+“She is eighteen. Her name is Abby. She got into Cal Poly for architecture.”
 
 I had said that sentence four times that week, once in a board meeting. At that table my eyes filled. I felt it start and could not stop it, the way you cannot stop a sneeze.
 
@@ -238,7 +238,7 @@ I took it. “Janice.”
 
 “Calvin. Are you hurt?”
 
-“No.”
+“Not that I can find.”
 
 “Your car has been at the curb for an hour and forty minutes. Remy thinks you've been taken.”
 
@@ -252,7 +252,7 @@ There was a pause. In the seventeen years Janice has worked for me, I have heard
 
 “With the same woman.”
 
-“Yes.”
+“You sound surprised.”
 
 She paused again. That made six.
 
@@ -284,9 +284,9 @@ The truck was on Minna Street in a yellow zone, a pickup with a steel rack over 
 
 “It's my father's. He handed me the keys and the work.”
 
-She got her keys out. We were standing closer than the table had let us. The top of her head came to my collarbone. I knew how tall she was to the quarter inch because I had put my hand on her hair to find out. I could still feel her hair in my palm.
+She got her keys out. We were standing closer than the table had let us. The top of her head came to my collarbone. I knew how tall she was to the quarter inch because I had put my hand on her hair to find out.
 
-I wanted to put my hand back where it had been. I put it in my pocket instead, on the watch.
+I wanted to put my hand back on her hair. I put it in my pocket instead, on the watch.
 
 “I am supposed to ask you to text when you are home.”
 
@@ -294,7 +294,7 @@ I wanted to put my hand back where it had been. I put it in my pocket instead, o
 
 “Why do that?”
 
-“Because you're a man I'd never met.” She said it without heat. “She didn't need the picture. She drives under it.”
+“Because you're a man I'd never met.” She said it without heat. “My sister didn't need your picture. She drives under your billboard.”
 
 It was a sound procedure. I had come with a car at minute forty-five and a call that would get me out. I had not thought of myself as the risk at that table.
 
@@ -316,7 +316,7 @@ I did not go to the car. It had been out front since 8:45. I stood in the alley 
 
 ***
 
-We were on 280 before I turned the phone over.
+The car was on 280 before I turned my phone face up.
 
 ```
 REMY · 11:49 PM
@@ -346,12 +346,12 @@ Each of the three matched all twelve lines I had approved. I did not ask for the
 
 I had not been inside that house in seven months. I had just agreed to stand in front of that house in seven hours.
 
-I had asked for the first opening because it was the soonest I could see her again. I pictured the walk up to my mother's front door and got as far as the door. My mouth went dry. I put it down to the third drink.
+I had asked for the first opening because it was the soonest I could see her again. I pictured the walk up to my mother's front door and got as far as the door. I felt a sudden, quiet panic. I put it down to the third drink.
 
-I took her card out of my shirt pocket. There were two lines on the back in carpenter's pencil, both struck. I tried the second one with my thumb. It stayed.
+I took her card out of my shirt pocket. There were two lines on the back in carpenter's pencil, both struck out. I tried the second one with my thumb. It stayed.
 
 I called Dawn Pruitt at midnight. I got her machine.
 
-The reservoir was going by on the right, flat and black.
+The reservoir was going by on the right, dark and stirred by the wind. It had been still for as long as I could remember. So had I.
 
 “Two of the twelve are wrong so far,” I said. “She says the house is a job. I would like to take her to dinner.”

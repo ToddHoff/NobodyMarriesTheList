@@ -84,7 +84,7 @@ He stood on that for a while.
 
 “And then you put on a dress,” he said.
 
-“And then I put on a dress.”
+“And I look good in the dress.”
 
 “I did not say anything about your dress at the door,” he said. “Nothing I had was good enough.”
 
@@ -292,7 +292,7 @@ Denise put her pen down.
 
 “I told him at dinner I'd moved a dentist's office. An hour later he was still on it.”
 
-She looked at me for a while. She has been looking at me like that since she could stand.
+She looked at me. She has been looking at me like that since she could stand.
 
 “Did he kiss you?”
 

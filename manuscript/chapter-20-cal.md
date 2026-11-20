@@ -126,7 +126,7 @@ There were three coffees. She had planned for me. Mine had milk and sugar in it.
 
 Before she went in, she stopped at the truck and asked Vili how Burlingame had gone on Monday. He told her forty minutes late and a woman who wanted every lamp wrapped twice. She asked him two more questions about Burlingame. She did not ask him one about Hawaii.
 
-She had driven forty minutes on a Saturday to see whether the business ran without her sister. It did. She looked at the truck for a while, then at the house. Then she went in.
+She had driven forty minutes on a Saturday to see whether the business ran without her sister. It did. She looked at the truck, then at the house. Then she went in.
 
 Jo came out to the atrium with tape on her wrist.
 
@@ -174,7 +174,7 @@ I could have gone to the living room. I told myself there was no chair left in t
 
 “Six years of MILK.”
 
-It was the second time I had heard that sentence in a week. Her sister had said the other one.
+It was the second time I had heard that sentence in a week. Jo had said the other one.
 
 “Did you ride it?” Denise said. “The blimp.”
 
@@ -238,7 +238,7 @@ I wanted to go out through the screen and sit down on the bench between them. I 
 
 I had been in the water since six, failing to float. I had thought she was up on the lanai the whole time, watching me fail. She had been asleep.
 
-Denise did not say anything for a while. Then she said, “Mom would've called that a sign.”
+Denise did not say anything. Then she said, “Mom would've called that a sign.”
 
 Jo did not answer that. Denise let it go.
 
@@ -260,7 +260,7 @@ It took Jo a while.
 
 “Nobody said the HOUSE.”
 
-I had a list for a wife. I had a plan to have one before Abby left. Eleven women had been on that plan. I had never heard any of them say the word to anybody. My watch tapped again, face in, against the bone of my wrist. I could feel it counting.
+I had a list for a wife. I had a plan to have one before Abby left. Eleven women had been on that plan. I had never heard any of them say that word to anybody. My watch tapped again, face in, against the bone of my wrist. I could feel it counting.
 
 Neither of them said anything after that. Pancake got up off my feet and went to the screen and put his nose against it.
 
@@ -288,7 +288,7 @@ At 11:45 I walked Denise to her car. She put the tote on the passenger seat and 
 
 It was true. Remy had a plan for what came after. I had not read it. What I had was a house to empty and two Saturdays to empty it in, the fifteenth and the twenty-second. Jo had paying loads on the first and the eighth. When it was empty, there would be nothing in it that needed a mover.
 
-She looked at me for some time. She has her sister's eyes. Hers move more.
+She looked at me. She has her sister's eyes. Hers move more.
 
 “Figure it out,” she said, and got in.
 
@@ -316,7 +316,7 @@ She poured. I waited for it.
 
 “You've never asked. Every time, you asked me what to send.”
 
-“I am asking now.”
+“I did not care before.”
 
 She was quiet long enough that I looked at the screen to see whether the call had dropped. It had not. Across the street Vili came out of my mother's house with a lamp in each hand and looked at my car.
 
@@ -356,7 +356,7 @@ I ran the seven. I could not see their faces. Every one of them was the same wee
 
 “She stayed in the hall until I had built them.”
 
-Dawn did not say anything for a while. I heard her set the cup down on something hard.
+Dawn did not say anything. I heard her set the cup down on something hard.
 
 “Which of the seven ever taped your thumb?”
 
@@ -402,7 +402,7 @@ I did not know what to make of that either.
 
 “In my car. Across the street from my mother's house.”
 
-“Get out of the car.”
+“Go figure it out.”
 
 Then she was gone. It was 11:58. I sat in the car with the windows up until I could not breathe in there. Then I went back across the street.
 
@@ -432,7 +432,7 @@ She looked at the frames instead of me. There was sweat at her hairline. By noon
 
 “You went gray.”
 
-“I went gray,” I said.
+“That was the truth,” I said. “It was close. Your Dramamine saved the day.”
 
 One corner of her mouth went up. She got it back down. She put the pencil behind her ear.
 
@@ -442,7 +442,7 @@ One corner of her mouth went up. She got it back down. She put the pencil behind
 
 “I'll tell you when.”
 
-I already owed her half a linguiça sandwich. I put this one under it.
+I already owed her half a linguiça sandwich. I added this one to it.
 
 Vili came through the far end of the hall with the dolly, looked at the two of us, and went out again the way he had come. I wanted to kiss her. She was on a job. Her crew was in the next room. She had just told her sister she would not marry a house. I did not.
 
@@ -484,7 +484,7 @@ Abby lifted the kite boy off his nail. She looked at him for a while.
 
 “Did you want to know?” Jo said.
 
-“No.”
+“Not so much.”
 
 “Did it work?”
 
@@ -506,7 +506,7 @@ He stayed.
 
 A week ago I found the scar on the back of her calf. She got down on her knees on the floor eighteen inches from Pancake, with her back half to him so that she could see the grout. She tore off a length of green tape, wrapped it around her fingers sticky side out and went over the floor with it, square by square, lifting the slivers out of the grout so he would not cut a foot. When the tape was full she folded it on itself and tore another. She did not look up at me.
 
-I did not say anything. If I had, she would have had to answer me.
+I did not say anything. A dog put eleven stitches in that leg, and she was on her knees protecting Pancake.
 
 She picked up my photograph out of the glass and held it up to me from the floor.
 
@@ -514,7 +514,13 @@ She picked up my photograph out of the glass and held it up to me from the floor
 
 “Blue,” I said.
 
-Abby looked at me.
+Abby still had the kite boy in her hands.
+
+“Then this is the only one of you left,” she said.
+
+“That is not me.”
+
+“I'm keeping him anyway.”
 
 ***
 
@@ -540,7 +546,7 @@ She hung the robe back on its hook over the marks.
 
 “Will you let me do yours?” I put my finger on her nine, in my mother's ballpoint.
 
-“I'm eighteen. I'm done growing.”
+“I'm eighteen. I've grown up.”
 
 I could have found out where I was for every one of her lines. It is all on a calendar. Janice would have it by the end of the day. I did not need Janice for her nine. On most days in 2017 I was somewhere with a podium.
 
@@ -579,4 +585,4 @@ I got down on the floor beside her. The slab was cool through my pants. She move
 
 “Lower,” she said.
 
-I held it lower.
+I did not disappoint her.

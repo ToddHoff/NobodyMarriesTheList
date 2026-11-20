@@ -36,7 +36,7 @@ I had already sent one. I typed it with my thumbs in nine seconds, including the
 
 She did not answer it. For eleven minutes I looked at the phone, while my watch reported twice.
 
-I read her five words as a spec. There was a day and an item. There was no end time. On the bench she had told me I was done at eleven. I had stayed until the door came down on the truck. Her crew eats at eleven. If I brought a lunch, I would be there at eleven to eat it. She was telling me to stay. I looked for another reading for some time and did not find one.
+I read her five words as a spec. There was a day and an item. There was no end time. On the bench she had told me I was done at eleven. I had stayed until the door came down on the truck. Her crew eats at eleven. If I brought a lunch, I would be there at eleven to eat it. She was telling me to stay. I looked for another reading and did not find one.
 
 My own four words were harder to account for. I had kept her count since the bar without being asked. At 9:21 I had meant her to see that I kept it.
 
@@ -120,7 +120,7 @@ I held up the bag.
 
 “I owe you half a sandwich. I did not know which half, so it is a whole one.”
 
-She came down the steps then. She took the bag, opened it and looked in for some time.
+She came down the steps then. She took the bag, opened it and looked in.
 
 “Where did you get this?”
 
@@ -188,9 +188,9 @@ There was an old man in a kitchen chair on the dock, in the shade of the door. S
 
 “Clients bring lunch now?”
 
-“This one did.”
+“He's paying off half of one of your sandwiches. He's behind.”
 
-He looked at me for a while. I am looked at a good deal, usually by people deciding whether I am him. He was not deciding that. He looked at my shoulders and then at my hands, in that order.
+He looked at me. I am looked at a good deal, usually by people deciding whether I am him. He was not deciding that. He looked at my shoulders and then at my hands, in that order.
 
 “Can he carry?” he asked her.
 
@@ -210,7 +210,7 @@ He turned to me. “Those your boots?”
 
 “Two.”
 
-The boots were Janice's work. The blisters were mine, one on each heel.
+The boots were Janice's work. The blisters were mine.
 
 He pointed the tide book at a ramp lying along the edge of the dock. It was fourteen feet of aluminum that belonged in a slot under the white truck.
 
@@ -346,7 +346,7 @@ In the first version she heard from a stranger at my office that it was not him.
 
 “Six.”
 
-She was not smiling this time. Then she was, a little, at one corner. I had been in her yard for twenty-six minutes. I had been wrong three times. My watch had reported four. I did not want to go.
+She was not smiling this time. Then she was, a little, at one corner. I had been in her yard for twenty-six minutes. I had been wrong three times. I did not want to leave.
 
 I opened the car door.
 
@@ -358,7 +358,7 @@ I opened the car door.
 
 “I told you I would not ask again.”
 
-I wanted to ask. I had wanted another evening since 8:45 on the seventh, when the car came and I stayed where I was. I could not tell whether her question was a test, or which answer would pass it. I did not have many promises out to her. I was not going to break one in her yard with her father on the dock. I stood with my hand on my own car door and did not get in.
+I wanted to ask. I had wanted another evening since 8:45 on the seventh, when the car came and I stayed where I was. I could not tell whether her question was a test, or which answer would pass it. I had made her one promise. I was not going to break it in her yard with her father on the dock. I stood with my hand on my own car door and did not get in.
 
 She looked at me for three seconds. I counted. She took the pencil from behind her ear, for no reason I could see, and put it back.
 
