@@ -2,9 +2,9 @@
 
 **Cal**
 
-I woke in my old bed with my feet past the end and Jo's hand on my back.
+On Sunday I woke in my old bed with my feet past the end and Jo's hand on my back.
 
-The room had gone gray at the slider. I did not know what time it was. My watch was face down on the desk where I had put it. I did not reach for it. Pancake was standing in the doorway looking at me. He does not need a watch. When he stands in a doorway like that, it is after five.
+It was getting light at the slider. A mourning dove was calling from the neighbor's roof, low, the same call again and again. I did not know what time it was. My watch was face down on the desk where I had put it. I did not reach for it. Pancake was standing in the doorway looking at me. He does not need a watch. When he stands in a doorway like that, it is after five.
 
 I lay still. Her hand was heavier than it is when she means it. She was asleep. Her knee was against the back of mine. Her hair was across my neck. It smelled like my mother's dryer sheet. The night had come in every slider she opened and was still in the house. I wanted to turn over. I wanted to put my mouth on the place under her ear and wake her up that way. I did not move, because if I moved she would take the hand back.
 
@@ -28,7 +28,7 @@ Abby's going-away party was at five, at X's house in Menlo Park. Abby was leavin
 
 I had meant to ask Jo to come. There had not been a minute on Saturday when she was not on a job, except the ones after eight. I had not used those for asking.
 
-When we got back she was sitting on the front step in her crew shirt from Saturday, with her boots laced and the cooler beside her and her phone in her hand. She had found the last plum. She held it up to me. I shook my head. She ate it.
+When we got back she was sitting on the front step in her crew shirt from Saturday, with her boots laced and the cooler beside her and her phone in her hand. She had found the last plum. She held it up to me. I shook my head. She bit into it.
 
 “My father's bringing Owen home at noon,” she said. “Kevin gets him at four.”
 
@@ -280,7 +280,7 @@ At seven Stephanie cut the cake. It was green and gold, with CAL POLY on top in 
 
 Her friends looked from her to Jo. Abby did not explain it.
 
-Jo was standing beside me with her shoulder against my arm, laughing. The girl from the front door had her phone on the two of us. She was not taking it for Abby. Abby was at the other end of the table with the knife.
+Jo was standing beside me with her shoulder against my arm, laughing. The girl from the front door had her phone on the two of us. She was not taking the picture for Abby. Abby was at the other end of the table with the knife.
 
 I could have asked the girl to delete it. It was my daughter's party. The girl was a guest at it. I did not want to be the man who took her phone. I let her have it.
 

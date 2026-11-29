@@ -92,9 +92,11 @@ At the counter I asked for sausage and egg on a sweet roll. I may have pointed. 
 
 I had one sentence ready for when I handed her the bag. I worked on it from the bakery north and said it out loud twice in the car. At the bar I had waited most of an hour to see her smile a second time. I wanted it sooner this time.
 
-Her yard is at the end of a street of warehouses, under the hill. That morning I could read every white letter on it: SOUTH SAN FRANCISCO THE INDUSTRIAL CITY.
+Her yard is at the end of a street of warehouses, at the foot of the hill. That morning I could read every white letter on it: SOUTH SAN FRANCISCO THE INDUSTRIAL CITY.
 
 She was on the loading dock with her back to me, pulling a strap tight across a stack of pads. She put her whole weight into it. Her hair was coming out of its tie, the pencil behind her ear.
+
+There was an old man in a kitchen chair on the dock, in the shade of the door. Somebody had carried that chair out for him once. Nobody had carried it back. He had a tide book the size of a deck of cards open on his knee, and he watched me come in from the gate. I took him for her father.
 
 *Heart rate 101.* I let it report. I had decided the data was useful.
 
@@ -180,9 +182,7 @@ She let go sooner than she had on Saturday. I noticed, which I think she meant m
 
 I had kept her green tape on that thumb until it came off in the shower on Monday morning. I did not tell her that.
 
-There was an old man in a kitchen chair on the dock, in the shade of the door. Somebody had carried that chair out for him once. Nobody had carried it back. Over a tide book the size of a deck of cards, open on his knee, he had been watching me since the gate.
-
-“Jo. Who's this?”
+“Jo,” the old man said. “Who's this?”
 
 “A client, Dad.”
 

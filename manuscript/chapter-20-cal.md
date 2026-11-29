@@ -32,7 +32,7 @@ Janice took her glasses down and folded them. She does that when she is pleased 
 
 “She did not tell me.”
 
-“She told me.” She put a folder on my desk. “Nine o'clock.”
+“She told me.” She put a folder on my desk. “Your nine o'clock.”
 
 Abby has told Janice things first since she was twelve. Janice tells me what she decides I need to know. I have never asked her what she leaves out.
 
@@ -52,7 +52,7 @@ Jo did not write on Thursday. I had not expected her to. She had three days of w
 
 At 8:52 on Friday night my phone lit up.
 
-*Tomorrow, 7. It's going to be hot. Pancake gets the hall. It's the coolest room.*
+*Tomorrow, 7. It's going to be hot. Pancake gets the hall. It's the coolest place in the house.*
 
 I read it three times. She had been thinking about Pancake.
 
@@ -148,9 +148,17 @@ She sat down on the bench in the shade with a tote bag and a calculator, took a 
 
 At eleven Jo called lunch. She went out to the bench. Denise was on my end.
 
-I took my lunch to the kitchen counter by the slider. The slider was open for the air, with the screen shut. Pancake came and lay on my feet. From the counter I could see the backs of their heads and hear every word.
+I took my lunch to the end of the hall and stopped with my toes at the strip of aluminum where the kitchen starts. I could not go in.
 
-I could have gone to the living room. I told myself there was no chair left in the living room, which was true. I told myself my lunch was on the counter, which was also true. I stayed at the counter because I wanted to know what she would say about the trip when I was not there to hear it.
+My mother's chair is the one that faces the hall. I carried every report card I ever got down this hall to that table. She watched me walk the last fifteen feet. I watched her face.
+
+The chair was not pushed in all the way. It stood out from the table about the width of a hand, the way a chair is left by someone who means to come back to it. Jo's crew had gone through that kitchen for water every Saturday since May. Nobody had straightened it.
+
+I felt I had unfinished business with my mother in that room. I was not ready for it. I stayed on the carpet with my sandwich.
+
+The slider was open for the air, with the screen shut. Pancake came and lay on my feet. From the strip I could see the backs of their heads and hear every word.
+
+I could have gone to the living room. I told myself there was no chair left in the living room, which was true. I told myself I could not eat in the kitchen, which was also true. I stayed at the strip because I wanted to know what she would say about the trip when I was not there to hear it.
 
 “Start at the plane,” Denise said.
 
@@ -242,7 +250,7 @@ Denise did not say anything. Then she said, “Mom would've called that a sign.�
 
 Jo did not answer that. Denise let it go.
 
-Jo has told me about her mother once, on the first night, in two sentences. Denise said one in thirty seconds and went on to the next thing.
+Jo has told me about her mother once, on the first night, in two sentences. Denise brought her up without slowing down and went on to the next thing.
 
 “You sent me the house,” Denise said.
 
@@ -286,7 +294,7 @@ At 11:45 I walked Denise to her car. She put the tote on the passenger seat and 
 
 “I do not know.”
 
-It was true. Remy had a plan for what came after. I had not read it. What I had was a house to empty and two Saturdays to empty it in, the fifteenth and the twenty-second. Jo had paying loads on the first and the eighth. When it was empty, there would be nothing in it that needed a mover.
+It was true. Remy had a plan for what came after. I had not read it. What I had was a house to empty and two Saturdays to empty it in, the fifteenth and the twenty-second. Jo had paying loads on the first and the eighth. When the house was empty, there would be nothing in it that needed a mover.
 
 She looked at me. She has her sister's eyes. Hers move more.
 
@@ -462,9 +470,9 @@ Abby looked at her for a second. Then she smiled with her whole face. I had not 
 
 “My father used his hand,” Jo said.
 
-They were in the atrium for ten minutes. Abby told Jo she moves into her dorm at Cal Poly on the eighteenth of August, for architecture. I had it as September. It was on my refrigerator. I had not read it. It was twenty-four days.
+They were in the atrium for ten minutes. Abby told Jo she moves into her dorm at Cal Poly on the eighteenth of August. I had it as September. The form was on my refrigerator. I had not read it. It was twenty-four days.
 
-She wanted to know about the house. Abby was going to study houses for five years. Jo had been carrying everything out of them for twenty. Jo showed her where the posts carry the roof and where the beams run out past the windows. She told her the heat was hot water in copper pipes in the slab, so never to let anybody drill the floor.
+She wanted to know about the house. Abby was going to study architecture for five years. Jo had been carrying everything out of houses for twenty. Jo showed her where the posts carry the roof and where the beams run out past the windows. She told her the heat was hot water in copper pipes in the slab, so never to let anybody drill the floor.
 
 “Grandma said the floor was warm in winter,” Abby said. “I used to lie on it.”
 
@@ -577,7 +585,7 @@ I stood in the hall with the phone.
 
 *Removed,* the screen said. *One item remains. Review?*
 
-I did not open it. I knew what it would show me. It would show me eleven women and four point one months, and the plan it had made from them, and where I was in it. I put the phone in my pocket.
+I did not open it. I knew what it would show me. It would show me eleven women and four point one months, and the plan Remy had made from them, and where I was in it. I put the phone in my pocket.
 
 Jo was still on the hall floor with a flashlight, lying almost flat, sighting along the grout for anything that caught the light. Pancake was lying where she had told him to.
 

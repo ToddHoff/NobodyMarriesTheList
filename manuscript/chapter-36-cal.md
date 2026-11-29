@@ -48,7 +48,7 @@ She wrote my name on the third line and my number beside it, from memory. On the
 
 That night I made a contact for the front office of Owen's school and set my phone so that four numbers could reach me at any hour: Jo's, Abby's, Owen's and that one. On Friday I drove to the school from my office and from my house and timed both. Remy would do nothing for any of them. I had set it that way in August.
 
-It moved against my leg again. I finished the sentence about the years.
+The phone moved against my leg again. I finished the sentence about the years.
 
 If I let it go, the school would call the fourth line. Denise was ten minutes from that school. Owen would be all right with Denise. If Janice had been in the wing, she would have answered it on the second ring. A car would have been at the school in twenty minutes with a nurse in the back seat. I would have come off at 10:45 and read her note about it in the car.
 
@@ -306,7 +306,7 @@ At 12:15 that afternoon I took his temperature again while he slept. The thermom
 
 “When I'm hot.” He shut his eyes. “She just feels.”
 
-I put the thermometer down. I put the back of my hand on his forehead. It was hot. I did not know what it was hot compared to. I left it there a while anyway. He let me.
+I put the thermometer down. I put the back of my hand on his forehead. It was hot. I did not know what it was hot compared to. I left my hand there a while anyway. He let me.
 
 I sat down on the floor with my back against the couch, at his feet. I put the thermometer, the box of Motrin, the basin and my phone in a row on the coffee table and squared them to the edge. A minute later I did it again.
 
@@ -346,7 +346,7 @@ After a while he turned back over.
 
 “I stopped at one minute and fifty-two seconds.”
 
-He thought about it. His lips were chapped. He knows it the way his grandfather knows the tide.
+He thought about it. His lips were chapped. He knows the talk the way his grandfather knows the tide.
 
 “That's the hour part,” he said.
 
@@ -482,7 +482,7 @@ I texted Jo one word, HOME.
 
 At 8:15 that night I sat down at my own kitchen table under the light. Pancake was asleep against the dishwasher.
 
-I carry blank cards now. Janice left me her file on August 28. That morning Jo, Vili and Manny moved her fourteen cabinets twenty-two feet, from her office into mine. Every card came out and went back in, in the same order. I watched all of it. There is a card in it for everyone I have met since 2009. There are two for Jo. There is one for Owen, from June, in Janice's printing, with her sevens crossed. I have not read it.
+I carry blank cards now. Janice left me her file on August 28. That morning Jo, Vili and Manny moved her fourteen cabinets twenty-two feet, from her office into mine. Every card came out and went back in, in the same order. I watched all of it. There is a card in the file for everyone I have met since 2009. There are two for Jo. There is one for Owen, from June, in Janice's printing, with her sevens crossed. I have not read it.
 
 For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better.
 

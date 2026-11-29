@@ -22,7 +22,7 @@ I hadn't booked it.
 
 I had gotten home late the night before. I didn't text him that I was in, because I didn't have his number. To Denise I texted one word, HOME. I left her row of question marks alone.
 
-When he booked it, I was lying in the dark, not sleeping. I was thinking about a hand on the top of my head and telling myself I was thinking about Pacifica.
+When he booked the job, I was lying in the dark, not sleeping. I was thinking about a hand on the top of my head and telling myself I was thinking about Pacifica.
 
 “Take Pacifica,” I told Vili. “You're lead. If the daughter wants the piano moved, she signs a change order first. It's not on the job.”
 
@@ -150,7 +150,7 @@ I took the sixteen-footer, which is the truck I keep back for estimates and smal
 
 I know how those go at seven in the morning. A son in the driveway with a key in an envelope, who wants a number by lunch so he can be on a plane by dinner. Eleven billion dollars gets the same number as a two-bedroom in Daly City. Somewhere around Redwood City I caught myself working out what I'd say to him first. I made myself do dump fees instead.
 
-The house was on West Remington Drive, a wide street with old trees and a church on the corner. It was one of the low glass ones with a flat roof that they built out there sixty-some years ago. I've cleared four of them. There was a black car at the curb with a driver in it.
+The house was on West Remington Drive, a wide street with old trees and a church on the corner. The house was one of the low glass ones with a flat roof that they built out there sixty-some years ago. I've cleared four of them. There was a black car at the curb with a driver in it.
 
 Cal Brennan was on the sidewalk in front of the house, with his back to it.
 
@@ -350,7 +350,7 @@ He didn't answer right away. He looked down the street, where he'd been looking 
 
 “I have Saturdays, seven to eleven. Everything else is booked through September.”
 
-“Four hours a week.” I did it in my head. “That's about a room a Saturday. Three bedrooms, two baths, a kitchen, a front room, a hall and a garage nobody has looked in. Call it ten Saturdays.”
+“Four hours a week.” I did it in my head. “That's about a room a Saturday. Three bedrooms, two baths, a kitchen, a living room, a hall and a garage nobody has looked in. Call it ten Saturdays.”
 
 “That is nine rooms.”
 

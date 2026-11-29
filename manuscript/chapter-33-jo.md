@@ -10,9 +10,9 @@ I like a kitchen by myself. Nobody asks me where to put anything. I do the high 
 
 Nobody talked to me. The fog never came off the hill. By the third cabinet I'd stopped seeing the plates and was seeing Pancake on a padded mat with his head tipped over, leaning it on my hand because he couldn't hold it up himself.
 
-I'd washed that hand twice since. There was still hair in it.
+I'd washed that hand twice since. There was still hair on it.
 
-I was on the counter with the top cabinet open when my phone went in my back pocket. It wasn't a number I had.
+I was on the counter with the top cabinet open when my phone buzzed in my back pocket. It wasn't a number I had.
 
 *This is Abby. I took your number out of Dad's phone while he was carrying box 7.*
 
@@ -48,7 +48,7 @@ On Wednesday she wrote again. I was on the dock pulling pads.
 
 I folded the pad in my hands wrong and had to do it over.
 
-When I got home from the yard the mail was on my counter. Denise had come by at lunch for a folder. She'd put it in two piles, bills on the left and everything else on the right.
+When I got home from the yard the mail was on my counter. Denise had come by at lunch for a folder. She'd put the mail in two piles, bills on the left and everything else on the right.
 
 On the left was a window envelope from my lender.
 
@@ -238,7 +238,7 @@ My hand on the latch was cold. Five weeks old. I'd had him on my shoulder that w
 
 It was on my counter, in his printing, under the bank's check. I'd read it three times and been furious at it three times.
 
-He'd known what I'd say because I'd already said it to him. Over a beer at the Oak, before he'd offered me a thing. On my father's dock, the Thursday he came about the truck. About the transmission, the week he found out. I've got it. Kevin heard it from a Costco. Vili hears it every morning.
+He'd known what I'd say because I'd already said it to him. Over a beer at Oak, before he'd offered me a thing. On my father's dock, the Thursday he came about the truck. About the transmission, the week he found out. I've got it. Kevin heard it from a Costco. Vili hears it every morning.
 
 Nobody had to ask me anything. They all knew the answer.
 

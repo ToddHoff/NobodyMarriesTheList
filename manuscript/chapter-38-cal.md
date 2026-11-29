@@ -6,7 +6,7 @@ The sixteen-footer was free on the twenty-third of October.
 
 Denise found the date in June. She went through the book with a fingernail on every Saturday from July to Christmas, and stopped at the one with nothing in it. She wrote WEDDING across it in pen. Then she called a family in Hillsborough and moved their three-bedroom to the Friday. Jo found out in September and did not speak to her until lunch.
 
-At 7:10 that morning Vili backed it down my drive in Woodside for the piano.
+At 7:10 that morning Vili backed the truck down my drive in Woodside for the piano.
 
 Abby had asked for it on a Sunday in September. She calls at ten on Sundays now, from her room in San Luis Obispo. I answer it myself.
 
@@ -218,7 +218,7 @@ When the truck was gone, Jo and I sat in the driveway in two lawn chairs from he
 
 I turned it over. The last number it had for me was at 4:03. It was a hundred and twelve.
 
-“That's higher than the Oak,” she said.
+“That's higher than at Oak,” she said.
 
 “The driveway is longer.”
 

@@ -80,7 +80,7 @@ I was at the house at 6:41 on Saturday morning with three lunches. I did not kno
 
 I put Pancake in the back yard and stood at the curb, where I could see down Remington.
 
-I had kissed her fifty-seven hours earlier. I can give you the place, and what she had made me eat first. Since Wednesday I had gone back over it in four meetings and in the car. Mostly I went back over her hand on my chest, and that she had to tell me to come down.
+I had kissed her fifty-seven hours earlier. I can give you the place, and what she had made me eat first. Since Wednesday I had thought about it in four meetings and in the car. Mostly it was her hand over my heart, and that she had to tell me to come down.
 
 I moved to the end of the driveway, where she would see me in her mirror before she saw the house.
 
@@ -100,7 +100,7 @@ I went to the cab. I was there before I had decided to move. She had the door op
 
 “It has 1,340 miles on it. It will not miss a headlight.”
 
-I looked at her anyway. She would not look at me. She was looking past me at my car, at whatever she had done to it. I did not turn around. Her hand went to the back of her head and came away. She glanced at her fingers. So did I. There was nothing on them.
+I looked at her. But she would not look at me. She was looking past me at my car, at whatever she had done to it. I did not turn around. Her hand went to the back of her head and came away. She glanced at her fingers. So did I. There was nothing on them.
 
 I let go of the door frame. It had left a line across my palm.
 
@@ -141,7 +141,7 @@ She looked at me for four seconds. Then she wrote on her clipboard for most of a
 
 I had said four things to her that morning. The last one was a count of lunches. I did not know which of the four she was writing down.
 
-The job that day was the front room.
+The job that day was the living room.
 
 I put blue on the couch and both end tables in under a minute. Once Vili and Manny took the couch out, the room answered my boots. Janice was right about that.
 
@@ -165,7 +165,7 @@ I could not answer. I put a second strip of blue on an end table that already ha
 
 “The guy who texts me would've had a paragraph about my driving.”
 
-“That one was not there.”
+“The one who texts you was not there.”
 
 She laughed. I felt it in my chest, where I had felt it at dinner. She took it for a joke about me. I let her.
 
@@ -189,7 +189,7 @@ She set it on the table and went out to the truck.
 
 I did not ask what she had been looking at. On the first Saturday my boots had stopped at the strip of aluminum. She had looked at me without asking.
 
-I opened it while she was gone. The cards were in my mother's hand, in blue ballpoint. In the top corner of each one she had written how many it served. On the older cards the number was 2. It had a line through it and a 1 beside it.
+I opened the tin while she was gone. The cards were in my mother's hand, in blue ballpoint. In the top corner of each one she had written how many it served. On the older cards the number was 2. It had a line through it and a 1 beside it.
 
 I left that house in 2003. I looked for a date on the corrections. Not one.
 
@@ -201,7 +201,7 @@ Jo was gone four minutes. When she came back she asked me whether the lamp was g
 
 ***
 
-When she called lunch at eleven, I followed her out to the bench in the atrium. It is a short bench. On May 16 her knee had been twelve inches from mine. That morning it was against it. Neither of us moved.
+When she called lunch at eleven, I followed her out to the bench in the atrium. It is a short bench. On May 16 her knee had been twelve inches from mine. That morning it was against mine. Neither of us moved.
 
 I sat very still, so that nothing I did would make her move it.
 
@@ -285,7 +285,7 @@ She was still looking at line six.
 
 “I don't do that,” she said. “Not to anybody.”
 
-I have fourteen pages, drawn up by a good firm, that are meant to say what she had just said. They are not as good.
+I have a confidentiality agreement, fourteen pages, drawn up by a good firm, that is meant to say what she had just said in seven words.
 
 She picked the clipboard up off the bench.
 

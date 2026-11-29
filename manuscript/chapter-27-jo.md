@@ -138,7 +138,7 @@ There were dogs everywhere, jumping down out of back seats all over the lot and 
 
 Cal knelt and unclipped Pancake. “Go on,” he said.
 
-Pancake went down the slope at a trot and straight into the water. When a wave came in, he ran from it up the sand with the wind blowing his ears inside out. When it went back out he went after it, barking. A spotted dog half his age came and ran it with him, and then a little white one that barked at both of them. The three of them went in and out with the waves over and over. Every few waves Pancake came back to Cal and leaned on his shins, soaking wet, and went again. He never went far from Cal.
+Pancake went down the slope at a trot and straight into the water. When a wave came in, he ran from it up the sand with the wind blowing his ears inside out. When it went back out he went after it, barking. A spotted dog half his age came and ran with him, and then a little white one that barked at both of them. The three of them went in and out with the waves over and over. Every few waves Pancake came back to Cal and leaned on his shins, soaking wet, and went again. He never went far from Cal.
 
 “He has not been on a beach since Abby was twelve,” Cal said.
 
@@ -160,7 +160,7 @@ Cal stopped and bent down at the edge of the wet sand. He rinsed something in th
 
 “My mother bought me a rock tumbler when I was nine. You can tumble glass in one, so I read about glass.”
 
-On a job, blue means it goes on my truck. I stood there with my sneakers in one hand and looked at it.
+On a job, blue means it goes on my truck. I stood there with my sneakers in one hand and looked at the glass.
 
 I took it and held it up to the bright place in the fog where the sun was. The light came through it, blue as the bay. Then I put it in the front pocket of my jeans.
 

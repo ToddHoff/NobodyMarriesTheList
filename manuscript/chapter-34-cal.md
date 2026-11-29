@@ -50,9 +50,9 @@ She went across the street and up the walk without waiting for me. I followed he
 
 ***
 
-She ran it from the middle of the floor. She did not route a single call through Vili. She called the item and looked at me. I said green or blue to her face. She said it back and wrote it down. The coffee maker: blue. The mixing bowls, nested by size, left of the stove, second shelf: green. The kitchen table, where my mother read my report cards: green. I had not decided that one until I heard myself say it.
+She ran the kitchen from the middle of the floor. She did not route a single call through Vili. She called the item and looked at me. I said green or blue to her face. She said it back and wrote it down. The coffee maker: blue. The mixing bowls, nested by size, left of the stove, second shelf: green. The kitchen table, where my mother read my report cards: green. I had not decided that one until I heard myself say it.
 
-The table under the globe lamp in the front room had sat with no tape on it since June 6. She did not call it. She did not look at it. At 9:20 I went in and put green tape on it myself. When I came back she had already written it down.
+The table under the globe lamp in the living room had sat with no tape on it since June 6. She did not call it. She did not look at it. At 9:20 I went in and put green tape on it myself. When I came back she had already written it down.
 
 The yellow telephone stayed on the wall. She did not call it. Neither did I.
 
@@ -98,7 +98,7 @@ It was the tenth Saturday of ten.
 
 Last Saturday she had gone into the house by herself at the end and stayed nine minutes. I had not known what she did in there. I stood in the atrium where she had left me and watched her through the window.
 
-I watched her go into the front room, where the three boxes were still on the hearth. She went into my mother's bedroom, and into mine, and into the hall bathroom, which had no door now. She opened every closet. She opened the oven. She opened the refrigerator.
+I watched her go into the living room, where the three boxes were still on the hearth. She went into my mother's bedroom, and into mine, and into the hall bathroom, which had no door now. She opened every closet. She opened the oven. She opened the refrigerator.
 
 In every room she stood in the middle of the floor for a while after she had opened everything. It was longer than the job took. The job took seconds. She stood in the middle of my old bedroom for a minute and forty seconds, with the clipboard against her leg and her face toward the window, without writing anything down. After three months of watching her, I could tell when she was looking for something. She was not looking for anything.
 
@@ -268,7 +268,7 @@ He went down the driveway and got in the cab. Manny was already asleep against t
 
 ***
 
-When I went back in she was in the front room.
+When I went back in she was in the living room.
 
 Nothing was left in it but the paneling and the globe lamp, hanging over a square of carpet darker than the rest, where the table had been since 1960. The sliders were open to the atrium. The hot air came through them and did not move.
 
@@ -596,15 +596,11 @@ She waited.
 
 “She told me she did not mind the music.”
 
-“Why Remy?” Jo said.
+“Why Remy?” Jo said. She tipped her head at the front door. “Remington?”
 
-“It is short and easy to spell.”
+“A reporter wrote that in 2014. I did not correct him. It is short and easy to spell.”
 
-She tipped her head at the front door. “Remington.”
-
-“A reporter wrote that in 2014. I did not correct him.”
-
-“You told the man in Tulsa,” she said. “I'm asking you.”
+“You're presenting,” she said. “I'm asking you.”
 
 I looked at the boxes with the blue tape on them.
 
@@ -636,7 +632,7 @@ Jo looked at the back of the card. There were nine lines on it now, in her capit
 
 At 5:52 that evening I locked the front door of my mother's house with my key. The shadow of the house was halfway across Remington. Next door Pat Dolan was in her front window, not pretending she was not watching.
 
-I had the yellow phone under my arm and the piano books in my other hand. Jo had the three blue boxes against her chest, with her clipboard on top. She had written something on it in the front room before we left and had not shown me.
+I had the yellow phone under my arm and the piano books in my other hand. Jo had the three blue boxes against her chest, with her clipboard on top. She had written something on it in the living room before we left and had not shown me.
 
 On the walk she stopped.
 

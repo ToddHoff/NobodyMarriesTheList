@@ -96,7 +96,7 @@ Then she crossed out *employees, agents* in her sentence and wrote THE COMPANY P
 
 “Your side's got a robot. Leave it.”
 
-It was no longer the same on both sides. I initialed her change.
+The sentence was no longer the same on both sides. I initialed her change.
 
 Section six was the number. I had copied it from the old one. *Two hundred and fifty thousand dollars for each breach, payable by either party.* She read it twice. She did not look up.
 
@@ -136,7 +136,7 @@ She sat on the tailgate and pushed one foot into a shoe.
 
 “They are supposed to pinch.”
 
-“They'll be all right by October,” she said. She took it off and put it back in the box.
+“They'll be all right by October,” she said. She took the shoe off and put it back in the box.
 
 On the first Saturday she had given my boots until August. They were all right by July.
 
@@ -214,13 +214,13 @@ She laughed. She put her hand over her mouth and laughed into it.
 
 “You may adjust the estimate.”
 
-She stood at the rail with the pad on her back and looked at the dry streak a while longer. I looked at her. A strand of her hair was stuck to the chalk on her cheek, where she had pushed it back with her hand. I took it off with one finger. She let me.
+She stood at the rail with the pad on her back and looked at the dry streak a while longer. I looked at her. A strand of her hair was stuck to the chalk on her cheek, where she had pushed it back with her hand. I lifted it off with one finger. She let me.
 
 Goat Rock is a hundred feet of sandstone at the end of the ridge, a mile from the road. We got there at 7:58, twenty minutes before the sun went down. Jo had been watching the light since the falls. Climbers rope up on the front. From the back there is a way to the top with hands and feet.
 
 She went first. I had planned to go first. She was at the top before I had decided where to put my second foot.
 
-At the top it was still warm. The sandstone had been in the sun all afternoon and gave the heat back through my jeans. The whole San Lorenzo Valley was below us, ridge after ridge of redwoods going down toward the sea, black green in the folds and gold on the open slopes where the grass had dried. To the south the long ridge of Ben Lomond Mountain blocked most of the ocean. Past its end Monterey Bay was clear, flat and pale, with Santa Cruz along the near edge. Farther out the fog lay on the ocean in a gray bank, low, under us. Two turkey vultures came along the face of the rock below our feet, rocking side to side, close enough that I could see their red heads. There was no sound but the wind in the dry grass.
+At the top it was still warm. The sandstone had been in the sun all afternoon and gave the heat back through my jeans. The whole San Lorenzo Valley was below us, ridge after ridge of redwoods going down toward the sea, black green in the folds and gold on the open slopes where the grass had dried. To the south the long ridge of Ben Lomond Mountain blocked most of the ocean. Past its end Monterey Bay was clear, flat and pale, with Santa Cruz along the near edge. Farther out the fog lay on the ocean in a gray bank, low, under us. Two turkey vultures came along the face of the rock below our feet, rocking side to side, close enough that I could see their red heads. There was no sound but the whisper of wings as they slipped through the sky.
 
 Jo stood at the edge with her hands on her hips. The wind put her shirt flat against her back. I wanted my hand there.
 
@@ -272,7 +272,7 @@ I have a word for most things. Since May I had been trying to find the one for t
 
 I had nothing written down. I bring a card to everything that matters and run what is on it until I know where each line will land. Everything I have said that mattered since 2009 I said first to Janice, or to a room, or to the mirror in a hotel bathroom. The only card I had on that rock was in my shirt pocket. It was hers. Seven of my lines were struck through on the back in her pencil.
 
-I could not run this one. She might laugh into her hand, as she had at the falls. She might say nothing at all, get up and drive me home down Skyline. I would sit beside her for forty minutes with it said. In May Remy had told me how long my relationships last. It was four point one months. It was twelve weeks to the day since the Oak. My pulse was in my neck. I put my hand on the rock beside her. It was still warm.
+I could not run this one. She might laugh into her hand, as she had at the falls. She might say nothing at all, get up and drive me home down Skyline. I would sit beside her for forty minutes with it said. In May Remy had told me how long my relationships last. It was four point one months. It was twelve weeks to the day since the night at Oak. My pulse was in my neck. I put my hand on the rock beside her. It was still warm.
 
 At 8:19 I tried the plain word. It held.
 

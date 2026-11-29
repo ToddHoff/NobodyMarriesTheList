@@ -60,35 +60,11 @@ My son talks to that thing every day. He tells it what he wants and argues with 
 
 “Owen.”
 
-“Fine. I'll show you,” he said. “You're not the client.”
-
-He had it up before I could say anything. He'd had it ready.
-
-“This is 2022. Minute nineteen. Everybody watches it.”
-
-I couldn't watch. I was in the middle lane on 101 behind the sixteen-footer. I listened. A big room, the kind that echoes even full. His voice, slower than it is at a curb. Then the phone in his hand, Remy, telling him to wait. Then nothing.
-
-“It froze,” Owen said. “Six thousand people.”
-
-I heard the room start to talk.
-
-Then Cal again, no louder. “There are six thousand phones in this room on our network. Put them face down on the floor. I will wait.”
-
-The room went quiet a little at a time, the way a crew does when they figure out the boss isn't kidding. Then a sound like the first of the rain on the roof of a truck.
-
-At the light at Mathilda I looked. He was in the middle of the stage with his own face forty feet wide behind him. His voice hadn't changed. The camera came in on the hand with the clicker in it. It had gone white across the knuckles.
-
-The demo ran. The room stood up.
-
-“He waited fifty-two seconds,” Owen said. “He didn't say anything the whole time.”
-
-The light changed.
+The app is dogs. It has every dog he has ever met, in order. For a kid whose mother isn't good with dogs, he has a list you have to scroll.
 
 “Vili says he has a dog that leaned on you.”
 
 “Vili talks. Pancake stays on his side of the door. You stay on yours.”
-
-The app is dogs. It has every dog he has ever met, in order. For a kid whose mother isn't good with dogs, he has a list you have to scroll.
 
 “You swear at his billboard every time we drive under it,” he said.
 
@@ -110,13 +86,13 @@ Two of the bags were folded over twice and creased. The third was rolled shut.
 
 “Which one's yours?” I said.
 
-He held up the rolled one.
+He held out the rolled one.
 
 “You made it.”
 
 “I made it at 5:40. It took nineteen minutes.”
 
-I opened it. I check his boxes, so I checked this. He had used about a yard of foil. Inside, everything was squared to the crust, with the tomato up against the bread.
+“Let me see.” I opened it. I check his boxes, so I checked this. He had used about a yard of foil. Inside, everything was squared to the crust, with the tomato up against the bread.
 
 “By eleven that slice is soup,” I said. “Next time butter the bread. Both pieces, out to the edge. It keeps the wet off.”
 
@@ -144,7 +120,7 @@ He opened his mouth and shut it.
 
 “All right,” he said.
 
-I'd done that number lying awake. That man brings three lunches when you tell him two. If Owen came home with anything, a glass of water or a turn with Pancake, I wanted it paid for before it was given.
+I'd done that number lying awake. That man brings three lunches when you tell him to bring two. If Owen came home with anything, a glass of water or a turn with Pancake, I wanted it paid for before it was given.
 
 He put out his hand to my son. Kevin taught Owen to shake, one pump, looking at the man.
 
@@ -172,7 +148,7 @@ I'd have bet the truck he would present to my son. Owen would have loved it. My 
 
 I'd said that five weeks ago, over a plate of shrimp. I'd been sure it went right by him. He had it word for word. Owen looked up at me to see whether it was true. I let him look and went up the walk.
 
-The front door of that house opens on the atrium. From the atrium you can see through the front room and out the back windows. Pancake was lying against the back door with his nose on the track.
+The front door of that house opens on the atrium. From the atrium you can see through the living room and out the back windows. Pancake was lying against the back door with his nose on the track.
 
 Owen looked at me before he took the phone out.
 
@@ -290,7 +266,7 @@ When I lifted the robe off the hook, there was writing on the door behind it.
 
 It was two columns of short lines in blue ballpoint, each with a name and a number. The left ones said CALVIN, from 4 up to 12. The right ones said ABBY. They ran from 3, down by my hip, to 14, over my head.
 
-Abby was in six of the frames out in the hall. Nobody had to see this door but me. I could have hung the robe back on its hook and let the door go with the house. Whoever bought it would paint it.
+Abby was in six of the frames out in the hall. Nobody had to see this door but me. I could have hung the robe back on its hook and let the door go with the house. Whoever bought the house would paint it.
 
 I don't decide anything in that house without the owner in the room.
 
@@ -340,7 +316,7 @@ He meant the pencil. I took it from behind my ear and gave it to him.
 
 Owen got back under my hand. Cal drew the line along the edge of my hand, the pencil passing the side of my finger close enough that I felt it go. Then he wrote beside the line in capitals, slowly. He took a long time over the O. OWEN 9.
 
-The last hand on my own head had been his. The first night, at the Oak, with my own tape. I'd told myself it was nothing like my father's. This time my hand was on my son's head. My throat went tight. I kept my eyes on the door.
+The last hand on my own head had been his. The first night, at Oak, with my own tape. I'd told myself it was nothing like my father's. This time my hand was on my son's head. My throat went tight. I kept my eyes on the door.
 
 “That's carpenter's pencil,” I said. “It won't rub out.”
 

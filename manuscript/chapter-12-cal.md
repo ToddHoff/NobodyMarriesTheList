@@ -160,11 +160,11 @@ He looked at the woman beside him, who looked at her laptop.
 
 Nobody answered.
 
-The sample was enough to stop it.
+The sample was enough to stop the feature.
 
 I knew where Jo was without looking. She had stopped counting.
 
-“My office has done this for my mother since 2014,” I said. “It sent her a gift for Mother's Day, on the fifth of May. She died in October. It does not ship until it has a field for whether the person is alive.”
+“My office has done this for my mother since 2014,” I said. “It sent her a gift for Mother's Day, on the fifth of May. She died in October. This does not ship until it has a field for whether the person is alive.”
 
 I had not said that out loud to anyone who works for me. I said it at the volume I use for a schedule change. It was easier with her there. I do not know why.
 

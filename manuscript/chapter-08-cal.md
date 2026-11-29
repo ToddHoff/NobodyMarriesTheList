@@ -58,7 +58,7 @@ She had not expected that. Neither had I. One corner of her mouth went up before
 
 I ate lunch in that room on every school day I spent in that building. I could not have told you whether it had a window.
 
-My mother had told Abby about that room. She had never told me. She handed me a tray across that counter five days a week. I looked at the tray. I never asked her what the day was like on her side of the counter.
+My mother had told Abby about that room. She had never told me. She handed me a tray across that counter five days a week. I looked at the tray. I never asked her what the day was like.
 
 “I did not know that,” I said.
 
@@ -174,7 +174,7 @@ I am not corrected often, and never at dinner.
 
 “I know it is,” she said. “I'm telling you I can hear the difference. That's all.”
 
-Nobody had told me about the shoulders. At the Oak I had talked with her for three hours. The voice had dropped once in all that time, for a stranger. I did not know what I had sounded like for the rest of the night. I had not been listening. I would have liked a recording, so that I could find out what I had done and do it again.
+Nobody had told me about the shoulders. At Oak I had talked with her for three hours. The voice had dropped once in all that time, for a stranger. I did not know what I had sounded like for the rest of the night. I had not been listening. I would have liked a recording, so that I could find out what I had done and do it again.
 
 She did not go back to her plate.
 
@@ -184,7 +184,7 @@ She did not go back to her plate.
 
 “You told the man in Tulsa. I'm asking you.”
 
-I squared my knife to the edge of the table, because the card I would have squared was in the console, sixty yards away, with four questions on it.
+I squared my knife to the edge of the table, because Janice's card was in the console, sixty yards away, with four questions on it.
 
 There is an answer. I have never said it out loud. I was not going to start at the sixth course.
 
@@ -206,7 +206,7 @@ Jo laughed out loud. Two tables turned around. It is not a room people laugh in.
 
 “I sent things.”
 
-It was what I had told her about my mother, at the Oak. I heard how it sounded after it was out.
+It was what I had told her about my mother, at Oak. I heard how it sounded after it was out.
 
 “I've got things,” she said. “I bought them myself. What else have you got?”
 
@@ -316,13 +316,13 @@ I moved mine across. She had asked me the same question about six shrimp, twenty
 
 She started on them one at a time, with her fingers. I watched her mouth until she looked up and caught me at it.
 
-I did not look away. Neither did she. There was strawberry at the corner of her mouth. I wanted to take it off with my thumb. After that I wanted my own mouth there, in a room where two tables had already turned around once that evening.
+I did not look away. Neither did she. There was strawberry at the corner of her mouth. I wanted to wipe it off with my thumb. After that I wanted my own mouth there, in a room where two tables had already turned around once that evening.
 
 “You owe me two lines off that list,” she said. “One for the dinner. One for making me say it.”
 
 “I was hoping you had forgotten.”
 
-I took the card out of my shirt pocket and laid it between us with her side up. There were four lines on it in carpenter's pencil, each one struck. They said five foot eight or taller, thirty to thirty-six, dresses well, and athletic. The list has twelve lines. That left eight.
+I took the other card out of my shirt pocket, the one with her pencil on it, and laid it between us with her side up. There were four lines on it in carpenter's pencil, each one struck. They said five foot eight or taller, thirty to thirty-six, dresses well, and athletic. The list has twelve lines. That left eight.
 
 “Pay up,” she said.
 
@@ -338,7 +338,7 @@ She stopped with the last of my strawberries halfway.
 
 She studied me. I had seen her study a hutch like that, working out where the weight was.
 
-I let her look. I could have said any two of the eight in the voice she had caught me using at the sixth course. She would have struck them. We would have been even by the twelfth course. I did not want to be even with her like that. I did not know yet how else to pay them.
+I let her look. I could have said any two of the eight in the voice she had caught me using at the sixth course. We would have been even by the twelfth course.
 
 “You owe me,” she said.
 

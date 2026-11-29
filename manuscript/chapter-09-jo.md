@@ -116,7 +116,7 @@ He took four steps on that one.
 
 “I wanted to walk you to it.”
 
-He was looking straight ahead when he said it. His ears were red under the lot light. I caught my sandal on a curb stop I'd have seen in boots.
+He was looking straight ahead when he said it. His ears were red under the streetlight. I tripped on a curb. I don't trip in boots.
 
 At the bar he had squared that card to the edge of the table every time I said something he had no answer for. At dinner he'd squared his knife. I took it for manners. The card had been in his car since before I sat down. When he told me what Dawn asked him, he hadn't had anything to read it off.
 
@@ -150,7 +150,7 @@ I ate the other two. They were hot and they dripped, so I leaned out over my kne
 
 I had grease running down to my wrist. I could feel him looking. I didn't sit up. I wanted him to keep looking.
 
-When I sat up, he reached over and took a drop of salsa off the corner of my mouth with his thumb. His thumb stayed on my lip after there was nothing left.
+When I sat up, he reached over and wiped a drop of salsa off the corner of my mouth with his thumb. His thumb stayed on my lip after there was nothing left.
 
 I moved a quarter of an inch, into his hand. He went still.
 
@@ -246,7 +246,7 @@ I had gone to that dinner to find the piano. I went back through the night for i
 
 There was a taco truck he'd asked me about before he sent for it. He'd paid for it without reading what it was. I had laughed.
 
-I went through it twice. No piano.
+I went through the night twice. No piano.
 
 That should have settled it. Twice I've walked a house and called it clean. Both times I was back the next morning for what I'd missed.
 
@@ -254,7 +254,7 @@ The reservoir went by on my left, flat and black. By my exit I had quit looking 
 
 Her car was in my driveway.
 
-She was at my kitchen table with the payroll in front of her and my coffee maker on. It was an hour past my bedtime. She had moved my mortgage statement off the table to the counter where it lives.
+She was at my kitchen table with the payroll in front of her and my coffee maker on. It was an hour past my bedtime.
 
 “You didn't text,” Denise said. “I had Vili's number up. I had my thumb on it.”
 
@@ -274,9 +274,9 @@ I sat down and signed. She watched me do four of them.
 
 “Is that GREASE?”
 
-I looked. It was on the green, low on the left side, about the size of a dime.
+I looked. It was on my dress, low on the left side, about the size of a dime.
 
-“It's a taco.”
+“Tacos.”
 
 “They gave you tacos?”
 
@@ -320,9 +320,9 @@ It was.
 
 “An hour.”
 
-“Rob doesn't know what I do on Tuesdays.”
+“Rob doesn't know what days I work.”
 
-“He remembers everything. He writes it to me.”
+“Cal remembers everything. He writes it to me.”
 
 “Vili says you read him one in the truck. I do your TAXES. Vili hears them first?”
 

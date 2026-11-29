@@ -8,9 +8,9 @@ I reached my mother's house at 6:19 in the morning on the first Saturday, forty-
 
 The house is 15.4 miles from mine. It takes twenty-two minutes. Since the week she died I had driven by every Sunday and not stopped. Until that Friday on the sidewalk I had not gotten out of the car. While she was alive, I made the drive four times in five years.
 
-It is an Eichler on West Remington Drive, a wide street with old trees down both sides. Hers is in the run of Eichlers beside the church on the corner at the Bernardo end, facing the middle school.
+It is an Eichler on West Remington Drive, a wide street with old trees down both sides. Hers is in the run of Eichlers beside the church on the corner at the Bernardo end, facing the middle school. The front door is orange. Every Eichler on the street came with a door in a loud color. Hers is the only one still the color it came in.
 
-My grandfather bought it new in 1960 for $21,500. I own a watch that costs more. They sell for three million now. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
+My grandfather bought the house new in 1960 for $21,500. I own a watch that costs more. They sell for three million now. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
 
 My mother worked the cafeteria line and the register at that school for thirty years. Every day she handed me my tray, I thanked her exactly as I thanked the woman next to her.
 
@@ -238,7 +238,7 @@ I was standing in my mother's living room.
 
 “Runners,” Jo said, and the big man went past me with the roll.
 
-I stayed where I was, one step inside the door. I put down my hand, which was still out from the pull. My mother's chair was where I had seen it from the atrium. I did not go any closer to it. She used to say my name from that chair before I had the door shut behind me. I waited for it. Jo was still out in the atrium.
+I stayed where I was, one step inside the door. I still had hold of the pull. I let go. My mother's chair was where I had seen it from the atrium. I did not go any closer to it. She used to say my name from that chair before I had the door shut behind me. I waited for it. Jo was still out in the atrium.
 
 She stopped on the threshold and smelled the house before she came in. I have since learned that she does that at every job.
 
@@ -336,7 +336,7 @@ The kitchen in that house has no door. Nothing in an Eichler has a door if it co
 
 I stopped at the strip.
 
-There was one cup upside down on the drain rack. Past it, on the wall, was the telephone. It is yellow, with a cord long enough to reach the stove. She never gave it up. On October 6, at 2:14 in the afternoon, she called me from it. I was in a product review. Remy took the call and had this for me at 2:15.
+There was one cup upside down on the dish rack. Past it, on the wall, was the telephone. It is yellow, with a cord long enough to reach the stove. She never gave it up. On October 6, at 2:14 in the afternoon, she called me from it. I was in a product review. Remy took the call and had this for me at 2:15.
 
 ```
 REMY · OCT 6, 2:15 PM

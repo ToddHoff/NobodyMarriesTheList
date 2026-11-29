@@ -36,7 +36,7 @@ At 11:52 Remy put a line on my screen.
 
 I typed *I will decide on Friday.*
 
-On Thursday night on 84 it had told me how the other eleven went. Each of them had ended within fourteen days of a large gift. I counted fourteen days from Friday on the edge of my desk with one finger. It came to August 21. Abby moves into her dorm on the eighteenth. The last Saturday at my mother's house is the twenty-second.
+On Thursday night on 84 Remy had told me how the other eleven went. Each of them had ended within fourteen days of a large gift. I counted fourteen days from Friday on the edge of my desk with one finger. It came to August 21. Abby moves into her dorm on the eighteenth. The last Saturday at my mother's house is the twenty-second.
 
 I opened her thread. It said what it had said at 5:04.
 
@@ -206,7 +206,7 @@ Jo came and stood in front of me with her back to the wind. Then she leaned back
 
 She stood against me and watched the bay. I waited for her to say it. I could feel each breath she took through the fleece. I counted them. At nine I stopped, because I was not counting to anything. I had been waiting since Thursday.
 
-Then a wide-body came off the airport the other way, toward us, climbing west into the wind. It went over the ridge to the north of us and into the fog. The sound came after it was gone and kept coming.
+Then a wide-body took off from the airport the other way, toward us, climbing west into the wind. It went over the ridge to the north of us and into the fog. The sound came after it was gone and kept coming.
 
 “May I take you to Tokyo for four days?” I said.
 
@@ -242,7 +242,7 @@ Under my hands her hands closed into fists in the pockets of my fleece. The back
 
 She stood against me a second more. Then she stepped out of my arms and went around the post to Owen. The wind came in where she had been.
 
-It was line eleven. *Doesn't need to work. Free to travel.* I had agreed with it in April, with the other eleven lines, in about the time it took Remy to write them. Since May she had struck eight lines in carpenter's pencil on the back of my card. From line five on she had struck one only when I could tell her why it was there. I could not have told her why this one was. I had just said it to her on a ridge, in my own words, with my arms around her.
+What I had asked her was line eleven. *Doesn't need to work. Free to travel.* I had agreed with it in April, with the other eleven lines, in about the time it took Remy to write them. Since May she had struck eight lines in carpenter's pencil on the back of my card. From line five on she had struck one only when I could tell her why it was there. I could not have told her why this one was. I had just said it to her on a ridge, in my own words, with my arms around her.
 
 The sun went down into the fog at 8:13. Below us San Bruno's streetlights came on in rows.
 
@@ -332,7 +332,11 @@ She looked at me then. Her eyes were red at the rims from the wind. She had a pa
 
 She had said it to me over a fourteen-dollar beer on the first night, with a twenty on the table. She had said it about her bag at her curb in June, and on Saturday about lunch. Each of those times it had been about a thing I could see. I had asked her what was wrong. She had told me she had it.
 
-She went past me down the dock steps and across the yard to the office, with the pad still on her shoulder. The office door shut behind her.
+“You do not have it,” I said. “Your father is driving your truck.”
+
+She had started past me. She stopped on the top step with the pad on her shoulder. Behind us Frank quit pulling pads.
+
+She did not turn around. She went down the steps and across the yard to the office. The door shut behind her harder than the wind could have shut it.
 
 Frank came over with a pad in his hands. He held one end out to me.
 

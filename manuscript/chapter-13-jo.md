@@ -230,7 +230,7 @@ I got my phone out and started at the top.
 
 “‘He leans on the people he intends to keep.’”
 
-I had told myself I'd read that one flat, like a packing slip. My voice went on the last word.
+I had told myself I'd read that one flat, like a packing slip. My voice caught on the last word.
 
 “It is Janice's,” he said. He said it quietly. He was looking at me and not at the phone.
 

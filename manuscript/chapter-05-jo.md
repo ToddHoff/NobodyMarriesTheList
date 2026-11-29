@@ -50,7 +50,7 @@ How a client waters their dog is no business of mine. Lunch is the one forty-fiv
 
 I put my sandwich down and went into the kitchen. It's a job site. I can touch what I like as long as it stays in the house. In any kitchen a woman set up before 1980, the mixing bowls are left of the stove, second shelf, nested by size. I took the middle one and filled it at the sink.
 
-One cup was upside down on the drain rack. It would have been the last thing she washed. I've packed that cup in a lot of kitchens. I left this one where it was.
+One cup was upside down on the dish rack. It would have been the last thing she washed. I've packed that cup in a lot of kitchens. I left this one where it was.
 
 I slid the back door open six inches and pushed the bowl through with my boot.
 
@@ -214,7 +214,7 @@ Every part of me that had been in that garage in Pacifica wanted to move that le
 
 Cal Brennan was looking at my shin and Pancake with the look from the tape measure. He had the sense not to say anything.
 
-I'd first seen that look at the Oak, with his hand on top of my head. I had stopped hearing the bar. Now I stopped hearing Vili and Manny out at the tailgate. My face went hot. I kept my eyes on the foil in my lap.
+I'd first seen that look at Oak, with his hand on top of my head. I had stopped hearing the bar. Now I stopped hearing Vili and Manny out at the tailgate. My face went hot. I kept my eyes on the foil in my lap.
 
 “Eleven forty-five,” I said. “You were done at eleven.”
 

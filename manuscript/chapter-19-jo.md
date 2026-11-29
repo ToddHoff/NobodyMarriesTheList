@@ -60,7 +60,7 @@ I looked at him.
 
 “For Owen.”
 
-“It is for you,” he said. “I had it put on a ship on the twenty-ninth of June. Owen had already told me about the volcano.”
+“It is for you,” he said. “I had the zeppelin put on a ship on the twenty-ninth of June. Owen had already told me about the volcano.”
 
 I sat there in his shirt and waited for the piano.
 
@@ -254,7 +254,7 @@ I put the phone in my back pocket.
 
 I'd known since May that he had eleven billion dollars. I'd known it the way you know how far away the moon is. Standing on that lanai I found out what it was. It was a place kept ready every day for six years, so that the day you showed up, it was already yours.
 
-It hadn't crossed my mind since May. I'd been too busy not owing him for things.
+His money hadn't crossed my mind since May. I'd been too busy not owing him for things.
 
 So I let myself have one minute.
 
@@ -274,7 +274,7 @@ I knew what this one would cost. For one minute I'd wanted it anyway, handcuffs 
 
 I went down anyway. I'm not stupid.
 
-Gil had left masks and fins on the sand, and a stack of vests. Cal put one on and buckled it. It was orange.
+Gil had left masks and fins on the sand, and a stack of vests. Cal's wet shoes were side by side on the lawn with his shirt folded next to them. He still had the pants on. He put on a vest and buckled it. It was orange.
 
 “First color I've ever seen on you,” I said.
 
@@ -390,11 +390,7 @@ Before it was light on Tuesday I made sandwiches in his kitchen. On the way in f
 
 I made twelve, plus one for Gil. Two pilots, Dr. Okamura, four men on the ground lines, the three of us, and two more. There are always two more people than anybody tells you. Sausage and cheese on sweet bread, buttered out to the edge.
 
-Gil came in and watched me wrap them.
-
-“First time anybody's used it,” he said.
-
-We flew to the Big Island before sunup, forty minutes over water into the sunrise. Behind us the top of Haleakalā stood up out of the clouds, pink. Ahead of us the Big Island ran up from the water, two mountains so wide and so slow I couldn't tell where they started, with their tops above the clouds and the first sun lying across them. The airship was waiting in a field outside Hilo, tied by its nose to a mast on the front of a truck. It was white. I paced it off without meaning to. Nine of my big trucks nose to tail, with some left over.
+We flew to the Big Island before sunup, forty minutes over water into the sunrise. Behind us the top of Haleakalā stood up out of the clouds, pink. Ahead of us the Big Island ran up from the water, two mountains so wide and so slow I couldn't tell where they started, with their tops above the clouds and the sun lying across them. The airship was waiting in a field outside Hilo, tied by its nose to a mast on the front of a truck. It was white. I paced it off without meaning to. Nine of my big trucks nose to tail, with some left over.
 
 In 2009 I watched one of these go over 101 every week from my cab. I'd looked it up so many times Denise asked if I was saving for it. I didn't say anything now. I stood there with a grocery bag of sandwiches until Owen pulled on my sleeve.
 
@@ -414,7 +410,7 @@ Owen nodded. She'd passed.
 
 I handed out the sandwiches. The pilots looked at each other. The men on the ground lines said thank you, ma'am, and ate them right there with the lines in their other hands. Cal watched me do it. He didn't offer to help. He knows by now.
 
-It had come over on a ship. Flying it over the park had taken a waiver from the FAA and a phone call to the governor. Cal had told me on the plane that he'd promised to build something in Hilo. I didn't ask what.
+The zeppelin had come over on a ship. Flying it over the park had taken a waiver from the FAA and a phone call to the governor. Cal had told me on the plane that he'd promised to build something in Hilo. I didn't ask what.
 
 This was a zeppelin in a cow pasture at first light, and a scientist with forty-one volcanoes giving her Tuesday to a nine-year-old, and four men holding ropes so my son could meet a volcano.
 
@@ -446,7 +442,7 @@ Then we turned down the coast. The green went on for miles, so green it looked w
 
 It stopped at a line. On one side were trees, and a road, and a mailbox. On the other side was black. The black went on for miles, all the way to the ocean, rough and wrinkled, like somebody had poured a whole county's worth of asphalt and walked away while it was still hot. There was the end of the road where the black had come over it. There was half a house.
 
-“Twenty eighteen,” Dr. Okamura said. “There are seven hundred houses under there.”
+“2018,” Dr. Okamura said. “There are seven hundred houses under there.”
 
 I looked at the black for a long time.
 
@@ -546,7 +542,7 @@ I stayed on the bench with him. He'd had the zeppelin put on a ship and sent acr
 
 ***
 
-We landed late that morning. After lunch Dr. Okamura drove us up to the top in her truck, which had a cracked windshield and a dashboard full of rocks. She took us out to a place on the rim with a rope across it and a ranger who knew her name. From there the crater lay out in front of us. The two hills were down at the far end of the floor, a couple of miles off. The north one was still spilling.
+We landed late that morning. After lunch Dr. Okamura drove us up to the top in her truck, a four-door Tacoma with a cracked windshield and a dashboard full of rocks. She took us out to a place on the rim with a rope across it and a ranger who knew her name. From there the crater lay out in front of us. The two hills were down at the far end of the floor, a couple of miles off. The north one was still spilling.
 
 Every few minutes it did something I didn't have a word for. The red would rise up inside the top, bringing a roar up with it, louder and louder. Then it would stop dead. The red would drop out of sight. Then it would come back up and spill a little more.
 
@@ -690,7 +686,7 @@ Cal came in out of the water a while later with his hair flat to his head.
 
 He was in swim trunks. There was nowhere to put a card.
 
-Before we left I walked it one more time. I always walk a house at the end. There was sand in the hall. There were wet towels on the rail by the pool, and a sandwich wrapper on the counter, and a dent in the hanging bed where somebody had slept on it. The sand by the water was smooth where the circle had been. It looked like a house somebody had been to.
+Before we left I walked the house one more time. I always walk a house at the end. There was sand in the hall. There were wet towels on the rail by the pool, and a sandwich wrapper on the counter, and a dent in the hanging bed where somebody had slept on it. The sand by the water was smooth where the circle had been. It looked like a house somebody had been to.
 
 I went to strip the beds. Gil stopped me in the hall.
 

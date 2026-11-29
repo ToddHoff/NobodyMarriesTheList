@@ -10,7 +10,7 @@ I had planned the day myself. On Friday night I wrote it on one of my own cards,
 
 I read the word new. I did not test it.
 
-On the night of May 16 it had asked me whether to start the usual plan for her. I said yes and did not open it. Whatever it had scheduled that night was six weeks old by Friday. None of it was new. I wanted the day to be the card and nothing else.
+On the night of May 16 Remy had asked me whether to start the usual plan for her. I said yes and did not open it. Whatever it had scheduled that night was six weeks old by Friday. None of it was new. I wanted the day to be the card and nothing else.
 
 At my mother's house that morning Jo had said very little to me that was not green, blue or a direction. At eleven, when I left, she said, “One-thirty. My house.” Her crew would not be done until one. I did not ask how she would make it. I drove home to Woodside and changed out of shirt number nine into number ten, which put the rotation a day ahead. I had washed my car myself on Friday night, which I had not done since the company was nine people. The fender was still the way she had left it.
 
@@ -136,7 +136,7 @@ Jo moved her hands to the top of the wheel and looked straight ahead. The side o
 
 The pink went down the side of her neck into her collar. I watched it until she looked over. I looked at the road.
 
-She took 101 with her sleeves pushed up, her forearms brown to the elbow from the trucks. I looked at them most of the way to Mountain View.
+She took 101 with her sleeves pushed up, her forearms brown to the elbow. I looked at them most of the way to Mountain View.
 
 When the big hangar at Moffett came up on the left, she pointed at it with two fingers off the wheel. The new siding was the silver of a laptop before the film comes off. I had to turn my head to get from one end to the other.
 
@@ -250,7 +250,7 @@ Jo read it.
 
 She already had two twenties on the counter, flat, under two fingers.
 
-I could have pressed it. It would have taken less time than her twenties.
+I could have pressed Approve. It would have taken less time than her twenties.
 
 My hand knew where the button was without my looking.
 
@@ -334,7 +334,7 @@ I gave her what the man at the bar had said. “Pear and lemon. Biscuit at the e
 
 “That's what he gets.”
 
-I tasted it again. I looked for the pear first, then the lemon, then the biscuit, in the order he had said them.
+I tasted it again. I waited for the pear first, then the lemon, then the biscuit, in the order he had said them.
 
 “Lemon,” I said. “I do not get biscuit.”
 
@@ -342,7 +342,7 @@ She laughed so hard she had to set the glass down.
 
 In Napa there had always been someone at my elbow to tell me what was in the glass. I had agreed with all of them.
 
-We went back to the bar for the Pinot and carried it out. I tasted it before I could remember what he had said about it. It tasted like cherries to me. Under the cherries it tasted like the ground on Summit Road. Jo watched me do it. She looked out at the water and smiled. There was a drop of the Pinot on her lower lip. She took it off with her thumb. After that I could not have told anyone what was in the glass.
+We went back to the bar for the Pinot and carried it out. I tasted it before I could remember what he had said about it. It tasted like cherries to me. Under the cherries it tasted like the ground on Summit Road. Jo watched me do it. She looked out at the water and smiled. There was a drop of the Pinot on her lower lip. She wiped it off with her thumb. After that I could not have told anyone what was in the glass.
 
 “We should have saved the tri tip for this one,” I said.
 
@@ -352,7 +352,7 @@ It was the first thing she had said all day about a day that had not happened ye
 
 When we took the glasses back in, she stopped me at the door.
 
-“Tasting comes off if you buy wine,” she said. “So we're buying wine.”
+“Tasting fee is waived if you buy wine,” she said. “So we're buying wine.”
 
 She bought a Chardonnay and the Pinot I had tasted for myself. The man took the tasting off the bill. I did the arithmetic. She had spent more than the tasting would have cost. She had two bottles of wine to show for it. She carried them out to the truck.
 

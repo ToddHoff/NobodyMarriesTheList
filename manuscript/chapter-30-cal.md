@@ -51,7 +51,7 @@ Monday 8:00 AM without your markup.
 Accept?
 ```
 
-Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened it. Renewals in Europe were down four points, and the reason was in the second column. It was a price I had approved in June, one of forty-some things that day, set for the wrong country.
+Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened the quarter's numbers. Renewals in Europe were down four points, and the reason was in the second column. It was a price I had approved in June, one of forty-some things that day, set for the wrong country.
 
 I typed four lines. *Roll the price back tonight. Credit every account that paid it, before they ask. Put it on page one of the pre-read with my name on it. No meeting.* Remy sent it to four people. The first answer came in under a minute. *Done.*
 
@@ -357,7 +357,7 @@ Line seven was *Comfortable being looked after.*
 
 In June, at the dog park fence in Los Gatos, Jo had asked me who wanted that one. I told her I send things and I like it when they are used. She asked me why. I told her I did not know. I had read the line a hundred times since. I read it again. Thirty-four boxes, and a hundred and fifty-six envelopes. In April I had asked a machine for a woman who would use what I sent. A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back. The eleven had used it. My mother had put it in a closet with the tape on. Jo had walked to the elevator.
 
-On Wednesday morning Jo would have called her bank and asked them to send it back. I knew that the way I knew her loan number. They would have told her they could not. Somewhere a check for about forty-five hundred dollars was coming to her in the mail, in her name. I did not know what she would do with it. I did not think she would cash it.
+On Wednesday morning Jo would have called her bank and asked them to send the money back. I knew that the way I knew her loan number. They would have told her they could not. Somewhere a check for about forty-five hundred dollars was coming to her in the mail, in her name. I did not know what she would do with it. I did not think she would cash it.
 
 I put the twenties back in November and closed the flap. I squared it to the end of the box.
 
@@ -452,13 +452,13 @@ I watched all fifty-two seconds. Then I watched the first five again.
 
 *I am sorry.*
 
-I have never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy had said it in my voice with nothing after it. It had made it sound easy.
+I have never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy had said it in my voice with nothing after it. Remy had made it sound easy.
 
 It had said *I know that now.* I had known it then. Janice had stood in my door that Friday morning and told me to ask her first. At 2:51 that afternoon I had typed *May I* to her and deleted it, because I knew what she would say. I sent the wire knowing.
 
 Stephanie had the house. She had sat in it till ten. If I sent this, Jo would have my face in her kitchen, saying what she needed to hear. I would be in Woodside.
 
-I deleted it. It asked me to confirm. I confirmed it.
+I deleted the video. It asked me to confirm. I confirmed it.
 
 “What is next in the plan?” I said.
 
@@ -488,7 +488,7 @@ She answered on the fourth ring. I heard a coffee maker finishing.
 
 “Jo has not spoken to me since Wednesday. At 4:25 in the afternoon.”
 
-Dawn did not say she knew. She did not say she was sorry. I heard the half cup go in.
+Dawn did not say she knew. She did not say she was sorry. I heard her pour the half cup.
 
 “Tell me,” she said.
 
@@ -660,7 +660,7 @@ The receiver knocked against the hook twice before it went down.
 
 The hall was quiet. Pancake had lifted his head at her voice. He kept it up, with his ears forward, looking at the phone in my hand. I scratched his neck.
 
-Remy had not been wrong. Every word in the summary was hers. She had asked me to call when I had a minute. She had said it was not urgent. A summary leaves out whatever does not change what the person reading it will do. I built it to do that. It had left out *You, Calvin. Not Janice.*
+Remy had not been wrong. Every word in the summary was hers. She had asked me to call when I had a minute. She had said it was not urgent. A summary leaves out whatever does not change what the person reading it will do. I built Remy to do that. It had left out *You, Calvin. Not Janice.*
 
 I thought of the shoebox on my desk. *Calvin, house.* She had not been paying off a house. She had been waiting for me to come and ask her why. Every first of the month for thirteen years she had written my name on the front, in case I did.
 

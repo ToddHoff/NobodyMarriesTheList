@@ -1,6 +1,6 @@
 # Nobody Marries the List: Kindle description
 
-November 14, 2026, 10:11 PM. Draft to Todd's five-part KU formula (hook, character intros in first person, conflict, tropes, guarantee). Not yet approved. To confirm: the heat wording ("steamy", for heat 3 of 5) and "standalone".
+November 14, 2026, 10:11 PM. Draft to Todd's five-part KU formula (hook, character intros in first person, conflict, tropes, guarantee). Not yet approved. To confirm: "standalone". "Steamy" was dropped on November 28, 2026, 10:26 PM (Todd, after a beta reader called the book closed door; it is open door, heat 3 of 5, not graphic).
 
 **He has eleven billion dollars and a twelve-line list for a wife. I fail eleven of them.**
 
@@ -39,4 +39,4 @@ It may cost him the only woman who ever wanted him to just show up...
 - A matchmaker who breaks her own rules
 - One very good dog
 
-*Nobody Marries the List* is a full-length, standalone, steamy contemporary romance told from both points of view, with no cliffhanger and a guaranteed happily ever after.
+*Nobody Marries the List* is a full-length, standalone contemporary romance told from both points of view, with no cliffhanger and a guaranteed happily ever after.

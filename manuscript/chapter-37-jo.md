@@ -2,7 +2,7 @@
 
 **Jo**
 
-“Will you meet me at the Oak on Friday?” Cal said.
+“Will you meet me at Oak on Friday?” Cal said.
 
 “I've got a house in San Mateo Friday.”
 
@@ -256,7 +256,7 @@ I put it back on. On the truck it would go on the chain, with the glass.
 
 “Whichever one the sixteen-footer's free.”
 
-At a quarter to nine his phone buzzed face down on the table. I had my purse in my lap before I knew I'd moved. He turned it over.
+At a quarter to nine his phone buzzed face down on the table. I had my purse in my lap before I knew I'd moved. He turned the phone over.
 
 ```
 OWEN · 8:45 PM

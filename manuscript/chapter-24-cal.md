@@ -32,9 +32,33 @@ I knew what they would be a count of.
 
 I parked on West Remington Drive at 6:31 on Tuesday evening. Jo had said seven. I did not sit in the car.
 
-I let myself in with my key, turned on my mother's oven and put the meat loaf in it to warm. The kitchen was nearly empty. The table was still there, and the coffee maker, because Jo says everybody needs the coffee maker till the end. The house had held the heat of the afternoon. The hall said seventy-nine. Pancake went to the slab and lay down.
+I let myself in with my key. The house had held the heat of the afternoon. The hall said seventy-nine. I carried the dish down the hall in both hands and stopped where the carpet stops.
 
-I stood in the hall and looked at the closet door. I could have opened it at 6:40, before she came. I wanted her in the hall when I did.
+I had stopped there on May 16. Jo saw my boots that morning and said kitchens go last. For ten weeks that had been my reason. On Saturday I ate my lunch with my toes against the aluminum.
+
+Nothing in the kitchen had tape on it. Her chair still stood a hand's width out from the table. The cup was still upside down on the dish rack. The yellow telephone was on the wall by the back door, with its cord hanging in a loop nearly to the floor.
+
+The oven was eleven feet from my boots. The card did not say to heat the oven first. I had learned that on Monday night. It needed to be on by 6:40.
+
+At 6:40 I was still on the carpet.
+
+I ran it. Jo would be there in twenty minutes. She would look at my boots and carry the dish in herself, and she would never mention it. She had done that once already, with a bowl of water. I did not want her to do it twice.
+
+Pancake came down the hall behind me. He had lain in front of my oven for an hour that morning and he knew what the dish was. He went around my legs and over the strip, with his nails loud on the linoleum, and lay down in front of my mother's oven. It was cold and dark. He watched the glass anyway.
+
+Then he looked back at me. I took it to mean my mother would have wanted me to.
+
+I stepped over the strip.
+
+The linoleum was worn pale in two places, each about two feet across. One was at the sink and one was at the stove. She was on her feet for forty-five years. Some of them were here. I stood in the one at the stove and turned the dial to 350.
+
+The telephone was behind my left shoulder. Its cord reaches the stove. I did not turn around.
+
+The oven took ten minutes to heat. I set the dish on the table and stood beside it. I had stood in that spot with every report card I ever brought home, while she read it. I was waiting for the meat loaf to be read. I picked it back up.
+
+At 6:52 the light on the stove went out. I put the dish in. Pancake moved over six inches to give the door room and went back to the glass.
+
+I went back over the strip and stood in the hall and looked at the closet door. I could have opened it then, before she came. I wanted her in the hall when I did.
 
 Her truck turned onto Remington at 7:14. It was the sixteen-footer. She backed it into the driveway in one pass and sat in the cab for a minute before she got down.
 
@@ -55,6 +79,14 @@ She stopped in the doorway with her clipboard.
 “You cooked.”
 
 “I cooked twice. You are getting the second one.”
+
+She followed me down the hall. I went over the strip to the oven. Pancake got up to let me at the door.
+
+When I turned around with the dish she had stopped on the carpet, with the toes of her boots at the aluminum. She looked at where mine were. She looked at the telephone. Then she looked at me, the way she had in May, and did not ask.
+
+“Plates are left of the sink,” she said. “Second shelf.”
+
+She had not opened a cupboard in that kitchen. I had lived in the house for eighteen years. I looked. They were there.
 
 ***
 
@@ -152,7 +184,7 @@ She gave me her box cutter. On the first box I ran the blade in too deep and ope
 
 I kept the blade short after that.
 
-The first box was May 2014, Mother's Day. Inside it was a smaller box in good paper, with a gift receipt on top in a printed envelope. It was the same paper Abby's lamp had come in on Sunday. Inside the paper was a cashmere wrap, the color of oatmeal, folded around a sheet of tissue.
+The first box was May 2014, Mother's Day. Inside it was a smaller box in good paper, with a gift receipt on top in a printed envelope. It was the same paper Abby's lamp had come in on Sunday. Inside the paper was a cashmere wrap, the color of oatmeal, folded inside a sheet of tissue.
 
 “One wrap,” Jo said, and wrote it down. “Cashmere. Tags on.”
 

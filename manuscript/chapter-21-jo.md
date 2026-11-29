@@ -16,7 +16,7 @@ I had my phone in my back pocket all day. I took it out four times. In Denise's 
 
 The fourth time, I typed his name. Then I stood there with the phone in one hand and a stack of her salad plates in the other. I couldn't find a next word that didn't sound like a thank-you note. You don't send a man a thank-you note for a volcano. I put the phone back in my pocket and the plates in the box.
 
-I wanted my hand on his back. I'd had it there three hours at the rim, through his sweatshirt. I could still feel his ribs going in and out under it. I stood in a dead woman's kitchen in the fog and missed that in my palm. I'd known the man since May. I'd slept with him once. I had no business missing a man's back.
+I wanted my hand on his back. I'd had it there three hours at the rim, through his sweatshirt. I could still feel his ribs move when he breathed. I stood in a dead woman's kitchen in the fog and missed that under my palm. I'd known the man since May. I'd slept with him twice now. I had no business missing a man's back.
 
 The last cupboard was the one over the refrigerator, where people put what they don't use. I got the step stool. There was a roasting pan, a punch bowl with the cups stacked inside it, and a white CorningWare dish with blue flowers on the side.
 
@@ -182,7 +182,7 @@ I turned my head on the slab and looked at him. He was looking at the ceiling. H
 
 “My mother said that,” he said. “She did not mean it as a compliment.”
 
-I didn't say anything to that. His mother's his business. I looked back up at the beams running out over the windows. His arm was an inch from mine on that cold floor. I could feel the heat coming off it. I didn't move mine. I lay there and wanted him, sweaty on his mother's floor in the middle of a job. My whole body knew where his arm was. If I moved an inch I'd stop being on a job. I'd just told Vili we were behind.
+I didn't say anything to that. His mother's his business. I looked back up at the beams running out over the windows. His arm was an inch from mine on that cold floor. I could feel his heat. I didn't move. I lay there and wanted him, sweaty on his mother's floor in the middle of a job. My whole body knew where his arm was. If I moved an inch I'd stop being on a job. I'd just told Vili we were behind.
 
 “I do not know what to do about the bed,” he said after a while.
 
@@ -294,7 +294,7 @@ I've got a phone full of Owen at two. I hardly look at them. I was there.
 
 “Why not a woman with kids?”
 
-“She would have been to the games,” he said. “She would ask me which of Abby's I went to.”
+“She would have been to their games,” he said. “She would ask me which of Abby's I went to.”
 
 Kevin's been at every game Owen ever played. Same folding chair, same thermos. I've never said a word against him for it. I'd watched Cal now, too. At the rim. At a bathroom door with my carpenter's pencil. I'd already been comparing them. I'd never seen a man scared of a folding chair.
 
@@ -338,7 +338,7 @@ He didn't say anything at all for a long time. His watch was face down on the de
 
 I didn't tell him what I wanted this time. Last time I had, in plain words. I'd liked that fine. This time I let him take as long as he took. It was a long time. His hands were careful until they weren't. My shirt went somewhere. His went on the floor with the card in the pocket. The air through the slider was cool on my skin where his mouth had just been. Every time I noticed it, he put his mouth back. He got my jeans off. When he was inside me he went still and looked at me for a long time. I was the one who couldn't wait.
 
-I kept count at first. I always do. What he'd given me, what I'd give back, how to even it. Somewhere in there I lost count.
+I kept count at first. I always do. What he'd given me, what I'd give back, how to even it. Somewhere I lost count.
 
 The bed hit the wall. The empty shelf over it rattled where the ribbons had been. His elbow found the wall twice. The second time he said my name into my hair, just my name. When it came for me it came up from my feet. I held on to his back with both hands, the way I'd wanted to since Thursday in the fog. I didn't let go.
 

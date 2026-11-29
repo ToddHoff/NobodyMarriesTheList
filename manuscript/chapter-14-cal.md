@@ -24,7 +24,7 @@ She was at her desk with her glasses pushed up into her hair. She took them down
 
 “Keep them short,” Janice said. “She already knows what you sound like.”
 
-I knew what I sounded like. The one about Pancake was hers. When Jo read that one, her voice went on the last word.
+I knew what I sounded like. The one about Pancake was hers. When Jo read that one, her voice caught on the last word.
 
 Janice had stopped on Tuesday, when Jo told her she already had her sister's name. I had been standing there. I had heard it as a correction. Janice had heard an instruction. She had followed it before I knew there was one.
 
@@ -139,6 +139,20 @@ I took it from her. It was still set for five.
 Jo was across the room with the nightstand drawer emptied out on the bed. She had not been there when I took the clock. Vili was in the doorway. He looked at the clock in my hand and then at his watch.
 
 It was 9:31.
+
+The drawer held index cards and nothing else. They were on the bed in rubber bands, three by five, in my mother's blue ballpoint.
+
+My mother wrote a card before she made a telephone call. She put down who she was calling and what she was going to say. Then she read it into the yellow telephone word for word. She did it for the school office and the bank. I had not remembered that until now.
+
+“At least I know where the cards come from,” Jo said. She said it to the bed.
+
+“As do I,” I said. “I had not put that together.”
+
+Janice taught me to bring a card into a room. I had thought it started with her.
+
+“Green or blue?”
+
+“Green.”
 
 At 9:40 she opened the top drawer of the dresser. It held nightgowns, folded in thirds. She laid them on the bed and lifted the paper that lined the drawer.
 
@@ -290,4 +304,4 @@ At 9:14, when Janice's messages used to go, she answered the one I had sent on W
 
 *It's linguiça.*
 
-She had put the mark under the c. I had not known there was one. I found out how to make it. You hold down the c.
+She had put the accent mark under the c. I had not known there was one. I found out how to make it. You hold down the c.

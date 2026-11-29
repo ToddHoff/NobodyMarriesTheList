@@ -26,11 +26,13 @@ On Sunday he'd written, *You paid four times on Summit Road. There is nothing to
 
 I read it twice at my counter. He'd found the one place I couldn't get my wallet out.
 
+He'd picked a work night. I had a crew at seven and he had his board at eight. I liked that it came with a time to leave.
+
 *Guest room,* I'd written back.
 
 *Yes,* he'd written back.
 
-That was the whole conversation. I'd decided on the drive down from Summit Road that the first time we slept together would be on my ground, in my house, where nobody tries to carry my bag. His house got the guest room. I hadn't told him why. He hadn't asked.
+That was the whole conversation. I'd decided on the drive down from Summit Road that the first time we slept together would be on my ground, in my house, where nobody tries to carry my bag. At his house I'd take the guest room. I hadn't told him why. He hadn't asked.
 
 I'd have asked. If a man wrote me *guest room*, I'd want to know what was wrong with mine. Janice would have sent me a paragraph about the sheets. He let me have it with no reason attached. I didn't know yet whether I liked that.
 
@@ -78,51 +80,31 @@ He came down the steps behind her two at a time and stopped a foot short of me. 
 
 I could have said the traffic on Woodside Road. He'd have taken it. I'd decided in the cab I wasn't walking into his house on a lie, even a small one about traffic. His ears went red.
 
-Janice Louie was in his kitchen, at an island you could set a sofa on, with a stack of index cards and a rubber band. She looked up when I came in with my bag on my shoulder.
+His kitchen had an island you could set a sofa on. Rita came in behind us.
 
-“Ms. Silveira.”
+“Mr. Brennan asked for the halibut,” she said to me. “It's in the oven. I can serve whenever you like.”
 
-“Janice.”
-
-The last time we'd been in a room together, she'd booked an estimate for her own office so she could get a look at me. We'd been polite to each other. It had cost us both.
-
-Janice already had a card on me, somewhere in his office. She looked at my bag once. I figured it was going on the card. My face was still hot from the driveway.
-
-“Your cards for the board meeting,” she said to Cal. “Eight o'clock tomorrow. Eleven cards.”
-
-Rita came in behind us.
-
-“Mr. Brennan asked for the halibut,” she said to me. “Or anything you'd like.”
-
-I looked at the kitchen. There was nothing on the counters but Janice's cards. The stove had never had a pot boil over on it.
+I looked at the kitchen. There was nothing on the counters but a stack of index cards in a rubber band. The stove had never had a pot boil over on it.
 
 There were two things on his refrigerator. One was a school form of Abby's under a magnet. I don't read what people put on their refrigerators. The other was a white plastic badge on a clip that said FOOD SERVICE and DARLENE. It still had my green tape on it, folded over on itself, the way he'd torn it on May 16. It was the only thing in that kitchen anybody had put out on purpose.
 
-Most people peel my tape off before my truck's off their street. He'd kept his two months. My eyes stung. I wasn't going to do that in front of Janice Louie.
+Most people peel my tape off before my truck's off their street. He'd kept his two months. My eyes stung. I wasn't going to do that in front of Rita.
 
-“Is there bread?” I said. “I've been up since five.”
+“Now would be good,” I said. “I've been up since five.”
 
-Rita looked at Cal. Cal looked at me.
+Rita took the oven mitts off their hook.
 
-Janice put the rubber band around her cards.
+“Thank you, Rita,” Cal said. “I will serve it myself. You can go home.”
 
-“Calvin,” she said. “You know where the bread is.”
+Rita looked at him. She hung the mitts back up.
 
-She said it to him, not to me. She didn't look up from her cards.
-
-In June he'd told me Janice liked me and nobody paid her to. I wanted to thank her. I kept my mouth shut, because then she'd have had to pretend she didn't know what for.
-
-She picked up her purse and said good night to all three of us. On her way out she stopped at the thermostat in the hall and moved it up a degree, to sixty-eight.
-
-Rita went home next. She took the halibut.
-
-He made the sandwiches himself. He got the bread out of a drawer and the butter out of the refrigerator. He buttered both pieces out to the edge with the knife flat, every corner. I watched him do it from a stool on the other side of the island.
+He opened three cabinets before he found the plates. He got the bread out of a drawer and the butter out of the refrigerator. He buttered every slice out to the edge with the knife flat, every corner. I watched him do it from a stool on the other side of the island.
 
 I watched his hands more than the bread. I'd have told Denise I was checking his work.
 
 The Thursday before the dog park, on the Delgados' ramp, those hands wouldn't close. He'd sat down when I told him to and looked at them. I wanted them on me. I'd asked for his guest room myself, in writing. I sat on his stool and wanted them anyway.
 
-We ate on his back step with Pancake between us. He told me the board would ask him about margins for an hour and he would answer the same question eleven ways. I told him about the coffee can. He asked what kind of screws.
+We ate Rita's halibut on his back step with our plates on our knees and Pancake between us. I cleaned my plate. He told me the board would ask him about margins for an hour and he would answer the same question eleven ways. I told him about the coffee can. He asked what kind of screws.
 
 “Wood screws, mostly,” I said. “Some drywall. Two toggle bolts and a dime.”
 
@@ -302,7 +284,7 @@ I looked at him.
 
 “Do not look at me. That is what she said.”
 
-The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I laid my palm and my fingertips on it, gently, the way she said. It was warmer than the air. The tree had held on to some of the afternoon.
+The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I laid my palm and my fingertips on the bark, gently, the way she said. It was warmer than the air. The tree had held on to some of the afternoon.
 
 At the height of my shoulder there was a place the size of a hand where it had worn smooth.
 
@@ -334,7 +316,7 @@ He leaned toward me, and I was already leaning. We kissed for a long time like t
 
 When we stopped, it got quiet. It was the kind of quiet that's waiting for somebody to say the next thing. I knew what the next thing was. I wasn't ready to hear it, in his voice or mine.
 
-“Four for four,” I said.
+“Four for four?” I said.
 
 He didn't say it was a small sample.
 

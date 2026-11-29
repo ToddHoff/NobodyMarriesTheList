@@ -46,11 +46,15 @@
 
 **Jo:** We live in San Bruno. His house in Woodside is dark most nights. Rita's stopped leaving the lights on.
 
-**Cal:** Dawn Pruitt has a new client. He came up her stairs in Jackson Square in September with a list. It had nine lines.
+**Cal:** Dawn Pruitt has a new client. He does not know it yet. His wife signed him up before she died and left Dawn a list. It has nine lines.
 
 **Jo:** She called to ask me what she should do with him. I told her to find him the one who isn't on it.
 
-**Cal:** Dawn has a new question for her clients. What is paradise to you?
+**Cal:** Dawn is in school two nights a week. She is the oldest person in the room.
+
+**Jo:** She says she's been practicing without a license for twelve years.
+
+**Cal:** She has a new question for her clients. It does not have a number in it. What is paradise to you?
 
 **Jo:** She tried it on him first.
 

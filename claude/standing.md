@@ -1,6 +1,6 @@
 # Nobody Marries the List: Standing rules
 
-Last updated: Friday, November 20, 2026, 1:02 PM PST
+Last updated: Saturday, November 28, 2026, 10:22 AM PST
 
 Read this first. `handoff-current.md` is the log: open it only to look up the history of a line or a decision. This file was compiled on November 12 from the log's old Standing section and from its later entries marked standing, rule or lesson. Nothing here is new. When Todd sets a new standing rule, add it here and log it there.
 
@@ -93,6 +93,7 @@ Each of these came from a line Todd rejected. They were in the log and not yet h
 - An echo of a lead's own phrase can outrank a speaker's usual voice (Gil's “I'll handle it”; ch 25 “That is our deal.” from ch 16).
 - Kevin's scene at the car in ch 23 stays; ch 27, 31 and 33 depend on it.
 - "For a while" and "for some time" are overused (pass of November 20: 56 found, 33 cut, 23 kept where the length of time is the content; list in `claude/for-a-while-pass-2026-11-20.md`). Do not add more; "looked at me" needs no duration.
+- No line only does a practical job (Todd, November 28, 10:22 AM: "No line every just does a practical job. Every line must move the story forward somehow, it must reveal character, it must make the book more interesting for readers."). This came after Claude offered "In the yard a bird had started." as a time signal ("generic slop"; "Why would you ever use the emptiest verb that fit?... It's bad bad bad."). There is no such thing as a small line. A time signal, a transition or a bit of setting has to be what this narrator would notice, in a way that shows who they are or moves things on, and it has to be interesting to read. Name the particular thing and what it does (which bird, and its call). Before showing any line, say what it does for the story or the character; if the answer is "it tells the reader the time", it is not ready. Run the anyone test from the fiction-craft skill. Plain does not mean generic.
 - Do not say how long a thing took every time (Todd, November 19: "we don't need to say how long every time", after cutting "in about a minute" from ch 27; ch 26 already says it once). One mention of a duration is enough; do not repeat it when the fact comes up again, and do not add new ones by habit.
 
 ## Procedure for each note (verified November 18)

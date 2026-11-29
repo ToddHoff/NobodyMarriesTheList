@@ -40,7 +40,7 @@ I changed lanes for no reason.
 
 He thought about that through Belmont.
 
-I had two guesses at his piano. I was a story he'd tell at his next dinner, about a mover who made him measure her. Or I was something to do on Saturdays until his mother's house was empty. After today there were eight Saturdays left in it. I liked the second guess better. It had an end date.
+I had two guesses at his piano. I was a story he'd tell at his next dinner, about a mover who made him measure her. Or I was something to do on Saturdays until his mother's house was empty. After today there were eight Saturdays left. I liked the second guess better. It had an end date.
 
 “What was Kevin's?”
 
@@ -184,7 +184,7 @@ He put the blue tape on himself. He tore it clean.
 
 “It's two pieces,” I told him. “The top lifts off the base. There are four screws in the back nobody ever knows about. We take the drawers out, then the base. Nothing rides with anything in it.”
 
-There were three drawers. The bottom two held tablecloths. The top one I knew before I had it all the way open, because I had described it to him at the Oak.
+There were three drawers. The bottom two held tablecloths. The top one I knew before I had it all the way open, because I had described it to him at Oak.
 
 It was bread ties. There were hundreds of them, sorted by color into a muffin tin, and a ball of rubber bands the size of a grapefruit. Behind the muffin tin, squared against the back of the drawer, was a stack of paper slips with a rubber band around it.
 

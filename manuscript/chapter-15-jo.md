@@ -52,7 +52,7 @@ He was standing beside his car under the light over the dock, in the gray shirt,
 
 “You said 5:30. I did not want to be late on the first day.”
 
-I put the packet on the hood of the sixteen-footer. Two tax forms and the one where you show ID. He filled them out in small square capitals and showed me his license without being asked. He was done in under four minutes.
+I put the packet on the hood of the sixteen-footer. Two tax forms and the one where you show ID. He filled them out in small square capitals and showed me his passport without being asked. He was done in under four minutes.
 
 I'd seen those capitals once before. He'd drawn a line on his mother's bathroom door along the side of my finger and written OWEN 9 beside it. He'd taken a long time over the O.
 
@@ -166,7 +166,7 @@ He went back in for the next box. The son stood on the lawn a while before he we
 
 I heard every word from the back of the truck. I'd been watching him all morning for the piano. A man doing this for my benefit would have checked whether I'd heard. He never looked at the truck. Manny had been standing on the ramp with a box for I don't know how long.
 
-Then Vili put him on the high end of a dresser. On stairs the low man takes the weight, so the low man calls the lift. Vili called it. Cal lifted when he was told and not before. At the turn on the landing he said “Wait.” They waited, then brought it around with about a pencil's width between the corner and the wall. I was at the bottom of the stairs holding my breath. I don't do that.
+Then Vili put him on the high end of a dresser. On stairs the low man takes the weight, so the low man calls the lift. Vili called it. Cal lifted when he was told and not before. At the turn on the landing Cal said “Wait.” They waited, then brought it around with about a pencil's width between the corner and the wall. I was at the bottom of the stairs holding my breath. I don't do that.
 
 His watch tapped on every landing. I could hear it from the truck. After a few trips he took it off, put it in his pocket and kept going. After that I watched his neck instead.
 
@@ -176,9 +176,9 @@ Later I went up to check the book room while he was coming down. The landing on 
 
 I went on up and stood in an empty room full of book dust until my face cooled off.
 
-The Delgados had kept books in that room a long time. You could read it in the carpet. Along three walls, where the shelves had stood, it was still the brown it came in. The middle had gone pale from the window. There were screw holes in the plaster at shoulder height where the shelves had been fastened to the wall.
+The Delgados had kept books in that room a long time. You could read it in the carpet. Along three walls, where the shelves had stood, it was still the original brown. The middle had gone pale from the window. There were screw holes in the plaster at shoulder height where the shelves had been fastened to the wall.
 
-I did what I do in every empty room. I opened the closet and ran my hand along the top shelf to the back, where people put the thing they mean to come back for. I got down on my knees and looked along the baseboard for anything that had rolled. There was nothing but dust in the light from the window.
+I did what I do in every empty room. I opened the closet and ran my hand along the top shelf to the back. I got down on my knees and looked along the baseboard for anything that had rolled. There was nothing but dust in the light from the window.
 
 I stayed on my knees a minute and listened to him on the stairs. He was going down slower than he had first thing and coming back up slower than that. My face still hadn't cooled off. I told myself it was the heat. All the heat in that house had come up the stairs by then. I waited until I heard him on the bottom step before I went down.
 
@@ -204,7 +204,7 @@ I didn't touch him. Today he was payroll. Manny was coming across the lawn with 
 
 He'd made his own lunch. I checked the bread before I could stop myself. Both pieces, out to the edge.
 
-When Manny offered him a pickle out of a jar, he took it and said thank you. Then Manny asked him if it was true he had a robot that answered his phone. He said yes, but that it was not answering it today. Vili ate and watched me. I didn't look at Vili.
+When Manny offered him a pickle out of a jar, he took it and said thank you. Then Manny asked him if it was true he had a robot that answered his phone. He said yes, but that it was not answering today. Vili ate and watched me. I didn't look at Vili.
 
 Vili had seen me check the bread. There isn't much Vili has to see twice. I looked across the street and ate my sandwich.
 

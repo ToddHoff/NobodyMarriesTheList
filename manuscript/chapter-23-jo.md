@@ -50,7 +50,7 @@ I looked at his feet. Boat shoes, brown leather and white soles, without a mark 
 
 He looked down at them.
 
-My father's pickup came into the lot before five. He's early for everything. He parked next to Cal's car and sat for a minute with the engine off, looking at the fender. He'd have heard about the claim. I never told him I was looking at Cal in my mirror when I backed into it.
+My father's pickup came into the lot before five. He's early for everything. He parked next to Cal's car and sat for a minute with the engine off, looking at the fender. He'd have heard about the claim. I never told him I was looking at Cal in my mirror when I backed into that fender.
 
 Then he got out, with his cap on and the cooler in one hand and the tide book in a bread bag in the other. He came across the lot slow, the way he walks in the mornings now.
 
@@ -124,7 +124,7 @@ My father went back to the tiller and ran the blower four minutes before he star
 
 We backed out of the slip in the dark with the running lights on.
 
-Outside the breakwater the wind came over the hills out of the west at fourteen knots. It was cold. My father put the bow into it. Cal went to the mast and hauled the main up, hand over hand, while my father told him when to stop.
+Outside the breakwater the wind came over the hills out of the west at fourteen knots. It was cold. My father put the bow into the wind. Cal went to the mast and hauled the main up, hand over hand, while my father told him when to stop.
 
 Cal was still at the mast with both hands on the jib halyard when the first wave came over the bow. It went down his collar and came out of his sleeves. He didn't let go of the line.
 
@@ -142,7 +142,7 @@ I dug out the yellow jacket that's lived in there since the nineties and gave it
 
 His teeth were going. He kept his mouth shut so we wouldn't hear them. Above the life jacket his wet collar was stuck to his neck. It was my mother's birthday, with my father four feet away. I looked anyway.
 
-The sun came up somewhere behind the overcast. We never saw it. The gray over us got lighter. The water went from black to the gray of his mother's slab. Behind us the first planes were going up off SFO, one every couple of minutes. We went north past Sierra Point and Candlestick and Hunters Point.
+The sun came up somewhere behind the overcast. We never saw it. The gray over us got lighter. The water went from black to the gray of his mother's slab. Behind us the first planes were taking off from SFO, one every couple of minutes. We went north past Sierra Point and Candlestick and Hunters Point.
 
 I had the jib sheets. On this boat I'm crew. My father calls it. I pull when he says.
 
@@ -154,11 +154,11 @@ Cal had turned around on the high side to look at the city. The yellow sleeves h
 
 Past the Ferry Building the wind went soft under the city. My father started the engine again and sent Cal forward to bring the jib down. Alcatraz went by on the right, a mile off. Gulls stood on every flat place on it, over rocks streaked white like the floor of an attic the pigeons have had for a year.
 
-Past Alcatraz there was nothing in front of us but the bridge. It gets bigger the whole way in. Just when you think you're close, it gets bigger again. Cal had quit saying the names of things back.
+Past Alcatraz there was nothing in front of us but the Golden Gate Bridge. It gets bigger the whole way in. Just when you think you're close, it gets bigger again. Cal had quit saying the names of things back.
 
 From the water you can see there's nothing under the road. I move weight for a living. That's what gets me every year. Two towers stand up out of the bay seven hundred and forty-six feet. The road hangs between them off two cables for four thousand two hundred feet. I looked that up the first year, when I was twelve. Under the overcast the orange was the only color anywhere. The water was gray, the sky was gray, the Marin hills were gray-brown. The bridge looked lit from inside.
 
-Slack water at the Golden Gate was a quarter to eight. My father had us under the middle of the bridge right on it, with the main up and the engine turning slow. He's done it that way every year since 1994.
+Slack water at the Golden Gate was at a quarter to eight. My father had us under the middle of the bridge right on it, with the main up and the engine turning slow. He's done it that way every year since 1994.
 
 From underneath, it's orange steel two hundred and twenty feet over your head. At the middle the big cables come down almost to the road on both sides and then go back up to the towers. You can hear the Monday traffic going across into the city, the tires knocking over the joints.
 
@@ -374,7 +374,7 @@ Under the table Cal's foot found the side of my boot and stayed there.
 
 He'd seen the cap, and me in the corner by the hatch, and her name in blue frosting. He didn't ask me anything about her. I wanted to kiss him at my father's table, in front of my ex-husband and my son. I ate my cake.
 
-My phone went while we were still on the cake. It was Vili. He's never called me on her birthday.
+My phone rang while we were still on the cake. It was Vili. He's never called me on her birthday.
 
 I took it out the back door into the yard.
 

@@ -12,7 +12,7 @@ I took the flashlight out of my mouth. “It's the trap.”
 
 “Why is your trap OFF?”
 
-The sea glass Cal picked up out of a wave at Carmel had sat on the sill over the sink since that Sunday. On Wednesday morning, when I left for Westlake, it was there, black against the window. On Thursday morning it was gone. Friday night I took the trap off with a bucket under it and found a twist tie and a week of coffee grounds. I put it back. This morning I took it off again, in case. I find things in other people's houses for a living. I'd been through my own kitchen three times.
+The sea glass Cal picked up out of a wave at Carmel had sat on the sill over the sink since that Sunday. On Wednesday morning, when I left for Westlake, it was there, black against the window. On Thursday morning it was gone. Friday night I took the trap off with a bucket under it and found a twist tie and a week of coffee grounds. I put the trap back. This morning I took it off again, in case. I find things in other people's houses for a living. I'd been through my own kitchen three times.
 
 “I dropped something,” I said.
 
@@ -58,7 +58,7 @@ His name was on that contract, on the line under my father's.
 
 Denise didn't say a word. She drank her coffee, looking at the fleece.
 
-Her phone went. She looked at it and answered.
+Her phone rang. She looked at it and answered.
 
 “The BIG one,” she said. “With the handle.” She listened. “Yes. And grapes.” She put it face down by mine. “Costco. He'll call twice more before the registers.”
 
@@ -128,7 +128,7 @@ On Monday after lunch a gray Volvo wagon came in through my gate and parked in t
 
 It had been washed that morning. Nothing on it had ever been dinged. On the hill behind it, in white letters taller than a house, it said SOUTH SAN FRANCISCO THE INDUSTRIAL CITY.
 
-I was on the dock by myself pulling pads for Tuesday. Pads come off the shelf in twelves and go on the truck in twelves. You check every one for tears before it goes, because a torn pad on a dresser is a claim. I had three dozen across the dock in stacks. My shoulders were warm from it. It was the first hour since Wednesday I hadn't thought about my bank.
+I was on the dock by myself pulling pads for Tuesday. Pads come off the shelf in twelves and go on the truck in twelves. You check every one for tears before it goes, because a torn pad on a dresser is a claim. I had three dozen across the dock in stacks. My shoulders were warm from the lifting. It was the first hour since Wednesday I hadn't thought about my bank.
 
 The forty-eight from that Thursday were on the second shelf. Thirds, then half. Every edge lined up. I took a dozen off the top. Not one of them had a tear.
 
@@ -172,7 +172,7 @@ She shifted the bag on her arm.
 
 She said it in order, without any heat. She'd had it ready a long time.
 
-Around the fourth month. We'd had a beer at the Oak in early May. The wire went in on the tenth of August. *He always gives a present before the end,* Janice had said, with her tape gun on the desk.
+Around the fourth month. We'd had a beer at Oak in early May. The wire went in on the tenth of August. *He always gives a present before the end,* Janice had said, with her tape gun on the desk.
 
 He'd never taken me to Napa. He'd taken me to a dog park in Los Gatos. I'd driven him to Carmel in my truck.
 
@@ -192,7 +192,7 @@ I read it there at the desk.
 
 I read every contract that crosses this desk. You read the parts in capitals first, then go back for the rest. She stood on the other side of the desk the whole time with her bag on her arm. She didn't look at her phone once.
 
-Everything he had before the wedding was his. So was everything he made after it. If it ended there was no support. On page eleven I WAIVED it, in capitals. If he died I got nothing, while a trust with Abby's name on it stayed whole. I looked for Owen. He wasn't in it anywhere. He didn't need to be. He's mine.
+Everything he had before the wedding was his. So was everything he made after it. If the marriage ended there was no support. On page eleven I WAIVED it, in capitals. If he died I got nothing, while a trust with Abby's name on it stayed whole. I looked for Owen. He wasn't in it anywhere. He didn't need to be. He's mine.
 
 It was the Millbrae wife's morning, written up by the other side. A woman who married that man would walk out with what she walked in with. I'd been planning on that since I was seven.
 
@@ -486,7 +486,7 @@ Then he put his hand out to me, palm up.
 
 I didn't know what he wanted. He'd never held his hand out to me for anything but keys.
 
-I took it and pulled. He came up out of the chair on it, all his weight, and stood. He let go when the knee would take him.
+I took it and pulled. He came up out of the chair on my arm, all his weight, and stood. He let go when the knee would take him.
 
 “Five-thirty tomorrow,” he said, and went to his truck.
 

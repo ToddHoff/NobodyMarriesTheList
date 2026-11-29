@@ -4,7 +4,7 @@
 
 I'd turned my phone face down on his mother's floor so I'd stop looking at myself laughing.
 
-It didn't help. I'd looked at it for about a minute. I could still see all of it. My head was back. My mouth was open. My shoulder was against his arm. He was looking at me, not at the girl with the phone. Nobody takes my picture unless I'm carrying something, a box or Owen. In this one my hands were empty.
+It didn't help. I'd looked at the picture for about a minute. I could still see all of it. My head was back. My mouth was open. My shoulder was against his arm. He was looking at me, not at the girl with the phone. Nobody takes my picture unless I'm carrying something, a box or Owen. In this one my hands were empty.
 
 I'd have paid for a print.
 
@@ -116,7 +116,7 @@ I went over with my coffee. He turned a page in the tide book.
 
 I drank my coffee and let him sit there.
 
-My phone went before the first truck was out. Denise saw the name before I did. Her eyebrows went up into her hair.
+My phone rang before the first truck was out. Denise saw the name before I did. Her eyebrows went up into her hair.
 
 “Good morning,” Cal said. “Remy can report the reviews that were not written by customers. Most of them would be gone by tomorrow. Do you want that?”
 
@@ -220,7 +220,7 @@ I read him the San Mateo mother. He listened to the whole thing.
 
 “I know. I could hear you get it.”
 
-I looked at the screen. Millbrae again at seven. My father in the sixteen-footer in the morning because I hadn't told him not to. I couldn't tell the Lorraine in Burlingame from nobody. I'd been at it six hours. Whichever she was, she was getting my name.
+I looked at the screen. Millbrae again at seven. My father in the sixteen-footer in the morning because I hadn't told him not to. I couldn't tell if the Lorraine in Burlingame was a real person. I'd been at it six hours. Whichever she was, she was getting my name.
 
 “Can you?” I said.
 
@@ -350,11 +350,11 @@ The envelope had my name typed on it. In the corner it said *Office of C. Brenna
 
 I'd seen that on Tuesday night. It was on the labels of thirty-four boxes in his mother's closet. The same office had sent her the same cashmere wrap seven times.
 
-I took it to my pickup, got in and shut the door. Denise stood on the steps and watched me through the windshield like it was television.
+I took the envelope to my pickup, got in and shut the door. Denise stood on the steps and watched me through the windshield like it was television.
 
 Fourteen pages, stapled in the corner.
 
-CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT. Calvin Brennan, the Disclosing Party. Joanna Silveira, the Recipient. It was the first one of these I'd ever seen. My address was on it, my house in San Bruno, and the yard's. The date we met was on it, May 7, and the Oak.
+CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT. Calvin Brennan, the Disclosing Party. Joanna Silveira, the Recipient. It was the first one of these I'd ever seen. My address was on it, my house in San Bruno, and the yard's. The date we met was on it, May 7, and Oak.
 
 I read contracts. I read every page of every one, because the piano is always in the part nobody reads. I took the pencil from behind my ear and read this one the same way.
 
@@ -376,7 +376,7 @@ I found out one of their names on page nine. Everywhere else it said the Recipie
 
 I sat there with the pencil. Ms. Holcomb. She'd had ten days.
 
-I sat in my own truck with Denise watching through the windshield and wondered whether she'd met him at the Oak too, at the same table, for forty-five minutes, and whether she'd been on time.
+I sat in my own truck with Denise watching through the windshield and wondered whether she'd met him at Oak too, at the same table, for forty-five minutes, and whether she'd been on time.
 
 The fourteen pages were the San Mateo mother again. The right length, clean, sure of themselves. Wrong about my name.
 

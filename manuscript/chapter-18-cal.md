@@ -188,15 +188,11 @@ The clock on her side of the bed said 11:14. I do not sleep in other people's ho
 
 The clock on her side said 7:02. It was light. For about four seconds I did not know whose ceiling it was. Then I knew. I lay there a while and listened to her house. A cupboard shut. The coffee maker finished and clicked off.
 
-The last time I had seen was 11:14. I had meant to be awake at five, when Rita would be walking Pancake in Woodside. Somewhere between the two I had stopped waiting.
+Her crew shirt was on the chair by her boots. Mine was missing. I went down the hall in my underwear.
 
-The bed was empty beside me. I could smell coffee. My watch was still turned around on my wrist. I left it that way.
+She was at the kitchen table in number thirty-one and, as far as I could see, nothing else. She had the reading glasses on and a pen in her hand. I stood in her kitchen doorway and wanted her again.
 
-Her crew shirt was on the chair by her boots, folded in thirds and then in half, the way she folds a furniture pad. Mine was not there. I put hers on and went down the hall.
-
-She was at the kitchen table in number thirty-one and, as far as I could see, nothing else. She had the reading glasses on, a pen in her hand and her checkbook open. I stood in her kitchen doorway and wanted her again.
-
-She looked at me over the glasses.
+She looked at me over the glasses. She did not start with my face. It took her six seconds to get to it.
 
 “You slept,” she said.
 
@@ -206,9 +202,47 @@ She looked at me over the glasses.
 
 “And?”
 
-“Like you.”
+“Like you.” She put the pen down. “Turn around.”
 
-“Coffee's on. Mugs over the stove.”
+On Tuesday, at my hot tub, she had said that so I would not see her. I turned around and looked at her stove.
+
+“What am I looking at this time?”
+
+“Nothing,” she said. “I am.”
+
+Her chair went back. She crossed the floor in her bare feet and stopped behind me. My own shirt touched my back, with her in it.
+
+“Do you number these too?” She had a finger in the waistband of my underwear.
+
+“I do not.”
+
+“I'm going to check.”
+
+She pulled the waistband out and looked. She was thorough. Then she let it go. It snapped.
+
+“No number,” she said.
+
+I turned around. She had not said I could.
+
+She was closer than I had thought. She had done up one button of my shirt, in the middle.
+
+“I didn't say okay.”
+
+“No.”
+
+I kissed her. She tasted like coffee. She took hold of my waistband again, with both hands this time, and kept me there.
+
+“Coffee's on,” she said against my mouth.
+
+“I do not want coffee.”
+
+“Me neither.”
+
+She walked backward down her hall and took me with her by the waistband. In her room she kept my shirt on. I undid the one button. I did not present.
+
+It was 7:50 by the clock on her stove when we came back for the coffee. She sat down at the table in number thirty-one and picked up her pen.
+
+“Mugs over the stove,” she said.
 
 The mug said SILVEIRA MOVING & ESTATE and had a chip out of the rim. I stood at the end of her table with it and waited to be asked.
 
@@ -220,9 +254,9 @@ She saw me reading it. She turned it around on the table so it was right side up
 
 “If you're going to read it,” she said, “read it right.”
 
-I read it right. I ran it, nineteen hundred a month extra at seven percent, from that balance. The last payment came out in November 2036. She had worked it out to the month. I have run companies that could not do that.
+I read it right. I ran it, nineteen hundred a month extra at seven percent, from that balance. The loan was paid off in November 2036. She had worked it out to the month. I have run companies that could not do that.
 
-“It comes out in November 2036,” I said.
+“It is paid off in November 2036,” I said.
 
 “I know. I did it on a spreadsheet in 2023.”
 
