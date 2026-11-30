@@ -110,7 +110,7 @@ Cal took the bag forward and knelt on the deck by the wire. I got the flashlight
 
 Cal found it and clipped it on. Then the next one, and the next, going up. He took his time with each one.
 
-I held the light where he needed it. On Saturday he'd held one for me over nine slivers of glass and hadn't moved it until I said. I wanted to move this one up to his face. I kept it on his hands.
+I held the light where he needed it. On Saturday he'd held a flashlight for me over nine slivers of glass and hadn't moved it until I said. My light drifted up to his face, and I left it there longer than I should have. Then I put it back on the sail.
 
 Halfway up I could see a twist in the sail. Everything in me wanted to say so. Clip, run your hand up the edge, then the next clip. It was my father's boat. I held the light.
 
@@ -222,7 +222,7 @@ My father hadn't asked me. Nobody new has been to that dinner since she died.
 
 ***
 
-I did a freshwater washdown on the boat, rinsing every bit of salt off the gear and hull. I coiled the lines clockwise, the way my father likes them, and hung each one on the cleat it belongs on. I bagged the jib. I put the cover on the main and wiped the salt off the compass with the hem of my shirt. All over the marina the halyards were slapping on the masts in the wind, a few hundred boats nobody had taken out on a Monday.
+I hosed the salt off the whole boat with fresh water. I coiled the lines clockwise, the way my father likes them, and hung each one on the cleat it belongs on. I bagged the jib. I put the cover on the main and wiped the salt off the compass with the hem of my shirt. All over the marina the halyards were slapping on the masts in the wind, a few hundred boats nobody had taken out on a Monday.
 
 The corner of the cockpit by the hatch was dry. Nobody had sat in it all morning.
 

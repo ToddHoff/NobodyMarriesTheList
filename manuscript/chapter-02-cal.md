@@ -44,7 +44,7 @@ She slid the card back with two lines on it, both crossed out. She was forty-fou
 
 My watch tapped my wrist. *Heart rate 104. No workout detected.*
 
-It looked like a conventional steel watch. Two hands, silver dial, no visible complications. The case was machined from a single block of titanium, and the movement was something our hardware group had spent two years developing. The dial was a layered sapphire display, invisible until Remy needed it. Then the hands moved aside, and information appeared beneath the surface, suspended inside the watch. It ran on a combination of wrist-generated energy and a miniature reserve cell. I had never plugged it in. I did not even know where the charging port was.
+It looked like a plain steel watch. Our hardware group had spent two years making it look that way. When Remy had something for me, the hands moved aside and the words came up from under the dial. I had never charged it. I did not know where the port was.
 
 I put my watch hand in my lap, where she could not read it.
 
@@ -102,7 +102,7 @@ The watch had tapped me twice. I could guess the number without it.
 
 “I don't take anything home from a job. Not a pencil.” She touched the one behind her ear. “This one's mine.”
 
-By then she had put a second twenty on the table. A third came later. Nobody brings me a check in that bar. Jo Silveira paid cash for every round and left the change every time.
+By then she had put a second twenty on the table. A third came later. Nobody brings me a check in that bar. The folder means my car is outside. Jo Silveira paid cash for every round and left the change every time.
 
 “What do the others do?” she said. “At minute forty-five.”
 
@@ -114,7 +114,7 @@ By then she had put a second twenty on the table. A third came later. Nobody bri
 
 “On a first date!”
 
-“She asked at minute thirty-one. I asked for the check at thirty-two. It is the only one I have ended early.”
+“She asked at minute thirty-one. I asked for the folder at thirty-two. It is the only one I have ended early.”
 
 “You have a dog?”
 

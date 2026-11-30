@@ -182,7 +182,7 @@ He looked at the curb again before he took my number.
 
 “Put it back on the list,” I said. “I'll bring the curb.”
 
-He laughed, one syllable I felt more than I heard. He stayed where he was, down on the asphalt, with my rag in his hand.
+He laughed, that one syllable from the first night. He stayed where he was, down on the asphalt, with my rag in his hand.
 
 “I told you I would not ask you to dinner again,” he said.
 

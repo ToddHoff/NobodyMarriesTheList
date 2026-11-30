@@ -46,7 +46,7 @@ Last Saturday, in that house, she had spoken only to Vili.
 
 “So you said.” She looked at me a second longer than the sentence needed. “Seven to eleven, like it says. Then we'll see.”
 
-She went back across the street and up the walk without waiting for me. I followed her. I wanted to put my hand on the back of her neck, under the chain, where her hair was coming loose already. I kept my hands at my sides.
+She went back across the street and up the walk without waiting for me. I followed close enough to put my hand on the back of her neck, under the chain, where her hair was coming loose. I stayed a step behind.
 
 ***
 
@@ -208,7 +208,7 @@ It had not been on her estimate. On any other job she would have had the paper o
 
 “Put me on the low end.”
 
-“You're definitely on the low end, no piano man,” she said. “With Vili.”
+“Oh, you're on the low end,” she said. “With Vili. You've never moved a piano.”
 
 Vili looked at her. He had been on the low end of everything I had watched him carry for three months. He looked at me before he went and got the dolly.
 
@@ -332,7 +332,7 @@ She said it before I could.
 
 “That is why I did not ask.”
 
-“I say it to everybody. I said it to my dad in July. I let him drive the sixteen-footer for a week on those knees.” She stopped. “That one's on me. But it was my house. I get to be wrong about my own house.”
+“I say it to everybody. I said it to my dad in July. I let him drive the sixteen-footer for three weeks on those knees.” She stopped. “That one's on me. But it was my house. I get to be wrong about my own house.”
 
 She was right. I had sent it anyway. I was right too.
 
@@ -356,7 +356,7 @@ She was looking at me hard. “I sat in my kitchen for a week thinking I was sup
 
 The sentence I say is *That is on me. I will fix it.* I have said it to boards and to a reporter and to Stephanie. I had it in my mouth. I had the second half ready.
 
-I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. I do not often meet that in a problem. This was twice since May.
+I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. I do not often meet that in a problem. This was the third time since May.
 
 I kept my mouth shut and stood there.
 
@@ -508,7 +508,7 @@ It rang twice. Then my voice said, “You have reached the office of Calvin Bren
 
 “Remy made it,” I said. “That is what she would have heard.”
 
-I ended the call. I was ashamed. I had built that, and I had sent it to my mother.
+I ended the call. I had built that, and I had sent it to my mother.
 
 “Blue,” I said. Then: “All three. Blue.”
 
@@ -609,6 +609,8 @@ I looked at the boxes with the blue tape on them.
 I had not said it out loud since I was five.
 
 “He left that year. Nobody told me why.”
+
+It was 1990. It was the year she took the loan against the house.
 
 Jo waited.
 

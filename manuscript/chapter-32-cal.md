@@ -168,7 +168,7 @@ She stopped inside the doors and found me on the floor. Then she looked at the d
 
 I did not get up.
 
-She came across the room and sat down on the floor beside me with her back to the wall. Her shoulder was four inches from mine. I could feel the warmth off her through the fleece and smell my own dog on it, and her sleep. My shirt still had him down the front. She did not move away. I wanted to put my face against her neck and leave it there. I kept my hands on my knees.
+She came across the room and sat down on the floor beside me with her back to the wall. Her shoulder was four inches from mine. I could feel the warmth off her through the fleece and smell my own dog on it, and her sleep. My shirt still had him down the front. She did not move away. If she had put a hand on me, I would have put my face in her neck and stayed there until they opened that door. I kept my hands on my knees.
 
 “What happened,” she said.
 

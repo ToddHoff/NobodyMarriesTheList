@@ -122,7 +122,7 @@ She played it at about two-thirds of the tempo on the page. I shivered. I felt m
 
 Jo came out the front door on her father's arm. It was 4:03. On the first night she had been twenty minutes late.
 
-She had on a long silk dress I had never seen, with her shoulders bare and her hair down. It was green, the green of her tape. Green goes. Denise had wanted white. In August she lost that argument and the one about the boots. The glass was on the outside, on its chain. My ring was on her hand. She had both hands on Frank.
+She had on a long silk dress I had never seen, with her shoulders bare and her hair down. It was green, the green of her tape. Green goes with you. Denise had wanted white. In August she lost that argument and the one about the boots. The glass was on the outside, on its chain. My ring was on her hand. She had both hands on Frank.
 
 Frank came down the ramp one step at a time with his other hand on the rail. Pancake lay across the bottom and watched them come. He did not get up. Frank stepped over him. So did she. Abby played the last line over again until they were down.
 

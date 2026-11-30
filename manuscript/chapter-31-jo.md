@@ -362,7 +362,7 @@ It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
 
 “He never looked at the scar,” she said. “Not once. He found a great deal to do in the garage. And the chemo ended any talk of children. We'd been saying next year for ten years. He has two boys now.”
 
-“I'd done hundreds of divorces. I'd had that wife in my office, more than once. She gets sick and he gets an apartment. I would tell them it happens all the time. There's even a word for it: spousal abandonment.”
+“I'd done hundreds of divorces. I'd had that wife in my office, more than once. She gets sick and he gets an apartment. I would tell them it happens all the time. There's even a name for it: spousal abandonment.”
 
 “I told myself we'd talk when I was through treatment,” she said. She laughed, not much. “I was declared cancer free in March. He moved out in February.”
 

@@ -562,7 +562,7 @@ My phone was in my hand. I do not know when I had taken it out. It lit while she
 
 ```
 REMY · 12:41 PM
-Month two: Jo Silveira.
+Month three: Jo Silveira.
 The usual weekend in Napa. Hold expires Friday.
 Confirm?
 ```
@@ -593,4 +593,4 @@ I got down on the floor beside her. The slab was cool through my pants. She move
 
 “Lower,” she said.
 
-I did not disappoint her.
+I got lower.

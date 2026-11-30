@@ -287,7 +287,7 @@ Vili and Manny leaned the door against the wall of my front hall at 2:40 that af
 
 “Will you tell her it came through?” I said. “And that I am grateful.”
 
-Vili looked at the pads. Then he looked at me, the way he had looked at me in his mirror the first morning.
+Vili looked at the pads. Then he looked at me the way he looks at a load before he decides whether it will ride.
 
 “Tell her yourself,” he said. “Seven next Saturday.”
 

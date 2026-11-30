@@ -62,7 +62,7 @@ I went back over the strip and stood in the hall and looked at the closet door. 
 
 Her truck turned onto Remington at 7:14. It was the sixteen-footer. She backed it into the driveway in one pass and sat in the cab for a minute before she got down.
 
-There was dust on her from the knees down and in the creases of her shirt. She had pad lint in her hair on one side. I had never seen her tired on a Saturday. I wanted to take the lint out of her hair. I put my hands in my pockets.
+There was dust on her from the knees down and in the creases of her shirt. She had pad lint in her hair on one side. I had never seen her tired on a Saturday. My hand was already on its way to the lint. I put it in my pocket.
 
 “Belmont ran long,” she said. “Two loads.”
 
@@ -130,7 +130,7 @@ When there was one piece left she took it without asking. It was the end, with t
 
 Jo ate it in three bites and wiped her fingers on her jeans.
 
-I wanted to put my hand on the back of her neck, under the hair, where the dust stopped. I took her plate instead and stacked it on mine. She let me.
+The dust on her stopped at the back of her neck, under the hair, in a line I could have traced with one finger. I took her plate and stacked it on mine. She let me.
 
 “Okay,” she said, and stood up. “Your closet.”
 

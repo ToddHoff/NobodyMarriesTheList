@@ -212,7 +212,7 @@ I did not pet him. I ate the rest of my half with a dog against my leg and didn'
 
 Every part of me that had been in that garage in Pacifica wanted to move that leg. I could feel where each stitch had gone in. If I moved it, Cal would be up off that bench to take Pancake off me. I had just told him to sit. I counted Pancake's breathing against my calf. Somewhere past thirty my heart slowed down.
 
-Cal Brennan was looking at my shin and Pancake with the look from the tape measure. He had the sense not to say anything.
+Cal Brennan was looking at my leg and Pancake with the look from the tape measure. He had the sense not to say anything.
 
 I'd first seen that look at Oak, with his hand on top of my head. I had stopped hearing the bar. Now I stopped hearing Vili and Manny out at the tailgate. My face went hot. I kept my eyes on the foil in my lap.
 

@@ -124,3 +124,7 @@ These were written for the October setup. Check each one before relying on it.
 - The doc editing recipes and the chapter heading ids in the old Standing section.
 - Do not suggest rebuilding the Word file, and do not list it as a next step or a thing left undone. It is rebuilt only when Todd asks (Todd, November 13, 6:16 PM: "3 is only when i say so don't keep suggesting it").
 - Check a draft for AI lines before showing it, not after Todd finds one (Todd, November 14: "why are you presenting text that sounds like ai without checking and changing it first?"). Reread every new line and cut: a closer that explains what just happened ("I had not looked at the slide."), a narrator scoring his own feat ("It had taken ninety seconds."), a two-beat boast or aphorism ("I have never had to say so."), a phrase built to sound wise ("users who count two dollars"), a gesture that stands in for a feeling ("put my whole hand down"), and anything said twice. Say in the reply that the check was done.
+
+- An edit to the wording of a draft ("just cut it") is not a pick. Show the revised line and wait for him to say to use it. (Todd, November 30, 2026, 11:43 AM: "I never said use one, we weren't done.")
+
+- Line rewrites: be more creative than a trivial swap or cut. Show the feeling in an action or a detail (a hand already moving), not by moving the same word somewhere else. Read every word of a draft in its paragraph before offering it: repeats, clunky phrases ("at the place"), unclear "one"/"mine". (Todd, November 30, 2026, 11:54 AM.)

@@ -1,8 +1,72 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 30, 2026, 10:30 AM
+Last updated: November 30, 2026, 12:17 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Off-voice lines, nine notes (November 30, 2026, 12:17 PM; DONE)
+
+Todd: "Do 1, 3a, 4a, 4b, 5, 6, 7, 8, 9". Ch 2 watch paragraph rewritten; ch 19 double-pane windows; ch 37 fingertips cut, "The whole bar yelled"; ch 23 "I hosed the salt off the whole boat with fresh water."; ch 34 "Oh, you're on the low end... You've never moved a piano."; ch 38 "Green goes with you."; ch 31 "a name for it"; ch 20 ends "I got lower." Kept: ch 26 wings, ch 19 sea monsters. Claude's wording. Chapter files, Vellum, doc. See proposals-off-voice-lines-2026-11-30.md.
+
+### Ch 37: ", and" cut (November 30, 2026, 12:12 PM; DONE)
+
+Todd: "cut: , and". Now "I looked at him before I opened it. I knew what that meant. I was okay with it." (period added). Chapter file, Vellum, doc. Explaining-lines item 4 (cut the whole sentence) is replaced by this.
+
+### Ch 34: "I was ashamed." cut (November 30, 2026, 12:11 PM; DONE)
+
+Todd: "Make change 6". Now "I ended the call. I had built that, and I had sent it to my mother." Chapter file, Vellum, doc. Items 1-5 and 7 of the explaining-lines batch still open.
+
+### Seven explaining lines (November 30, 2026, 12:08 PM; CLOSED 12:13 PM: 6 cut, 4 Todd's edit, the rest kept)
+
+Beta cuts in ch 17, 24, 32, 34 (2), 37, 38. Ch 38's tempo isn't set up anywhere, so a replacement there. See proposals-explaining-lines-2026-11-30.md.
+
+### Continuity batch, ten notes (November 30, 2026, 12:06 PM; DONE, Todd: "all 10")
+
+Shin/calf, Frank's week, twice/third, Remy month two, Vili's mirror, check/folder, crew till one, "in June", repeated laugh, Jo's cut line. See proposals-continuity-batch-2026-11-30.md.
+
+### Ch 34: the 1990 loan (November 30, 2026, 12:03 PM; DONE)
+
+Beta reader: ch 4's loan plant never meets ch 34's "He left that year." Picked 1: new paragraph after Cal's line: "It was 1990. It was the year she took the loan against the house." Claude's wording. Chapter file, Vellum, doc.
+
+### "I wanted" formula, #10 ch 36 (November 30, 2026, 12:02 PM; DONE)
+
+Todd: "insert 10a". Now: "Her boots had left two scuffs on my dash in July. I had told the man who details the car to leave them." (calls back to ch 22, boots on the dash). Claude's wording. Chapter file, Vellum, doc. All ten late want/restraint pairs done; proposal CLOSED.
+
+### "I wanted" formula, #9 ch 34 (November 30, 2026, 12:01 PM; DONE)
+
+Todd: "insert 9". Now: "I followed close enough to put my hand on the back of her neck, under the chain, where her hair was coming loose. I stayed a step behind." Claude's wording. Chapter file, Vellum, doc. 10 being redrafted.
+
+### "I wanted" formula, #8 ch 32 (November 30, 2026, 12:00 PM; DONE)
+
+Todd: "insert 8". Now: "If she had put a hand on me, I would have put my face in her neck and stayed there until they opened that door. I kept my hands on my knees." Claude's wording. Chapter file, Vellum, doc. 9-10 waiting.
+
+### "I wanted" formula, #7 ch 29 (November 30, 2026, 11:58 AM; DONE)
+
+Todd: "insert 7". Now: "I was halfway around his desk, with my hand already up for his chest, before I turned for the window." Claude's wording. Chapter file, Vellum, doc. 8-10 waiting.
+
+### "I wanted" formula, #5 ch 24 and #6 ch 25 (November 30, 2026, 11:56 AM; DONE)
+
+Todd: "insert 5 & 6". Ch 24: "The dust on her stopped at the back of her neck, under the hair, in a line I could have traced with one finger. I took her plate and stacked it on mine." Ch 25: "His forearms were on my table. In my head I took the glasses off and went around the table and sat in his lap..." Claude's wording. Chapter files, Vellum, doc. 7-10 waiting.
+
+### "I wanted" formula, #4 ch 24 (November 30, 2026, 11:54 AM; DONE)
+
+Todd: "Insert 4". Now: "My hand was already on its way to the lint. I put it in my pocket." Claude's wording. Chapter file, Vellum, doc.
+
+### "I wanted" formula, #3 ch 23 (November 30, 2026, 11:51 AM; DONE)
+
+Todd: "ok insert 3" after five rounds (beam, one, mine, hands, clips). Now: "On Saturday he'd held a flashlight for me over nine slivers of glass and hadn't moved it until I said. My light drifted up to his face, and I left it there longer than I should have. Then I put it back on the sail." Keeping the light on his face was Todd's idea. Chapter file, Vellum, doc.
+
+### "I wanted" formula, #2 ch 22 (November 30, 2026, 11:45 AM; DONE)
+
+Todd: "insert 2". "I wanted my hands in her hair again." cut; now "I got back in and put my hands on the wheel at ten and two." (the paragraph before already has his hands in her hair the night before). Chapter file, Vellum, doc. 3-10 being redrafted.
+
+### "I wanted" formula, #1 ch 22 (November 30, 2026, 11:41 AM; DONE)
+
+Three rounds. Todd: "'at the place' is clunky, just cut it." Now: "If I turned over, my mouth would be under her ear. I had every reason to and one reason not to. I did not move, because if I moved she would take the hand back." Claude's wording with Todd's cut. Chapter file, Vellum, doc. Items 2-10 still waiting on Todd.
+
+### "I wanted" formula (November 30, 2026, 11:35 AM; OPEN)
+
+Beta reader: want-then-restraint pairs become a formula by ch 28. Measured 153 "I wanted", ~18 physical pairs, ten from ch 22 on. See proposals-i-wanted-2026-11-30.md.
 
 ### Ch 24: why Darlene kept the boxes (November 30, 2026, 10:30 AM; DONE)
 

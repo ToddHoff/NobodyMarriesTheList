@@ -90,7 +90,7 @@ Cal was at the corner table with his phone at his ear. He stood up when he saw m
 
 “I'm here,” I said into mine, ten feet from him, and hung up.
 
-I walked the ten feet and he put his arms around me. I kissed him. He had on the gray shirt. I trailed my fingertips lightly over his temples.
+I walked the ten feet and he put his arms around me. I kissed him. He had on the gray shirt.
 
 He put his phone face down on the table. At my place there was a shrimp cocktail, six shrimp hung off a glass of ice around a cup of red sauce. Beside it a bottle of champagne sat sweating in a silver bucket.
 
@@ -142,7 +142,7 @@ I laughed into my beer. “You thought about it.”
 
 He had Stephanie's prenup on the seat beside him. He put the envelope on the table between us. Abby's green tape was still across the flap, with DAD on it in her handwriting.
 
-I looked at him before I opened it. I knew what that meant, and I was okay with it.
+I looked at him before I opened it. I knew what that meant. I was okay with it.
 
 I turned to the last page. My printing was still there. He hadn't added a word to it. I got the pencil out of my purse and drew a line through *plus what I owe on it*. Then I turned to the page with the blank where my name went and signed it in ink, with the pen from his shirt pocket.
 
@@ -214,7 +214,7 @@ He stood up. I got up too.
 
 He came down. I put my hands in the gray at his temples and kissed him in front of all of them.
 
-When I let him go he turned around to the room. “Dinner is on the house tonight,” he said, in the voice from the billboard. A roar went up through the crowd, and they clapped harder than they had for the ring.
+When I let him go he turned around to the room. “Dinner is on the house tonight,” he said, in the voice from the billboard. The whole bar yelled, and they clapped harder than they had for the ring.
 
 He sat down next to me and was the one with the card again.
 

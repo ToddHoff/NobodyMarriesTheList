@@ -56,7 +56,7 @@ I sat in the cab with the engine off for a full minute first. I've sat in a lot 
 
 Every house I walk into, somebody's paying me to be there. I've got a clipboard and a reason. Nobody wonders what I'm doing in the kitchen. Nobody was paying me to walk into this one. If I got out, I was a woman with an overnight bag in a man's driveway. Whoever worked for him was going to see the bag.
 
-Pancake came across the gravel first. I stood by my door and let him come. He leaned his whole side on my shin. I let him do that now. I don't know when that started. Besides, this is his house.
+Pancake came across the gravel first. I stood by my door and let him come. He leaned his whole side on my leg. I let him do that now. I don't know when that started. Besides, this is his house.
 
 A woman about sixty came out behind him in a cardigan and put out her hand for my bag.
 

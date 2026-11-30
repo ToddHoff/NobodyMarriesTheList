@@ -132,7 +132,7 @@ She did not say anything. I heard the dolly again and some gulls.
 
 “You asked me first.”
 
-Her voice on a phone goes in under my collarbone and stays there. I wanted her in the seat beside me with her boots on my dash. I kept both hands on the wheel.
+Her voice on a phone goes in under my collarbone and stays there. Her boots had left two scuffs on my dash in July. I had told the man who details the car to leave them.
 
 “I can be on the road in twenty minutes,” she said. “I'd be home by one.”
 

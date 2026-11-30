@@ -418,7 +418,7 @@ The airship never truly lands. It hung on its engines a foot off the grass with 
 
 Then the men let go of the lines. The ground went down.
 
-That was all. Nobody pushed back in a seat. Nothing roared. If every plane took off like this, the sky over San Bruno would be blissfully quiet. I looked out. The truck was a toy. The men were looking up at us with their hands over their eyes. I'd missed the part where we left. Our shadow went across the pasture over a fence and into the trees.
+That was all. Nobody pushed back in a seat. Nothing roared. If every plane took off like this, nobody in San Bruno would need double-pane windows. I looked out. The truck was a toy. The men were looking up at us with their hands over their eyes. I'd missed the part where we left. Our shadow went across the pasture over a fence and into the trees.
 
 Inside it was one long room with windows down both sides and a big curved one around the back. One window on each side opened. Owen had his open before the pilot finished telling us we could, and put his whole head out. I held his belt. I'd have held it if he were thirty.
 

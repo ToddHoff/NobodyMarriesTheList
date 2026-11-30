@@ -278,7 +278,7 @@ I opened my lunch. She looked at the bread.
 
 I had been waiting since 5:35 for her to ask.
 
-She nodded and unwrapped her own. We ate without talking. The sky stayed white over the atrium. Pancake came out, stood in front of her, and leaned his whole side against her shin. She did not pet him. She did not move the leg.
+She nodded and unwrapped her own. We ate without talking. The sky stayed white over the atrium. Pancake came out, stood in front of her, and leaned his whole side against her leg. She did not pet him. She did not move the leg.
 
 I wanted to be where Pancake was. I stayed on my end of the bench.
 

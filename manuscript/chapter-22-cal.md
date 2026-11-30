@@ -6,7 +6,7 @@ On Sunday I woke in my old bed with my feet past the end and Jo's hand on my bac
 
 It was getting light at the slider. A mourning dove was calling from the neighbor's roof, low, the same call again and again. I did not know what time it was. My watch was face down on the desk where I had put it. I did not reach for it. Pancake was standing in the doorway looking at me. He does not need a watch. When he stands in a doorway like that, it is after five.
 
-I lay still. Her hand was heavier than it is when she means it. She was asleep. Her knee was against the back of mine. Her hair was across my neck. It smelled like my mother's dryer sheet. The night had come in every slider she opened and was still in the house. I wanted to turn over. I wanted to put my mouth on the place under her ear and wake her up that way. I did not move, because if I moved she would take the hand back.
+I lay still. Her hand was heavier than it is when she means it. She was asleep. Her knee was against the back of mine. Her hair was across my neck. It smelled like my mother's dryer sheet. The night had come in every slider she opened and was still in the house. If I turned over, my mouth would be under her ear. I had every reason to and one reason not to. I did not move, because if I moved she would take the hand back.
 
 Pancake shifted his weight and looked at me harder.
 
@@ -152,7 +152,7 @@ It was Owen. I lifted mine. I saw nothing of the man driving except the back of 
 
 Jo came out at 4:30. She had on the green dress. I had seen it once, across twelve courses in Los Gatos. Her hair was down past her shoulders. I had had my hands in it the night before. She had a paper bag in one hand. I got out to open her door. She had it open before I was around the front of the car.
 
-I wanted my hands in her hair again. I got back in and put my hands on the wheel at ten and two instead. I had not held a wheel that way since my driving test.
+I got back in and put my hands on the wheel at ten and two. I had not held a wheel that way since my driving test.
 
 “What is in the bag?” I said.
 

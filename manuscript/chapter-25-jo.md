@@ -282,7 +282,7 @@ He was right. Glenda Ruiz, 2018. We cracked her mirror coming down her stairs. I
 
 He had my estimate pad next to him. When he hit a person, he wrote the name on it in small square capitals and pushed it across to me. I'd write that one myself and push the pad back.
 
-I watched him more than I watched my phone. He reads with his whole face still and his mouth a little open. He'd shaved at some point today and missed a spot under his jaw on the left. His forearms were on my table. I wanted my hands on them. I wanted to take the glasses off and go around the table and sit in his lap in my own kitchen at one in the morning with three hundred reviews open. I typed my sentence instead, and signed it, and typed it again.
+I watched him more than I watched my phone. He reads with his whole face still and his mouth a little open. He'd shaved at some point today and missed a spot under his jaw on the left. His forearms were on my table. In my head I took the glasses off and went around the table and sat in his lap in my own kitchen at one in the morning with three hundred reviews open. I typed my sentence instead, and signed it, and typed it again.
 
 Around two he stopped and didn't say anything.
 

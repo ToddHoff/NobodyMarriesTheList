@@ -355,7 +355,7 @@ Janice knocked twice on his door and opened it.
 
 He was already standing behind his desk. He had his sleeves pushed up and looked like he'd been up since four. The corner of the card stuck up out of his shirt pocket.
 
-I wanted my hand on his chest, where I'd put it on the rock. I went to the window instead.
+I was halfway around his desk, with my hand already up for his chest, before I turned for the window.
 
 Behind me he hadn't moved.
 

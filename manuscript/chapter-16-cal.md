@@ -12,7 +12,7 @@ I read the word new. I did not test it.
 
 On the night of May 16 Remy had asked me whether to start the usual plan for her. I said yes and did not open it. Whatever it had scheduled that night was six weeks old by Friday. None of it was new. I wanted the day to be the card and nothing else.
 
-At my mother's house that morning Jo had said very little to me that was not green, blue or a direction. At eleven, when I left, she said, “One-thirty. My house.” Her crew would not be done until one. I did not ask how she would make it. I drove home to Woodside and changed out of shirt number nine into number ten, which put the rotation a day ahead. I had washed my car myself on Friday night, which I had not done since the company was nine people. The fender was still the way she had left it.
+At my mother's house that morning Jo had said very little to me that was not green, blue or a direction. At eleven, when I left, she said, “One-thirty. My house.” Her crew had a second job, in Burlingame, until one. I did not ask how she would make it. I drove home to Woodside and changed out of shirt number nine into number ten, which put the rotation a day ahead. I had washed my car myself on Friday night, which I had not done since the company was nine people. The fender was still the way she had left it.
 
 She had said yes on Thursday before Vili could answer for her. I heard it again all day Friday, at intervals I did not choose. Janice did not know where I would be after one.
 
@@ -428,7 +428,7 @@ She looked at the bag on her shoulder. She had carried it since 1:31. Then she l
 
 I took a while with it.
 
-I could have said Remy. She knew a machine had written the list in nine seconds and that I had agreed with every line. That answer had not been enough in June. I went looking for one that was mine, with her hand on the wire and the dogs going by.
+I could have said Remy. She knew a machine had written the list in nine seconds and that I had agreed with every line. That answer had not been enough for her the first time. I went looking for one that was mine, with her hand on the wire and the dogs going by.
 
 “I send things,” I said. “I like it when they are used.”
 
