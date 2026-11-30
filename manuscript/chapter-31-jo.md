@@ -18,9 +18,9 @@ The sea glass Cal picked up out of a wave at Carmel had sat on the sill over the
 
 Denise put two coffees on the counter, one on either side of my mortgage statement, which was face down. She looked at Cal's fleece on the back of the kitchen chair, where it had been since Wednesday. Then she looked at me on the floor.
 
-“Get up. Wash your hands.”
+“Get up. Wipe your hands.”
 
-I got up and washed them. She stood behind me with a little white box from See's in her hand.
+I got up and wiped them on the dish towel. Denise was behind me.
 
 “Turn around.”
 
@@ -28,7 +28,7 @@ I got up and washed them. She stood behind me with a little white box from See's
 
 “Joanna Marie. Turn AROUND.”
 
-I turned around. She opened the box.
+I turned around. She had a little white box from See's in her hand. She opened it.
 
 My glass was in it, on a square of cotton, wrapped in copper wire. The wire went around it four times and came up into a loop at the top, with a thin chain through the loop. The wrap was lumpy. It was tight. When I pushed the glass with my thumb, it didn't move.
 
@@ -60,7 +60,7 @@ Denise didn't say a word. She drank her coffee, looking at the fleece.
 
 Her phone rang. She looked at it and answered.
 
-“The BIG one,” she said. “With the handle.” She listened. “Yes. And grapes.” She put it face down by mine. “Costco. He'll call twice more before the registers.”
+“The BIG one,” she said. “With the handle.” She listened. “Yes. And grapes.” She put it face down by mine. “Costco list. He'll call twice more before they open.”
 
 “Go home,” I said. “It's Sunday.”
 
@@ -74,7 +74,7 @@ I put the trap back on and ran the water to check it. It held. I put the glass i
 
 ***
 
-Kevin's sedan pulled up on Sunday afternoon on the dot. It always does. He looked up the street and down it before he let Owen out.
+Kevin's sedan pulled up at four on Sunday on the dot. It always does. He looked up the street and down it before he let Owen out.
 
 Owen came up the walk with his backpack on one shoulder and his phone already out.
 
@@ -126,7 +126,7 @@ I put the phone face down on the nightstand and turned off the lamp. The glass w
 
 On Monday after lunch a gray Volvo wagon came in through my gate and parked in the one spot in the yard where nobody would ever back a truck into it.
 
-It had been washed that morning. Nothing on it had ever been dinged. On the hill behind it, in white letters taller than a house, it said SOUTH SAN FRANCISCO THE INDUSTRIAL CITY.
+It had been washed that morning. Nothing on it had ever been dinged.
 
 I was on the dock by myself pulling pads for Tuesday. Pads come off the shelf in twelves and go on the truck in twelves. You check every one for tears before it goes, because a torn pad on a dresser is a claim. I had three dozen across the dock in stacks. My shoulders were warm from the lifting. It was the first hour since Wednesday I hadn't thought about my bank.
 
@@ -186,7 +186,7 @@ At *ring* my hand moved on the desk. I didn't want it doing that for a word out 
 
 I opened the envelope. It was forty pages, stapled at the corner, with tabs. PREMARITAL AGREEMENT across the top, and his name, and a blank where mine went.
 
-“I had it drawn in July,” she said. “After Abby's party. My lawyer had most of his side from 2012.”
+“I had it drawn in July,” she said. “After Abby's party. My lawyer still had his numbers from our divorce.”
 
 I read it there at the desk.
 
@@ -194,7 +194,7 @@ I read every contract that crosses this desk. You read the parts in capitals fir
 
 Everything he had before the wedding was his. So was everything he made after it. If the marriage ended there was no support. On page eleven I WAIVED it, in capitals. If he died I got nothing, while a trust with Abby's name on it stayed whole. I looked for Owen. He wasn't in it anywhere. He didn't need to be. He's mine.
 
-It was the Millbrae wife's morning, written up by the other side. A woman who married that man would walk out with what she walked in with. I'd been planning on that since I was seven.
+When I was seven I watched a wife in Millbrae leave with only what was hers. The prenup said a wife of Cal's would leave the same way. I'd never planned on anything else.
 
 Schedule A was his. Four pages. Recall Technologies, a number of shares with more commas in it than I wanted to read twice. A house in Woodside. A house on Maui. A company that owned restaurants and other properties. A trust holding a house on West Remington Drive in Sunnyvale. I'd emptied most of that one.
 
@@ -346,11 +346,7 @@ Out her window a man from the map shop was carrying a framed map to a van, flat,
 
 It came out of me the way the meteor came over the yard. No warning, and the whole way across.
 
-“That isn't what I asked you,” Dawn said.
-
-“It's the first thing.”
-
-“That's the one I'm writing down.”
+“That isn't what I asked you,” Dawn said. “But that's what I'm writing down.”
 
 She wrote it at the bottom of a page that already had lines on it. I didn't read up the page.
 
@@ -370,7 +366,7 @@ It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
 
 “I told myself we'd talk when I was through treatment,” she said. She laughed, not much. “I was declared cancer free in March. He moved out in February.”
 
-“I went back to work in a wig. The first week a man across the table fought for a set of dining chairs. I thought, this is what did it. Half a lifetime in that room. My doctor said that isn't how you get cancer. I left the firm anyway.” She touched the back of her head. “It grew in this color.”
+“I went back to work in a wig. The first week a man across the table fought for a set of dining chairs. I thought, this is what did it. All those years in that room. My doctor said that isn't how you get cancer. I left the firm anyway.” She touched the back of her head. “It grew back silver.”
 
 “I know what a man looks like when he's going, Joanna. Fifteen years I heard it from the wives and from the husbands. Then I watched one do it a little at a time.”
 

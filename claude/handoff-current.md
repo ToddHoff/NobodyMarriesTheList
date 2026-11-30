@@ -1,8 +1,444 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 28, 2026, 10:26 PM
+Last updated: November 29, 2026, 11:51 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Back matter: "Where They Went" (November 29, 2026, 11:51 PM; DONE)
+
+Todd relays a beta reader: add a section linking every place they visited, in addition to the map. Picked 1. New back-06-places.md, in Cal's voice, signed Cal Brennan: 13 real places in chapter order, each with the chapter, one line from the scene and a checked link; closing italic note that Oak, Tacos Arreola, the zeppelin and the people are made up. Vellum element after The List (bold names, linked); doc section before "Dogs I Have Met". Claude's wording. See proposals-back-places-2026-11-29.md.
+
+### Sneak Peek: "your truck" (November 29, 2026, 11:47 PM; DONE)
+
+Todd: "yes". Cal's line now "two tri tips gone warm in your truck". back-05-sneak-peek.md, Vellum, doc.
+
+### Sneak Peek: "You broke the cookie" (November 29, 2026, 11:46 PM; DONE)
+
+Todd: "You". Cal's line now "You broke the cookie and gave me the bigger half." "in Jo's truck" earlier in the same paragraph flagged to Todd. back-05-sneak-peek.md, Vellum, doc.
+
+### Sneak Peek: "She asked you first." (November 29, 2026, 11:46 PM; DONE)
+
+Todd: "you". Jo's line now "She asked you first." back-05-sneak-peek.md, Vellum, doc.
+
+### Epilogue: six combined (November 29, 2026, 11:44 PM; DONE)
+
+Todd: "cut and combine the two sentences". "I felt all six. They were happy for us." is now "I felt all six were happy for us." Epilogue file, Vellum, doc.
+
+### Epilogue: other happily married couples (November 29, 2026, 11:42 PM; DONE)
+
+Todd: "other happily married couples". Now "Three other happily married couples had put their hands where ours were." Epilogue file, Vellum, doc.
+
+### Epilogue: "I love her." (November 29, 2026, 11:41 PM; DONE)
+
+Todd: "love". Cal's line now "I felt her come over to me. I love her. Then I felt the tree." Present tense on purpose. Epilogue file, Vellum, doc.
+
+### Ch 38: cake knife (November 29, 2026, 11:41 PM; DONE)
+
+Todd: "This is gross. Make them use Cal's mom's knife or something." Picked 1: "Denise cut the first piece with my mother's cake knife. Jo had wrapped the knife in my mother's kitchen and taped the handle green." Box-knife sentences cut. Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 38: Pancake came over (November 29, 2026, 11:37 PM; DONE)
+
+Todd: "came over and leaned". Now "Pancake got up in three tries and came over and leaned on both of us." Chapter file, Vellum, doc.
+
+### Ch 37: crossed seven in the card font (November 29, 2026, 11:32 PM; DONE 11:44 PM)
+
+Todd: "In the book the 7 font has a cross." Cal's card uses written-note variant 2 (Janice's font), which crosses every 7, against "Nobody had crossed the seven in 1987." See proposals-ch37-crossed-seven-2026-11-29.md. Todd picked 1 at 11:35 PM. Tried variant 3: cursive, 7 still crossed. Set back to variant 2. None of the three styles has a plain 7; still OPEN. 11:39 PM: Cal's card moved to style 3 (currently cursive); Todd is changing style 3's font in Vellum himself. 11:44 PM: Todd set a printed hand; preview shows a plain 7. CLOSED.
+
+### Ch 37: Jo signs the prenup (November 29, 2026, 11:30 PM; DONE)
+
+Todd: "We never say she signed it." Picked 1: after the strike, "Then I turned to the page with the blank where my name went and signed it in ink, with the pen from his shirt pocket." and "He looked at my signature a long time." Pays off ch 31 "It ought to be in ink." Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 37: "say what the envelope contains" (November 29, 2026, 11:27 PM; DONE)
+
+Now "He had Stephanie's prenup on the seat beside him, in its envelope. He put the envelope on the table between us." (wording Claude's; "it" named). 11:27, Todd cut ", in its envelope": "He had Stephanie's prenup on the seat beside him. He put the envelope on the table between us." Chapter file, Vellum, doc. 11:28, Todd picked 2: "He'd brought it himself." cut; now "I looked at him before I opened it. I knew what that meant, and I wanted it." 11:28, Todd: "was okay" for "wanted" (read as replacing "wanted it"): "and I was okay." 11:29: "and I was okay with it."
+
+### Ch 37: cut Stephanie's envelope recap (November 29, 2026, 11:26 PM; DONE)
+
+Todd's cut: the paragraph "Stephanie had put it on my desk last August. *If there's a ring,* she'd said, *it comes with this.* I'd told her that if he ever asked me anything, he could bring it himself." Chapter file, Vellum, doc.
+
+### Ch 37: "hand writing" (November 29, 2026, 11:26 PM; DONE)
+
+Todd's edit: "with DAD on it in her printing." became "with DAD on it in her handwriting." Chapter file, Vellum, doc.
+
+### Ch 37: "The oak was still behind the bar." (November 29, 2026, 11:24 PM; DONE)
+
+Todd: it's a painting, capitalize? The painting has no title (ch 1). Todd picked 1: "The painting of the oak was still behind the bar." Chapter file, Vellum, doc.
+
+### Ch 37: voicemail "played in August" (November 29, 2026, 11:22 PM; DONE)
+
+He first played it in ch 30. Todd picked 1: "he'd played his mother's message again, on my couch." Chapter file, Vellum, doc; the doc paragraph's straight quotes made curly.
+
+### Lunch accounts, "under zero / back to zero" (November 29, 2026, 11:19 PM; DONE)
+
+Todd picked 1: “The lunch accounts. It paid off the lunch debt for every child at her school.” Chapter file, Vellum, doc. 11:20, Todd: "Another use of it. Stop that." Now “The check paid off the lunch debt…”. Standing rule added: check every option for a bare "it" before offering it.
+
+### Ch 36: Motrin chart "isn't accurate" (November 29, 2026, 11:17 PM; DONE)
+
+Checked: the 48-59 and 60-71 lb lines are on the Children's Motrin chart (100 mg/5 mL), but the sentence implied only two lines. Todd picked 1: "I found his weight on it and read across to the dose." Chapter file, Vellum, doc.
+
+### Ch 36: basin "full of ick" (November 29, 2026, 11:16 PM; DONE)
+
+Todd picked 1: "I rinsed the basin out in the bathroom and put it on the floor by his head, where the school had put it." Chapter file, Vellum, doc.
+
+### Ch 36: transition after Janice's goodbye (November 29, 2026, 11:12 PM; DONE)
+
+Todd: awkward; asked about a scene break or a gift. Claude argued for the card (a gift is "I sent things"); "Tonight I took out another blank card" rejected as odd. Todd picked the reorder: the goodbye now follows the file paragraph, then "For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better.", then "I took out a blank card and wrote on it." Chapter file, Vellum, doc.
+
+### Ch 36: Janice gets no goodbye (November 29, 2026, 11:08 PM; DONE 11:09 PM)
+
+Beta reader angry. Options in `claude/proposals-ch36-janice-goodbye-2026-11-29.md`; pick inserts a card Cal wrote himself, given at the elevator on August 28, and her glasses folded "That was ten" (ch 20 payoff). Todd picked 1; three paragraphs inserted after "Hers was better." in the chapter file, Vellum (card text italic) and the doc. Claude's addition: the card wording, the elevator, and Janice's line “You spelled everything right.”
+
+### Ch 36: "the Hour" capitalized (November 29, 2026, 11:06 PM; DONE)
+
+The speech's name. Todd picked 1: capitalized in all five uses (lines 29, 91, 111, 313, 351). Clock uses (187, 575, 577) stay lowercase. Chapter file, Vellum, doc.
+
+### Ch 36: "it moved a seat" confusing (November 29, 2026, 11:04 PM; DONE)
+
+Beta reader. Todd picked 1: "When an agent picked up, Remy moved a woman in row 31 to an aisle seat." (row 31 is Claude's). Chapter file, Vellum, doc.
+
+### Ch 36: Civic capacity, "Cal would know the exact number" (November 29, 2026, 11:01 PM; DONE)
+
+Checked: Bill Graham Civic Auditorium holds 8,500. Todd picked 1: "The Civic holds 8,500. We had set it for 4,112," (4,112 is Claude's invented seat count). Chapter file, Vellum, doc. 11:02, Todd picked 1 for the stream: "The stream had 1,304,118 people on it." (invented exact count). Lines 111 ("four thousand people and a million more") and 445 (“One million three hundred thousand people had me on their phones.”) left round at Todd's pick, 11:03.
+
+### Ch 35: Pancake's head already on his paws (November 29, 2026, 10:59 PM; DONE)
+
+"head on his paws" then "put his head the rest of the way down on his paws" contradicted. Todd picked 2: the later line is now "In the doorway Pancake let his breath out through his nose and shut his eyes." Chapter file, Vellum, doc.
+
+### Ch 35: "want them" to "use them" (November 29, 2026, 10:56 PM; DONE)
+
+Todd: earlier he said "use" (ch 12 "I like it when they are used"; ch 30 "a woman who would use what I sent"). Now “I sent things. I wanted someone who would use them.” Chapter file, Vellum, doc.
+
+### Ch 35: "thread or strips" (November 29, 2026, 10:54 PM; DONE)
+
+Todd: "thread is a word you don't use with food." Kale "comes apart into strips." Chapter file, Vellum, doc. The same sentence is in the caldo verde recipe (back-03-recipes); the Vellum replace changed both, so the recipe file and doc were matched. Flagged to Todd.
+
+### Ch 34: "knelt on the hearth" (November 29, 2026, 10:52 PM; DONE)
+
+Beta reader: "by" or "sat on". Todd picked 1: "I sat down on the hearth beside the boxes." Fits "I did not get up off the hearth" and Jo sitting on the hearth next to him. Chapter file, Vellum, doc.
+
+### Ch 34: "sounds like a spinet" (November 29, 2026, 10:50 PM; DONE)
+
+Beta reader. Todd picked 1: "It was an upright, the small kind, dark wood," became "It was a spinet, dark wood,". Chapter file, Vellum, doc; character sheet row 34 notes it.
+
+### Ch 34: "she's already by the house" (November 29, 2026, 10:48 PM; DONE)
+
+Beta reader. Todd picked "She went back across the street". Chapter file, Vellum, doc.
+
+### Ch 33: "the days", beta reader asked if time with Owen (November 29, 2026, 10:46 PM; DONE)
+
+Todd: "Still a him". Picked 1: “So you'll pay Cal back the money,” ... “And the days off? You going to mail those back too?” Chapter file, Vellum, doc.
+
+### Ch 33: cut "on the dot" (November 29, 2026, 10:44 PM; DONE)
+
+Todd's cut: "Kevin pulled up at six on Wednesday on the dot." became "Kevin pulled up at six on Wednesday." Chapter file, Vellum, doc. Ch 31's "at four on Sunday on the dot. It always does." is now the book's only "on the dot".
+
+### Ch 35: cut "on the dot" (November 29, 2026, 10:43 PM; DONE)
+
+Todd's cut: "Kevin pulled up on the dot." became "Kevin pulled up." Chapter file, Vellum, doc.
+
+### Ch 33: "Mine he'd picked himself" sounds like AI (November 29, 2026, 10:40 PM; CLOSED, left as is)
+
+Options in `claude/proposals-ch33-mine-he-picked-2026-11-29.md`; pick is to cut the third sentence (it restates the letter). Todd: "leave it." Then at 10:41: "cut: , out of something my son told him in June". Now "Mine he'd picked himself." Chapter file, Vellum, doc.
+
+### Ch 33: "Doesn't sound like a big accomplishment" (November 29, 2026, 10:37 PM; DONE)
+
+Todd picked 1: "Three gifts. He hadn't looked at them." became "Eleven women got what Remy chose. He hadn't even looked at the three it chose for me." Chapter file, Vellum, doc. 10:38, Todd: "Remy" for "it": "the three Remy chose for me." 10:38, Todd: "ignored": "He ignored the three Remy chose for me." Then "received gifts from Remy": "Eleven women received gifts from Remy." Then "gifts" for "three": "He ignored the gifts Remy chose for me."
+
+### Ch 33: "open them doesn't make sense" (November 29, 2026, 10:34 PM; DONE)
+
+Remy's three gifts were options on a screen (ch 28 "Options ready: 3. View?"). Todd picked 1: Cal's letter "I did not look at them." and Jo's "He hadn't looked at them." Chapter file, Vellum, doc.
+
+### Ch 32: "Is he okay?" twice (November 29, 2026, 10:32 PM; DONE)
+
+After the 10:25 "ok" change, Dawn (on the bike) and Abby (in the car) both asked “Is he okay?”. Todd picked 1: Dawn's is now “Is he all right?”. Chapter file, Vellum, doc.
+
+### Ch 32: Starbucks login reads as giving her something (November 29, 2026, 10:30 PM; DONE 10:31 PM)
+
+Options in `claude/proposals-ch32-starbucks-2026-11-29.md`; pick was “When should I call you?”; Todd, 10:30: she already said “I'll call you when I want to.” Round 2 pick: cut the paragraph. Todd picked 1; the Starbucks paragraph is cut in the chapter file, Vellum and the doc.
+
+### Ch 32: Abby checks in before the boxes (November 29, 2026, 10:27 PM; DONE 10:27 PM)
+
+Cal Poly move-in and WOW check-in checked. Options in `claude/proposals-ch32-checked-in-2026-11-29.md`; pick adds "She checked in and came back out with her key." and makes Wednesday's "her first check-in for Week of Welcome." Todd picked 1; applied in the chapter file, Vellum and the doc. Also noted: ch 32 now has “Is he okay?” twice (Abby, and the 10:25 change), to raise with Todd.
+
+### Ch 32: "ok" (November 29, 2026, 10:25 PM; DONE)
+
+Todd selected "alive" in “Is he alive?” and sent "ok". Now “Is he okay?” (the book spells it "okay"). Chapter file, Vellum, doc.
+
+### Ch 32: "hand stopped doing what" (November 29, 2026, 10:25 PM; DONE)
+
+Beta reader. Todd picked "until my hand stopped shaking." Chapter file, Vellum, doc.
+
+### Ch 32: cut "in their order" (November 29, 2026, 10:22 PM; DONE)
+
+Todd's cut: "I put the forty pages back in the envelope in their order and laid it on the hall table" lost "in their order". Chapter file, Vellum, doc. Ch 37 has the same phrase ("put the forty pages back in the envelope in their order."); Todd picked 1 at 10:23: cut there too. Chapter file, Vellum, doc.
+
+### Ch 30: cut "in their order" (November 29, 2026, 10:21 PM; DONE)
+
+Todd's cut: "She put the cards back in the tin in their order." became "She put the cards back in the tin." Chapter file, Vellum, doc.
+
+### Ch 32: "can't look at the keypad if facedown" (November 29, 2026, 10:20 PM; DONE)
+
+The keypad is on the SAGE treatment door (set up in the chapter's first paragraph), not the phone. Todd picked "looked at the keypad on the door." Chapter file, Vellum, doc. Ch 31 Aug 6 date for the pads text confirmed correct (Thursday), no change.
+
+### Ch 31: “It grew in this color.” (November 29, 2026, 10:14 PM; DONE 10:15 PM)
+
+Options in `claude/proposals-ch31-this-color-2026-11-29.md`; pick is “It grew back silver.” Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 31: "All those years" (November 29, 2026, 10:11 PM; DONE)
+
+Todd's edit in Dawn's speech: "Half a lifetime in that room." became "All those years in that room." Chapter file, Vellum, doc.
+
+### Ch 31: “It's the first thing.” confusing (November 29, 2026, 10:06 PM; DONE 10:07 PM)
+
+Options in `claude/proposals-ch31-first-thing-2026-11-29.md`; pick was “That's my first answer.” Todd, 10:07: "Still doesn't make sense". Round 2: cut Jo's line and join Dawn's two. Todd picked 1; applied in the chapter file, Vellum (paragraphs deleted with their breaks) and the doc. Todd, 10:09: "Maybe make it: But that's the". Now “But that's the one I'm writing down.” Chapter file, Vellum, doc. 10:10: "the one" to "what": “But that's what I'm writing down.”
+
+### Standing rule: no "Leave it" option (November 29, 2026, 10:05 PM; RULE)
+
+Todd: "Also, stop offering Leave it as an option." Added to `claude/standing.md`.
+
+### Ch 31: "the Millbrae wife's morning" confusing (November 29, 2026, 10:00 PM; DONE 10:05 PM)
+
+Options in `claude/proposals-ch31-millbrae-morning-2026-11-29.md`; pick is "It was the morning in Millbrae when I was seven, typed up before the wedding. ... I'd never planned on anything else." Todd, 10:00 PM: "You are using it again." Round 2 names the forty pages. Todd, 10:01: "What 40 pages". Round 3: "Stephanie's prenup was the Millbrae divorce I watched at seven, done before the wedding instead of after." or the cut. Todd, 10:03: first sentence still confusing. 10:04: the two sentences say the same thing; round 5: "The prenup said a wife of Cal's would leave the same way." Todd picked 1 at 10:05; applied in the chapter file, Vellum and the doc. Round 4: "When I was seven I watched a wife in Millbrae leave with only what was hers." or the cut. Nothing changed.
+
+### Ch 31: "My lawyer had most of his side from 2012." confusing (November 29, 2026, 9:58 PM; DONE 9:59 PM)
+
+Options in `claude/proposals-ch31-his-side-2026-11-29.md`; pick is "My lawyer still had his numbers from our divorce." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Sign on the hill, "this is a duplicate" (November 29, 2026, 9:55 PM; DONE)
+
+Todd selected the ch 3 sign; Claude listed ch 3, 6, 29, 31 and asked. Todd picked 1: cut the ch 31 sentence "On the hill behind it, in white letters taller than a house, it said SOUTH SAN FRANCISCO THE INDUSTRIAL CITY." Ch 3 (introduction) and ch 6 (Cal reads every letter) stay. Chapter file, Vellum, doc.
+
+### Ch 31: Kevin "on the dot", beta reader wanted a time (November 29, 2026, 9:52 PM; DONE 9:53 PM)
+
+Options in `claude/proposals-ch31-kevin-time-2026-11-29.md`; pick is "pulled up at four on Sunday on the dot." Ch 35 "Kevin pulled up on the dot." has the same gap. Todd picked 1; applied in the chapter file, Vellum and the doc. Ch 35 "Kevin pulled up on the dot." asked separately; Todd, 9:56 PM: "we already did the on the dot". Left as written (ch 31 sets the four o'clock and "It always does").
+
+### Ch 31: Costco doesn't open at 6 (November 29, 2026, 1:07 PM; DONE 9:51 PM)
+
+Costco Sunday hours checked: 9 a.m. Executive, 10 a.m. all. Options in `claude/proposals-ch31-costco-hours-2026-11-29.md`; pick is “Costco list. He'll call twice more before they open.” Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 31: See's box seen before she turns (November 29, 2026, 1:05 PM; DONE 1:05 PM)
+
+Options in `claude/proposals-ch31-see-box-2026-11-29.md`; pick is to move the box to after "I turned around." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 31: "Wash your hands" with the trap off (November 29, 2026, 1:03 PM; DONE 1:04 PM)
+
+Beta reader: she can't wash with the trap off; Todd: "Maybe just dry off hands?" Options in `claude/proposals-ch31-wash-hands-2026-11-29.md`; pick is "Wipe your hands." / "wiped them on the dish towel." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 30: "first glance" (November 29, 2026, 1:02 PM; DONE)
+
+Todd's edit on "two looks": Pat Dolan "had known me from two looks" became "had known me at first glance" ("from" to "at" is Claude's, for the idiom). Chapter file, Vellum, doc.
+
+### Ch 30: "say counseling, thursdays too vague" (November 29, 2026, 1:00 PM; DONE)
+
+Todd's edit: "after I told her about the Thursdays." became "after I told her about the counseling." Chapter file, Vellum, doc. Same sentence, Claude flagged "Line ten on mine" (Remy wrote the list); Todd picked "Line ten on the April list was" at 1:01 PM. Chapter file, Vellum, doc.
+
+### Ch 30: "one for each of mine", beta reader says they are Remy's (November 29, 2026, 12:58 PM; DONE 12:59 PM)
+
+Breaks the standing rule (Cal never says a line was his). Options in `claude/proposals-ch30-each-of-mine-2026-11-29.md`; pick was "one for each on the list it wrote in April." Todd: "1, but say Remy." Now "one for each on the list Remy wrote in April." Chapter file, Vellum, doc.
+
+### Ch 30: "The eleven had used it.", "it what?" (November 29, 2026, 12:56 PM; DONE 12:57 PM)
+
+Options in `claude/proposals-ch30-eleven-used-it-2026-11-29.md`; pick is "The eleven had used what I sent. My mother had put hers in a closet with the tape on." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 30: "Neither of them", "them what?" (November 29, 2026, 12:54 PM; DONE 12:55 PM)
+
+Options in `claude/proposals-ch30-neither-of-them-2026-11-29.md`; pick is "Pride does not last thirteen years and a hundred and fifty-six envelopes." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 30: cut "hall" (November 29, 2026, 12:53 PM; DONE)
+
+Todd's cut: “It is the bathroom door from Grandma's hall.” became “It is the bathroom door from Grandma's.” Chapter file, Vellum, doc.
+
+### Ch 30: pot roast time (November 29, 2026, 12:52 PM; DONE 1:01 PM)
+
+Todd selected the 3 in "Pot roast goes in at 3:30" and sent "2", then "1, 3 hours isn't long enough". Applied: the note and "The pot roast went in at 2:30." Chapter file, Vellum, doc. Open: "came out at 7:30" (five hours, after Abby arrives at 7:12) or 6:30 (the card's four hours, but before she arrives, while the paragraph comes after her scene). Todd picked 1 at 1:01 PM: keep "came out at 7:30" (five hours). Nothing else changed.
+
+### Ch 30: "he who" (November 29, 2026, 12:50 PM; DONE 12:50 PM)
+
+"On the way back he stopped at the bottom of the steps" means Pancake. Pick: "Pancake stopped" (standing rule). `claude/proposals-ch30-he-who-2026-11-29.md`. Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 29: "cut and end My driveway with a "."" (November 29, 2026, 12:46 PM; DONE 12:47 PM)
+
+Todd's edit: the selection was ", in ". Claude first cut the whole phrase; Todd, 12:47: "No, keep the months." Now: "My driveway. December now, or February." Chapter file, Vellum, doc.
+
+### Ch 29: "which kind I'd gotten", "kind of what" (November 29, 2026, 12:43 PM; DONE 12:44 PM)
+
+Options in `claude/proposals-ch29-which-kind-2026-11-29.md`; pick is "if I'd gotten the man on the rock or his office." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 29: "should be mortage" (November 29, 2026, 12:41 PM; DONE)
+
+Todd's edit: "I keep the house on a spreadsheet." became "I keep the mortgage on a spreadsheet." Chapter file, Vellum, doc.
+
+### Ch 29: "I don't mail a check late on account of the mail." (November 29, 2026, 12:40 PM; DONE 12:40 PM)
+
+Todd: "something like: I send my check early on account of the mail". Options in `claude/proposals-ch29-check-early-2026-11-29.md`; pick is his line as written. Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 28: "Every dial in her office", beta reader asks why she has dials (November 29, 2026, 12:38 PM; DONE 12:39 PM)
+
+Options in `claude/proposals-ch28-even-dials-2026-11-29.md`; pick is "In seventeen years the thermostat in her office has never been on an odd number." Todd picked 1; applied in the chapter file, Vellum and the doc; character sheet row for Janice notes it.
+
+### Ch 28: "make a volcano go", "blow or errupt" (November 29, 2026, 12:35 PM; DONE 12:37 PM)
+
+Options in `claude/proposals-ch28-volcano-go-2026-11-29.md`; pick is "erupt". Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 28: "should be numbers" (November 29, 2026, 12:33 PM; DONE)
+
+Todd's edit: "five hundred and fifteen thousand five hundred dollars, and ninety-nine dollars a day" became "$515,500, and $99 a day". Chapter file, Vellum, doc. At 12:34 Todd picked 1 for the next sentence too: "about $4,500 more than the payoff."
+
+### Ch 28: tarp over the engine, "why not just close the hood" (November 29, 2026, 12:28 PM; DONE 12:31 PM)
+
+Beta reader on "Somebody had tied a tarp over the engine at the corners. It cracked in the wind." Options in `claude/proposals-ch28-tarp-hood-2026-11-29.md`; pick is to cut both sentences and keep the hood up. Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 28: "he who" (November 29, 2026, 12:26 PM; DONE 12:27 PM)
+
+Denise's "He backs in at ten after four." means Frank. Pick: "Dad backs in". `claude/proposals-ch28-he-who-2026-11-29.md`. Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 28: "She cancelled her Saturday." is ambiguous (November 29, 2026, 12:24 PM; DONE 12:25 PM)
+
+Beta reader: "she" reads as Jo; it is the Hillsborough client. Options in `claude/proposals-ch28-she-cancelled-2026-11-29.md`; pick is "Hillsborough cancelled her garage too." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 28: "one what?" (November 29, 2026, 12:20 PM; DONE 12:22 PM)
+
+"I put my hand out into one. It came back wet." on Sweeney Ridge. Options in `claude/proposals-ch28-one-what-2026-11-29.md`; pick was "into the next piece. My hand came back wet." Todd cut "into one" instead: "I put my hand out. It came back wet." Chapter file, Vellum, doc.
+
+### Ch 28: "I will tell them on Monday" (November 29, 2026, 12:18 PM; DONE 12:19 PM)
+
+Beta reader: why not tomorrow. The hike is Tuesday evening, so Monday is six days off. Options in `claude/proposals-ch28-tell-them-2026-11-29.md`; pick is "tomorrow at nine". Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 27: cut "under us" (November 29, 2026, 12:16 PM; DONE)
+
+Ventana breakfast: "Something in the oaks under us sang" is now "Something in the oaks sang". Chapter file, Vellum, doc.
+
+### Ch 27: beta reader thought they had dinner in the room (November 29, 2026, 12:12 PM; DONE 12:14 PM)
+
+"We ate our dinner on the terrace" follows three room paragraphs, so the terrace reads as the room's. Options in `claude/proposals-ch27-ventana-dinner-2026-11-29.md`; pick is "on the restaurant's terrace". Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 27: "laid" (November 29, 2026, 12:11 PM; DONE)
+
+Ventana room: "Pancake looked at the bed and lay down across the door." is now "laid down". Todd's word (Jo's narration). Chapter file, Vellum, doc.
+
+### Ch 27: "hostess" (November 29, 2026, 12:09 PM; DONE)
+
+At Nepenthe: "The girl at the stand said thirty minutes." is now "The hostess said thirty minutes." Todd's word. Chapter file, Vellum, doc.
+
+### Ch 27: cut "back" (November 29, 2026, 12:08 PM; DONE)
+
+Todd selected "back" in "I choked both of them back." and cut it. Now "I choked both of them." Chapter file, Vellum, doc.
+
+### Ch 27: "maybe choked back?" (November 29, 2026, 12:07 PM; DONE 12:08 PM)
+
+"I shut my mouth on both of them." Options in `claude/proposals-ch27-choked-back-2026-11-29.md`; pick is "I choked both of them back." Todd picked 1; applied in the chapter file, Vellum and the doc.
+
+### Ch 27: "Since Friday night that was December." is the wrong timeline (November 29, 2026, 12:04 PM; DONE 12:05 PM)
+
+It refers to the *skip Sept* note before the chapter shows it (line 499), and by that night's arithmetic it was February 2037. Pick: cut the sentence. `claude/proposals-ch27-friday-december-2026-11-29.md`. Todd picked 1; cut in the chapter file, Vellum and the doc.
+
+### Sneak Peek: "Call it the Dawn Pruit matchmaker romance" (November 29, 2026, 11:59 AM; DONE)
+
+Read as the series name in the Coming next line. Now "Coming next, a Dawn Pruitt matchmaker romance: *His Wife Wrote the List*." (spelled Pruitt, as in the book). File, Vellum, doc.
+
+### Dawn scene moved out of the epilogue to a Sneak Peek (November 29, 2026, 11:55 AM; DONE)
+
+Todd, with the Dawn part selected: "Let's take this out of the epilogue and move it to a sneak peek section for the next book." The eight turns (Jo "Dawn Pruitt has a new client..." through Jo "We have time.") now sit in a new section, Sneak Peek (subtitle "Cal and Jo"): new file `manuscript/back-05-sneak-peek.md`; in Vellum an Uncategorized element after Pancake's Song (id031CD553-C5DB-4A4E-96CB-494A40685B1C), the last element of the book; in the doc after For Reading Groups (the doc has no Pancake's Song). The epilogue is now only the loving tree scene; its scene break went with it. `claude/standing.md` updated for where the sandwich contraction now lives. At 11:58 AM Todd picked naming the next book: under the subtitle, "Coming next in Not on the List: *His Wife Wrote the List*." (series and Book 2 titles from `claude/handoff-book2.md`), in the file, Vellum and the doc.
+
+### Epilogue tree scene: "glad" is not strong (November 29, 2026, 11:47 AM; DONE 11:48 AM)
+
+Todd: "happy? Glad isn't strong", about "They were glad of us." Options in `claude/proposals-epilogue-cal-turn-2026-11-29.md`; pick is "They were happy for us." Todd picked 1; applied in the file, Vellum and the doc.
+
+### Epilogue tree scene: they stand and look first (November 29, 2026, 11:44 AM; DRAFT, shown to Todd)
+
+Todd: "They should stand in front of the tree first looking together". Three sentences added to Cal's first turn before "I put my hand on the bark before she did.": "We stood in front of it together and looked up into it. Her shoulder was against my arm. She had asked me a question under that tree once, and I had not answered it." File, Vellum, doc.
+
+### Epilogue tree scene: "lowered" (November 29, 2026, 11:44 AM; DONE)
+
+Jo's turn: "I put my hand beside his" is now "I lowered my hand beside his". Todd's word. File, Vellum, doc.
+
+### Epilogue tree scene: Cal's turn, round 3, to Todd's direction (November 29, 2026, 11:42 AM; DRAFT, shown to Todd)
+
+Todd: not his mother; "It should be love, it should be the loving tree giving them it's approval along with the other couples giving there's". Cal's turn rewritten in the file, Vellum and the doc: he loves her, the bark presses back like a hand, three couples' six hands, "They were glad of us." Text in `claude/proposals-epilogue-cal-turn-2026-11-29.md`.
+
+### Epilogue tree scene: Cal's turn, round 2 (November 29, 2026, 11:39 AM; OPEN)
+
+Todd: "None of those are good enough. They are flat." Second miss. Lesson: a note asking for a moving line was answered three times with a fact about him; say the feeling. New options from the tree's own promise (it takes your sorrow) and the minute he did not have for his mother, plus the cut, in `claude/proposals-epilogue-cal-turn-2026-11-29.md`. Nothing changed.
+
+### Epilogue tree scene: Cal's turn is generic (November 29, 2026, 11:38 AM; OPEN)
+
+Todd on "I felt her do it. I was not anywhere else.": "This isn't moving. It's generic." Options built from "I sent things" (ch 1, 19, 34) and the float in ch 20, in `claude/proposals-epilogue-cal-turn-2026-11-29.md`; pick is "I felt her come over to me. I had not sent anything." Nothing changed.
+
+### Epilogue tree scene: "two years" on a first anniversary (November 29, 2026, 11:37 AM; DONE)
+
+Todd: how could it be two years on their first anniversary. Accurate by the calendar (together since August 2026) but it reads as a mistake. Options in `claude/proposals-epilogue-two-years-2026-11-29.md`; pick is "I sleep next to him every night". Todd picked 1; applied in the file, Vellum and the doc.
+
+### Epilogue tree scene: the breathing expanded (November 29, 2026, 11:36 AM; DRAFT, shown to Todd)
+
+Todd: "expand the breathing before they syncronize". Five sentences added to Jo's turn, in the file, Vellum and the doc: she hears him, he breathes slow, she runs ahead four to three, they miss each other, then she holds a breath until his next one starts and breathes out when he does. Full text in `claude/proposals-epilogue-tree-2026-11-29.md`.
+
+### Epilogue tree scene: "be specific" (November 29, 2026, 11:36 AM; DONE)
+
+Todd selected "mine" in Jo's turn. "I put mine beside his" is now "I put my hand beside his". File, Vellum, doc.
+
+### Epilogue tree scene: "on their anniversary" (November 29, 2026, 11:35 AM; DONE)
+
+Todd: "This should be on their anniversary". Cal's turn opened "On the twenty-third of October we had been married a year. That evening I asked Jo..."; it now opens "On our first anniversary I asked Jo to drive to Woodside with me." Wording chosen by Claude and shown to Todd; the date and "That evening" are gone. File, Vellum, doc.
+
+### Epilogue tree scene: "walked" (November 29, 2026, 11:30 AM; DONE)
+
+"We went down the hill" is now "We walked down the hill". Todd's word. File, Vellum, doc.
+
+### Epilogue tree scene: "Jo" (November 29, 2026, 11:29 AM; DONE)
+
+"That evening I asked her to drive to Woodside with me." is now "asked Jo". Todd's word. File, Vellum, doc.
+
+### Epilogue tree scene: cut "We did not go into the house." (November 29, 2026, 11:29 AM; DONE)
+
+Todd's cut, in Cal's first turn at the tree. File, Vellum, doc.
+
+### Epilogue: Cal tells about the client Dawn called Jo about (November 29, 2026, 11:27 AM; DONE 11:28 AM)
+
+Todd: the order seems backwards; Cal talks about the new client and Jo says Dawn called her. Option in `claude/proposals-epilogue-dawn-client-2026-11-29.md`: Jo tells all of it in one turn, Cal comes in on the question. Todd picked 1; applied in the file, Vellum and the doc. The epilogue now opens on Jo.
+
+### Epilogue: should "What is paradise to you?" be in italics (November 29, 2026, 11:25 AM; DONE)
+
+Yes, by the book's own practice for quoted words in narration. Option in `claude/proposals-epilogue-paradise-italics-2026-11-29.md`. Todd picked 1; italic in the file, Vellum and the doc.
+
+### Ch 38: does the contraction hit for readers who skip the epilogue (November 29, 2026, 11:23 AM; CLOSED 11:24 AM, left on "I don't know.")
+
+Todd: "Not everyone reads epilogues so I still want it to hit". Opinion given: it does, where he put it. One alternative offered (“The driveway's longer.”) in `claude/proposals-ch38-contraction-2026-11-29.md`. Nothing changed.
+
+### Ch 38: Cal's third contraction (November 29, 2026, 11:22 AM; DONE)
+
+Todd, with “I do not know. You turned it in.” selected: "Make it a contraction". Now “I don't know. You turned it in.” Chapter file, Vellum, doc. It is his first contraction outside the epilogue; `claude/standing.md` now lists three (ch 38 and two in the epilogue).
+
+### Epilogue: "She tried it on him first." is unclear (November 29, 2026, 11:20 AM; DONE 11:21 AM)
+
+"him" now reads as Dawn's client. Options in `claude/proposals-epilogue-tried-it-2026-11-29.md`; pick is "She asked Cal first." Todd picked 1; applied in the file, Vellum and the doc.
+
+### Epilogue: cut "It does not have a number in it." (November 29, 2026, 11:20 AM; DONE)
+
+Cal's turn is now "She has a new question for her clients. What is paradise to you?" File, Vellum, doc.
+
+### Epilogue: "someone" (November 29, 2026, 11:20 AM; DONE)
+
+Jo's line: "I told her to find him the one who isn't on it." is now "find him someone who isn't on it." Todd's word. File, Vellum, doc.
+
+### Epilogue: Dawn in school cut (November 29, 2026, 11:18 AM; DONE)
+
+Todd cut two turns: "Cal: Dawn is in school two nights a week. She is the oldest person in the room." and "Jo: She says she's been practicing without a license for twelve years." File, Vellum, doc. Jo's "find him the one who isn't on it" now runs into Cal's "She has a new question for her clients." Cut text appended to `claude/tmp/epilogue-cut-2026-11-29.md`.
+
+### Epilogue: Remy and San Bruno turns cut (November 29, 2026, 11:17 AM; DONE)
+
+Todd: "cut", then "1" (the first two turns, not the Dawn opening). Cut in the file, Vellum and the doc: Cal's Remy turn and Jo's "We live in San Bruno..." The epilogue is now two scenes: the Dawn part (opens "Dawn Pruitt has a new client.", ends "We have time.") and the loving tree (ends "It's four for four."). Cut text appended to `claude/tmp/epilogue-cut-2026-11-29.md`.
+
+### Cal keeps both contractions (November 29, 2026, 11:16 AM; DONE)
+
+Todd picked 2: "I still haven't made you..." and "It's four for four." both stay. Nothing in the book changed. `claude/standing.md` now says two contractions, both in the epilogue. Still to do when the tree scene is settled: the character sheet's "a year on" notes and the plan's epilogue entries.
+
+### Epilogue tree scene, round 2: "Just them" (November 29, 2026, 11:13 AM; DRAFT, OPEN)
+
+Todd: "I don't want it about the grass or how long the tree will stand. Just them." Cut from the new scene: the grass, sprinklers and arborist, the number, Mrs. Hollis's place and the fifty-one years, and Pancake. Five turns now, in the file, Vellum and the doc; Cal's middle turn is "I felt her do it. I was not anywhere else." Lesson: asked for two people at a tree, do not add machinery around them. The contraction question is still open.
+
+### Epilogue: roll call cut, new last scene at the loving tree (November 29, 2026, 11:07 AM; DRAFT, OPEN)
+
+Todd cut the first twenty turns (the year-on roll call) and asked for a last part at the oak with their hands on it, "four for four", Cal using a contraction, the Dawn part kept as the first scene. Done in the epilogue file, Vellum and the doc: the twenty turns cut (saved in `claude/tmp/epilogue-cut-2026-11-29.md`); the orphaned "She says I will understand it when I am older." cut too; a scene break and nine new turns ending Jo “Four for four?” / Cal “It's four for four.” Sources, facts and the draft notes are in `claude/proposals-epilogue-tree-2026-11-29.md`. Open: Cal now has two contractions ("haven't" in the sandwich line, "It's" in the last line); the standing rule says one. Not yet updated: `claude/standing.md` (the one-contraction rule names the sandwich line), and the character sheet's "a year on" notes and the plan's epilogue entries, which describe turns that are now cut.
 
 ### Beta reader: "this is a closed-door romance" (November 28, 2026, 10:25 PM; DONE 10:26 PM)
 

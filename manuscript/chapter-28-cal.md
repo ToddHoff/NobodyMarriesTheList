@@ -154,7 +154,7 @@ He thought about that.
 
 Jo laughed out loud. She had to put her hand on a wall.
 
-“I will tell them on Monday,” I said.
+“I will tell them tomorrow at nine,” I said.
 
 He looked at me to see whether I meant it. I did. He went and read the paint on the nearest wall with his hands behind his back.
 
@@ -176,7 +176,7 @@ The wind hit us at the water tank. It came over the ridge from the ocean, steady
 
 At the top there was a granite post with the names of the mountains around the bay cut into it. To the west there was nothing but white.
 
-The fog lay on the ocean side of the ridge, level with our boots, a white field going out to where the ocean should have been. The sun was low over it. The top was gold. In the wind it came up over the edge in pieces and went past us, wet and cold. Ten feet down the other side each piece came apart and was gone. I put my hand out into one. It came back wet.
+The fog lay on the ocean side of the ridge, level with our boots, a white field going out to where the ocean should have been. The sun was low over it. The top was gold. In the wind it came up over the edge in pieces and went past us, wet and cold. Ten feet down the other side each piece came apart and was gone. I put my hand out. It came back wet.
 
 On the other side it was clear. The whole bay was below us, flat and silver in the evening light, from the airport out as far as I could see in both directions. The runways went out into it. To the southeast the San Mateo Bridge ran across it, low and long, with the sun on the cars. Past the water the East Bay hills were gold, with Mount Diablo standing up by itself over them. Far to the north, over the fog lying on the city, one more mountain stood up alone, blue, with the sun on its top.
 
@@ -270,7 +270,7 @@ Denise called me at 12:46 on Thursday afternoon. I could hear her turn signal.
 
 “What else?”
 
-“Hillsborough stopped a CHECK. Forty-eight sixty, because of the picture. She cancelled her Saturday.”
+“Hillsborough stopped a CHECK. Forty-eight sixty, because of the picture. Hillsborough cancelled her garage too.”
 
 “Who is driving?”
 
@@ -296,13 +296,13 @@ The transmission had gone on the twenty-seventh. The next night she had lain on 
 
 The signal ticked for a while.
 
-“Fine. Tell her,” Denise said. “He backs in at ten after four. She'll be on the dock.”
+“Fine. Tell her,” Denise said. “Dad backs in at ten after four. She'll be on the dock.”
 
 ***
 
 At 4:06 that afternoon I parked on her street of warehouses. The wind was coming off the ocean through the gap in the hills, fifteen knots at the airport and gusting to twenty-three. In her yard it had nothing to stop it.
 
-Jo was on the dock with her boot on a stack of pads. Every time the wind came, the top pad lifted at the corner and she pressed it back down. The white truck was against the back fence with its hood up. Somebody had tied a tarp over the engine at the corners. It cracked in the wind.
+Jo was on the dock with her boot on a stack of pads. Every time the wind came, the top pad lifted at the corner and she pressed it back down. The white truck was against the back fence with its hood up.
 
 At 4:10 the sixteen-footer came in off the street and backed to the dock in one pass. Frank opened his door and got down sideways, both hands on the door, his good leg first. He stood a moment with his hand on the mirror before he let go.
 
@@ -392,7 +392,7 @@ At 10:06 I typed the name of her lender and her loan number. I had read them ups
 
 *The lender accepts payments to a loan from anyone. It gives the payoff figure only to the borrower or someone she authorizes. Statement balance: $518,395.69. Interest at 7.000 percent: about $99.42 a day. A wire of $521,000.00 with the loan number in the reference exceeds the statement balance by $2,604.31. The lender applies it, refunds any excess to the borrower and mails her the release of the lien. Routed to J. Louie for processing. Approve?*
 
-She had written August's check on July 19 with the nineteen hundred on top. I had watched her lick the envelope and make a face at the glue. With that in, she owed about five hundred and fifteen thousand five hundred dollars, and ninety-nine dollars a day on top. I was sending about forty-five hundred more than the payoff. The excess would go back to her by check, in her name.
+She had written August's check on July 19 with the nineteen hundred on top. I had watched her lick the envelope and make a face at the glue. With that in, she owed about $515,500, and $99 a day on top. I was sending about $4,500 more than the payoff. The excess would go back to her by check, in her name.
 
 I approved it.
 
@@ -428,7 +428,7 @@ In 2012 I had paid off my mother's house from the back of a car, between two mee
 
 I had approved eleven gifts in fourteen years and could not have named one of them. Remy had picked every one. I knew this woman's loan number by heart.
 
-In Hawaii I sat on the ground beside Owen for an hour because nobody could make a volcano go. This was a number. I have been making numbers go where I want them since the fourth grade.
+In Hawaii I sat on the ground beside Owen for an hour because nobody could make a volcano erupt. This was a number. I have been making numbers go where I want them since the fourth grade.
 
 I had promised her at my own sink, with my hands wet. *I will not pay for anything of yours without asking you first.* I had asked her on a ridge and on her dock. She had said no on both.
 
@@ -442,7 +442,7 @@ At 3:30 Janice knocked twice and came in. She put a sheet of her own notepaper o
 
 It was written by hand, in blue ink. *Calvin. My last day will be Friday, August 28. Janice Louie.* She had dated it at the top, 8/7/26, with the seven crossed.
 
-She had picked the twenty-eighth. Every dial in her office sits on an even number.
+She had picked the twenty-eighth. In seventeen years the thermostat in her office has never been on an odd number.
 
 “One. You'll want someone in by the twenty-fourth,” she said. “Two. I'll leave the calendar in order through December.”
 

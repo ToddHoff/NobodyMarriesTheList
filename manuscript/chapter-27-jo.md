@@ -242,7 +242,7 @@ I gave it back. He put it in his pocket and kept his hand over the pocket.
 
 “What do you want?” he said.
 
-I had my hand in my pocket, on the glass. When I opened my mouth, what was in it was the house, paid off by fifty-five. Since Friday night that was December. What I wanted was twenty minutes ago, him on my left without being asked, and no piano after. I shut my mouth on both of them. I put my knee against his and left it there.
+I had my hand in my pocket, on the glass. When I opened my mouth, what was in it was the house, paid off by fifty-five. What I wanted was twenty minutes ago, him on my left without being asked, and no piano after. I choked both of them. I put my knee against his and left it there.
 
 He waited, the way he had on the rock. I didn't say. After a while he looked down at my knee against his. He didn't ask again.
 
@@ -352,7 +352,7 @@ At Nepenthe I parked in the shade at the edge of the lot. Cal lifted Pancake dow
 
 The terrace hangs eight hundred feet over the water. I went to the rail before I went to the stand. The mountains come straight down into the ocean there, one ridge behind another, going south as far as I could see, each one a little bluer than the last. The water at the bottom was so far down the waves broke white without making any sound. I've stood on a lot of decks in Hillsborough that thought they had a view.
 
-The girl at the stand said thirty minutes. We sat on the built-in benches by the fire pit with the sun on us. Twelve minutes in, he went down to the truck. He came back up.
+The hostess said thirty minutes. We sat on the built-in benches by the fire pit with the sun on us. Twelve minutes in, he went down to the truck. He came back up.
 
 “He is asleep. It is cooler in the truck than it is up here.”
 
@@ -446,7 +446,7 @@ The hotel is up a long drive off the highway, higher than Nepenthe. A boy in a v
 
 At the desk Cal gave them his card for the room. I gave them mine for Pancake. The girl ran them both.
 
-The room had wood walls, top to bottom, and a king bed I'd have put four men on. There was a dog bed by the fireplace with a bowl next to it. Pancake looked at the bed and lay down across the door.
+The room had wood walls, top to bottom, and a king bed I'd have put four men on. There was a dog bed by the fireplace with a bowl next to it. Pancake looked at the bed and laid down across the door.
 
 There was a menu for dogs. Cal read it to him. “Chicken and rice, twelve dollars. Coco Patty, twelve dollars. Salmon bowl, fourteen dollars.”
 
@@ -454,7 +454,7 @@ There was a menu for dogs. Cal read it to him. “Chicken and rice, twelve dolla
 
 That evening the boy in the vest knocked with two shopping bags from a store in Carmel. One bag was his: a shirt, a pair of pants, socks, a sweater and a toothbrush, each one folded in tissue with a sticker holding it shut. The other was mine. A toothbrush and three pairs of socks, in the same tissue, with the same sticker. Somebody had driven fifty minutes down 1 with two toothbrushes. I went down to the truck and got my shirt out from behind the seat.
 
-We ate our dinner on the terrace with Pancake under the table. Dinner came with the room. I'd said yes to the room. Cal ordered the wine without showing me the list, a Pinot from the Santa Lucia Highlands, on the other side of the mountains behind us. It was dark red and tasted like cherries and smoke. I didn't ask what it cost. I could guess. I had a second glass anyway.
+We ate dinner on the restaurant's terrace with Pancake under the table. Dinner came with the room. I'd said yes to the room. Cal ordered the wine without showing me the list, a Pinot from the Santa Lucia Highlands, on the other side of the mountains behind us. It was dark red and tasted like cherries and smoke. I didn't ask what it cost. I could guess. I had a second glass anyway.
 
 While we ate, the fog came back in off the ocean underneath us. It filled the canyons first and then everything below the hotel, until there was no road and no Nepenthe and no ocean, only white, flat, all the way out, with the tops of the ridges standing up through it. The sun went down into it orange. The white went pink, then gray, until the stars came out over it, more of them than I knew there were.
 
@@ -482,7 +482,7 @@ I shut my mouth against his shoulder and kept my hand where it was until he was 
 
 In the morning the menu on the desk had no prices on it. Breakfast came with the room. I'd never ordered off a menu without reading the prices first.
 
-It came on a cart. The waiter set it out on our deck with the coffee in a pot and the orange juice with pulp on the side of the glass. We ate it in the hotel's robes. Below the deck the fog was still down in the canyons, white and flat, with the ridges standing up through it in the sun. Past the last ridge the ocean had started to come out blue. Something in the oaks under us sang the same three notes over and over. Pancake had eaten his chicken and rice again at seven and lay on my bare feet.
+It came on a cart. The waiter set it out on our deck with the coffee in a pot and the orange juice with pulp on the side of the glass. We ate it in the hotel's robes. Below the deck the fog was still down in the canyons, white and flat, with the ridges standing up through it in the sun. Past the last ridge the ocean had started to come out blue. Something in the oaks sang the same three notes over and over. Pancake had eaten his chicken and rice again at seven and lay on my bare feet.
 
 I had eggs and bacon, and the lox on a bagel because it was there, and a warm roll out of a basket under a napkin. Cal had the same as me. Under the table he gave Pancake a piece of bacon and looked up to see if I'd seen.
 

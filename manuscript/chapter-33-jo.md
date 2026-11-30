@@ -96,7 +96,7 @@ Stephanie had told me most of this on Monday, in my yard, in her flat shoes. It 
 
 I picked it up again.
 
-*Month four was August. Remy had three gifts ready. I did not open them. I paid off your house myself.*
+*Month four was August. Remy had three gifts ready. I did not look at them. I paid off your house myself.*
 
 *In June Owen told me you have not had a day off since he was born. He said you would take one when the house was paid. At your table in July you said that was November 2036. You will be fifty-five. Owen will be nineteen. I wanted it to be this year, while he is nine. I wanted you to go up Sweeney Ridge whenever you liked. I wanted you to have your party in your driveway.*
 
@@ -112,7 +112,7 @@ I picked it up again.
 
 I read it twice. Then I sat down and read it again.
 
-Three gifts. He hadn't opened them. Mine he'd picked himself, out of something my son told him in June.
+Eleven women received gifts from Remy. He ignored the gifts Remy chose for me. Mine he'd picked himself.
 
 Owen will be nineteen.
 
@@ -128,7 +128,7 @@ I didn't answer him either.
 
 ***
 
-Kevin pulled up at six on Wednesday on the dot. The night before the first day of school is his. He put it on the calendar in June.
+Kevin pulled up at six on Wednesday. The night before the first day of school is his. He put it on the calendar in June.
 
 He got out and looked up the street and down it. Then he leaned on his car.
 
@@ -380,7 +380,7 @@ I didn't answer.
 
 I didn't have anything for that.
 
-“So you'll pay him back the money,” Denise said. “Every penny, with interest.” She put the page down. “And the days? You going to mail him those too?”
+“So you'll pay Cal back the money,” Denise said. “Every penny, with interest.” She put the page down. “And the days off? You going to mail those back too?”
 
 She picked my phone up off the table and held it out to me.
 

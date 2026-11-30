@@ -34,7 +34,7 @@ She answered before the second ring. I heard her breathe in. She did not say hel
 
 She hung up.
 
-I put the phone face down on the floor beside me and looked at the keypad.
+I put the phone face down on the floor beside me and looked at the keypad on the door.
 
 ***
 
@@ -126,7 +126,7 @@ I did not understand it. I put my thumb on it. The pencil was soft enough to sme
 
 *If he does, he can bring it himself.*
 
-I put the forty pages back in the envelope in their order and laid it on the hall table, with DAD up.
+I put the forty pages back in the envelope and laid it on the hall table, with DAD up.
 
 Pancake was asleep under my desk in the study, on his side, snoring. At 12:40 I woke him and walked him up to bed. He took the stairs one at a time with me behind him. He lay down on his bed by my door and sighed through his nose, the way he does when the day has met his specifications.
 
@@ -344,7 +344,7 @@ On Saturday she had made four sandwiches.
 
 She had not called me.
 
-I sat there with the phone against my knee until my hand stopped.
+I sat there with the phone against my knee until my hand stopped shaking.
 
 ***
 
@@ -392,7 +392,7 @@ I was sitting on my own stairs with no shirt on. I had slept forty-six minutes s
 
 The breathing stopped. She had stopped pedaling.
 
-“Is he alive?”
+“Is he all right?”
 
 “Yes. He held his head up at 5:40. He has a disease of the inner ear. The room spins. The doctor says it looks worse than it is.”
 
@@ -558,12 +558,10 @@ Abby turned her head and looked at me.
 
 Abby looked at me a little longer. Then she reached down into the bag between her feet and took out the roll of green tape and held it in her lap, with both hands, the whole way down 280 to 101.
 
-At 10:48 we were at her dorm in San Luis Obispo. I carried eleven boxes up two flights. She told me where each one went.
+At 10:48 we were at her dorm in San Luis Obispo. She checked in and came back out with her key. I carried eleven boxes up two flights. She told me where each one went.
 
-I stayed the night. On Wednesday morning she checked in. At the curb I gave her a paper bag with ABBY on it. I had made it at six that morning in the hotel room. Peanut butter on both pieces of bread, out to the edge, jelly between them, cut in half, and an apple. It was the first lunch I had made her. She was eighteen.
+I stayed the night. On Wednesday morning she had her first check-in for Week of Welcome. At the curb I gave her a paper bag with ABBY on it. I had made it at six that morning in the hotel room. Peanut butter on both pieces of bread, out to the edge, jelly between them, cut in half, and an apple. It was the first lunch I had made her. She was eighteen.
 
 She looked in the bag. “You cut it in half,” she said.
-
-I sent her the login for my Starbucks account. “You do not have to tell me when you use it,” I said.
 
 Then she hugged me. I did not let go until she did.

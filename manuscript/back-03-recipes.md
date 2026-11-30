@@ -16,7 +16,7 @@ Makes six bowls.
 
 1. Put the potatoes, the onion, the water and the salt in a big pot. Bring it to a boil, then turn it down and let it go till the potatoes give when you push one against the side with a spoon. That's about 20 minutes.
 
-2. While that cooks, do the kale. Strip the leaves off the stems. Stack five or six leaves, roll them up tight, and cut across the roll as thin as you can go, so it comes apart into thread. My father's come out an eighth of an inch wide, every one. Mine don't. It tastes the same.
+2. While that cooks, do the kale. Strip the leaves off the stems. Stack five or six leaves, roll them up tight, and cut across the roll as thin as you can go, so it comes apart into strips. My father's come out an eighth of an inch wide, every one. Mine don't. It tastes the same.
 
 3. Mash the potatoes right in the pot. Leave a few lumps. My father does.
 

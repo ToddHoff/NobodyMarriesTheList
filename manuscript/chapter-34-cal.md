@@ -46,7 +46,7 @@ Last Saturday, in that house, she had spoken only to Vili.
 
 “So you said.” She looked at me a second longer than the sentence needed. “Seven to eleven, like it says. Then we'll see.”
 
-She went across the street and up the walk without waiting for me. I followed her. I wanted to put my hand on the back of her neck, under the chain, where her hair was coming loose already. I kept my hands at my sides.
+She went back across the street and up the walk without waiting for me. I followed her. I wanted to put my hand on the back of her neck, under the chain, where her hair was coming loose already. I kept my hands at my sides.
 
 ***
 
@@ -148,7 +148,7 @@ She took the top pad off and folded it in thirds and then in half, without looki
 
 It was a piano.
 
-It was an upright, the small kind, dark wood, standing on two short front legs with the keyboard lid shut and its face to the wall. There was a bench pushed up against the end with its own pad still folded on the seat.
+It was a spinet, dark wood, standing on two short front legs with the keyboard lid shut and its face to the wall. There was a bench pushed up against the end with its own pad still folded on the seat.
 
 *Every house has a piano nobody put on the estimate,* she had said to me in June, in her yard. *Where's yours?*
 
@@ -492,7 +492,7 @@ It was after four when she sat up.
 
 The three boxes had been on it with no tape on them for fourteen weeks.
 
-I knelt on the hearth. The top one was the Mother's Day box. It had gone out in May, seven months after she died.
+I sat down on the hearth beside the boxes. The top one was the Mother's Day box. It had gone out in May, seven months after she died.
 
 I opened it myself. I cut the tape with the key on the red yarn.
 

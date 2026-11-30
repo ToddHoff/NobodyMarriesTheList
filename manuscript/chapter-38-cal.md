@@ -172,7 +172,7 @@ Owen looked at his clipboard. He looked at me. He looked at the street.
 
 “It counts,” he said. “Chairs. Abby's layout. Cake. Grandpa's chair. Everything on Mom's list happened.”
 
-Jo put her hand on the back of my neck and pulled my head down. She kissed me in front of her whole street. She tasted of lemon. The street came up out of the church chairs. Pancake got up in three tries and leaned on both of us.
+Jo put her hand on the back of my neck and pulled my head down. She kissed me in front of her whole street. She tasted of lemon. The street came up out of the church chairs. Pancake got up in three tries and came over and leaned on both of us.
 
 ***
 
@@ -198,7 +198,7 @@ Frank laid it on.
 
 ***
 
-Denise's cake said ABOUT TIME across the top in blue capitals, with a border of roses. She cut it with Jo's box knife, because nobody could find the cake knife. Nobody asked where the box knife had been.
+Denise's cake said ABOUT TIME across the top in blue capitals, with a border of roses. Denise cut the first piece with my mother's cake knife. Jo had wrapped the knife in my mother's kitchen and taped the handle green.
 
 At ten to six Stephanie got up from the last row, squared her chair to the others and walked to her car. Abby watched her go. Then Abby put her plate down and went after her. They stood at the car for a minute. I could not hear them. Stephanie put her hand on top of Abby's head, the way I had at my mother's door, and got in. Abby came back up the driveway and took the last corner piece of my mother's chicken and rice.
 
@@ -212,7 +212,7 @@ When the truck was gone, Jo and I sat in the driveway in two lawn chairs from he
 
 “What did your watch say?” Jo said. “When I came down.”
 
-“I do not know. You turned it in.”
+“I don't know. You turned it in.”
 
 “Turn it over.”
 

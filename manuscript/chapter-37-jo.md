@@ -68,13 +68,13 @@ He stayed on all the way up. Neither of us had anything to say. I could hear the
 
 At Oyster Point I went under his billboard. CALL YOUR MOTHER, forty-eight feet wide. The rest of him was on my speaker, saying nothing.
 
-On the eighth of October, a year to the day, he'd played his mother's message on my couch. When she said *Calvin*, he said, “Thank you, Mom,” into the space she'd left him.
+On the eighth of October, a year to the day, he'd played his mother's message again, on my couch. When she said *Calvin*, he said, “Thank you, Mom,” into the space she'd left him.
 
 ***
 
 I parked my pickup on Minna Street.
 
-The oak was still behind the bar.
+The painting of the oak was still behind the bar.
 
 I stopped inside the door. One tree on a gold hill, with the long limb going out low and setting its elbow down in the grass. A year ago I'd slowed down for it on my way to being late.
 
@@ -140,15 +140,13 @@ I laughed into my beer. “You thought about it.”
 
 “For less than a minute.”
 
-He had Stephanie's envelope on the seat beside him. He put it on the table between us. Abby's green tape was still across the flap, with DAD on it in her printing.
+He had Stephanie's prenup on the seat beside him. He put the envelope on the table between us. Abby's green tape was still across the flap, with DAD on it in her handwriting.
 
-Stephanie had put it on my desk last August. *If there's a ring,* she'd said, *it comes with this.* I'd told her that if he ever asked me anything, he could bring it himself.
+I looked at him before I opened it. I knew what that meant, and I was okay with it.
 
-I looked at him before I opened it. He'd brought it himself. I knew what that meant, and I wanted it.
+I turned to the last page. My printing was still there. He hadn't added a word to it. I got the pencil out of my purse and drew a line through *plus what I owe on it*. Then I turned to the page with the blank where my name went and signed it in ink, with the pen from his shirt pocket.
 
-I turned to the last page. My printing was still there. He hadn't added a word to it. I got the pencil out of my purse and drew a line through *plus what I owe on it*.
-
-He looked at the line a long time. Then he put the forty pages back in the envelope in their order.
+He looked at my signature a long time. Then he put the forty pages back in the envelope.
 
 He took a card out of his shirt pocket. There were two in there. The other one was the old one, gone soft at the corners. He laid the new one on the table between us, face up, and squared it to the edge with one finger.
 

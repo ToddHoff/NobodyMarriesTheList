@@ -6,9 +6,9 @@
 
 At 10:34 on Tuesday morning, September 15, I walked to the front of the stage in the Civic Auditorium in San Francisco and let four thousand people wait for me.
 
-The Civic holds eight and a half thousand. We had set it for four, with the floor in rows and the balcony closed past the third row, so it would look full on the stream. The stream had one million three hundred thousand people on it. In December 1968 Douglas Engelbart sat at a console on a stage in this building for ninety minutes and showed a thousand engineers a mouse. I read the transcript when I was nineteen. I had asked for this room every fall since we were big enough to fill it.
+The Civic holds 8,500. We had set it for 4,112, with the floor in rows and the balcony closed past the third row, so it would look full on the stream. The stream had 1,304,118 people on it. In December 1968 Douglas Engelbart sat at a console on a stage in this building for ninety minutes and showed a thousand engineers a mouse. I read the transcript when I was nineteen. I had asked for this room every fall since we were big enough to fill it.
 
-I had been on for thirty-four minutes of forty-five. At minute nineteen Remy had sat on hold with an airline for eleven minutes while I talked about something else. When a person picked up, it moved a seat. Four thousand people cheered for a seat. My watch said sixty-one. It says sixty-one on a stage.
+I had been on for thirty-four minutes of forty-five. At minute nineteen Remy had sat on hold with an airline for eleven minutes while I talked about something else. When an agent picked up, Remy moved a woman in row 31 to an aisle seat. Four thousand people cheered for a seat. My watch said sixty-one. It says sixty-one on a stage.
 
 I can tell when a room is mine. It goes quiet from the back first. In the second row there was a woman from the Chronicle who had written about the photograph in July. She had come to see whether I was worse at this than I used to be. She was watching my board in the front row, not me. At minute twenty-six they were nodding. She put her pen down on her knee.
 
@@ -26,7 +26,7 @@ They laughed again. The woman from the Chronicle picked up her pen and wrote tha
 
 My phone moved against my left leg.
 
-It was one minute and fifty-two seconds into the hour, which is what we call that speech. The long version runs four minutes and ten seconds. Owen knows where every one of the seconds goes.
+It was one minute and fifty-two seconds into the Hour, which is what we call that speech. The long version runs four minutes and ten seconds. Owen knows where every one of the seconds goes.
 
 The phone was in my left front pocket. At 9:50 the stage manager had put her hand out for it at the foot of the steps. For seventeen years Janice had held it in the wing. Janice retired on August 28. I kept it.
 
@@ -88,7 +88,7 @@ Nobody moved. When a thing goes wrong on a stage, I have about four seconds befo
 
 Brandon was at the foot of the steps with his laptop against his chest. He had done the demo at minute nineteen. In June I had stopped his gifts on the open floor. Since then he had built the thing that waited on hold. I put the clicker in his hand.
 
-“You have nine minutes,” I said. “Do the hour. Start from the years.”
+“You have nine minutes,” I said. “Do the Hour. Start from the years.”
 
 He looked at the clicker. Then he looked at me.
 
@@ -108,7 +108,7 @@ I crossed Civic Center Plaza at a run. City Hall was on my left with the gold on
 
 I was on 101 at 10:46.
 
-I have given a hundred and thirty-nine keynotes. I had finished all of the others. Behind me Brandon was giving the hour to four thousand people and a million more on the stream. By noon there would be a clip of a man in a gray shirt reading his phone in front of all of them and walking off. I knew how it would be cut. I waited to mind. My watch said a hundred and four.
+I have given a hundred and thirty-nine keynotes. I had finished all of the others. Behind me Brandon was giving the Hour to four thousand people and a million more on the stream. By noon there would be a clip of a man in a gray shirt reading his phone in front of all of them and walking off. I knew how it would be cut. I waited to mind. My watch said a hundred and four.
 
 At Cesar Chavez the car told me Jo was calling.
 
@@ -264,11 +264,11 @@ I turned around and looked at the street. A plane went out over the hill from th
 
 When I turned back he had the key. He went up the walk and over her step. Then he went in.
 
-I took him down the hall to his room. It was his room, so I thought it was where he would want to be. He got into his bed in his clothes and turned to the wall. I let down his blinds. I put the basin on the floor by his head, where the school had put it.
+I took him down the hall to his room. It was his room, so I thought it was where he would want to be. He got into his bed in his clothes and turned to the wall. I let down his blinds. I rinsed the basin out in the bathroom and put it on the floor by his head, where the school had put it.
 
 Then I went to find the thermometer.
 
-It was in the bathroom drawer, top, left, in a box. It was the kind you hold to a forehead. The Motrin was in the cabinet over the refrigerator behind a bag of flour. I read the chart on the box twice. There was a line for forty-eight to fifty-nine pounds and a line for sixty to seventy-one. He was on the second line.
+It was in the bathroom drawer, top, left, in a box. It was the kind you hold to a forehead. The Motrin was in the cabinet over the refrigerator behind a bag of flour. I read the chart on the box twice. I found his weight on it and read across to the dose.
 
 When I came back into the kitchen with the dosing cup, Owen was at the sink. He had come down the hall without a sound.
 
@@ -310,7 +310,7 @@ I put the thermometer down. I put the back of my hand on his forehead. It was ho
 
 I sat down on the floor with my back against the couch, at his feet. I put the thermometer, the box of Motrin, the basin and my phone in a row on the coffee table and squared them to the edge. A minute later I did it again.
 
-My phone had eleven hundred and forty messages on it. The chair of my board had called four times. Brandon had written *Shipped. I did the hour. I was slow.* There was one from Abby, from 10:52.
+My phone had eleven hundred and forty messages on it. The chair of my board had called four times. Brandon had written *Shipped. I did the Hour. I was slow.* There was one from Abby, from 10:52.
 
 *Dad is it Owen*
 
@@ -348,7 +348,7 @@ After a while he turned back over.
 
 He thought about it. His lips were chapped. He knows the talk the way his grandfather knows the tide.
 
-“That's the hour part,” he said.
+“That's the Hour part,” he said.
 
 “Brandon did it. He says he was slow.”
 
@@ -484,6 +484,12 @@ At 8:15 that night I sat down at my own kitchen table under the light. Pancake w
 
 I carry blank cards now. Janice left me her file on August 28. That morning Jo, Vili and Manny moved her fourteen cabinets twenty-two feet, from her office into mine. Every card came out and went back in, in the same order. I watched all of it. There is a card in the file for everyone I have met since 2009. There are two for Jo. There is one for Owen, from June, in Janice's printing, with her sevens crossed. I have not read it.
 
+On the twenty-eighth, at the elevator, I gave her a card. I had written it myself. *Janice. Thank you for seventeen years. You were right every time. Cal.*
+
+She read it. Then she took her glasses down and folded them. That was ten.
+
+“You spelled everything right,” she said. The doors closed before I could answer.
+
 For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better.
 
 I took out a blank card and wrote on it.
@@ -602,7 +608,7 @@ She turned the phone face down and kept her hand on it.
 
 “For what?”
 
-“The lunch accounts. Every child at her school whose balance was under zero. It paid them back to zero.”
+“The lunch accounts. The check paid off the lunch debt for every child at her school.”
 
 “Every year?”
 

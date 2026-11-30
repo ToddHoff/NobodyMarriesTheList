@@ -81,7 +81,7 @@ Then she got down off the stool and took the tin. She went through the cards wit
 
 “The card does not say potato chips.”
 
-“She didn't write down the potato chips.” She put the cards back in the tin in their order.
+“She didn't write down the potato chips.” She put the cards back in the tin.
 
 She sat back down and ate the last of the corner piece.
 
@@ -163,9 +163,9 @@ I put this one on the table in the front hall. It looked small on there. I left 
 
 At 5:00 on Saturday morning Pancake and I walked down to the gate. There was no moon. He took six minutes at the post. I stood beside him in the dark and did not open her thread. I had not sent her anything since the pads. On Wednesday afternoon at 4:25 she had not answered me in my own office, in front of sixty desks. I had nothing to send her that was right.
 
-On the way back he stopped at the bottom of the steps and looked up them. I carried him up the last three. He put his chin on my shoulder.
+On the way back Pancake stopped at the bottom of the steps and looked up them. I carried him up the last three. He put his chin on my shoulder.
 
-I left Abby a note on the refrigerator, where she leaves hers for me. *At Grandma's house until one. Pot roast goes in at 3:30. Dad.*
+I left Abby a note on the refrigerator, where she leaves hers for me. *At Grandma's house until one. Pot roast goes in at 2:30. Dad.*
 
 ***
 
@@ -295,7 +295,7 @@ He was right. Next Saturday was the last one.
 
 ***
 
-The pot roast went in at 3:30. I put a line through her 1 on the card and wrote a 2. At 7:12 that evening the front door opened.
+The pot roast went in at 2:30. I put a line through her 1 on the card and wrote a 2. At 7:12 that evening the front door opened.
 
 Abby stopped in the hall. I heard her stop. I came out of the kitchen with the towel in my hands.
 
@@ -303,7 +303,7 @@ She was looking at the door against the wall, in its pads.
 
 “What's that?”
 
-“It is the bathroom door from Grandma's hall.”
+“It is the bathroom door from Grandma's.”
 
 She did not go to it. She stood with her bag still on her shoulder. In July, in that hall, she had hung the robe back over the lines so that nobody would see them. Three weeks ago I had asked to do hers. She had not answered. She was not going to ask me now.
 
@@ -351,11 +351,11 @@ On the slab in my mother's hall I had called her stubborn. I had looked at a hun
 
 I read the front of November again. It did not say savings. It said my name.
 
-I did not know why. My mother had made that payment every month I could remember. Most people would have been glad to stop. At dinner Abby had told me my mother was looking forward to telling me no. I filed it where I would have filed it for a board. Pride. A habit she could not break. Neither of them lasted thirteen years and a hundred and fifty-six envelopes. A habit does not write your son's name on the front. I did not have a reading for it. I had the shoebox in my lap.
+I did not know why. My mother had made that payment every month I could remember. Most people would have been glad to stop. At dinner Abby had told me my mother was looking forward to telling me no. I filed it where I would have filed it for a board. Pride. A habit she could not break. Pride does not last thirteen years and a hundred and fifty-six envelopes. A habit does not write your son's name on the front. I did not have a reading for it. I had the shoebox in my lap.
 
 Line seven was *Comfortable being looked after.*
 
-In June, at the dog park fence in Los Gatos, Jo had asked me who wanted that one. I told her I send things and I like it when they are used. She asked me why. I told her I did not know. I had read the line a hundred times since. I read it again. Thirty-four boxes, and a hundred and fifty-six envelopes. In April I had asked a machine for a woman who would use what I sent. A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back. The eleven had used it. My mother had put it in a closet with the tape on. Jo had walked to the elevator.
+In June, at the dog park fence in Los Gatos, Jo had asked me who wanted that one. I told her I send things and I like it when they are used. She asked me why. I told her I did not know. I had read the line a hundred times since. I read it again. Thirty-four boxes, and a hundred and fifty-six envelopes. In April I had asked a machine for a woman who would use what I sent. A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back. The eleven had used what I sent. My mother had put hers in a closet with the tape on. Jo had walked to the elevator.
 
 On Wednesday morning Jo would have called her bank and asked them to send the money back. I knew that the way I knew her loan number. They would have told her they could not. Somewhere a check for about forty-five hundred dollars was coming to her in the mail, in her name. I did not know what she would do with it. I did not think she would cash it.
 
@@ -387,7 +387,7 @@ learned from relationship 12:
 Save?
 ```
 
-It had twelve lines, one for each of mine. I read every one. It was right about all of them. It had her height from the bar to the quarter inch and had put a range around it. It had the Saturdays from my calendar.
+It had twelve lines, one for each on the list Remy wrote in April. I read every one. It was right about all of them. It had her height from the bar to the quarter inch and had put a range around it. It had the Saturdays from my calendar.
 
 I read line twelve twice.
 
@@ -399,7 +399,7 @@ I closed it. It asked whether I wanted to save the criteria. I did not save them
 
 ***
 
-Line ten on that list was *Divorced.* Line ten on mine was *Never married.* Jo had struck it in pencil at Carmel, on the log, after I told her about the Thursdays.
+Line ten on that list was *Divorced.* Line ten on the April list was *Never married.* Jo had struck it in pencil at Carmel, on the log, after I told her about the counseling.
 
 I went into my phone and found X.
 
@@ -586,7 +586,7 @@ It came out quieter than I meant. Pancake lifted his head off my leg and looked 
 
 “Tell me about Darlene.”
 
-So I told her. I did not tell it in order. I told her about the recipe tin, and the 1s I had been crossing out since July. I told her my mother left school at sixteen and told me all my life that she had graduated. I told her about Pat Dolan, who had known me from two looks because my mother talked to her about me. I told her about the rock tumbler she bought me when I was nine, and the jar of coins on our refrigerator that I ran through my sorter twice, and that all she asked me afterward was whether I had washed my hands.
+So I told her. I did not tell it in order. I told her about the recipe tin, and the 1s I had been crossing out since July. I told her my mother left school at sixteen and told me all my life that she had graduated. I told her about Pat Dolan, who had known me at first glance because my mother talked to her about me. I told her about the rock tumbler she bought me when I was nine, and the jar of coins on our refrigerator that I ran through my sorter twice, and that all she asked me afterward was whether I had washed my hands.
 
 Dawn laughed at that, once, low. I had not known I was going to make anyone laugh.
 

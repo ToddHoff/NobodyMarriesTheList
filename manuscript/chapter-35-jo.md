@@ -24,7 +24,7 @@ My step's seven inches. I measured it the day we moved in.
 
 ***
 
-Kevin pulled up on the dot. Before he was out of the car Owen was on my front step asking whether Pancake could walk yet.
+Kevin pulled up. Before he was out of the car Owen was on my front step asking whether Pancake could walk yet.
 
 “He's walking,” I said. “Slow on steps.”
 
@@ -56,7 +56,7 @@ Kevin waited until Owen was in and belted. Then he lifted his chin at me over th
 
 I made caldo verde, because it takes an hour and I had three.
 
-My father makes it every Sunday it rains. It's potatoes and onion in water till the potatoes give, then you mash them in the pot and put in the kale and the sausage. The kale is the work. You strip the stems and roll the leaves up tight. Then you cut across the roll as thin as you can go, so it comes apart into thread. My father cuts it with the same knife he uses for everything. His comes out in ribbons an eighth of an inch wide, every one. Mine never do. I had the roll on the board and nobody in the house. My hands weren't steady.
+My father makes it every Sunday it rains. It's potatoes and onion in water till the potatoes give, then you mash them in the pot and put in the kale and the sausage. The kale is the work. You strip the stems and roll the leaves up tight. Then you cut across the roll as thin as you can go, so it comes apart into strips. My father cuts it with the same knife he uses for everything. His comes out in ribbons an eighth of an inch wide, every one. Mine never do. I had the roll on the board and nobody in the house. My hands weren't steady.
 
 I cut it anyway. I got it as thin as I could and put the thick ones in with the rest.
 
@@ -206,7 +206,7 @@ Nine lines in my capitals. Nine lines through them.
 
 I put my spoon in the bowl.
 
-“You heard most of it on my mother's hearth,” he said. “I sent things. I wanted someone who would want them.”
+“You heard most of it on my mother's hearth,” he said. “I sent things. I wanted someone who would use them.”
 
 He said it to my face.
 
@@ -304,7 +304,7 @@ I didn't tell him to wait for anything.
 
 He put his hand over mine on his chest and held it there. We lay there with both of them going.
 
-In the doorway Pancake let his breath out through his nose and put his head the rest of the way down on his paws.
+In the doorway Pancake let his breath out through his nose and shut his eyes.
 
 ***
 

@@ -28,7 +28,7 @@ I stood out there another minute in case it did it again. Then I went in. I'd se
 
 ***
 
-Wednesday mornings before the yard I do my own bills, at my counter, with the light over the stove on and nothing else. The statement for September hadn't come. It comes by the eleventh, every month since 2023. Tuesday's mail had been a pizza coupon and the calendar from Kevin's school, which he sends me every August. I don't mail a check late on account of the mail. I turned the old statement face up for the loan number. It had been face down by the coffee maker since Sunday the second.
+Wednesday mornings before the yard I do my own bills, at my counter, with the light over the stove on and nothing else. The statement for September hadn't come. It comes by the eleventh, every month since 2023. Tuesday's mail had been a pizza coupon and the calendar from Kevin's school, which he sends me every August. I send my check early on account of the mail. I turned the old statement face up for the loan number. It had been face down by the coffee maker since Sunday the second.
 
 I wrote the date on the check and the bank's name, and left the amount blank.
 
@@ -126,7 +126,7 @@ I'd been going to make this call in 2036. Some girl in a headset was going to te
 
 I put the phone face down on the counter. I still had his fleece on. I took it off and hung it over the back of a kitchen chair.
 
-I keep the house on a spreadsheet. I made it in October 2023, at this counter, the night the notary came and I signed for the refinance. It has a line for every payment from December 2023 to November 2036. One column says what I'll owe the bank after each payment. The next one is where I type the date the check clears. The last one is for notes. Every month the bank's number and mine come out within a few cents of each other.
+I keep the mortgage on a spreadsheet. I made it in October 2023, at this counter, the night the notary came and I signed for the refinance. It has a line for every payment from December 2023 to November 2036. One column says what I'll owe the bank after each payment. The next one is where I type the date the check clears. The last one is for notes. Every month the bank's number and mine come out within a few cents of each other.
 
 Thirty-three lines had a date in them. Every one of them had the nineteen hundred on top.
 
@@ -306,7 +306,7 @@ On the twenty-third of May, in his grandmother's hutch, I'd fanned a stack of pa
 
 He'd said it to my face on a rock, with his heart going under my hand. I hadn't said it back.
 
-Standing in Janice's office with her tape gun going behind me, I couldn't tell anymore which kind I'd gotten.
+Standing in Janice's office with her tape gun going behind me, I couldn't tell anymore if I'd gotten the man on the rock or his office.
 
 I put the clipboard down on Janice's desk.
 
@@ -389,7 +389,7 @@ In June, Dawn had told me to watch what a man does with a no. Last Thursday he'd
 
 “I wanted you to have your party in August,” he said.
 
-My driveway, in December now, or February. Chairs off the truck. Denise with a sheet cake. Owen home from wherever he'd gone. My father in his chair with his cushion, if his knees let him down the front steps. Every date in my spreadsheet typed in by me.
+My driveway. December now, or February. Chairs off the truck. Denise with a sheet cake. Owen home from wherever he'd gone. My father in his chair with his cushion, if his knees let him down the front steps. Every date in my spreadsheet typed in by me.
 
 “My name was on that loan,” I said.
 
