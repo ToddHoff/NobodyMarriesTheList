@@ -210,6 +210,10 @@ My mother had carried every one of these in from the porch herself. She would no
 
 I did not need to look up where I had been on those days. Most of them I had spent on a plane.
 
+“Nobody keeps thirty-four boxes for what's in them,” Jo said. “She was keeping them till you came.”
+
+I had not come.
+
 Jo called every item out loud. Each time I said green or blue, she wrote it down and read it back. It took two hours and four minutes. Pancake came and lay down across the hall with his chin on Jo's boot. She let him.
 
 Everything went blue except one wrap.

@@ -680,7 +680,7 @@ At 12:38 in the morning the screen lit in my hand.
 
 ```
 REMY · 12:38 AM
-Jo Silveira: unanswered, 3 days.
+Jo Silveira: no contact, 3 days.
 No action queued.
 ```
 

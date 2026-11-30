@@ -460,7 +460,7 @@ I looked at her. She'd done the books in that office for twenty years. I'd never
 
 She ran it on the old calculator with the paper roll, with her nails going on the keys. She tore the paper off and put it in front of me.
 
-“Two hundred forty-two payments. October first, 2046.”
+“At the bank's thirty-nine ninety-one, two hundred forty-two payments. October first, 2046.”
 
 I'd be sixty-four. Owen would be twenty-nine, with his own driveway.
 

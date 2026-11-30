@@ -84,7 +84,7 @@ I'd stood under the loving tree in the dark with my palm on the bark and his bes
 
 Mrs. Hollis and her husband put their hands on the tree the night he proposed. They were married fifty-one years.
 
-My mother believed in signs. I never have. I stood there long enough that the hostess asked me if I had a reservation.
+My mother believed in signs. I never have, and I'd have told you so that night too, but I stood there long enough that the hostess came over and asked me if I had a reservation.
 
 Cal was at the corner table with his phone at his ear. He stood up when he saw me.
 

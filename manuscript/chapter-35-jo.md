@@ -120,7 +120,7 @@ I kept stirring.
 
 The spoon stopped.
 
-I knew what it was. The no was already in my mouth. Since I was seven I've said it before people got to the end of the question.
+I knew what it was, and the no was already in my mouth, the way it's been since I was seven, ready before anybody gets to the end of the question.
 
 He hadn't got to the end of the question.
 

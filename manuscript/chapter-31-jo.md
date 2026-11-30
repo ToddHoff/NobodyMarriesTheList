@@ -4,7 +4,7 @@
 
 On Sunday morning I was on my back under my own kitchen sink with the trap off and a flashlight in my teeth. I heard the deadbolt. Then I heard heels on my floor.
 
-Denise is the only one with a key. She's dressed by six on Sundays too.
+Only Denise and my father have keys, and my father doesn't wear heels. She's dressed by six on Sundays too.
 
 “Is that the DISPOSAL?”
 

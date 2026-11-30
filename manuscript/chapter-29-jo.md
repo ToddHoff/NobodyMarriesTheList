@@ -20,9 +20,9 @@ It came out of nothing over the yard and went the whole way across, over my roof
 
 On the screen it was a long white line going up from the hill with the sign on it, green at the top. I sent it to Owen. *Saw one.* He'd be asleep till seven.
 
-Cal would be up. In ten minutes he'd be walking Pancake down to the gate.
+Cal would be up, though. In ten minutes he'd be walking Pancake down to the gate, at Pancake's speed, which these days is about the speed of a dolly with a bad wheel.
 
-I opened his thread. The last thing in it was his, from Thursday night. *Your father and I folded forty-eight pads.* I hadn't answered it. I put the picture under it. My thumb sat over the arrow until the screen went dark.
+I opened his thread. The last thing in it was his, from Thursday night, *Your father and I folded forty-eight pads,* and I still hadn't answered it, because everything I came up with was either too much or a thumbs-up. I put the picture under it and sat there with my thumb over the arrow until the screen went dark on me.
 
 I stood out there another minute in case it did it again. Then I went in. I'd send him the picture after I paid my bank.
 
@@ -70,7 +70,7 @@ My father tore off a piece of tape, stuck it on the hutch and wrote on it.
 
 Through the window over the sink I could see the son putting another box in the trunk.
 
-When the crew carried out the last of it, my father let me walk through by myself while he did the straps. Every room was empty. The carpet was brighter in squares where the furniture had stood, with dents in it from the legs. My sneakers were the loudest thing in the house. I lay down on my back in the front room, inside the square where the couch had been, with my arms out, and listened to it. Nothing in it needed moving. I could hear my own breathing. For as long as I lay there, nobody needed one thing from me. Then my father leaned on the horn out at the curb. When I came out, the car was gone.
+When the crew carried out the last of it, my father let me walk through by myself while he did the straps. Every room was empty, and the carpet was brighter in squares where the furniture had stood, with little dents in it from the legs, and my sneakers were the loudest thing in the house. I lay down on my back in the front room, inside the square where the couch had been, with my arms out, and listened to it. Nothing in it needed moving. I could hear my own breathing, and for as long as I lay there nobody needed one thing from me, not even my father. Then he leaned on the horn out at the curb, and when I came out, the car was gone.
 
 We took her things to her sister's in Daly City that afternoon. The back bedroom held the bed and one dresser. The rest went under a tarp in the garage, with the boy's trophies on top. On the way home my father said, “What you hear in a house stays in the house.” He didn't say anything else till we were back at the yard.
 

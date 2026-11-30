@@ -32,7 +32,7 @@ If there's a dog in the kitchen, he'll want a round. Blow on it first.
 
 *This one is on a card in his printing. He carries blank cards now.*
 
-As Jo makes it. She does not measure. I do.
+As Frank makes it. He does not measure. I do.
 
 Makes one, which is two halves.
 

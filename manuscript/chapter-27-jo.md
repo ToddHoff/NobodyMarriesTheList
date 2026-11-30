@@ -446,7 +446,7 @@ The hotel is up a long drive off the highway, higher than Nepenthe. A boy in a v
 
 At the desk Cal gave them his card for the room. I gave them mine for Pancake. The girl ran them both.
 
-The room had wood walls, top to bottom, and a king bed I'd have put four men on. There was a dog bed by the fireplace with a bowl next to it. Pancake looked at the bed and laid down across the door.
+The room had wood walls, top to bottom, and a king bed I'd have put four men on. There was a dog bed by the fireplace with a bowl next to it. Pancake looked at the bed and stretched out across the door.
 
 There was a menu for dogs. Cal read it to him. “Chicken and rice, twelve dollars. Coco Patty, twelve dollars. Salmon bowl, fourteen dollars.”
 

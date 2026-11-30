@@ -1,8 +1,60 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 29, 2026, 11:51 PM
+Last updated: November 30, 2026, 10:30 AM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Ch 24: why Darlene kept the boxes (November 30, 2026, 10:30 AM; DONE)
+
+Beta reader + Todd: she kept them because she wanted Cal to come. Picked 1: after "Most of them I had spent on a plane." two new paragraphs: “Nobody keeps thirty-four boxes for what's in them,” Jo said. “She was keeping them till you came.” / I had not come. Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 38: the pronouncement (November 30, 2026, 10:26 AM; DONE)
+
+Reader: Dawn stops at "State of California," and never pronounces them married. Picked 1: new paragraph after Owen's "It counts..." line: “Then I now pronounce you husband and wife,” Dawn said. Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 33: mortgage math reads wrong (November 30, 2026, 10:25 AM; DONE)
+
+Reader: note says $5,891.81 but 242 payments fits $3,991.81. Math checked and right; Denise's printout line didn't name the payment. Picked 1: “At the bank's thirty-nine ninety-one, two hundred forty-two payments. October first, 2046.” Chapter file, Vellum, doc.
+
+### Ch 27: "lay down" sounds wrong (November 30, 2026, 10:06 AM; DONE)
+
+Todd: "That sounds wrong to the human ear." Picked 1: "Pancake looked at the bed and stretched out across the door." Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 27: "lay down" (November 30, 2026, 10:05 AM; DONE)
+
+Beta note: "Pancake looked at the bed and laid down across the door." is now "lay down". Ch 35's dialogue "go lay down" left as is. Chapter file, Vellum, doc.
+
+### Recipes: "As Jo makes it" (November 30, 2026, 10:04 AM; DONE)
+
+Beta reader: the sandwich is Frank's. Picked 1: "As Frank makes it. He does not measure. I do." back-03-recipes.md, Vellum, doc.
+
+### Ch 30: Remy's "unanswered, 3 days" (November 30, 2026, 10:03 AM; DONE)
+
+Beta reader: contradicts 11:31's "August 6... No reply." Picked 1: "Jo Silveira: no contact, 3 days." Chapter file, Vellum, doc.
+
+### Ch 38: the Saturday "with nothing in it" (November 30, 2026, 10:02 AM; DONE)
+
+Beta reader: an empty Saturday had no Hillsborough job to move. Picked 1: "stopped at the one with only a three-bedroom in Hillsborough on it... Then she called the family and moved them to the Friday." Claude's wording. Chapter file, Vellum, doc.
+
+### Ch 31: who has a key (November 30, 2026, 10:01 AM; DONE)
+
+Beta reader: "Denise is the only one with a key" contradicts ch 5 (her father lets himself in). Picked 1: "Only Denise and my father have keys, and my father doesn't wear heels." Beta's idea, Claude's wording. Chapter file, Vellum, doc.
+
+### Jo's rhythm, option 2 (November 30, 2026, 9:59 AM; DONE)
+
+Todd: "do your favorites". Ch 17 "one door away. I've carried pianos farther than that."; ch 35 "the no was already in my mouth, the way it's been since I was seven, ready before anybody gets to the end of the question."; ch 37 "I never have, and I'd have told you so that night too, but I stood there long enough that the hostess came over..." Claude's wording. Chapter files, Vellum, doc.
+
+### Ch 29: Jo's rhythm trial applied (November 30, 2026, 9:57 AM; DONE)
+
+Todd: "ok" to Claude's view. Applied A (Cal walking Pancake "at Pancake's speed... a dolly with a bad wheel"; the unanswered thread "either too much or a thumbs-up... went dark on me") and C (Millbrae empty house as longer sentences, "not even my father"). B dropped. Claude's wording. Chapter file, Vellum, doc. Option 2 (about eight big Jo moments) next, as proposals.
+
+### Jo's narration rhythm (November 30, 2026, 9:54 AM; OPEN)
+
+Beta reader: Jo's inner narration shares Cal's staccato rhythm. Measured: Jo mean 10.0 words a sentence, Cal 9.8. See proposals-jo-voice-rhythm-2026-11-30.md.
+
+### Ch 17: "Did you ever try it?" (November 30, 2026, 9:53 AM; DONE)
+
+Beta reader: Jo speaks twice across a paragraph break with no tag. Picked 1: "I looked up into the branches. “Did you ever try it?”" Claude's wording. Chapter file, Vellum, doc.
 
 ### Back matter: "Where They Went" (November 29, 2026, 11:51 PM; DONE)
 

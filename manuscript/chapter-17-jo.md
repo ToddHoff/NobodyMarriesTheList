@@ -250,7 +250,7 @@ One limb went out low and long past the patio and set its elbow down in the gras
 
 “I'd have done it in two,” I said. “That long in a house, they want the extra week.”
 
-“Did you ever try it?”
+I looked up into the branches. “Did you ever try it?”
 
 “I thought it was silly.”
 
@@ -388,7 +388,7 @@ I didn't sleep. Owen was at his father's till Sunday. My crew wasn't till seven.
 
 In the middle of the night I was in his hall in my T-shirt with my hand up to knock on his door.
 
-There was light under it. I could hear Pancake's tags on the floor. I could hear a page turn. He was awake too, reading something, a door away from me.
+There was light under it, and I could hear Pancake's tags on the floor and then a page turn. He was awake too, reading something, one door away. I've carried pianos farther than that.
 
 I had a sentence ready. I'd had it since midnight. It started with *I know what I said.*
 

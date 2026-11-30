@@ -4,7 +4,7 @@
 
 The sixteen-footer was free on the twenty-third of October.
 
-Denise found the date in June. She went through the book with a fingernail on every Saturday from July to Christmas, and stopped at the one with nothing in it. She wrote WEDDING across it in pen. Then she called a family in Hillsborough and moved their three-bedroom to the Friday. Jo found out in September and did not speak to her until lunch.
+Denise found the date in June. She went through the book with a fingernail on every Saturday from July to Christmas, and stopped at the one with only a three-bedroom in Hillsborough on it. She wrote WEDDING across it in pen. Then she called the family and moved them to the Friday. Jo found out in September and did not speak to her until lunch.
 
 At 7:10 that morning Vili backed the truck down my drive in Woodside for the piano.
 
@@ -171,6 +171,8 @@ It went over my knuckle on the second try.
 Owen looked at his clipboard. He looked at me. He looked at the street.
 
 “It counts,” he said. “Chairs. Abby's layout. Cake. Grandpa's chair. Everything on Mom's list happened.”
+
+“Then I now pronounce you husband and wife,” Dawn said.
 
 Jo put her hand on the back of my neck and pulled my head down. She kissed me in front of her whole street. She tasted of lemon. The street came up out of the church chairs. Pancake got up in three tries and came over and leaned on both of us.
 
