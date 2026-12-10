@@ -1,8 +1,18 @@
 # Nobody Marries the List: Standing rules
 
-Last updated: Sunday, November 29, 2026, 11:20 PM PST
+Last updated: Wednesday, December 9, 2026, 8:58 PM PST
 
 Read this first. `handoff-current.md` is the log: open it only to look up the history of a line or a decision. This file was compiled on November 12 from the log's old Standing section and from its later entries marked standing, rule or lesson. Nothing here is new. When Todd sets a new standing rule, add it here and log it there.
+
+## The fact gate (read before every option)
+
+Todd, December 9, 8:56 PM: "You almost always respond with facts that don't deepen the story or the character." 8:58 PM: "I don't understand how this is not already a rule because it's been an issue dozens of times." It was already a rule (November 13: "A reveal is not a flat fact"; November 18: "A line that only supplies information is not character"). It kept failing because it sat in a list. It is now a gate.
+
+Before any option is shown, write one line for it in the reply's working notes: **what does this line do to the other person, or what feeling does it show?** Then:
+- If the honest answer is "it tells the reader a fact" (about him, his past, his habits, a number, a schedule), the option is cut and replaced. A fact may ride inside a line only when the line's job is a feeling or an act toward the other person.
+- A dialogue line answers what the other person just said underneath, not on the surface. Ask what is hurting or moving them, and answer that.
+- Never pad a list with a fact-option to reach three.
+This applies to every reply that offers lines, every round.
 
 ## The book
 
@@ -64,6 +74,7 @@ The style guide carries the rules. These came later and are not in it yet:
 - Cal has exactly three contractions in the book, all on purpose and all at the end of the book: in ch 38, on the wedding night, “I don't know. You turned it in.” (Todd, November 29, 11:22 AM: "Make it a contraction"); "I still haven't made you a linguiça sandwich without breaking the yolk." (Todd, November 20: a sign of growth; moved with the Dawn scene to the Sneak Peek at the end of the back matter, November 29) and his last line, in the epilogue, "It's four for four." at the loving tree, which answers his "It is three for three." in ch 17 (Todd, November 29). Do not "fix" any of them, and do not add another.
 - Cal must not read as on the spectrum (Todd, November 17: "We are making him a little too much on the spectrum"). Do not write him as unable to tell when he is funny. He notices what she laughs at, remembers it and does it on purpose.
 - Protect the hutch carry in chapter 7 ("Stop lifting my half." "I am trying to help." "You're tipping it. Carry yours."). Todd, November 17: "This is in some way core to the book. Both of them try to figure out how to lift a life together." Do not reword it, and keep the carrying thread (the heavy end, low man calls the lift, the low end) intact when editing other chapters. It comes back once, in chapter 34 at "Thank you." ("Do you remember the hutch?" ... "I think this is us learning to carry our lives together."); do not add other echoes. The ch 34 line itself stays as written: two outside notes on November 20 proposed replacing it and Todd kept it both times ("Good, I like that line.").
+- Frank's list has one line: "Can he carry." (ch 1, 6, 23; ch 28 "In May you asked her whether I could carry."). Cal's "This I can carry." to Janice in ch 28 answers Frank's question, not the hutch (Todd, December 9, 10:28 PM: "This is the carry from the father."). Before calling a word an echo, search the whole book for it.
 - When a line refers to Pancake, it says Pancake.
 - ", and" joins: the style guide's pre-filing check has the rule (reworded November 12).
 
@@ -97,6 +108,26 @@ Each of these came from a line Todd rejected. They were in the log and not yet h
 - No line only does a practical job (Todd, November 28, 10:22 AM: "No line every just does a practical job. Every line must move the story forward somehow, it must reveal character, it must make the book more interesting for readers."). This came after Claude offered "In the yard a bird had started." as a time signal ("generic slop"; "Why would you ever use the emptiest verb that fit?... It's bad bad bad."). There is no such thing as a small line. A time signal, a transition or a bit of setting has to be what this narrator would notice, in a way that shows who they are or moves things on, and it has to be interesting to read. Name the particular thing and what it does (which bird, and its call). Before showing any line, say what it does for the story or the character; if the answer is "it tells the reader the time", it is not ready. Run the anyone test from the fiction-craft skill. Plain does not mean generic.
 - Do not say how long a thing took every time (Todd, November 19: "we don't need to say how long every time", after cutting "in about a minute" from ch 27; ch 26 already says it once). One mention of a duration is enough; do not repeat it when the fact comes up again, and do not add new ones by habit.
 
+### Added December 9, 12:19 PM, from the notes of December 6 to 9
+
+Todd, December 9: "After the compaction remember all the rules about writing we've established. I don't want to redo this all over again." Each of these came from a line he rejected.
+
+- Never work from nearby lines (Todd, December 9: "You know not to work from nearby lines. Why are you doing it? Why do you keep doing it? You are wasting our time and hurting the book"). Every options reply opens with a **Book check** line: the bare-word searches run across the whole book and the chapters where the thing already appears, backward and forward. Then say what the line must do in its scene, give an opinion, and give 2 or 3 options in a Now / Proposed table with a pick and why.
+- Reactions are human and felt, never facts or reports (Todd, December 9: "Again you are just stating facts not human reactions"). When a character is hit, surprised or moved, write what it does to them inside, in their voice, not a description of what happened.
+- "Hot" for attraction or feeling is overused and lazy (Todd, December 9: "hot is used all over the place for attraction and it's lazy"). Do not add more. "Taken" is overused too (December 8).
+- Do not offer an option already known to be bad, to fill out a list (Todd, December 9: "You know the watch tapping is bad so why give it as an option").
+- No bare "it" anywhere in an option (Todd, December 8: "1 has another it. Stop with it"). Check every option word by word before showing it.
+- Cal is a smart, powerful executive. Do not make him stupid, helpless or a pushover to get a beat (Todd, December 8: "He's not that stupid. Don't make him stupid. He found the pans like a normal person"; the price sticker on the pan was cut). He is not asocial either: his questions do not come off cards (Todd, December 8: the cards "make him look like he's an asocial idiot"). When he needs a big move, give him one that fits a CEO (the Meridian patents and acqui-hire in ch 18, with six months' pay for the ones he did not hire).
+- A narrator knows only what she can see or has been told (Todd: "How could he know Jo is not hungry"; "she can't know this"). Check every line of interior for mind-reading, including what a house or a stove has or has not had happen to it ("looked like a pot had never boiled over on it", not "had never").
+- Check each detail against the world the book has built: Cal has people who keep the yard and Rita cooks (Todd: "This is not likely. Rita cooks"); nobody eats fish with a plate on their knees; Jo does not walk the ridge.
+- No silly prop business to carry a feeling (the bag buckled into the seat belt in ch 6 was cut: "means nothing and is kind of silly").
+- No simile that pulls the reader out of the moment (Todd, December 8, on the empty house keeping the heat: "simply does not work in this context. It distracts from the moment").
+- A "why" note gets options that state the reason in the scene, not a reworded line.
+- "Had had" is bad. Rewrite the sentence.
+- When Todd asks for depth on a beat (the half sandwich, ch 6), find what the beat means across the character's whole life on the page and let him think it through in his own terms ("living in halves"), then pay it off once later (ch 28).
+- "Research" means a search run in this session. Never label a fact as researched when it came from memory (Todd, December 9, 4:19 PM: "did you research the medical devices collection are you just making stuff up?"; the instruments were named from memory, then checked and found real). If a fact was not searched, search before offering it.
+- Proposal files: `claude/proposals-chNN-topic.md`, Status OPEN until applied, then CLOSED. Every accepted change: chapter file, Vellum, doc, doc header (taken from the message timestamp), `handoff-current.md` "Last updated" line plus a `###` entry at the top.
+
 ## Procedure for each note (verified November 18)
 
 1. Read the selected block in the manuscript doc and work out the exact words from the range in the viewer state (0-indexed characters). If the viewer's rev or edits number is higher than the last write, read the changes since that rev first.
@@ -128,3 +159,9 @@ These were written for the October setup. Check each one before relying on it.
 - An edit to the wording of a draft ("just cut it") is not a pick. Show the revised line and wait for him to say to use it. (Todd, November 30, 2026, 11:43 AM: "I never said use one, we weren't done.")
 
 - Line rewrites: be more creative than a trivial swap or cut. Show the feeling in an action or a detail (a hand already moving), not by moving the same word somewhere else. Read every word of a draft in its paragraph before offering it: repeats, clunky phrases ("at the place"), unclear "one"/"mine". (Todd, November 30, 2026, 11:54 AM.)
+
+- Todd may edit the manuscript doc directly. On "sync": read the doc changes since the last rev Claude wrote (view sinceRev), list each change, apply it to the chapter file and Vellum (italics and paragraph breaks too), update the header and log. Last Claude write: rev 7271 (November 30, 2026, 12:17 PM).
+
+- Before drafting any line rewrite, read the scene around it and write down, in the reply, what the line has to do there: what the narrator wants or fears at that moment, what the other character would do, and what the line before and after already say. Then draft from that. Never draft from the sentence alone, and never offer a word echo as a fix. (Todd, December 4, 2026, 11:41 AM: "Why are you not looking at the scene?")
+
+- When Todd describes an idea in his own words ("he says I felt obligated after Pancake"), his words are the idea, not the text. Write the best line for the scene; use his exact words only when he says that is what he wants. (Todd, December 5, 2026, 5:31 PM: "You are not obligated to take my words unless I say that's what I want.")

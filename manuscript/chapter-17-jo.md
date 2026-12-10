@@ -62,7 +62,7 @@ A woman about sixty came out behind him in a cardigan and put out her hand for m
 
 “Let me take that, Ms. Silveira.”
 
-“I've got it.”
+My hand closed on the strap. “I've got it.”
 
 She kept her hand out a second. Then she looked at my truck and put the hand in her pocket.
 
@@ -78,13 +78,13 @@ He came down the steps behind her two at a time and stopped a foot short of me. 
 
 “A minute ago,” I said. “I've been sitting in your driveway working up my nerve.”
 
-I could have said the traffic on Woodside Road. He'd have taken it. I'd decided in the cab I wasn't walking into his house on a lie, even a small one about traffic. His ears went red.
+I could have said the traffic on Woodside Road. He'd have believed me. I'd decided in the cab I wasn't walking into his house on a lie, even a small one about traffic. His ears went red.
 
 His kitchen had an island you could set a sofa on. Rita came in behind us.
 
 “Mr. Brennan asked for the halibut,” she said to me. “It's in the oven. I can serve whenever you like.”
 
-I looked at the kitchen. There was nothing on the counters but a stack of index cards in a rubber band. The stove had never had a pot boil over on it.
+I looked at the kitchen. There was nothing on the counters but a stack of index cards in a rubber band. The stove looked like a pot had never boiled over on it.
 
 There were two things on his refrigerator. One was a school form of Abby's under a magnet. I don't read what people put on their refrigerators. The other was a white plastic badge on a clip that said FOOD SERVICE and DARLENE. It still had my green tape on it, folded over on itself, the way he'd torn it on May 16. It was the only thing in that kitchen anybody had put out on purpose.
 
@@ -104,7 +104,7 @@ I watched his hands more than the bread. I'd have told Denise I was checking his
 
 The Thursday before the dog park, on the Delgados' ramp, those hands wouldn't close. He'd sat down when I told him to and looked at them. I wanted them on me. I'd asked for his guest room myself, in writing. I sat on his stool and wanted them anyway.
 
-We ate Rita's halibut on his back step with our plates on our knees and Pancake between us. I cleaned my plate. He told me the board would ask him about margins for an hour and he would answer the same question eleven ways. I told him about the coffee can. He asked what kind of screws.
+We ate Rita's halibut in the gazebo by his pool. He tore the plastic off two of the cushions first. Pancake stretched out under the table. I cleaned my plate. He told me the board would ask him about margins for an hour and he would answer the same question eleven ways. I told him about the coffee can. He asked what kind of screws.
 
 “Wood screws, mostly,” I said. “Some drywall. Two toggle bolts and a dime.”
 
@@ -152,9 +152,9 @@ Down the canyon one coyote started, a long howl that went up and came down. Anot
 
 They quit all at once. Pancake hadn't even lifted his head.
 
-Bats came out over the pool while the water still had the last of the sky in it. They came down one at a time on the same line, touched the water and went back up. I'd never seen a bat drink.
+Bats spilled out of the oaks over the pool while the water still held the last of the sky. They came down one at a time on the same line, touched the water and went back up. I'd never seen a bat drink.
 
-Past the pool there was a hot tub with its cover on. I'd have bet nobody had had that cover off since it went on.
+Past the pool there was a hot tub with its cover on. I'd have bet that cover had never been off.
 
 “I didn't bring a suit,” I said.
 
@@ -208,15 +208,17 @@ Under the water his foot came against mine. He didn't move it. Neither did I.
 
 I didn't answer that. I put my head back on the edge and looked up.
 
-There wasn't a moon. I'd never seen that many stars. In San Bruno you get the airport and the fog.
+It was a moonless night. Dark. I'd never seen that many stars. In San Bruno you get the airport and the fog.
 
-Low over the ridge one was brighter than the rest and didn't twinkle. I know that one. Some winters it's out over SFO when I unlock the trucks at five.
+Low over the ridge one star was brighter than the rest and didn't twinkle. I know that one. Some winters it's out over SFO when I unlock the trucks at five.
 
-When I looked over, he wasn't looking at the sky. He didn't look away when I caught him.
+Leaning back had floated me up until my breasts were nearly out of the water. When I looked over, he wasn't looking at the sky. He didn't look away when I caught him. I didn't sink back down.
 
 We stayed like that, with his foot against mine, until my fingers had gone to prunes. My face burned the whole time. In that water he'd have put it down to the heat.
 
-I got out of his water while I still could. I took my towel and my clothes into his pool house and put them on over wet skin. My shirt stuck to my back.
+I climbed out while I still could, with my back to him. Nobody told him to turn around. I could feel exactly where he was looking. I bent for my towel on the edge and didn't hurry about it. I stood in the cold a long second with the towel in my hand before I put it on.
+
+I took my clothes into his pool house and put them on over wet skin. My shirt stuck to my back.
 
 When I came out he was dressed, with his shoes in his hand and Pancake at his knee. He wasn't headed up the hill. He was standing at the edge of the patio, under the biggest oak on the place.
 
@@ -282,15 +284,15 @@ He set his shoes down on the stones.
 
 I looked at him.
 
-“Do not look at me. That is what she said.”
+“Do not look at me like that. That is what she said.”
 
-The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I laid my palm and my fingertips on the bark, gently, the way she said. It was warmer than the air. The tree had held on to some of the afternoon.
+The bark was cut up into little gray blocks. They made patterns the way clouds make shapes. I laid my palm and my fingertips on the bark, gently, the way she said. The bark was warm. The oak had held on to the last of the sun and was giving it back slowly, a little at a time, to whoever asked.
 
 At the height of my shoulder there was a place the size of a hand where it had worn smooth.
 
 “That's hers,” I said. I moved my hand over onto the rough.
 
-He put his hand beside mine. The edge of his little finger came against the edge of mine and stayed there.
+Cal put his hand beside mine. The edge of his little finger came against the edge of mine and stayed there.
 
 I closed my eyes.
 
@@ -326,7 +328,7 @@ We went up the hill in the dark at Pancake's speed. I needed to talk about anyth
 
 “Do you leave them all on?”
 
-“All right,” he said. “The windows.” He looked up at them. “Rita does. I come home after dark.”
+“We are talking about the windows now,” he said. He looked up at them. “Rita does. I come home after dark.”
 
 I could have kissed him again just for that. “Every night?”
 
@@ -346,7 +348,7 @@ At the top he turned around. “At nine weeks. He got away from Abby. The step h
 
 “May I ask you something?”
 
-“Asking is free.”
+“You're into me for half a linguiça already. Go ahead.”
 
 “Why the guest room?”
 
@@ -402,9 +404,9 @@ Toward morning I heard the gravel. He was walking Pancake.
 
 I listened to the two of them go down the drive. I was still listening when they came back.
 
-When I came into the kitchen before it was light, his hair was wet from the shower and curling at his collar. I had to look somewhere else. He had a frying pan out on the stove with the price sticker still on the bottom. There was a carton of eggs on the island. His phone was propped against it with a recipe on the screen. It was a recipe for scrambled eggs.
+When I came into the kitchen before it was light, his hair was wet from the shower and curling at his collar. I had to look somewhere else. He had a frying pan out on the stove. There was a carton of eggs on the island. His phone was propped against it with a recipe on the screen. It was a recipe for scrambled eggs.
 
-Somebody had bought that pan for this morning. He had the board at eight. He was looking up how to scramble an egg.
+He could have had Rita make breakfast. He had the board at eight. He was looking up how to scramble an egg.
 
 “I can do it,” I said.
 
@@ -454,13 +456,11 @@ He opened the cupboard on the left, then the one on the right, then a drawer wit
 
 He looked at it.
 
-Rita had put it there with the label turned out, so whoever came looking would find it.
+Rita had put it there with the label turned forward, so whoever came looking would find it.
 
 I washed. He rinsed. He was careful with the pan, like it had cost him something. We got through the plates without talking.
 
 “On Summit Road you paid for everything,” he said. “May I ask why?”
-
-I scrubbed the pan. The sticker wouldn't come off.
 
 I had an answer for that. *I've got it.* It's true. Nobody argues with it. He'd said *May I* first, though, at his own sink with the water running. Then he'd waited for something else.
 
@@ -472,9 +472,9 @@ He turned off his water.
 
 “Every Sunday they invited themselves to dinner,” I said. “His mother said grace. After the amen she said how nice it was we had the room.” I set the pan in the rack. “I never hung a picture in that house. I kept thinking I'd have to ask her first. Kevin never understood. To him it was a present. To me it was handcuffs.”
 
-“Did they ask for it back?”
+“Did they ask for the money back?”
 
-“They didn't have to. I paid the interest too.”
+“They didn't have to. I paid with interest.”
 
 I hadn't told anybody that last part but Denise.
 

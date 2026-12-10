@@ -8,9 +8,9 @@ It was my mother's meat loaf. The card was in the green tin, in her blue ballpoi
 
 I made it for two.
 
-I had made it twice.
+I made it twice.
 
-The first one went in at 10:50 on Monday night, after dinner at Frank Silveira's house. I followed the card to the quarter teaspoon. At 11:52 it was gray on the outside and pink in the middle. The card did not say to heat the oven first. My mother had not needed it to. The card had no onion on it. I gave Pancake a slice. He thought it was the best thing I had ever made. I put the rest in the refrigerator for him. The second went in at 5:40 this morning, after the walk. Pancake lay in front of the oven for the full hour and watched it through the glass. It came out brown all the way through.
+My first attempt went in the oven at 10:50 on Monday night, after dinner at Frank Silveira's house. I followed the card to the quarter teaspoon. At 11:52 it was gray on the outside and pink in the middle. The card did not say to heat the oven first. My mother had not needed it to. The card had no onion on it. I gave Pancake a slice. He thought it was the best thing I had ever made. I put the rest in the refrigerator for him. The second went in at 5:40 this morning, after the walk. Pancake lay in front of the oven for the full hour and watched it through the glass. It came out brown all the way through. Pancake sighed through his nose. He had liked the first one better.
 
 Abby was coming on the fourteenth. I had decided to cook every card in the tin that had a 2 on it, in the order my mother filed them. I would make the mistakes on someone who would tell me.
 
@@ -54,9 +54,9 @@ The linoleum was worn pale in two places, each about two feet across. One was at
 
 The telephone was behind my left shoulder. Its cord reaches the stove. I did not turn around.
 
-The oven took ten minutes to heat. I set the dish on the table and stood beside it. I had stood in that spot with every report card I ever brought home, while she read it. I was waiting for the meat loaf to be read. I picked it back up.
+The oven took ten minutes to heat. I set the meat loaf on the table and stood beside it. I had stood in that spot with every report card I ever brought home, while she read it. I was waiting for a grade. I picked the meat loaf back up.
 
-At 6:52 the light on the stove went out. I put the dish in. Pancake moved over six inches to give the door room and went back to the glass.
+At 6:52 the light on the stove went out. I put the meat loaf in. Pancake moved over six inches to give the door room and went back to the glass.
 
 I went back over the strip and stood in the hall and looked at the closet door. I could have opened it then, before she came. I wanted her in the hall when I did.
 

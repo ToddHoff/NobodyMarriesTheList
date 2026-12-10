@@ -62,7 +62,7 @@ On Thursday I told Janice about the dinner in order, the way she likes it. I sto
 
 Janice let that go by. Whatever she wrote about the rest would have been better than anything I had. I did not want it better.
 
-“Shall I write to her tonight?”
+“Shall I write to her again tonight?”
 
 If the messages stopped the week I kissed her, Jo would want to know why. The answer had Janice in it.
 

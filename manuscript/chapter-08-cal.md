@@ -2,7 +2,7 @@
 
 **Cal**
 
-Jo picked a Wednesday. Before I left the house, I asked my daughter a question.
+Jo picked a Wednesday.
 
 The Wednesday was June 3. I had told Jo the place would be in Los Gatos, in a room that is open five nights a month. She picked one of the five without knowing it. I checked whether I had arranged that. I had not. In season I take people to the suite at Chase Center. They watch Steph Curry, and I do not have to say much. The Warriors had been out since April.
 
@@ -70,7 +70,7 @@ I heard the exclamation point. With Abby it means a door has closed.
 
 I drove myself. In the parking lot in Los Gatos I took Janice's card out of my pocket and read it. It had four things I was to ask and three I was not to say. I put it in the console, shut the lid on it, and walked away from the car. The other card stayed in my shirt, the one with four lines struck through in pencil.
 
-I was aware of the distance to the console all evening. It was about sixty yards.
+I was aware of the distance to that card all evening. It was about sixty yards.
 
 The room used to be Manresa. I had decided it was the restaurant I would eat at for the rest of my life, which is what I do when I find the one. Then it closed. It is a members' club now. A visiting chef cooks twelve courses. I am a member because I could not think what else to do about it.
 
@@ -132,7 +132,7 @@ I asked her the thing I had planned to ask. It comes from a list of questions Da
 
 She did not laugh. She took it as an estimate to be worked out.
 
-“Pay off my house. Buy a fourth truck, a twenty-six-footer with a liftgate. Put Owen's school away. Give my guys a real Christmas.” She had counted them on her fingers. “That's about two of the ten. I'd keep working.”
+“Pay off my house. Buy a fourth truck, a twenty-six-footer with a liftgate. Put money away for Owen's college. Give my guys a real Christmas.” She had counted them on her fingers. “That's about one of the ten. I'd keep working.”
 
 “Why would you keep working?”
 

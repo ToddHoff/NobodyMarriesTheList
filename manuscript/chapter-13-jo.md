@@ -98,7 +98,7 @@ My father sits on a cushion on the dock now because one of Cal's messages said h
 
 “What did he say?”
 
-“He said, ‘All right.’ In fifteen years I heard a man say that about four times.”
+“He said, ‘All right.’ In twenty-three years I've heard a man say that about four times.”
 
 I remembered it. He'd been on the sidewalk in suede shoes with his back to his mother's house when he said he wouldn't ask again. He hadn't since. I had stood on that wet lawn wanting him to argue, so that I'd have something to push on.
 
@@ -136,7 +136,7 @@ Denise was down the office steps before I had the brake set.
 
 “HE didn't hit any.”
 
-I got down. My father was in his chair on the dock, on the cushion. Cal Brennan was beside him in the gray shirt with a stack of furniture pads folded square.
+I got down. My father was in his chair on the dock, on the cushion. Cal Brennan was beside him in the gray shirt with a stack of furniture pads folded square. He was doing another one in thirds and then in half, my father's way, running the side of his hand down each fold. I watched his hands longer than I needed to.
 
 “What did he do?” Denise said.
 
@@ -222,7 +222,7 @@ I got my phone out and started at the top.
 
 “It says you owe me half a sandwich.”
 
-“Janice wrote it. The debt was mine. I told her that I owed it.”
+“Janice wrote it. I told her I owed it.”
 
 “I'm not doing halves,” I said. “‘Noted. That is five.’”
 

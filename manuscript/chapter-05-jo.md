@@ -8,9 +8,9 @@ I've worked around men's arms for twenty years and pay six men for theirs. I kno
 
 I let go of his wrist and went to find Vili. The back of my neck stayed hot through the first four coats. From inside the closet I could hear the tape gun in the living room, every strip of every H. I could tell without looking which ones he was taking slow.
 
-The closet was the hall closet, which is where I start. It had fourteen coats in it, hung by length, with every hanger facing the same way. I go through every pocket of every coat. Whatever I find gets called out loud, seen by a second person and written on the found sheet before it goes in a bag. The owner signs the sheet at the end of the day. That protects the family and my crew both.
+The closet was the hall closet, which is where I start. I slid the door open and saw fourteen coats, hung by length, with every hanger facing the same way. I go through every pocket of every coat. Whatever I find gets called out loud, seen by a second person and written on the found sheet before it goes in a bag. The owner signs the sheet at the end of the day. That protects the family and my crew both.
 
-Fourteen coats is a lot of coats for one woman. Most women whose houses I clear have three or four. Darlene Brennan's everyday coat was easy to find. It was a gray wool car coat at the short end, with the cuffs rubbed shiny and one button sewn back on in brown thread that didn't match. It smelled like the house.
+That's a lot of coats for one woman. Most women whose houses I clear have three or four. Darlene Brennan's everyday coat was easy to find. It was a gray wool car coat at the short end, with the cuffs rubbed shiny and one button sewn back on in brown thread that didn't match. It smelled like the house.
 
 The found sheet for the morning said nine peppermints, $1.37 in change, a hairnet in its paper sleeve, two church bulletins and a plastic badge on a clip.
 
@@ -54,7 +54,7 @@ One cup was upside down on the dish rack. It would have been the last thing she 
 
 I slid the back door open six inches and pushed the bowl through with my boot.
 
-“There's a bowl,” I said.
+“Here's a bowl,” I said.
 
 He looked at the bowl, and then at the six inches. His hands were dripping.
 
@@ -68,7 +68,7 @@ He looked at the kitchen. In that house you can see it from anywhere.
 
 That made two things in five minutes I'd done for him that I would have made Vili do for himself. I turned around before he could say thank you again.
 
-I went back to my bench. I left the door open the six inches, because there was a bowl of water in the way and I didn't think.
+I went back to my bench. I left the door open the six inches, because there was a bowl of water in the way. I forgot what six inches is to a dog.
 
 He came through the house a few minutes later and stood in the atrium with his hands still wet.
 
@@ -174,7 +174,7 @@ He signed.
 
 I took the clipboard back. He had pressed so hard I could feel his name from the back of the page with my thumb.
 
-I heard nails on the runners. Sixty-some pounds of old dog had found the six inches I'd left in the door and made it twelve. He crossed the living room at his own speed. He came out through the atrium door, walked past the man who feeds him, and leaned his whole side against my left shin.
+I heard nails on the runners. Sixty-some pounds of old dog had found the six inches I'd left in the door and made it twelve. He crossed the living room at his own speed. He came out through the atrium door, walked past the man who feeds him, and leaned his whole side against my left leg.
 
 I stopped chewing.
 
@@ -188,7 +188,7 @@ I was twenty-six. It was a garage in Pacifica, where the owner said “he's frie
 
 “None of them will. Sit down, Cal.”
 
-Cal sat. Pancake let out a breath that went on for a while and gave me more of his weight. He was warm through my jeans. I could feel his ribs going in and out against the exact place.
+Cal sat. Pancake let out a breath that went on for a while and gave me more of his weight. He was warm through my jeans. I could feel his ribs going in and out right where the stitches had been.
 
 Cal tore a corner off his half and tossed it across the atrium. My father's linguiça landed on the pavers. Pancake didn't look at it.
 
@@ -206,7 +206,11 @@ He looked up fast, like Owen when I laugh at one of his jokes, and kept going. �
 
 “He held still for forty minutes. He had come to ask me for money.”
 
-With a dog on my bad leg and my heart going, I laughed. Pancake didn't move.
+“Did you give him any?”
+
+“The maximum,” he said. “He had held very still.”
+
+With a dog on my leg and my heart going, I laughed. Pancake didn't move.
 
 I did not pet him. I ate the rest of my half with a dog against my leg and didn't move the leg.
 
@@ -222,7 +226,7 @@ I'd first seen that look at Oak, with his hand on top of my head. I had stopped 
 
 He didn't get up, and neither did Pancake.
 
-I could have sent him home. His four hours were up. The coats could sit with no tape on them till next Saturday. With any other client that's what I'd have done. I sat there with Pancake on my bad leg and didn't want him to go. I wasn't about to say so.
+I could have sent him home. His four hours were up. The coats could sit with no tape on them till next Saturday. With any other client that's what I'd have done. I sat there with Pancake leaning on my scar and didn't want him to go. I wasn't about to say so.
 
 “We'll do the coats,” I said.
 
@@ -230,7 +234,7 @@ He put blue tape on all fourteen. Vili and Manny packed them in the boxes he had
 
 All afternoon, through two loads of wash and the folding, I thought about the coats. It had taken him about five minutes. The gray car coat went blue with the rest. Most people keep one. I've watched grown sons carry home a raincoat that wouldn't go around them. He had kept the badge out of that coat and sent the coat to the truck. I couldn't make anything of that I liked.
 
-I had told Dawn no eight days before. At the counter with the cereal I went back over it. He was a client for ten Saturdays. After that he was a man I drove under every morning on 101. Nothing that happened on that bench had changed either one. I could still see his two hands cupped under the hose bib. I rinsed the bowl and set it in the rack.
+I had told Dawn no eight days before. He was a client for ten Saturdays. After that he was a man I drove under every morning on 101. Nothing that happened on that bench had changed either one. I could still see his two hands cupped under the hose bib. I rinsed the bowl and set it in the rack.
 
 ***
 
@@ -250,7 +254,7 @@ At lunch he'd said Pancake hadn't told him why. By that night he knew. *He leans
 
 I read it a third time. That's when I got annoyed. I had gone through a woman's coats all morning and kept my face shut about every one. I had done fine. Now I was on a kitchen stool in my socks with my stomach doing what it did at the bar. A man who says “noted” had no business writing that.
 
-I told myself he'd had the afternoon to think. I told myself people write better than they talk. I have told customers flimsier things.
+I told myself he'd had the afternoon to think. I told myself people write better than they talk. I've told customers flimsier things.
 
 I typed three answers and sent none of them. The fourth one I sent.
 
@@ -264,6 +268,6 @@ His answer came back in under ten seconds.
 
 I laughed out loud in an empty house. That one I would have known in the dark.
 
-He'd kept my count. He had carried it around for a week and handed it back to me with the next number on it. I sat on the stool with my knees pulled up and read the long one and the short one again.
+I'd said four on the ramp, eight days ago. He'd remembered. I pulled my knees up on the stool like I was fifteen and read them both again.
 
 I turned the phone face down on the counter. I had seen that done once.

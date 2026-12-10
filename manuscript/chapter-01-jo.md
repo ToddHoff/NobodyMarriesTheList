@@ -50,7 +50,7 @@ I'd have bet on a phone. It was an index card.
 
 He stood when he saw me and, for a second, did nothing else. I know the look. I got it more at twenty-five, but I still get it, mostly from men who haven't seen the boots yet. Then the card went into his back pocket. When I got to the table I was eye level with the gray shirt. I had assumed the shirt was a costume for the ads. It was just his shirt. Nothing off a rack fits a man like that.
 
-I'd been counting on the billboard to have exaggerated. It hadn't. It had left out the gray coming in at his temples and a front tooth that sat a little behind its neighbor. He'd seen the boots by then. I was still getting the look.
+I'd been counting on the billboard to have exaggerated. It hadn't. It had left out the gray coming in at his temples and a front tooth that sat a little behind its neighbor. He had the kind of jaw they put on billboards. That part they'd gotten right. He'd seen the boots by then. I was still getting the look.
 
 My stomach dropped the way it does when the truck tops a hill I'd forgotten was there. I'm forty-four. I hadn't felt that since before I was married. I didn't care to start again in a restaurant, over a man with a list.
 

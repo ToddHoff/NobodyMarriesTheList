@@ -38,7 +38,7 @@ Denise came over the night before the load to sleep on my couch, because Owen wa
 
 She wrote his name on the folder and handed it to me. “I'm going to frame his pay stub.”
 
-After Denise took the couch, I sat up at the counter with the Delgados' estimate and walked their stairs in my head, the turn at the landing and who'd be under what. I put Cal on boxes, where a new man can't hurt anybody. Then I went through the whole house again from the top and put him on boxes again.
+After Denise took the couch, I sat up at the counter with the Delgados' estimate and walked their stairs in my head, the turn at the landing and who'd be under what. I put Cal on boxes, where a new man can't hurt anybody. I'd never put a new man on boxes so he wouldn't get hurt.
 
 ***
 
@@ -238,4 +238,4 @@ Then I counted Saturday. We'd be done at his mother's house by one. There was no
 
 Vili set his sandwich down on his knee. Vili, who answers everything, had his mouth open to answer this.
 
-“Yes,” I said, before he could.
+“You'll need a shower first,” I said, before he could.

@@ -121,7 +121,7 @@ I did not have an answer for her.
 
 From the outside it was the same. My mother had not asked me to. Jo had not asked me to. Both times I knew the balance to the cent. Neither woman knew I knew.
 
-I thought it was not the same. In 2012 I wanted my mother free. She would never have to think about that house payment again for the rest of her life. With Jo I had thought about nothing else for a week. I had not been there for one line on my daughter's side of that door. I wanted Jo to have her days off while Owen was nine. For Jo I did not let Remy pick. For my mother I had approved a standing order of gifts in 2014 and never read what it sent her.
+I thought it was not the same. In 2012 I paid off my mother's house between two meetings and did not think about it again. With Jo I had thought about nothing else for a week. I had not been there for one line on my daughter's side of that door. I wanted Jo to have her days off while Owen was nine. For Jo I did not let Remy pick. For my mother I had approved a standing order of gifts in 2014 and never read what it sent her.
 
 I looked for a way to say that to Abby. Every way I found came out as *this time I meant it.* That is what a man says about the twelfth one. Abby had sat at the end of the table for the other eleven.
 
@@ -355,7 +355,15 @@ I did not know why. My mother had made that payment every month I could remember
 
 Line seven was *Comfortable being looked after.*
 
-In June, at the dog park fence in Los Gatos, Jo had asked me who wanted that one. I told her I send things and I like it when they are used. She asked me why. I told her I did not know. I had read the line a hundred times since. I read it again. Thirty-four boxes, and a hundred and fifty-six envelopes. In April I had asked a machine for a woman who would use what I sent. A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back. The eleven had used what I sent. My mother had put hers in a closet with the tape on. Jo had walked to the elevator.
+In June, at the dog park fence in Los Gatos, Jo had asked me who wanted that one. I told her I send things and I like it when they are used. She asked me why. I told her about the alarm clock. The clock was true. The clock was not all of it.
+
+I had read the line a hundred times since. I read it again. Thirty-four boxes, and a hundred and fifty-six envelopes.
+
+In April a machine had told me what I wanted: a woman who would use what I sent. Remy had known that about me. I had not.
+
+A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back.
+
+The eleven had used what I sent. My mother had put hers in a closet with the tape on. Jo had walked to the elevator.
 
 On Wednesday morning Jo would have called her bank and asked them to send the money back. I knew that the way I knew her loan number. They would have told her they could not. Somewhere a check for about forty-five hundred dollars was coming to her in the mail, in her name. I did not know what she would do with it. I did not think she would cash it.
 
@@ -391,11 +399,11 @@ It had twelve lines, one for each on the list Remy wrote in April. I read every 
 
 I read line twelve twice.
 
-It was a better description of Jo Silveira than I could have written. Remy had written it in under a second, to send to Dawn Pruitt so that she could find me another one.
+It was a better description of Jo Silveira than I could have written. Remy had written it in under a second, to send to Dawn Pruitt so that she could find me a wife.
 
 In April I had asked it who to love. It told me in nine seconds. I agreed with it.
 
-I closed it. It asked whether I wanted to save the criteria. I did not save them.
+I closed it. It asked whether I wanted to save the criteria. I did not.
 
 ***
 

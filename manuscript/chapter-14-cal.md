@@ -86,7 +86,7 @@ The shirts took fifty-two minutes. On Friday I wore number one. She did not answ
 
 On Saturday morning the car said fifty-four degrees on Remington at 6:41, with no sun. I parked across the street, where I have parked since June 6. I had on number two. The contract was with Silveira Moving. It did not say which Silveira had to come.
 
-I had read it again on Friday night. If she sent Vili with the truck and stayed in San Bruno, the contract was kept. I had decided that if she did, I would say nothing about it to Vili. I would be on the same curb at seven the Saturday after.
+I had read the contract again on Friday night, the way I read a term sheet, for the clause that lets the other side walk. There was one. If she sent Vili with the truck and stayed in San Bruno, she had kept her end. I had decided that if she did, I would say nothing about it to Vili. I would be on the same curb at seven the Saturday after.
 
 I had made my lunch at 5:35. I buttered both pieces of bread out to the edge, which I had been told to do, and put the tomato in the middle, with turkey on both sides of it.
 
@@ -142,11 +142,11 @@ It was 9:31.
 
 The drawer held index cards and nothing else. They were on the bed in rubber bands, three by five, in my mother's blue ballpoint.
 
-My mother wrote a card before she made a telephone call. She put down who she was calling and what she was going to say. Then she read it into the yellow telephone word for word. She did it for the school office and the bank. I had not remembered that until now.
+The top card said Bank of America, with a telephone number under it. Then I remembered. My mother wrote a card before she made a telephone call. She put down who she was calling and what she was going to say. Then she read it into the yellow telephone word for word. She did it for the school office and the bank.
 
 “At least I know where the cards come from,” Jo said. She said it to the bed.
 
-“As do I,” I said. “I had not put that together.”
+“I had not put that together until just now,” I said.
 
 Janice taught me to bring a card into a room. I had thought it started with her.
 
@@ -208,9 +208,9 @@ I was glad she did not. The reason I had always had for it was gone. I did not h
 
 She took her time with it.
 
-“For about a year,” she said. “Then I had a crew to pay. Nobody's asked me since.”
+“For about a year,” she said. “Then I had a crew to pay. I still have the transcript. Two years of A's.”
 
-I had asked because I wanted to know, which is not my usual reason for a question. I wanted to ask her the rest. I did not. I did not want her to be sorry she had told me.
+I wanted to see the transcript. I wanted to ask her the rest. I did not. I did not want her to be sorry she had told me.
 
 She held out her hand. I gave her the card. She took the pencil from behind her ear and wrote *COLLEGE DEGREE, MINIMUM* under the other five and drew the line through it.
 
@@ -280,7 +280,7 @@ I had been waiting since 5:35 for her to ask.
 
 She nodded and unwrapped her own. We ate without talking. The sky stayed white over the atrium. Pancake came out, stood in front of her, and leaned his whole side against her leg. She did not pet him. She did not move the leg.
 
-I wanted to be where Pancake was. I stayed on my end of the bench.
+I wanted to be where Pancake was. I stayed at the end of my leash.
 
 At 11:40 she folded her foil into a square and stood up. She did not say anything about Tuesday. Neither did I.
 

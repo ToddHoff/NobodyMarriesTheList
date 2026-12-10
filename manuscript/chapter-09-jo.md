@@ -22,7 +22,7 @@ Cal stopped on the walk and read the side of the truck.
 
 “That's how people end up with storage units,” I said, and went to the window.
 
-I laughed the whole way over. He could have told me he'd picked it. He stood on the walk with his hands at his sides and let me laugh at him. I had to get my face straight at the window.
+I laughed the whole way over. He could have told me he'd picked it. He stood on the walk with his hands at his sides and let me laugh at him. One corner of his mouth went up and stopped there, like he hadn't decided whether he was allowed. I had to get my face straight at the window.
 
 The man in it had an apron on and a towel over his shoulder. He looked at the dress.
 
@@ -66,9 +66,9 @@ We stood at the window while he cooked. It was the first heat I had been near al
 
 “You said you moved a dentist's office today, with chairs. I have been trying to estimate one since the ninth course.”
 
-“What did you get?”
+“And?”
 
-“I got two hundred pounds.”
+“Two hundred and twelve pounds.”
 
 “Three hundred. They're bolted to the slab. The water and air lines come up through the floor. A plumber caps them before we can touch one.”
 
@@ -84,7 +84,7 @@ He stood on that for a while.
 
 “And then you put on a dress,” he said.
 
-“And I look good in the dress.”
+“I look good in the dress.”
 
 “I did not say anything about your dress at the door,” he said. “Nothing I had was good enough.”
 
@@ -140,7 +140,7 @@ He picked it up and bit into it.
 
 “This is the third thing you have told me to eat. I did not want either of the first two.”
 
-“And?”
+“Your verdict?”
 
 “You were right both times.”
 
@@ -278,9 +278,9 @@ I looked. It was on my dress, low on the left side, about the size of a dime.
 
 “Tacos.”
 
-“They gave you tacos?”
+“They SERVED tacos?”
 
-“They gave me a pea in a spoon. He had a taco truck come to the parking lot.”
+“They served a pea in a spoon. He had a taco truck come to the parking lot.”
 
 Denise put her pen down.
 

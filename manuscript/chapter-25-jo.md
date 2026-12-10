@@ -52,7 +52,7 @@ I didn't say any of that. It was his.
 
 “Tell me what you can stop,” I said.
 
-“I can have that page take it down. I cannot stop the copies. There are copies already.” He was quiet a second. “By morning people will have found your company from it. I cannot stop that.”
+“I can have that page taken down. I cannot stop the copies. There are copies already.” He was quiet a second. “By morning people will have found your company from it. I cannot stop that.”
 
 “The company page is mine.”
 
@@ -112,7 +112,7 @@ I went over with my coffee. He turned a page in the tide book.
 
 “Burlingame's flat.”
 
-“Not true,” I said.
+“Burlingame's flat like your knees are fine,” I said.
 
 I drank my coffee and let him sit there.
 
@@ -134,7 +134,7 @@ Because that's what I do.
 
 He was quiet for a second.
 
-“All right,” he said.
+“I can help you get ahead,” he said.
 
 I hung up. Denise was looking at me with her whole face.
 
@@ -158,7 +158,7 @@ My two guys had the bedrooms. The son sat at the kitchen table with the found sh
 
 My phone buzzed on my hip with every new review, every couple of minutes. After an hour I took it out and put it face down on his desk. It buzzed against the wood instead.
 
-I worked till the den was four stacks and a swept floor. When the cabinets were empty I pulled each drawer all the way out and looked behind it, because once in Burlingame there was cash taped to the back of the bottom one. There was nothing. I put the drawers back. I like a room right before I tape the door, when it's down to what goes and what stays and nobody's arguing.
+I worked till the den was four stacks and a swept floor. When the cabinets were empty I pulled each drawer all the way out and looked behind it, because once in Burlingame there was cash taped to the back of the bottom drawer. There was nothing. I put the drawers back. I like a room right before I shut the door, when it's down to what goes and what stays and nobody's arguing.
 
 That afternoon the phone buzzed different. Kevin.
 
@@ -170,7 +170,7 @@ I sat down on the dead man's fold-out couch with the phone in both hands. I went
 
 *Let him have his phone,* I wrote. *Thanks, Kev.*
 
-I put the phone in my pocket and taped the den door.
+I put the phone in my pocket and shut the den door.
 
 ***
 

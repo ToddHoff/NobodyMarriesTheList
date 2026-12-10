@@ -10,7 +10,7 @@ The house is 15.4 miles from mine. It takes twenty-two minutes. Since the week s
 
 It is an Eichler on West Remington Drive, a wide street with old trees down both sides. Hers is in the run of Eichlers beside the church on the corner at the Bernardo end, facing the middle school. The front door is orange. Every Eichler on the street came with a door in a loud color. Hers is the only one still the color it came in.
 
-My grandfather bought the house new in 1960 for $21,500. I own a watch that costs more. They sell for three million now. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
+My grandfather bought the house new in 1960 for $21,500. I own a watch that costs more. The house passed the watch a long time ago. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
 
 My mother worked the cafeteria line and the register at that school for thirty years. Every day she handed me my tray, I thanked her exactly as I thanked the woman next to her.
 
@@ -22,7 +22,7 @@ At midnight on the seventh I had left her eleven minutes on her machine, from th
 
 “You're in the car,” she said.
 
-“I am in the car outside my mother's house. How do you know that?”
+“I am in the car outside my mother's house. How did you know?”
 
 “You booked Joanna's Saturdays. Her crew starts at seven. You're early to everything. And if you were in the house you wouldn't have picked up on the first ring.”
 
@@ -42,7 +42,7 @@ I have been asked that question about dinners for fourteen years. The answer has
 
 “Heart rate 104,” I said. “No workout detected.”
 
-Dawn did not say anything. She practiced family law for fifteen years before she did this. She knows what a man sounds like when he has stopped one sentence early.
+Dawn did not say anything. She was a divorce lawyer for fifteen years before she did this. She knows what a man sounds like when he has stopped one sentence early.
 
 “I laughed twice,” I said. “I did not put that in the eleven minutes.”
 
@@ -198,7 +198,7 @@ She took the pencil down and wrote *DRESSES WELL* under the other two in box cap
 
 That made three. She watched me put it in my pocket.
 
-She kept more than one count. “Noted” had stood at four since the ramp on the eighth. Six was a second count. All I knew about it was that the shirts had moved it. I went back through the bar and the sidewalk for the first five. I found candidates and could not confirm any of them. The only count I could move was the one with my word in it. I decided not to say “noted” again that day.
+She kept more than one count. “Noted” had stood at four since the ramp on the eighth. Six was a different count, and the shirts had moved it. I went back through the bar for the first five. Tape measure? Maybe. Horseradish? Unlikely. “Noted” I could at least stop saying. I did not say it again that day.
 
 “Key,” she said.
 
@@ -347,7 +347,7 @@ you have a minute. Not urgent.
 
 I had a minute on the ninth. She died on the eighth.
 
-The message is still on my phone. I have read the summary perhaps two hundred times. I have never played it.
+The message is still on my phone. I have read the summary two hundred and twenty times. Remy keeps count. I have never played it.
 
 Jo was at the sink with her back to me, counting cabinets. She turned to ask me something and saw where my boots were.
 
@@ -393,7 +393,7 @@ She took my hand and turned it toward the light from the atrium. Her palm was wa
 
 “It is green,” I said.
 
-“That one goes with you.”
+“That goes with you.”
 
 She could have let go then. She kept my wrist and stopped looking at the thumb. She looked at my forearm, where the sleeve was turned back, for about as long as it takes her to build a box.
 

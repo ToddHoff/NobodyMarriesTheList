@@ -8,7 +8,7 @@ Pancake was waiting at the door. Rita had walked him for three days. He took me 
 
 I had slept four hours and fifty minutes. I did not need the watch to tell me. My body was still on a lanai with the doors open to the water.
 
-It was Thursday. On Maui Gil would be carrying last week's food out to his truck for the pantry. I knew which drawer the sweet bread went in.
+It was Thursday. On Maui Gil would be carrying last week's food out to his truck for the food bank. I knew which drawer the sweet bread went in.
 
 At 6:10 I opened my laptop at the kitchen counter. There were 1,904 unread messages. Janice had flagged eleven and numbered them in the order she wanted them answered. The first was the caterer, asking whether we wanted the salmon again. The eleventh was from Janice. It said *Welcome back.* None of the eleven needed me. I answered them in her order anyway.
 
@@ -178,7 +178,7 @@ I could have gone to the living room. I told myself there was no chair left in t
 
 “What's in the refrigerator?”
 
-“Milk. Every Thursday for six years. The old goes to a food pantry.”
+“Milk. Every Thursday for six years. The old food goes to a food bank.”
 
 “Six years of MILK.”
 
@@ -310,15 +310,15 @@ She picked up on the second ring. When a door closed behind her, the street nois
 
 “Denise Silveira just asked me what happens after the house is empty,” I said. “I did not know. You are the one who closes things for me.”
 
-“I've done it seven times. The four before me I can't speak for.”
+“Closes things,” she said. “I'm a matchmaker, Cal, not your bouncer. Seven times. The first four, ask somebody else.”
 
-“Tell me about the seven.”
+I almost told her what I paid her. I heard how that would sound before it got out. “I am sorry,” I said. “Tell me about the seven.”
 
 She poured. I waited for it.
 
-“What did they say?” I said. “When you closed their files.”
+“What did they say?” I said. “At the end.”
 
-“You want to know that?”
+“You really want to know?”
 
 “Word for word.”
 
@@ -328,7 +328,7 @@ She poured. I waited for it.
 
 She was quiet long enough that I looked at the screen to see whether the call had dropped. It had not. Across the street Vili came out of my mother's house with a lamp in each hand and looked at my car.
 
-“I call the women when I close the file,” Dawn said. “Not you. I write down the first thing they say. I've got all seven here.”
+“After your gift goes out, I call the woman myself,” Dawn said. “Not you. I write down the first thing she says. I've got all seven here.”
 
 She had pulled them before I asked. I have sat across tables from people like that since I was twenty-three. I raised money from some of them.
 
@@ -369,8 +369,6 @@ Dawn did not say anything. I heard her set the cup down on something hard.
 “Which of the seven ever taped your thumb?”
 
 “None of them.”
-
-“No.”
 
 I could name nineteen times since May that I had been wrong in front of Jo. She had never sent me a thank-you.
 
@@ -502,7 +500,7 @@ I remembered the afternoon. I had counted it as our best hour. I had thought she
 
 I went back through the other hours I had counted. There were not many. There was a dinner when she was twelve, and a drive to look at a school when she was sixteen. I did not want to check them against what she would say about them.
 
-When Abby took the kite boy down, the wire on the frame beside it let go. It was the podium. It hit the hall floor face first. The glass went everywhere.
+When Abby took the kite boy down, the wire on the frame beside it snapped. It was the podium. It hit the hall floor face first. The glass went everywhere.
 
 “Don't move,” Jo said to Abby. Abby was in sandals.
 

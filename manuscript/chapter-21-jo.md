@@ -118,7 +118,7 @@ Cal looked at the cooler.
 
 “I've got the train.”
 
-“All right.”
+“The last train from Sunnyvale is at 11:45.”
 
 I wasn't going to bill him for the afternoon. I'd decided that on the floor. I don't work for free for anybody but my father. I knew what that made it. I picked up the tape gun so I wouldn't have to think about it.
 
@@ -164,7 +164,7 @@ I laughed. I couldn't help it. It came up out of me flat on my back and went dow
 
 “I am not mad. I have thought about it.”
 
-“For twenty-nine years.”
+“Since 1997.”
 
 “I think about it occasionally.”
 
@@ -250,7 +250,7 @@ My phone was in my back pocket. I'd slept almost two hours. There was a text fro
 
 Owen was sleeping over at my father's. My father had asked for him on Friday, for the videos. He doesn't say what he thinks until he's sure. He'd watched them seven times. Then he said it to my son, not to me. I lay there in a bed that wasn't mine with my son's text on my chest and my eyes stinging. I didn't wipe them. It was dark.
 
-“There is still a train,” Cal said. “I looked.”
+“The last train is at 11:45,” Cal said.
 
 I didn't get up.
 

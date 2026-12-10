@@ -88,7 +88,27 @@ On October 6, at 2:14 in the afternoon, I was in one. I did not step out. Remy t
 
 I walked Pancake at five in the morning and was in San Jose by ten. There is a neighborhood there called Little Portugal. I did not ask Remy for the best bakery in it. I drove down the street until I found a door with nine people over seventy waiting outside. I stood behind them for fourteen minutes. Farther along, the white towers of a church stood up over the roofs. The people in line were all speaking Portuguese at once. Inside, the air was warm and smelled of yeast and burnt sugar. The case ran the length of the room. Most of it was round loaves of sweet bread with shining tops. The custard tarts at the end were scorched black in spots. The woman behind the counter called every customer *querida* or *querido*. When it was my turn she called me *querido* too. I wanted her to say it again.
 
-At the counter I asked for sausage and egg on a sweet roll. I may have pointed. I paid with my phone, because I do not carry a wallet. I drove north with a paper bag on the passenger seat of a car I have owned for three years and driven 1,100 miles.
+At the counter I asked for half a sausage and egg on a sweet roll. I may have pointed.
+
+“Half?” the woman said.
+
+“Half.” Half was what I owed.
+
+Somebody tapped my shoulder. It was the woman behind me, about eighty, in a black cardigan, with a string bag over her arm. She had to tip her head back to find my face.
+
+“Young man,” she said. “Can I give you some advice?”
+
+I could not remember the last time a stranger had offered me advice without an invoice.
+
+“Yes,” I said.
+
+“Life is too short to buy half a sandwich,” she said. “Eat the whole thing while you still have the chance.”
+
+I listen to what people say. I do not usually hear how they say it. She said it low and slow, the way you pass on something you found out too late. Her eyes were pale and wet at the rims, and they stayed on mine until she was sure I had it. Then she patted my arm.
+
+I bought the whole one.
+
+On the drive north I counted halves. Half the weekends of Abby's childhood, by a schedule two lawyers wrote. My mother's house every Sunday since October, from the street. Eleven women, 4.1 months each, not one of them into the back half of a year. I had called all of it efficient. A woman with a string bag had looked at me for five seconds and seen a man who orders half.
 
 I had one sentence ready for when I handed her the bag. I worked on it from the bakery north and said it out loud twice in the car. At the bar I had waited most of an hour to see her smile a second time. I wanted it sooner this time.
 
@@ -120,9 +140,9 @@ Jo turned around. She saw me, then the bag. She did not come down off the dock.
 
 I held up the bag.
 
-“I owe you half a sandwich. I did not know which half, so it is a whole one.”
+“I owe you half a sandwich. A woman in line told me life is too short for half.”
 
-She came down the steps then. She took the bag, opened it and looked in.
+“Smart lady,” she said. She came down the steps then. She took the bag, opened it and looked in.
 
 “Where did you get this?”
 

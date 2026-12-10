@@ -1,8 +1,604 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: November 30, 2026, 12:17 PM
+Last updated: December 10, 2026, 9:46 AM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Rule: the fact gate (December 9, 2026, 8:58 PM)
+Todd: options keep being facts that do not deepen story or character. The old rules (Nov 13, Nov 18) are now a gate at the top of standing.md: before any option, state what it does to the other person or what feeling it shows; a fact-only option is cut.
+
+### Ch 30 "I did not." (December 10, 2026, 9:46 AM; DONE)
+Todd cut "save them" from "I did not save them." Applied to the chapter file, Vellum and the doc.
+
+### Ch 30 "find me a wife" (December 10, 2026, 9:46 AM; DONE)
+"Remy had written it in under a second, to send to Dawn Pruitt so that she could find me a wife." (was "another one"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 30 "a machine had told me" (December 10, 2026, 9:41 AM; DONE)
+Was "In April I had asked a machine for a woman who would use what I sent." Todd: "The machine told him." Now: "In April a machine had told me what I wanted: a woman who would use what I sent. Remy had known that about me. I had not." Set as its own paragraph at 9:43. Applied to the chapter file, Vellum and the doc.
+
+### Ch 30 the "send things" paragraph split in four (December 10, 2026, 9:38 AM; DONE)
+At "I had read the line", "In April I had asked a machine", and "The eleven had used". Applied to the chapter file, Vellum and the doc.
+
+### Ch 30 the alarm clock (December 10, 2026, 9:38 AM; DONE)
+Todd asked to verify "She asked me why. I told her I did not know." Ch 16 has Cal answer with the alarm clock. Now: "She asked me why. I told her about the alarm clock. The clock was true. The clock was not all of it." Applied to the chapter file, Vellum and the doc.
+
+### Ch 30 mother vs Jo (December 9, 2026, 10:51 PM; DONE)
+Todd: unclear, they seem the same. Now: "In 2012 I paid off my mother's house between two meetings and did not think about it again. With Jo I had thought about nothing else for a week." Applied to the chapter file, Vellum and the doc.
+
+### Ch 29 "Did the other eleven get one too?" (December 9, 2026, 10:45 PM; DONE)
+Jo, answering "I was not in love with Mrs. Bautista." (was "She got to think it was him. I know it was you."). Points her fear (Janice: a present before the end) at the list without saying it; ch 34 pays it off. Applied to the chapter file, Vellum and the doc.
+
+### Ch 29 "I was not in love with Mrs. Bautista." (December 9, 2026, 10:41 PM; DONE)
+Cal at his desk (was "I did not ask her either."). Jo's next line, "She got to think it was him. I know it was you.", turns it on him. Applied to the chapter file, Vellum and the doc.
+
+### Ch 28 "This I can carry." (December 9, 2026, 10:27 PM; DONE)
+Cal to Janice: "“I did not want her life to be half a sandwich,” I said. “This I can carry.”" (Todd's line). Correction (10:28 PM, Todd: "This is the carry from the father."): the line answers Frank's one-line list, "Can he carry." (ch 1, 6, 23, 28), not the hutch carry. The false hutch-exception note was removed from standing.md and the Frank thread added there. Applied to the chapter file, Vellum and the doc.
+
+### Ch 28 "all three" (December 9, 2026, 10:23 PM; DONE)
+"I was there for all three." (was "all of them"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 28 "Jo would think those are the same thing." (December 9, 2026, 9:51 PM; DONE)
+Cal to Denise (was "Are those not the same thing?"). Todd's line. Applied to the chapter file, Vellum and the doc.
+
+### Ch 28 "make the volcano go" (December 9, 2026, 9:46 PM; DONE)
+Cal to Owen on Sweeney Ridge: "Nobody could make the volcano go." (was "make it go"). "Go" is Dr. Okamura's word (ch 19) and Jo's (ch 20). Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 "full of water" (December 9, 2026, 9:33 PM; DONE)
+"I poured the bowl full of water." (was "full."). Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 Cal's "All right." cut (December 9, 2026, 9:31 PM; DONE)
+After Jo's Point Lobos and Nepenthe plan. Todd: "cut it, he doesn't have to reply." (A Claude option, "You wrote the card this time," was a riddle line; Todd: "I really have no idea what one means.") Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 "why the red jar" (December 9, 2026, 9:25 PM; DONE)
+"I wanted to know why the red jar only had two pieces of glass." (was "what was in the red jar"). Todd's words. Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 "beachcomber story" (December 9, 2026, 9:24 PM; DONE)
+"“After your beachcomber story, I read about sea glass." (was "After your beachcomber,"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 "expert now?" (December 9, 2026, 9:23 PM; DONE)
+"“Are you a beach glass expert now?”" (was "too"); fits his reading after the ch 16 beachcomber. Applied to the chapter file, Vellum and the doc.
+
+### Ch 26 "wiped my chin with her thumb" (December 9, 2026, 9:14 PM; DONE)
+Todd: "she wiped her fingers on my jeans" is gross. Now: "When she was done she wiped my chin with her thumb." (A napkin option was dropped: Todd, "she would not wipe the face of anyone on her crew"; do not make her mother him.) Applied to the chapter file, Vellum and the doc.
+
+### Ch 25 "shut the door" (December 9, 2026, 9:05 PM; DONE)
+"Tape the door" was set up nowhere. Now "I like a room right before I shut the door," and "I put the phone in my pocket and shut the den door." Applied to the chapter file, Vellum and the doc.
+
+### Ch 25 "the bottom drawer" (December 9, 2026, 9:03 PM; DONE)
+"cash taped to the back of the bottom drawer." (was "bottom one"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 25 Cal's "All right" on the review call (December 9, 2026, 9:01 PM; DONE)
+Now: "“I can help you get ahead,” he said." (Todd's line), answering her "I'm behind." She refuses in the morning and asks him herself at midnight. Four rounds of Claude options were facts ("Remy signs mine", "Somebody signed your name..."); the fact gate in standing.md came out of this. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 25 "flat like your knees are fine" (December 9, 2026, 8:52 PM; DONE)
+Frank: "Burlingame's flat." Jo now: "“Burlingame's flat like your knees are fine,” I said." (was "Not true"). Applied to the chapter file, Vellum and the doc. Proposal `claude/proposals-ch25-flat.md` closed.
+
+### Ch 25 "taken down" (December 9, 2026, 8:43 PM; DONE)
+"I can have that page taken down." (was "have that page take it down"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 24 "the meat loaf" (December 9, 2026, 8:36 PM; DONE)
+Was "I picked it back up." (bare "it"), then "the dish" at 8:35; Todd: "Dish is odd." All three in the passage now say "the meat loaf": set on the table, picked back up, put in the oven. Applied to the chapter file, Vellum and the doc.
+
+### Ch 24 "I was waiting for a grade." (December 9, 2026, 8:32 PM; DONE)
+Was "I was waiting for the meat loaf to be read." (Todd read it as "ready"). Applied to the chapter file, Vellum and the doc. Proposal `claude/proposals-ch24-grade.md` closed.
+
+### Ch 24 Pancake sighs (December 9, 2026, 8:28 PM; DONE)
+After "It came out brown all the way through.": "Pancake sighed through his nose. He had liked the first one better." Applied to the chapter file, Vellum and the doc. Proposal `claude/proposals-ch24-pancake-sigh.md` closed.
+
+### Ch 24 "My first attempt" (December 9, 2026, 8:26 PM; DONE)
+"My first attempt went in the oven at 10:50 on Monday night" (was "The first one went in"). At 8:25 "the oven" was dropped from Todd's words; fixed at 8:26 ("That's not what I wrote"). Lesson: a typed replacement goes in word for word. Applied to the chapter file, Vellum and the doc.
+
+### Ch 24 "I made it twice." (December 9, 2026, 8:24 PM; DONE)
+Todd cut "had" from "I had made it twice." Applied to the chapter file, Vellum and the doc.
+
+### Ch 23 Kevin's laugh (December 9, 2026, 8:21 PM; DONE)
+"Across the table Kevin laughed into his napkin. He'd heard that one in our kitchen." (was "was watching me"). Applied to the chapter file, Vellum and the doc. Proposal `claude/proposals-ch23-laugh.md` closed.
+
+### Ch 23 Kevin's fork (December 9, 2026, 8:19 PM; DONE)
+Todd: "He'd put his fork down." added nothing. Now: "I sat down. Across the table Kevin was watching me. He'd heard that one in our kitchen." Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 23 "Is there anything I can do?" (December 9, 2026, 8:17 PM; DONE)
+At her father's table after Vili's call, Cal's "All right," he said. became "“Is there anything I can do?”" / "“I've got it.”", so Kevin putting his fork down follows Jo's old line (ch 27: she told Kevin "I've got it" in the kitchen). Applied to the chapter file, Vellum (reopened; earlier edits had persisted) and the doc. Proposal closed.
+
+### Ch 21 the last train (December 9, 2026, 4:24 PM; DONE)
+After Jo's "I've got the train.", Cal now says "“The last train from Sunnyvale is at 11:45.”" (was "All right."). In the dark, after "I do not know" the time, "There is still a train. I looked." became "“The last train is at 11:45,” Cal said." Caltrain weekend schedule effective January 31, 2026: No. 665, Sunnyvale 11:45 PM, San Bruno 12:31 AM. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Lesson: research means a search (December 9, 2026, 4:19 PM)
+Todd asked whether the medical instruments were researched. They had been named from memory and labeled "Research". Checked afterward in the Science Museum Group collection: tonsil guillotines, brace-style cranial trephines and brass spring-bladed scarificators are all real. Rule added to standing.md.
+
+### Ch 16 the surgeon's collection (December 9, 2026, 4:17 PM; DONE)
+Now: "A retired surgeon in Burlingame with a glass case of what I'd have sworn were torture tools. A little guillotine. A drill with a crank. A brass box full of spring blades. His son said the guillotine was for tonsils and the drill was for skulls. Kids never say green to a collection." Todd: the green line is for every collection ever (nobody wants your collection after you die), not the surgeon's or these three. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 16 Cal asks about other collections (December 9, 2026, 4:11 PM; DONE)
+Cal runs the numbers from SINCE 1987 on her door (three houses a week, more than six thousand garages) and asks a real question: "“What was the strangest collection?”" Jo: three hundred watch bands and one watch in Hillsborough (she looks at his wrist); nine dressed mannequins at a dining table in Atherton ("I sent Vili in first"); a retired surgeon in Burlingame with old false teeth and an iron lung under a tarp. Close: "I would have listened to six thousand more." Replaces "I would have listened to a fifth garage." Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 16 blue jar (December 9, 2026, 4:02 PM; DONE)
+The printer's drawers now come first, then the window jars in one run: "Clear, brown, green, every green there is. Then a jar that said *Blue*. Six pieces. The last jar on the end said *Red*. He'd found two. Forty years." Todd: red is the rarest, blue is rare; white is "clear". Applied to the chapter file, Vellum (Blue and Red italic) and the doc. Proposal closed.
+
+### Ch 21 "Since 1997." (December 9, 2026, 1:17 PM; DONE)
+Jo's tease about the science fair grudge is now "“Since 1997.”" (was "For twenty-nine years.", which was correct but was Cal-style arithmetic). Applied to the chapter file, Vellum and the doc. Proposal `claude/proposals-ch21-since-1997.md` closed.
+
+### Ch 16 four leashes (December 9, 2026, 1:13 PM; DONE)
+Todd: over forty years he had more than one dog. Now: "By the door there were four leashes on four hooks." (was "The dog's leash was still on the hook by the door."). Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 16 "He'd found two." (December 9, 2026, 1:11 PM; DONE)
+Todd asked what the two pieces were. Now: "The last jar on the end said *Red*. He'd found two. Forty years." Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 16 "built shelves" (December 9, 2026, 1:10 PM; DONE)
+"He'd built shelves across every window" (was "put"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 27 how Cal knows sea glass (December 9, 2026, 1:09 PM; DONE)
+Cal: "“After your beachcomber, I read about sea glass. I wanted to know what was in the red jar.”" Jo, added: "I'd told him that in the truck on Summit Road. Nobody had ever done homework on something I said." The rock tumbler is gone from ch 27; ch 30 (to Dawn) is now its first mention, and ch 34 keeps it. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 16 "every week" (December 9, 2026, 1:05 PM; DONE)
+"Every week he took his dog to different beaches to look for treasure." (was "Every Saturday ... a different beach"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 16 "ever seen" (December 9, 2026, 1:04 PM; DONE)
+"the biggest beach collection I've ever seen" (was "moved"). Applied to the chapter file, Vellum and the doc.
+
+### Ch 16 beachcomber garage (December 9, 2026, 1:02 PM; DONE)
+The paint-can garage ("In case") is now a beachcomber's: jars of sea glass sorted by color in the garage windows, printer's drawers of marbles, bottle stoppers and buttons, and a jar marked *Red* with two pieces in forty years. Cal: "Was he a saver?" (Jo's word from ch 3). "She laughed." Jo: the daughter said he was a beachcomber; every Saturday he took his dog to a different beach to look for treasure; the dog's leash was still on the hook by the door. Cut "I had asked what the paint was for so that she would not stop." No blue glass named, so ch 27's "Blue is rare" stands. Researched in Beachcombing Magazine. Lessons: "I had kept it" read as AI; no need to revisit where a callback word came from; nobody keeps sea glass in coffee cans (it is shown in the light, sorted by color). Applied to the chapter file, Vellum (Red italic) and the doc. Proposal closed.
+
+### Ch 20 "snapped" (December 9, 2026, 12:36 PM; DONE)
+The wire on the podium frame "snapped" (was "let go", then "broke" at 12:32). Applied to the chapter file, Vellum and the doc.
+
+### Ch 20 Dawn's "No." (December 9, 2026, 12:29 PM; DONE)
+Todd asked what the "No." after "None of them." was for. "Under a second" was withdrawn (used in ch 4, ch 30 and "about a second each" earlier in this scene). Todd picked the cut. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Ch 20 "You really want to know?" (December 9, 2026, 12:24 PM; DONE)
+Todd cut "that" from Dawn's line. Applied to the chapter file, Vellum and the doc.
+
+### Ch 20 "when I close the file" (December 9, 2026, 12:22 PM; DONE)
+Dawn has just refused "closes things", so "close the file" contradicted her. Todd picked 1: "“After your gift goes out, I call the woman myself,” Dawn said. “Not you. I write down the first thing she says. I've got all seven here.”" "Your gift" plants the Remy punch. Applied to the chapter file, Vellum and the doc. Proposal closed.
+
+### Standing rules updated (December 9, 2026, 12:19 PM; DONE)
+Todd asked that the writing rules survive compaction. The rules from December 6 to 9 were added to `claude/standing.md` under "Added December 9". Read that file whole after any break or summary.
+
+### Ch 20 "really want" (December 9, 2026, 12:18 PM; DONE)
+Dawn to Cal on the call: "“You really want to know that?”" Applied to the chapter file, Vellum and the doc.
+
+### Ch 20 "for the food bank" (December 9, 2026, 12:15 PM; DONE)
+To match Gil's "food bank", the opening now reads "On Maui Gil would be carrying last week's food out to his truck for the food bank." Also ch 19, Gil: "“The old goes to the food bank. Six years. We keep it ready.”" No "pantry" is left in the book. Applied to the chapter file, Vellum and the doc.
+
+### Ch 20 Dawn call cleanup (December 9, 2026, 12:14 PM; DONE)
+"Tell me about the seven" had become an untagged paragraph that read as Dawn's, and "She poured" was doubled. Now Dawn: "“Closes things,” she said. “I'm a matchmaker, Cal, not your bouncer. Seven times. The first four, ask somebody else.”" Cal: "...“I am sorry,” I said. “Tell me about the seven.”" Also "When you closed their files" is now "At the end." Applied to the chapter file, Vellum and the doc.
+
+### Ch 20 Dawn "seven times" (December 9, 2026, 12:03 PM; DONE 12:12 PM)
+Final: "“Closes things,” she said. “I'm a matchmaker, Cal, not your bouncer.” She poured. “Seven times. The first four, ask somebody else.”" Then a new paragraph: "I almost told her what I paid her. I heard how that would sound before it got out. “I am sorry,” I said." (Todd rejected the hot-face and watch reactions as facts or tells, not human reactions.) Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "sounds like generic AI". Three options in proposals-ch20-dawn-seven.md; Todd at 12:05: she should take offense at being his closer. Round 2 pick: "“Closes things.” I heard her cup go down. “Is that what you think I do for you? I find people, Cal. Seven times you've had me send one home.”" Nothing changed yet.
+
+### chapter-20-cal.md "old food" (December 9, 2026, 11:19 AM; DONE)
+Todd replaced "old", then "pantry" with "bank". Now: "“Milk. Every Thursday for six years. The old food goes to a food bank.”" Applied to the chapter file, Vellum and the doc.
+
+### chapter-19-jo.md cut "It's my job." (December 9, 2026, 11:07 AM; DONE)
+Todd: "cut". Now: "“I'll handle it,” he said." Applied to the chapter file, Vellum and the doc.
+
+### Ch 19 cut "in Hilo," (December 9, 2026, 11:00 AM; DONE)
+Todd: "cut". Now: "With the window open you could hear a dog barking a thousand feet down." Then Owen's line: "“I can't rate him,” Owen said, with his head out the window. “I can't even see him.”" Applied to the chapter file, Vellum and the doc.
+
+### Jo looking at Cal: jaw, shoulders, hands, smile (December 9, 2026, 10:13 AM; DONE 10:46 AM)
+Todd: "all 5". All five insertions applied to the chapter files, Vellum and the doc. Proposal file CLOSED.
+Todd wants places where Jo looks at Cal's jaw, shoulders, hands and smile. Five insertions proposed in proposals-jo-looks.md (ch 1 jaw, ch 7 shoulders, ch 9 half smile, ch 11 jaw and pulse, ch 13 hands folding pads). Ch 19 says she first sees his real smile in ch 18, so ch 9 only gets the start of one. Nothing changed yet.
+
+### Ch 6 "On the drive north" (December 9, 2026, 10:07 AM; DONE)
+Todd replaced "All the way north". Now: "On the drive north I counted halves." Applied to the chapter file, Vellum and the doc.
+
+### Ch 6 "Then she patted my arm." merged (December 9, 2026, 10:06 AM; DONE)
+Todd asked whether "She patted my arm." belonged in a prior sentence; ok to merging it onto the end of the eyes paragraph: "...until she was sure I had it. Then she patted my arm." Applied to the chapter file, Vellum and the doc.
+
+### Ch 28 "half a sandwich" to Janice (December 9, 2026, 9:47 AM; DONE 9:48 AM)
+Todd picked 1. Now: "“I did not want to give her half a sandwich,” I said." / "Janice took her glasses down out of her hair and looked at me through them. Then she put them back up. Whatever I meant was not on her calendar." Applied to the chapter file, Vellum (by run id) and the doc. Proposal file CLOSED.
+Todd: change Cal's "I understand" (to Janice's resignation) to something like "I didn't want to give her half a sandwich"; Janice doesn't understand, doesn't ask, leaves. Three options in proposals-ch28-half-sandwich.md; my pick is 1 (glasses down, glasses up, "Whatever I meant was not on her calendar."). Nothing changed yet.
+
+### Ch 6 "Smart lady" (December 9, 2026, 9:43 AM; DONE 9:44 AM)
+Todd picked 1. Now: "“Smart lady,” she said. She came down the steps then. She took the bag, opened it and looked in." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 6 cut the phone/wallet/car sentences (December 9, 2026, 9:42 AM; DONE)
+Todd: "cut". The paragraph is now just "I bought the whole one." The next paragraph ("All the way north I counted halves...") still puts him on the drive. Applied to the chapter file, Vellum and the doc.
+
+### Ch 6 old woman's advice simplified (December 9, 2026, 9:40 AM; DONE 9:41 AM)
+Todd picked 1. Her line: "“Life is too short to buy half a sandwich,” she said. “Eat the whole thing while you still have the chance.”" Then: "I listen to what people say. I do not usually hear how they say it. She said it low and slow, the way you pass on something you found out too late. Her eyes were pale and wet at the rims, and they stayed on mine until she was sure I had it." / "She patted my arm." The halves paragraph stays (asked; no answer). Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: her words become "Life is too short to buy half a sandwich. Eat the whole thing while you still have the chance." Cal notices her eyes and voice, and they carry the meaning. Three options in proposals-ch06-advice.md; my pick is 1. Nothing changed yet.
+
+### Ch 6 reflection after the bakery (December 8, 2026, 6:31 PM; DONE 6:49 PM)
+Final (round 3 option 1, seat belt cut): new paragraph after "...driven 1,100 miles.": "All the way north I counted halves. Half the weekends of Abby's childhood, by a schedule two lawyers wrote. My mother's house every Sunday since October, from the street. Eleven women, 4.1 months each, not one of them into the back half of a year. I had called all of it efficient. A woman with a string bag had looked at me for five seconds and seen a man who orders half." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "Some reflection might be nice." Three options in proposals-ch06-reflection.md; round 1 (sorting the choices) revised twice, then "Try for something better". Round 2 (debts to the cent) was not deep enough; Todd: he has been living "in halves". Round 3 pick: "All the way north I counted halves..." (Abby every other weekend, his mother's house from the street, eleven women at 4.1 months, "I had called all of it efficient", the seat belt). Nothing changed yet.
+
+### Ch 6 bakery, half a sandwich (December 8, 2026, 6:29 PM; DONE)
+Todd: Cal orders only half (what he owes); an old woman in line taps him and tells him life is too short for half a sandwich. He picked the draft with dock line A. The counter paragraph is now the half order, her advice and "I bought the whole one." The dock line is now "“I owe you half a sandwich. A woman in line told me life is too short for half.”" Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 19 "I went down anyway." (December 8, 2026, 1:41 PM; DONE 1:42 PM)
+Todd picked 2, then changed "went" to "walked". Now: "I walked down the lawn to the water anyway. I'm not stupid." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### chapter-19-jo.md "couldn't" (December 8, 2026, 1:28 PM; DONE)
+Todd replaced "didn't". Now: "Cal looked at me. I couldn't help him." Applied to the chapter file, Vellum and the doc.
+
+### Ch 18 "seen" (December 8, 2026, 12:52 PM; DONE)
+Todd replaced "had". Now: "“Thirty-one has never seen a better morning.”" Applied to the chapter file, Vellum and the doc.
+
+### Ch 18 scar (December 8, 2026, 12:48 PM; DONE 12:49 PM)
+Todd picked 1. Now: "I traced the eleven stitches with one finger, one mark at a time. Then I bent down and kissed the place where they had been." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd wants Cal to trace the scar and kiss it, as acceptance, in place of "I kept my hand there." Three options in proposals-ch18-scar.md; my pick is 1 (he traces the eleven stitches one mark at a time, then kisses where they had been). Nothing changed yet.
+
+### Ch 18 "taking care of" (December 8, 2026, 12:45 PM; DONE)
+Todd replaced "got", then cut "has him" from Cal's answer. Now: "“Who's taking care of Pancake?” she said." / "“Rita. She is sleeping at the house tonight. She will walk him at five.”" Applied to the chapter file, Vellum and the doc.
+
+### Ch 18 cut "She did not look up." (December 8, 2026, 12:40 PM; DONE)
+Todd: "cut: She did not look up." The paragraph now ends "The glasses in her cupboard rang against each other." Applied to the chapter file, Vellum and the doc.
+
+### Ch 18 transition after the wink (December 8, 2026, 12:36 PM; DONE 12:39 PM)
+Todd picked 1. Now: "She went back to her sandwich, both hands and her elbows on the table, and let me work it out. A plane went over..." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 18 Cal's power move (December 8, 2026, 12:30 PM; DONE 12:34 PM)
+Todd: "ok" to the revised draft. Inserted after "“They are not the same day.”": Denise's text ("HE BOUGHT THEM. BEFORE LUNCH."), Cal buying Meridian's patents and hiring their engineers, six months' pay for the rest, and Jo's "A company before lunch and two shirts after... Let's hope tonight's more fun than Meridian's." with a wink. Meridian is a new name; add it to the series bible if it comes back. Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd wants Cal to show offhand executive power after the shirt exchange (the pre-emptive open-source drop), with Jo flirting back and winking. Three drafts in proposals-ch18-power-move.md, with Meridian as a new rival. Todd at 12:33: keep Denise; no free Remy; not "nicer"; instead he buys Meridian's patents and acqui-hires because Remy out-competed them. Revised draft is in the file. Nothing changed yet.
+
+### Ch 17 "the money" (December 8, 2026, 12:21 PM; DONE)
+Todd replaced "it" with "the money", then "the interest too" with "it with interest". Now: "“Did they ask for the money back?”" / "“They didn't have to. I paid with interest.”" ("it" cut at 12:23) Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 cut "I scrubbed the pan. The sticker wouldn't come off." (December 8, 2026, 12:20 PM; DONE)
+Todd: "cut". This was the callback to the price sticker removed at 12:16, which I missed. Paragraph removed from the chapter file, Vellum and the doc.
+
+### Ch 17 "label turned forward" (December 8, 2026, 12:18 PM; DONE)
+Todd replaced "out" with "forward". Now: "Rita had put it there with the label turned forward, so whoever came looking would find it." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 breakfast pan (December 8, 2026, 12:14 PM; DONE 12:16 PM)
+Todd picked round 2 option 1. Now: "He had a frying pan out on the stove." and "He could have had Rita make breakfast. He had the board at eight. He was looking up how to scramble an egg." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "This is not likely. Rita cooks" on "Somebody had bought that pan for this morning." Round 1 withdrawn: Todd said "Don't make him stupid. He found the pans like a normal person." Round 2: drop the price sticker; pick "He could have had Rita make breakfast." Nothing changed yet.
+
+### Ch 17 "Asking is free." (December 8, 2026, 11:39 AM; DONE 11:41 AM)
+Todd picked round 2 option 1. Now: "“You're into me for half a linguiça already. Go ahead.”" Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "can we do better", then "Those are all the same. Maybe something about he still owes her." Round 2 pick: "You're into me for half a linguiça already. Go ahead." (He owes no list line tonight; the Los Gatos line was one-time.) Nothing changed yet.
+
+### Ch 17 "All right... The windows." (December 8, 2026, 11:36 AM; DONE 11:38 AM)
+Todd picked 1. Now: "“We are talking about the windows now,” he said. He looked up at them. “Rita does. I come home after dark.”" Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 "Cal put his hand" (December 8, 2026, 11:33 AM; DONE)
+Todd replaced "He" with "Cal". Now: "Cal put his hand beside mine." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 cut "Under my palm" (December 8, 2026, 11:32 AM; DONE)
+Todd: "cut". Now: "...gently, the way she said. The bark was warm. The oak had held on to the last of the sun..." Applied to the chapter file, Vellum and the doc. "Bark" still appears three times in the paragraph.
+
+### Ch 17 loving tree bark warmth (December 8, 2026, 11:28 AM; DONE 11:30 AM)
+Todd: "Be poetic and specific", then "Stop with it" (no "it" in options from now on), then he picked option 3. Now: "Under my palm the bark was warm. The oak had held on to the last of the sun and was giving it back slowly, a little at a time, to whoever asked." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### "me like that" (December 8, 2026, 11:27 AM; DONE)
+Todd: "me like that". Now: "“Do not look at me like that. That is what she said.”" Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 towel fix (December 8, 2026, 11:21 AM; DONE)
+She already has the towel on, so Todd said yes to cutting "my towel and". Now: "I took my clothes into his pool house and put them on over wet skin." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 getting out of the hot tub (December 8, 2026, 11:07 AM; DONE 11:09 AM)
+Todd: option 3 with "I bent for my towel on the edge and didn't hurry about it." in it. Joined to the opening so "got out" and "climbed out" don't repeat. At 11:20 AM Todd changed "got out" to "climbed out". Now its own paragraph: "I climbed out while I still could, with my back to him. Nobody told him to turn around. I could feel exactly where he was looking. I bent for my towel on the edge and didn't hurry about it. I stood in the cold a long second with the towel in my hand before I put it on." Then a new paragraph: "I took my towel and my clothes into his pool house..." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 cut "of his water" (December 8, 2026, 11:06 AM; DONE)
+Todd: "cut". Now: "I got out while I still could." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 hot tub waterline (December 8, 2026, 11:01 AM; DONE 11:02 AM)
+Todd picked 1. At 11:03 AM he said it should come before "He didn't look away when I caught him." At 11:05 AM he moved the "looked over" sentence after it. Now one paragraph: "Leaning back had floated me up until my breasts were nearly out of the water. When I looked over, he wasn't looking at the sky. He didn't look away when I caught him. I didn't sink back down." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 "one star" (December 8, 2026, 11:00 AM; DONE)
+Todd: "one star". Now: "Low over the ridge one star was brighter than the rest and didn't twinkle." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 "moonless night" (December 8, 2026, 10:56 AM; DONE)
+Todd replaced "There wasn't a moon." Now: "It was a moonless night. Dark. I'd never seen that many stars. In San Bruno you get the airport and the fog." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 "had had" (December 8, 2026, 10:51 AM; DONE 10:53 AM)
+Todd: "had had is bad". He picked round 2 option 3. Now: "Past the pool there was a hot tub with its cover on. I'd have bet that cover had never been off." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 cut "since it went on" (December 8, 2026, 10:51 AM; DONE)
+Todd: "cut". Now: "Past the pool there was a hot tub with its cover on. I'd have bet nobody had had that cover off." Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 "Bats came out" (December 8, 2026, 10:48 AM; DONE 10:50 AM)
+Todd: "too generic", then wrote the line himself: "Bats spilled out of the oaks over the pool while the water still held the last of the sky." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 halibut on the back step (December 8, 2026, 10:43 AM; DONE 10:46 AM)
+Todd: "no, that does not work", then "Nobody eats fish with a plate on their knees." Round 2 option 1, with "lay" reworded at his request. Now: "We ate Rita's halibut in the gazebo by his pool. He tore the plastic off two of the cushions first. Pancake stretched out under the table." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 stove "looked like" (December 8, 2026, 10:41 AM; DONE)
+Todd: "she can't know this so: looked like a pot". Now: "The stove looked like a pot had never boiled over on it." ("boil" became "boiled" to fit.) Applied to the chapter file, Vellum and the doc.
+
+### Ch 17 "He'd have taken it." (December 8, 2026, 10:39 AM; DONE 10:40 AM)
+Todd: "taken is over used". He picked 1. Now: "I could have said the traffic on Woodside Road. He'd have believed me." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 17 "I've got it." grip (December 8, 2026, 10:33 AM; DONE 10:34 AM)
+Todd: "she should grab tighter". He picked 1. Now: "My hand closed on the strap. “I've got it.”" Applied to the chapter file, Vellum (by run id) and the doc. Proposal file CLOSED.
+
+### Ch 16 cut "in nine seconds and that I had agreed with every line" (December 8, 2026, 9:36 AM; DONE)
+Todd: "cut". Now: "I could have said Remy. She knew a machine had written the list. That answer had not been enough for her the first time." Applied to the chapter file, Vellum and the doc.
+
+### Ch 16 "kept an eye on" (December 8, 2026, 9:34 AM; DONE)
+Todd replaced "watched". Now: "People went by the other way with their dogs. Jo kept an eye on every one of them." Applied to the chapter file, Vellum and the doc.
+
+### Ch 16 cut "for myself" and "had" (December 8, 2026, 9:31 and 9:32 AM; DONE)
+Todd: "cut" twice, then "owner" for "man". Now: "She bought a Chardonnay and the Pinot I tasted. The owner took the tasting off the bill." Applied to the chapter file, Vellum and the doc.
+
+### Ch 16 "cellar" (December 8, 2026, 9:29 AM; DONE)
+Todd: "I think the right word is cellar." Now: "“Why do you cellar them so long?” I said." Applied to the chapter file, Vellum and the doc.
+
+### Ch 15 closing "Yes" (December 8, 2026, 9:08 AM; DONE 9:23 AM)
+Todd: "Anything better than yes?" He picked 2. Ch 15 now ends: "“You'll need a shower first,” I said, before he could." Ch 16's "She had said yes on Thursday" still holds. Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 15 "put him on boxes again" (December 7, 2026, 4:12 PM; DONE 4:18 PM)
+Todd picked 3a. At 4:20 PM he dropped "In twenty years" (already in ch 3, 5, 25). Now: "I put Cal on boxes, where a new man can't hurt anybody. I'd never put a new man on boxes so he wouldn't get hurt." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "This duplicates the previous sentence". Three options in proposals-ch15-boxes-again.md; my pick was 3. Todd at 4:15: "for his own sake means what?" Revised pick 3b: "I'd always done that for my crew. This time I did it for him." Nothing changed yet.
+
+### Ch 14 "my leash" (December 7, 2026, 4:04 and 4:05 PM; DONE)
+Todd replaced "the bench" with "my leash", then "on my end" with "at the end". Now: "I wanted to be where Pancake was. I stayed at the end of my leash." Applied to the chapter file, Vellum and the doc.
+
+### Ch 14 "I had asked because I wanted to know" (December 7, 2026, 3:52 PM; DONE 3:55 PM)
+Todd picked round 2 option 3. Now: "I wanted to see the transcript. I wanted to ask her the rest. I did not. I did not want her to be sorry she had told me." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+Todd: "This makes him sound like an ass." The intent was cards, not indifference (ch 1, 8, 12, 13). Round 1 (cards) withdrawn at 3:53 PM: Todd says it makes him look asocial, which he is not. Round 2 pick: "I wanted to see the transcript. I wanted to ask her the rest." Nothing changed yet.
+
+### Ch 14 "Nobody's asked me since." (December 7, 2026, 3:45 PM; DONE 3:51 PM)
+Todd picked round 2 option 2: "it shows she had potential, that she is smart, but circumstances intervened." Now: "“For about a year,” she said. “Then I had a crew to pay. I still have the transcript. Two years of A's.”" Applied to the chapter file, Vellum and the doc. Proposal file CLOSED. Also from this exchange: every options reply now opens with a Book check line (searches run, chapters found).
+Todd: "we can do better". Round 1 missed (worked from the lines; 3 contradicted ch 28). Round 2 at 3:47 PM ties to Owen's college (ch 8, ch 19) and Darlene's report cards; my pick is "Owen's college is already on a spreadsheet. He's nine." Nothing changed yet.
+
+### Ch 14 lead into the index-card memory (December 7, 2026, 3:36 PM; DONE 3:37 PM)
+Todd: "Maybe lead with something like: it came back to me." He picked 3. The paragraph now opens "The top card said Bank of America, with a telephone number under it. Then I remembered. My mother wrote a card before she made a telephone call." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 14 "I had not remembered that until now" echo (December 7, 2026, 3:33 PM; DONE 3:34 PM)
+Todd picked 1: the sentence is cut. The paragraph now ends "She did it for the school office and the bank." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 14 index cards "until just now" (December 7, 2026, 3:32 PM; DONE)
+Todd: "As do I doesn't work. Change to: I had not put that together until just now." Now: "“I had not put that together until just now,” I said." Applied to the chapter file, Vellum and the doc. Flagged: two paragraphs earlier Cal says "I had not remembered that until now."
+
+### Ch 14 "I had read the contract again" (December 7, 2026, 3:27 PM; DONE 3:28 PM)
+Todd: "what it". The "it" was the contract, across a paragraph break. He picked 2. Now: "I had read the contract again on Friday night, the way I read a term sheet, for the clause that lets the other side walk. There was one. If she sent Vili with the truck and stayed in San Bruno, she had kept her end." Applied to the chapter file, Vellum and the doc. Proposal file CLOSED.
+
+### Ch 13 cut "The debt was mine." and "that" (December 7, 2026, 2:48 and 2:50 PM; DONE)
+Todd: "cut", then "cut: that". Now: "Janice wrote it. I told her I owed it." Applied to the chapter file, Vellum and the doc.
+
+### Ch 13 Dawn "In twenty-three years" (December 7, 2026, 2:41 PM; DONE)
+Todd asked whether Dawn's "All right" line still holds (yes: ch 3 lawn, ch 4 6:20 call). Then he asked to be sure of the years: her 15 as a divorce lawyer (ch 4, 13) plus 8 matching Cal (ch 20, 30, 32). Jo has known her 11 years (ch 31), which started while Dawn still practiced (ch 13 "Back then"). Dawn is 54. Now: "He said, 'All right.' In twenty-three years I've heard a man say that about four times." Applied to the chapter file, Vellum and the doc (rev 7348).
+
+### Ch 11 Pancake "stopped pulling years ago" (December 7, 2026, 10:06 AM; DONE)
+
+Todd (10:05): "say he stopped pulling years ago. She should notice a little sadness in his eyes. Cal realizes it's getting close for Pancake." Options; Todd chose 3 (10:06). Now: “He is eleven,” he said. “He stopped pulling years ago.” / He didn't say anything else. He didn't have to. I've cleared a lot of houses with an old dog in the yard. Chapter file, Vellum, doc; header to 10:06 AM.
+
+### Ch 11 "May I see your list?" (December 7, 2026, 9:57 AM; DONE)
+
+Todd: "specify" on "it" (Owen's dogs app). Now (Cal): “May I see your list?” (echoes Cal's own list). Chapter file, Vellum, doc; header to 9:57 AM.
+
+### Ch 11 "People do not correct me anymore" (December 7, 2026, 9:56 AM; DONE)
+
+Todd: "People do not correct" for "Nobody corrects". Now: “You are right,” Cal said. “People do not correct me anymore.” Chapter file, Vellum, doc; header to 9:56 AM.
+
+### Ch 11 "the hundred and fifty at two in the morning" (December 7, 2026, 9:54 AM; DONE)
+
+Todd: "that is unclear" on "I'd done that number lying awake." (the new noted beat now sits between the $150 and "that number"). Chose 2: "I'd come up with the hundred and fifty at two in the morning." Chapter file, Vellum, doc; header 9:54 AM.
+
+### Ch 11 "I will not say noted" (December 7, 2026, 9:52 AM; DONE)
+
+Todd (9:50): "Can we do better here" on “All right,” he said. (after Jo takes $150 off for Owen). Chose 1 plus a Jo beat ("should say I won't count it") (9:51); approved (9:52). Now: “I will not say noted,” he said. / “Then that one won't count.” (9:54 Todd: "Then that"; 9:53 Todd: cut "I"; I first deleted the whole line in the doc by mistake and restored it.) Noted count unchanged (she does not count it). Chapter file, Vellum, doc; header to 9:52 AM.
+
+### Ch 11 tomato is a condiment (December 7, 2026, 9:49 AM; DONE)
+
+Todd (9:47): "She should also tell him tomato isn't a sandwich. It's a condiment." Options; Todd chose 1, with "it isn't a sandwich" worked in (9:48); revised line approved (9:49). (9:49 Todd: "a" for "the".) Now: “By eleven that slice is soup,” I said. “Tomato's not a sandwich. It's a condiment. It goes in the middle, never against the bread. And butter the bread. Both pieces, out to the edge. It keeps the wet off.” Chapter file, Vellum, doc; header to 9:49 AM.
+
+### Ch 11 hair in the mirror, "Joanna Marie" (December 7, 2026, 9:45 AM; DONE)
+
+Todd (9:44): "Make checked fixed and then for the third time add some type of remonstration. Like this isn't like her." Options; Todd chose 2 (9:45). Now: "I had. On Monday I drove under forty-eight feet of that man and fixed my hair in the mirror. On Tuesday I fixed it again. On Wednesday my hand went up and I said, out loud, to nobody, “Joanna Marie.”" (Denise's name for her, ch 9.) Chapter file, Vellum, doc; header to 9:45 AM.
+
+### Ch 11 "talk to Remy" (December 6, 2026, 8:19 PM; DONE)
+
+Todd (1:21 PM, no selection; 8:19 PM with the line selected): "to Remy" for "to it". Now: “You don't even talk to Remy.” Chapter file, Vellum, doc; header to 8:19 PM. (The computer was offline at 1:21 PM; back at 8:19.)
+
+### Ch 10 "write to her again tonight" (December 6, 2026, 12:44 PM; DONE)
+
+Todd: "her again". Now (Janice): “Shall I write to her again tonight?” Chapter file, Vellum, doc; header to 12:44 PM.
+
+### Ch 9 "They SERVED tacos?" (December 6, 2026, 12:25 PM; DONE)
+
+Todd: "served" for "gave you". Now (Denise): “They SERVED tacos?” (12:25 Todd: "capitalize", Denise's caps habit) 12:26 Todd: "served" for "gave me" in Jo's answer: “They served a pea in a spoon. He had a taco truck come to the parking lot.” Chapter file, Vellum, doc; header to 12:25 PM.
+
+### Ch 9 "Your verdict?" (December 6, 2026, 12:16 PM; DONE)
+
+Todd (12:14): "Maybe verdict or something? We did And earlier" (the second “And?” in ch 9, after "I did not want either of the first two."). Options: How'd that work out? / Verdict? / So?. Todd chose 3: “So?” (12:15), then 12:16 "Your verdict" for "So": now “Your verdict?” Chapter file, Vellum (by run id, ch 9 only), doc; header to 12:16 PM.
+
+### Ch 9 "I look good in the dress" (December 6, 2026, 12:06 PM; DONE)
+
+Todd: "cut" on "And". Now: “I look good in the dress.” Chapter file, Vellum, doc; header to 12:06 PM.
+
+### Ch 9 dentist's chair estimate (December 6, 2026, 12:04 PM; DONE)
+
+Todd (12:03): "get is weak" on “What did you get?” / “I got two hundred pounds.” Chose 1 (12:04): “And?” / “Two hundred and twelve pounds.” Chapter file, Vellum, doc; header to 12:04 PM. Note: the Vellum replace for “What did you get?” also hit ch 26 (Alice's, "The Harley"); ch 26 restored in Vellum and checked (separate paragraphs intact). Chapter files and doc were never wrong there.
+
+### Ch 8 "about one of the ten" (December 6, 2026, 11:45 AM; DONE)
+
+Todd (11:39): "wrong number" on "That's about two of the ten." Math: house about $520K (ch 18 statement $518,395.69); new 26-ft box truck with liftgate about $110K (2026 Ford F-650, 26-ft Morgan body, Waltco gate, $111,141 listed); Owen's college $150K to $300K; six guys' Christmas $30K to $60K; total about $0.8M to $1M. Todd chose 1 (11:45): "That's about one of the ten." Chapter file, Vellum, doc; header to 11:45 AM.
+
+### Ch 8 "Owen's college" (December 6, 2026, 11:38 AM; DONE)
+
+Todd: "not how people talk" on "Put Owen's school away." Chose 1: "Put money away for Owen's college." Chapter file, Vellum, doc; header to 11:38 AM.
+
+### Ch 8 "distance to that card" (December 6, 2026, 11:30 AM; DONE)
+
+Todd (11:28): "what console". It is the car's center console (Janice's card). Todd chose 2 (11:30): "I was aware of the distance to that card all evening. It was about sixty yards." The first mention ("I put it in the console") and the later "Janice's card was in the console, sixty yards away" are unchanged. Chapter file, Vellum, doc; header to 11:30 AM.
+
+### Ch 8 opening teaser cut (December 6, 2026, 11:23 AM; DONE)
+
+Todd (11:22): "why is this here" on "Before I left the house, I asked my daughter a question." It previewed the Abby scene, then the next paragraph turned away to the date. Options: cut, move to open the Abby section, or name the question. Todd chose cut (11:23). Chapter 8 now opens "Jo picked a Wednesday." Chapter file, Vellum, doc; header to 11:23 AM.
+
+### Ch 7 piano and dinner (December 6, 2026, 11:02 AM; DONE)
+
+Todd: "sounds like ai" (10:52); the first sentence was also wrong, they just got together (10:57); chose round 2 option 1 (11:02). The whole paragraph is now: "If he had a piano, it was in that dinner. I'd rather see it on the walk-through than find it on moving day." Chapter file, Vellum, doc; header to 11:02 AM.
+
+### Ch 7 Vili's look (December 5, 2026, 6:51 PM; DONE)
+
+Todd: "unclear" (6:50); chose 2 (6:51). Now: "He looked into his own, then at me. Two of everything. He'd been right in the truck, and he wanted me to know he knew it. I didn't look back at him." Chapter file, Vellum, doc; header to 6:51 PM.
+
+### Ch 29 callback to "You don't have to be right all the time" (December 5, 2026, 6:27 PM; DONE)
+
+Todd, at ch 6 (Jo: “The flowers were right. The text was right. You don't have to be right all the time.”): "maybe he should remind her of this when we get to the mortgage." 6:22 Todd: "Let's go there now." Options in `proposals-ch29-right-all-the-time.md` (placement after “My name was on that loan,” I said.); pick 1 (sandwich answer). 6:26 Todd cut Jo's answer ("She should just say shut up you know what I mean"); chose “Don't,” I said. “You know what I meant.” Applied after “My name was on that loan,” I said.: “In May you told me I did not have to be right all the time,” he said. / “Don't,” I said. “You know what I meant.” Chapter file, Vellum (two new paragraphs, checked), doc; header to 6:27 PM.
+
+### Ch 5 "He'd kept my count" (December 5, 2026, 6:10 PM; DONE)
+
+Todd: "sounds like ai" (6:09); chose 1 (6:10). Now: "I'd said four on the ramp, eight days ago. He'd remembered. I pulled my knees up on the stool like I was fifteen and read them both again." Chapter file, Vellum, doc; header to 6:10 PM.
+
+### Ch 5 "I've told customers" (December 5, 2026, 6:08 PM; DONE)
+
+Todd: "I've" for "I have". Now: "I've told customers flimsier things." Chapter file, Vellum, doc; header to 6:08 PM.
+
+### Ch 5 cereal line cut (December 5, 2026, 6:04 PM; DONE)
+
+Todd (6:03) asked whether Dawn's no and the cereal at the counter are on the page (both are: ch 3; two paragraphs earlier). 6:04 "cut": removed "At the counter with the cereal I went back over it." Now: "I had told Dawn no eight days before. He was a client for ten Saturdays..." Chapter file, Vellum, doc; header to 6:04 PM.
+
+### Ch 5 "bad leg" (December 5, 2026, 5:57 PM; DONE)
+
+Todd: "its not really bad". Two instances; Todd chose 1. Now: "With a dog on my leg and my heart going, I laughed." and "I sat there with Pancake leaning on my scar and didn't want him to go." Chapter file, Vellum, doc; header to 5:57 PM.
+
+### Ch 5 "the look from the tape measure" (December 5, 2026, 5:56 PM; SKIPPED)
+
+Todd (5:54): "what look is that". Answered: ch 1, "He looked at his hand on my head like he had just found it there." Offered "like he had just found them there" or a gloss in the next paragraph. Todd (5:56): "skip". No change.
+
+### Ch 5 senator money (December 5, 2026, 5:31 PM; DONE)
+
+Todd's idea (5:29): Jo asks if Cal gave the senator money. 5:30 "Are those the best words or just my words?" 5:31: "You are not obligated to take my words unless I say that's what I want. 2". Added after the senator line: “Did you give him any?” / “The maximum,” he said. “He had held very still.” Chapter file, Vellum, doc; header to 5:31 PM. Rule added to standing.md.
+
+### Ch 5 "the exact place" (December 5, 2026, 5:20 PM; DONE)
+
+Todd: "unclear" (5:16); "Do we know where the scar is by now" (5:18: yes, three paragraphs up); chose 3 (5:20). Now: "...leaned his whole side against my left leg." and "I could feel his ribs going in and out right where the stitches had been." Chapter file, Vellum, doc; header to 5:20 PM.
+
+### Ch 5 "I didn't think" (December 5, 2026, 4:00 PM; DONE)
+
+Todd: "didn't think what" (3:59). Options in `proposals-ch05-didnt-think.md`; Todd chose 2 (4:00). Now: "I left the door open the six inches, because there was a bowl of water in the way. I forgot what six inches is to a dog." Chapter file, Vellum, doc; header to 4:00 PM.
+
+### Ch 5 "Here's a bowl" (December 5, 2026, 3:59 PM; DONE)
+
+Todd: "Here" for "There". Now: “Here's a bowl,” I said. Chapter file, Vellum, doc; header to 3:59 PM. Also: the doc (rev 7311-7312, Todd's session) had a stray "tamerl" typed into "everyday coat was" in ch 5; removed in the doc only (never in the chapter file or Vellum). Last Claude write: rev 7313.
+
+### Ch 5 "I slid the door open" (December 5, 2026, 10:43 AM; DONE)
+
+Todd: "I slid open the closet door and saw fourteen coats" (wording settled with him; "on" rejected). Now: "The closet was the hall closet, which is where I start. I slid the door open and saw fourteen coats, hung by length, with every hanger facing the same way." Chapter file, Vellum, doc; header to 10:43 AM.
+
+### Ch 5 "That's a lot of coats" (December 5, 2026, 10:40 AM; DONE)
+
+Todd: "That's" for "Fourteen coats is" (the number now sits in the line before). Now: "That's a lot of coats for one woman." Chapter file, Vellum, doc; header to 10:40 AM.
+
+### Ch 5 "Fourteen coats" (December 5, 2026, 10:35 AM; DONE)
+
+Todd: "Fourteen coats" for "It had fourteen coats in it". Now: "The closet was the hall closet, which is where I start. Fourteen coats, hung by length, with every hanger facing the same way." Chapter file, Vellum, doc; header to 10:35 AM.
+
+### Ch 4 "That goes with you" (December 5, 2026, 10:21 AM; DONE)
+
+Todd: "cut" on "one". Now: “That goes with you.” (Jo, of the green tape on his thumb.) Chapter file, Vellum, doc; header to 10:21 AM.
+
+### Ch 4 "perhaps two hundred times" (December 5, 2026, 10:18 AM; DONE)
+
+Todd: "not meaningful enough" (10:17). Options in `proposals-ch04-summary-count.md`; Todd chose 1 (10:18). Now: "I have read the summary two hundred and twenty times. Remy keeps count. I have never played it." (10:19 Todd cut "the".) (May 16 is day 220 since Oct 8.) Chapter file, Vellum, doc; header to 10:18 AM. Watch: any later chapter that gives the count should follow from 220 on May 16.
+
+### Ch 4 "three million" spoiler (December 4, 2026, 4:32 PM; DONE)
+
+Todd: don't give the number early; it ruins Vili's "It is three million" later (4:30). Options in `proposals-ch04-three-million.md`; Todd chose 2 (4:32). Now: "I own a watch that costs more. The house passed the watch a long time ago." Chapter file, Vellum, doc; header to 4:32 PM.
+
+### Ch 4 "Tape measure? Maybe." (December 4, 2026, 2:13 PM; DONE)
+
+Todd's wording for the guesses: "Tape measure? Maybe. Horseradish? Unlikely." Chapter file, Vellum, doc; header to 2:13 PM.
+
+### Ch 4 second count paragraph (December 4, 2026, 2:10 PM; DONE)
+
+Todd: "sounds like ai". Three options in `proposals-ch04-second-count.md`; pick 1, revised with Todd (averages -> tape measure; "would hold" out; "could not prove" cut). Applied 2:10: "Six was a different count, and the shirts had moved it. I went back through the bar for the first five. The tape measure, maybe. The horseradish. “Noted” I could at least stop saying. I did not say it again that day." Chapter file, Vellum, doc; header to 2:10 PM. (1:59: Todd floated "That makes one of us." for “You are the only one of us who is.”; I advised keeping the original because the next paragraph says he said something only true. No change.)
+
+### Ch 4 Dawn "divorce lawyer" (December 4, 2026, 1:54 PM; DONE)
+
+Todd: "is that same as a divorce lawyer" (family law). Mostly; Todd chose 1. Now: "She was a divorce lawyer for fifteen years before she did this." Chapter file, Vellum, doc; header to 1:54 PM.
+
+### Ch 4 "How did you know?" (December 4, 2026, 1:53 PM; DONE)
+
+Todd: "cut" on "that", then "did" for "do". Now: “I am in the car outside my mother's house. How did you know?” Chapter file, Vellum, doc; header to 1:53 PM. (1:52: Todd asked whether the 1990 loan was resolved; answered from the Nov 30 ch 34 fix, no change.)
+
+### Ch 3 "Most would have by now" (December 4, 2026, 1:48 PM; DONE)
+
+Todd: "Most" for "Anybody". Now: "He hadn't said the fast way. Most would have by now." Chapter file, Vellum, doc; header to 1:48 PM.
+
+### Ch 3 "I don't guess for clients" (December 4, 2026, 1:45 PM; DONE)
+
+Todd: "clients" for "people". Now: “It sits there with no tape on it until you do. I don't guess for clients.” Chapter file, Vellum, doc; header to 1:45 PM.
+
+### Ch 3 "Every son wants" (December 4, 2026, 1:43 PM; DONE)
+
+Todd: "cut" on "who holds out an envelope". Now: "Every son wants the same thing, never to see the inside." Chapter file, Vellum, doc; header to 1:43 PM.
+
+### Ch 3 "envelope out of his hand" (December 4, 2026, 1:39 PM; DONE 1:42 PM)
+
+Todd: "why" (1:39). My pick 1 (hand for the heavy end of a couch) showed a reflex, not the reason he asked for; Todd (1:42): "How do you think 1 solves anything you said? So 3". Now: "Every son who holds out an envelope wants the same thing, never to see the inside. I wanted to give him that. Taking it was the one thing I couldn't do." Chapter file, Vellum, doc; header to 1:42 PM. Lesson: when the note is "why", the pick must state the reason.
+
+### Ch 3 "What's kept it shut?" (December 4, 2026, 1:32 PM; DONE)
+
+Todd: "odd way of saying it" (1:31). Options in `proposals-ch03-kept-it-shut.md`; Todd chose 2 (1:32: "1 is the same wording"). Now: “So what's the holdup?” ... “I am,” he said. 1:33 Todd: "problem" for "holdup": “So what's the problem?” Chapter file, Vellum, doc; header to 1:33 PM.
+
+### Ch 3 "question marks unread" (December 4, 2026, 12:54 PM; DONE)
+
+Todd (12:52): "sound better?: I left her row of question marks unread". I said "unread" contradicted seeing them; Todd (12:54) corrected me: a lock-screen preview does not mark a text read. Applied his line: "I left her row of question marks unread." (Denise's ??? came after HOME; Jo saw the preview and never opened it.) Chapter file, Vellum, doc; header to 12:54 PM.
+
+### Ch 2 reservoir named (December 4, 2026, 12:41 PM; DONE)
+
+Todd: "name it". Now: "Crystal Springs Reservoir was going by on the right..." (I-280 south from the city to Woodside runs along the east side of Crystal Springs, so it is on the right). Chapter file, Vellum, doc; header to 12:41 PM.
+
+### Ch 2 "turned my phone face up" (December 4, 2026, 12:39 PM; DONE)
+
+Todd: "We never see the phone face down in the car so this point is odd" (12:37). Options in `proposals-ch02-phone-face-up.md`; Todd chose 1 (12:39). Now: "The car was on 280 before I looked at my phone." Chapter file, Vellum, doc; header to 12:39 PM.
+
+### Ch 2 "as the risk" (December 4, 2026, 12:36 PM; DONE)
+
+Todd: "cut" on "at that table". Now: "I had not thought of myself as the risk." Chapter file, Vellum, doc; header to 12:36 PM. (12:34 cut also removed from Vellum via set-element-text.)
+
+### Ch 2 "The bar closed at eleven" (December 4, 2026, 12:34 PM; DONE)
+
+Todd: "He owns the bar" (12:33; Cal owns Oak, ch 37). Options in `proposals-ch02-bar-closed.md`. 12:34 Todd: "Maybe just cut it. Nobody cares when the bar closes." Paragraph cut; “It's a truck.” now runs to "She stood up before I did." Chapter file, Vellum, doc; header to 12:34 PM.
+
+### Ch 2 "You sound surprised" (December 4, 2026, 12:30 PM; DONE)
+
+Todd: "Is this the best?" Three options in `proposals-ch02-sound-surprised.md`; round 1 rejected 12:29 (no character; would not say it in front of her; just a fact). Round 2 rejected 12:30 ("dressed up versions of yes"). Todd's own line applied: “She is not hurt either.” Chapter file, Vellum, doc; header to 12:30 PM. Lesson: options that are a plain answer plus an action are still the plain answer.
+
+### Ch 2 "Not that I know of" (December 4, 2026, 12:25 PM; DONE)
+
+Todd: "know of" for "can find". Now: “Not that I know of.” Chapter file, Vellum, doc; header to 12:25 PM.
+
+### Ch 2 firm "it"s (December 4, 2026, 12:15 PM; DONE)
+
+Todd: "Two its" (12:14). Three options in `proposals-ch02-firm-its.md`; Todd chose 3 (12:15). Now: "My assistant would have a firm by nine the next morning. By lunch the kitchen would be in boxes. All the crew would need from me was a list of what to keep." Chapter file, Vellum, doc; header to 12:15 PM.
+
+### Ch 2 "pack that one yourself" (December 4, 2026, 12:13 PM; DONE)
+
+Todd: "cut" on "up", then "pack" for "pick". Now: “You'll want to pack that one yourself.” Chapter file, Vellum, doc; header 12:13 PM.
+
+### Ch 2 hidden-money place (December 4, 2026, 12:05 PM; DONE)
+
+Todd: "closet door frame" isn't odd enough. Three options in `proposals-ch02-hiding-place.md`; pick 1 (box of Kotex under the bathroom sink; she knew he'd never look). 12:02 Todd: "1, but he needs to laugh a little in the next line." Option 1 applied (chapter file, Vellum, doc; header to 12:02 PM). Laugh options in the proposal file, pick 2 (the bartender looked up); 12:04 Todd: "2, but lose the one syllable, it's too calculated." 12:05 applied: "I laughed. The bartender looked up. He had poured for me for years and had never heard it. “And you have never kept any.”" Chapter file, Vellum, doc; header to 12:05 PM.
+
+### Ch 2 "do with my pulse" (December 4, 2026, 11:43 AM; DONE)
+
+Todd: "do needs to be better". Round 1 pick 3 ("right about that too") rejected at 11:39: Todd, "I have no idea what right about that means... looking at character and story?" Round 2 in the proposal file, built from the scene (104 means he wants her; Jo says what she sees; Cal hides it); pick 1 (If she saw 104, she would know it was her, and she would say so). 11:42 Todd asked for better options; round 3 in the proposal file, pick 1 (I needed her talking about something else before she looked at my wrist). Todd chose round 3 option 1 (11:43). Now: "I needed her talking about something else before she looked at my wrist." Chapter file, Vellum, doc; header to 11:43 AM.
+
+### Ch 2 "right about every line" (December 4, 2026, 11:38 AM; DONE)
+
+Todd: "cut" on "she touched". Now: "She had been right about every line." Chapter file, Vellum, doc; header to 11:38 AM.
+
+### Ch 2 two "it"s, beautiful paragraph (December 4, 2026, 11:34 AM; DONE)
+
+Todd: "replace both its or reword" (11:24). Three options in `proposals-ch02-two-its.md`; Todd chose 2 (11:34). Now: "Remy had written tall and thirty-six and well dressed, and I had taken those for the long way of saying beautiful." Chapter file, Vellum, doc; header to 11:34 AM.
+
+### Ch 2 "failed every line" (December 4, 2026, 11:24 AM; DONE)
+
+Todd: "cut" on " I could check from my chair". Now: "The woman across from me failed every line." Chapter file, Vellum, doc; header to 11:24 AM. (Also 11:22: the Vellum replace for "asked Remy" also hit ch 13 dialogue; ch 13 restored to "asked it", since Remy is named just before.)
+
+### Ch 2 "I asked Remy" (December 4, 2026, 11:22 AM; DONE)
+
+Todd, selecting "it" in ch 2: "Remy". Now: "In April I asked Remy to read fourteen years of my history and describe the woman I would choose." Chapter file, Vellum, doc; header to 11:22 AM.
+
+### Ch 2 "a nine o'clock" (December 4, 2026, 10:25 AM; DONE)
+
+Todd: "a nine o'clock what?" (10:24). Three options in `proposals-ch02-nine-oclock.md`; Todd chose 2 (10:25). Now: "At minute forty-five Remy sends the car, and my phone says I have a meeting at nine. There is no meeting. That hurts nobody, because nobody is told." Chapter file, Vellum, doc; header to 10:25 AM.
+
+### Ch 2 "At minute forty-five" (December 4, 2026, 10:21 AM; DONE)
+
+Todd, selecting "forty-five" in ch 2: "minute forty-five". Now: "By minute forty I know. At minute forty-five Remy sends the car and a nine o'clock that does not exist..." Chapter file, Vellum, doc (rev 7272); header to Dec 4, 10:21 AM (rev 7273).
+
+### Fact checks confirmed (November 30, 2026, 1:10 PM; no change)
+
+Beta checks: Kilauea "fifty-one times... the last time was Wednesday" matches USGS episode 51, July 15 (already in book-plan). "Out since April": Warriors lost the final West play-in to Phoenix, 111-96, Friday April 17, 2026 (AP, NBC Bay Area). Nothing changed.
 
 ### Off-voice lines, nine notes (November 30, 2026, 12:17 PM; DONE)
 

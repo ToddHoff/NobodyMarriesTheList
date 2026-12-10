@@ -90,11 +90,27 @@ She laughed until she had to wipe her eyes with the dish towel.
 
 “They are not the same day.”
 
-She ate with both hands and her elbows on the table. A plane went over. The glasses in her cupboard rang against each other. She did not look up.
+Her phone buzzed again. This time she reached back and turned it over.
 
-“Who's got Pancake?” she said.
+“Denise wants to know why you're on the news.” She read it off the screen. “HE BOUGHT THEM. BEFORE LUNCH.”
 
-“Rita has him. She is sleeping at the house tonight. She will walk him at five.”
+“Meridian,” I said. “They spent two years trying to build what Remy does, and Remy got there first. This morning I bought their patents and hired their engineers. The company closes on Friday.”
+
+“What about the ones you didn't hire?”
+
+“Six months' pay. I signed that first.”
+
+She put the phone face down and looked at me across her table for a while.
+
+“A company before lunch and two shirts after,” she said. “Let's hope tonight's more fun than Meridian's.” She winked.
+
+Nobody in a boardroom has ever winked at me. I did not know what to do with my face.
+
+She went back to her sandwich, both hands and her elbows on the table, and let me work it out. A plane went over. The glasses in her cupboard rang against each other.
+
+“Who's taking care of Pancake?” she said.
+
+“Rita. She is sleeping at the house tonight. She will walk him at five.”
 
 Jo put her sandwich down.
 
@@ -164,7 +180,7 @@ I found the scar on the back of her left calf with my hand, a ridge about as lon
 
 “Pacifica,” she said, before I asked. “Eleven stitches.”
 
-I kept my hand there.
+I traced the eleven stitches with one finger, one mark at a time. Then I bent down and kissed the place where they had been.
 
 I had known since the first night that a dog bit her on a job when she was twenty-six. I had not known which leg. On the first Saturday Pancake came through a door she had left open and leaned his whole side against her left leg. She ate the rest of her lunch without moving it. It was this leg.
 
@@ -196,7 +212,7 @@ She looked at me over the glasses. She did not start with my face. It took her s
 
 “You slept,” she said.
 
-“Thirty-one has never had a better morning.”
+“Thirty-one has never seen a better morning.”
 
 “I always wondered what your favorite shirt felt like.”
 

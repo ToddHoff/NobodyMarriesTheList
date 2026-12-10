@@ -381,9 +381,9 @@ He took his time.
 
 “You said that about Mrs. Bautista.”
 
-“I did not ask her either.”
+“I was not in love with Mrs. Bautista.”
 
-“She got to think it was him. I know it was you.”
+“Did the other eleven get one too?”
 
 In June, Dawn had told me to watch what a man does with a no. Last Thursday he'd folded forty-eight pads with my father. The next afternoon he'd sent five hundred and twenty-one thousand dollars to my bank.
 
@@ -392,6 +392,10 @@ In June, Dawn had told me to watch what a man does with a no. Last Thursday he'd
 My driveway. December now, or February. Chairs off the truck. Denise with a sheet cake. Owen home from wherever he'd gone. My father in his chair with his cushion, if his knees let him down the front steps. Every date in my spreadsheet typed in by me.
 
 “My name was on that loan,” I said.
+
+“In May you told me I did not have to be right all the time,” he said.
+
+“Don't,” I said. “You know what I meant.”
 
 I had more. Under all that was the thing I hadn't said on the rock. His own assistant had just told me he always gives a present before the end.
 

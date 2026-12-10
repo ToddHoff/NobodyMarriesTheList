@@ -218,13 +218,21 @@ My plan had failed at its first stop, in front of her, four minutes before it wa
 
 The store was down the road, on the other side. She knew it. She had moved four houses off Summit Road. On the way she told me what had been in each garage.
 
-“The last one had twenty-six cans of paint in it,” she said. “The same white, every can. He painted the house once, in 1991. After that he bought a can every time he went to the hardware store.”
+“The last one had the biggest beach collection I've ever seen,” she said. “Printer's drawers on the back wall, one find to a box. Marbles, bottle stoppers, buttons. He'd built shelves across every window in the garage and lined them with jars of sea glass, sorted by color so the sun came through. Clear, brown, green, every green there is. Then a jar that said *Blue*. Six pieces. The last jar on the end said *Red*. He'd found two. Forty years.”
 
-“What was it for?”
+“Was he a saver?”
 
-“I asked his daughter. She said, ‘In case.’”
+She laughed.
 
-She had said more between the gate and the store than in four hours at my mother's house. I would have listened to a fifth garage. I had asked what the paint was for so that she would not stop.
+“No,” she said. “I asked his daughter. She said he was a beachcomber. Every week he took his dog to different beaches to look for treasure. By the door there were four leashes on four hooks.”
+
+She had said more between the gate and the store than in four hours at my mother's house. Her father's name had been on the doors since 1987. At three houses a week, that came to more than six thousand garages.
+
+“What was the strangest collection?”
+
+“Only one?” She took the next curve before she answered. “A man in Hillsborough with three hundred watch bands and one watch.” She looked at my wrist. “A woman in Atherton with nine mannequins, all dressed, all sitting at her dining table. I sent Vili in first. A retired surgeon in Burlingame with a glass case of what I'd have sworn were torture tools. A little guillotine. A drill with a crank. A brass box full of spring blades. His son said the guillotine was for tonsils and the drill was for skulls. Kids never say green to a collection.”
+
+I would have listened to six thousand more.
 
 The store was a grocery and a general store under one roof. Jo said the first one had come down in the earthquake in 1989. They built this one after. She said it the way she gives the age of a house.
 
@@ -302,7 +310,7 @@ He had bought the ridge in 1979. The earthquake in 1989 had started six miles so
 
 It was getting warmer on the ridge. He was putting in more Bordeaux grapes because of it. He held his reds five or six years before he sold them.
 
-“Why do you hold them so long?” I said.
+“Why do you cellar them so long?” I said.
 
 “Because they aren't ready.”
 
@@ -354,7 +362,7 @@ When we took the glasses back in, she stopped me at the door.
 
 “Tasting fee is waived if you buy wine,” she said. “So we're buying wine.”
 
-She bought a Chardonnay and the Pinot I had tasted for myself. The man took the tasting off the bill. I did the arithmetic. She had spent more than the tasting would have cost. She had two bottles of wine to show for it. She carried them out to the truck.
+She bought a Chardonnay and the Pinot I tasted. The owner took the tasting off the bill. I did the arithmetic. She had spent more than the tasting would have cost. She had two bottles of wine to show for it. She carried them out to the truck.
 
 Then she came back to the rail. The dog came back to me. We stood there with the bay below us.
 
@@ -390,7 +398,7 @@ I could feel a pulse where our hands met. I could not tell whose it was. I did n
 
 I wanted to stop and kiss her. I did not ask. I did not want to give her a reason to let go of my hand.
 
-North of the lake the trail ran between the creek on our right and the fly-casting ponds on our left. A man in a fishing vest stood at the edge of one, practicing. His line went back over his head and out again and laid itself down on the water. The sun was low over the mountains to the west. People went by the other way with their dogs. Jo watched every one of them.
+North of the lake the trail ran between the creek on our right and the fly-casting ponds on our left. A man in a fishing vest stood at the edge of one, practicing. His line went back over his head and out again and laid itself down on the water. The sun was low over the mountains to the west. People went by the other way with their dogs. Jo kept an eye on every one of them.
 
 Farther up the trail there was a fenced field with dogs in it, big ones on one side and small ones on the other. Jo stopped at the fence.
 
@@ -428,7 +436,7 @@ She looked at the bag on her shoulder. She had carried it since 1:31. Then she l
 
 I took a while with it.
 
-I could have said Remy. She knew a machine had written the list in nine seconds and that I had agreed with every line. That answer had not been enough for her the first time. I went looking for one that was mine, with her hand on the wire and the dogs going by.
+I could have said Remy. She knew a machine had written the list. That answer had not been enough for her the first time. I went looking for one that was mine, with her hand on the wire and the dogs going by.
 
 “I send things,” I said. “I like it when they are used.”
 

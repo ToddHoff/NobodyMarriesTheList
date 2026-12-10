@@ -38,7 +38,7 @@ I have never opened it. Every August I file it with the others. I know when Owen
 
 “Today he makes his own lunch. We'll see.”
 
-“You don't even talk to it.”
+“You don't even talk to Remy.”
 
 “I don't. Put the phone away.”
 
@@ -70,7 +70,7 @@ The app is dogs. It has every dog he has ever met, in order. For a kid whose mot
 
 “I quit.”
 
-I had. On Monday I drove under forty-eight feet of that man and checked my hair in the mirror. Then I fixed it.
+I had. On Monday I drove under forty-eight feet of that man and fixed my hair in the mirror. On Tuesday I fixed it again. On Wednesday my hand went up and I said, out loud, to nobody, “Joanna Marie.”
 
 ***
 
@@ -94,7 +94,7 @@ He held out the rolled one.
 
 “Let me see.” I opened it. I check his boxes, so I checked this. He had used about a yard of foil. Inside, everything was squared to the crust, with the tomato up against the bread.
 
-“By eleven that slice is soup,” I said. “Next time butter the bread. Both pieces, out to the edge. It keeps the wet off.”
+“By eleven that slice is soup,” I said. “Tomato's not a sandwich. It's a condiment. It goes in the middle, never against the bread. And butter the bread. Both pieces, out to the edge. It keeps the wet off.”
 
 “Butter is a barrier.”
 
@@ -118,9 +118,11 @@ Owen had come down on his own side. He was looking at the man and then up the st
 
 He opened his mouth and shut it.
 
-“All right,” he said.
+“I will not say noted,” he said.
 
-I'd done that number lying awake. That man brings three lunches when you tell him to bring two. If Owen came home with anything, a glass of water or a turn with Pancake, I wanted it paid for before it was given.
+“Then that one won't count.”
+
+I'd come up with the hundred and fifty at two in the morning. That man brings three lunches when you tell him to bring two. If Owen came home with anything, a glass of water or a turn with Pancake, I wanted it paid for before it was given.
 
 He put out his hand to my son. Kevin taught Owen to shake, one pump, looking at the man.
 
@@ -136,7 +138,7 @@ Cal's shoulders started down. I had watched them do that for a woman at a bar. W
 
 “Four minutes and ten seconds.”
 
-“You are right,” Cal said. “Nobody corrects me anymore.”
+“You are right,” Cal said. “People do not correct me anymore.”
 
 He said it in the voice he uses on me.
 
@@ -172,7 +174,7 @@ Showing isn't asking. He got that from me. I don't ask anybody for a job. I put 
 
 Cal looked at my son.
 
-“May I see it?”
+“May I see your list?”
 
 Owen turned the phone so that he could, keeping hold of it. Cal went down the screen with one finger.
 
@@ -348,7 +350,9 @@ I'd been up half the night working out what he would give my son, so I could pay
 
 “The back yard,” I said. “You stay on the leash with him.”
 
-“He is eleven. He does not pull.”
+“He is eleven,” he said. “He stopped pulling years ago.”
+
+He didn't say anything else. He didn't have to. I've cleared a lot of houses with an old dog in the yard.
 
 He held out the pencil. I didn't take it. I had stood in that hall with him once before, with a hutch for an excuse. The last time I kissed him had been ten days ago, on a curb in Los Gatos. I had thought about it every day since, including at three in the morning in my own kitchen.
 
@@ -360,7 +364,7 @@ He was careful putting it there. His fingers stayed in my hair after the pencil 
 
 My son was in the atrium with a tape gun, thirty feet away. I knew exactly where he was. I took hold of the front of the man's shirt anyway.
 
-With the top of my head at his collarbone, I can't reach his mouth from the floor.
+With the top of my head at his collarbone, I can't reach his mouth from the floor. From down there I had the underside of his jaw and his pulse going in his neck.
 
 “Bend down,” I said.
 

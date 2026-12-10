@@ -156,9 +156,11 @@ Cal stopped and bent down at the edge of the wet sand. He rinsed something in th
 
 “It is blue,” he said. “Blue is rare. About one piece in two hundred and fifty is blue.”
 
-“Are you a beach glass expert too?”
+“Are you a beach glass expert now?”
 
-“My mother bought me a rock tumbler when I was nine. You can tumble glass in one, so I read about glass.”
+“After your beachcomber story, I read about sea glass. I wanted to know why the red jar only had two pieces of glass.”
+
+I'd told him that in the truck on Summit Road. Nobody had ever done homework on something I said.
 
 On a job, blue means it goes on my truck. I stood there with my sneakers in one hand and looked at the glass.
 
@@ -262,15 +264,13 @@ Cal looked up at the edge of the bluff, then at my arm.
 
 “We'll walk Point Lobos on the way down and eat at Nepenthe after,” I said. “Neither one lets dogs in. Pancake's exhausted anyway.”
 
-“All right.”
-
 It was a long walk back down the beach to the slope, on soft sand now that the tide had come in. Pancake walked in front of Cal the whole way, slow, with his head down. Halfway up the slope he stopped and shook on both of us. I came up behind them with my sneakers in my hand. Cal's shirt was stuck to his back between the shoulders where Pancake had got him. He looked better in a wet shirt than he does on that billboard.
 
 At the top Cal clipped the leash on. I dropped my tailgate. I'd put a towel back there, a gallon of water, a mixing bowl out of my kitchen and a bag of soft dog treats. He's old. I didn't know what his teeth were like.
 
 I got down on the asphalt and started on his legs. He wouldn't stand still for it. He wiggled the whole time, nose to tail. When I did his back he turned all the way around so I'd do it again. His tail got me in the face twice. I got the sand out from between his toes with him leaning on my shoulder. I'd never had my hands on a dog that long in my life.
 
-I poured the bowl full. He drank it all. Then I held a treat out on my flat hand. He took it without touching me with a tooth.
+I poured the bowl full of water. He drank it all. Then I held a treat out on my flat hand. He took it without touching me with a tooth.
 
 Cal had been standing there the whole time with the leash. He crouched down across from me.
 

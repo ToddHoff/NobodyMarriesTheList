@@ -148,7 +148,7 @@ Owen studied it. “When did it go last?”
 
 “Asleep,” Owen said, and sat back.
 
-Cal looked at me. I didn't help him.
+Cal looked at me. I couldn't help him.
 
 ***
 
@@ -212,7 +212,7 @@ The refrigerator was stocked for five people. Two gallons of milk with a Thursda
 
 “And?”
 
-“The old goes to the food pantry. Six years. We keep it ready.”
+“The old goes to the food bank. Six years. We keep it ready.”
 
 “Six years of milk. And you?”
 
@@ -272,7 +272,7 @@ I knew what this one would cost. For one minute I'd wanted it anyway, handcuffs 
 
 ***
 
-I went down anyway. I'm not stupid.
+I walked down the lawn to the water anyway. I'm not stupid.
 
 Gil had left masks and fins on the sand, and a stack of vests. Cal's wet shoes were side by side on the lawn with his shirt folded next to them. He still had the pants on. He put on a vest and buckled it. It was orange.
 
@@ -424,9 +424,9 @@ Inside it was one long room with windows down both sides and a big curved one ar
 
 Then I put my own face out beside his. The air was warm and wet and smelled like rain on hot ground. Under us the forest went by close enough to pick out single trees, here and there a top gone red with flowers, like spatter off a roller. I had one hand on my son's belt and nothing else in the world to carry.
 
-It was quiet. The engines were out on the sides and behind, not under us. You can't talk on an airplane. Here you could talk in your regular voice. With the window open you could hear a dog barking in Hilo, a thousand feet down.
+It was quiet. The engines were out on the sides and behind, not under us. You can't talk on an airplane. Here you could talk in your regular voice. With the window open you could hear a dog barking a thousand feet down.
 
-“I can't rate him,” Owen said, with his head out the window. “I didn't meet him.”
+“I can't rate him,” Owen said, with his head out the window. “I can't even see him.”
 
 We went out over Hilo with the bay on one side, flat and silver, and the town on the other, all tin roofs. Behind it the land went up and up into a mountain with buildings on its top, little round white ones, like salt shakers.
 
@@ -690,7 +690,7 @@ Before we left I walked the house one more time. I always walk a house at the en
 
 I went to strip the beds. Gil stopped me in the hall.
 
-“I'll handle it,” he said. “It's my job.”
+“I'll handle it,” he said.
 
 ***
 

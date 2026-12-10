@@ -42,7 +42,7 @@ She came back with a paper bag and set it on my knees. The bag was hot through m
 
 I added it to the half a linguiça sandwich I had owed her since May 16. At the winery she had carried her own bag. At SFO she had carried hers and Owen's and let me carry Owen. Three hours before, across her tailgate, she had made me put my name in every place hers was. *Mutual. Or nothing.* Her own books ran only one way.
 
-We ate on her tailgate in the lot, with the bikes ticking beside us. The Hog came apart in my hands. Jo ate the Harley bent over the paper so whatever fell would land in it. When she was done she wiped her fingers on my jeans.
+We ate on her tailgate in the lot, with the bikes ticking beside us. The Hog came apart in my hands. Jo ate the Harley bent over the paper so whatever fell would land in it. When she was done she wiped my chin with her thumb.
 
 Skyline runs south along the top of the ridge, half an hour to the park. For the first miles the redwoods came down to the shoulder and met over the road. The light under them was green. They gave out all at once onto open hilltop, the grass gone gold in the sun, a few oaks standing in it. To the west the hills went down fold after fold to the Pacific. The ocean was silver in the late sun, with the fog lying offshore in a long white bank. Through the gaps on the other side was the valley where I made my money, flat and gray under its haze. The road went back into the trees and out again the whole way south. Jo drove with her window down and her elbow out. Every time the trees gave out, she looked west.
 

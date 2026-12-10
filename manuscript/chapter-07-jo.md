@@ -128,13 +128,13 @@ The boots had a week on them. The gray shirt was one of the other thirty-nine. H
 
 So my sister had talked to him twice. Both times she'd kept it to herself. Denise tells me everything. Whatever my crew won't say to my face, I hear from her by Friday. I'd take it up with her later.
 
-Vili took two of the bags and handed one back to Manny. He looked into his own, then at me. It was two of everything. I knew what that look was worth. I wasn't paying it.
+Vili took two of the bags and handed one back to Manny. He looked into his own, then at me. Two of everything. He'd been right in the truck, and he wanted me to know he knew it. I didn't look back at him.
 
 I sat there with the keys in my hand and counted. Different shoes, I had told that man. He was in the boots. Bring a lunch. Bring two. Next time, ask. He had done every one and caught the one I got wrong.
 
 He was doing the other thing I'd told him, too. I'd said no to dinner. He hadn't asked again, not even on Tuesday.
 
-Dinner was the one thing he had ever asked me for. If there was a piano, that was where I would find it. I was not going to follow him around his mother's house all morning looking.
+If he had a piano, it was in that dinner. I'd rather see it on the walk-through than find it on moving day.
 
 I got down from the cab. My hands weren't steady, so I put the clipboard under my arm to give one of them somewhere to be.
 
@@ -268,7 +268,7 @@ The ramp was dry this time. He went up it backward, because the high end goes fi
 
 He did. He looked at me the whole fourteen feet, across a hundred and fifty pounds of his grandmother's oak. I called every step. I have walked a thousand pieces up that ramp. I never had trouble before with where to put my eyes.
 
-We set it down against the wall of the truck. He was breathing hard. I wasn't.
+We set it down against the wall of the truck. He was breathing hard. I wasn't. His shoulders were going up and down under the gray shirt. I looked at the hutch.
 
 “What does the list say about this?” I said.
 

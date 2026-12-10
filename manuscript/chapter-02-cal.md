@@ -6,15 +6,15 @@
 
 I have turned my phone face down on a table once in my life. It was at 8:45 last night. I wanted another forty-five minutes with her.
 
-The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At forty-five Remy sends the car and a nine o'clock that does not exist, which hurts nobody, because nobody is told.
+The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At minute forty-five Remy sends the car, and my phone says I have a meeting at nine. There is no meeting. That hurts nobody, because nobody is told.
 
 Remy wrote the list too. A woman at the bar had called it she. Our users split about evenly between she and he. I built it, so I call it it.
 
-In April I asked it to read fourteen years of my history and describe the woman I would choose. It took nine seconds and came back with twelve lines. I read them. They were right. I approved them.
+In April I asked Remy to read fourteen years of my history and describe the woman I would choose. It took nine seconds and came back with twelve lines. I read them. They were right. I approved them.
 
-The woman across from me failed every line I could check from my chair.
+The woman across from me failed every line.
 
-She was beautiful. The list never used the word. It asked for tall and thirty-six and well dressed, which I had assumed added up to it. She had dark hair tied back for work and coming loose from it, brown eyes that went straight at whatever she was looking at, and a wide mouth that had not decided yet whether I was funny. She had been in the sun. She wore no makeup that I could find. I looked.
+She was beautiful. The list never used the word. Remy had written tall and thirty-six and well dressed, and I had taken those for the long way of saying beautiful. She had dark hair tied back for work and coming loose from it, brown eyes that went straight at whatever she was looking at, and a wide mouth that had not decided yet whether I was funny. She had been in the sun. She wore no makeup that I could find. I looked.
 
 Without noticing, she had tucked a carpenter's pencil behind her ear. She was eating my shrimp.
 
@@ -48,7 +48,7 @@ It looked like a plain steel watch. Our hardware group had spent two years makin
 
 I put my watch hand in my lap, where she could not read it.
 
-At 8:31 she had corrected my card in pencil. She had been right about every line she touched. I did not know what she would do with my pulse.
+At 8:31 she had corrected my card in pencil. She had been right about every line. I needed her talking about something else before she looked at my wrist.
 
 “Tell me about the widow,” I said.
 
@@ -96,9 +96,9 @@ The watch had tapped me twice. I could guess the number without it.
 
 “Does that happen often?” I said. “I mean the money.”
 
-“Coats. Freezers. Bibles. Once it was taped inside a closet door frame.” She shrugged. “You get so you can feel it in a house.”
+“Coats. Freezers. Bibles. Once it was in a box of Kotex under the bathroom sink. Forty-one years married. She knew he'd never look.” She shrugged. “You get so you can feel it in a house.”
 
-“And you have never kept any.”
+I laughed. The bartender looked up. He had poured for me for years and had never heard it. “And you have never kept any.”
 
 “I don't take anything home from a job. Not a pencil.” She touched the one behind her ear. “This one's mine.”
 
@@ -168,9 +168,9 @@ She did not say anything kind. I was grateful. People say kind things to me and 
 
 “There is nobody to fight. There is only me.”
 
-“You'll want to pick that one up yourself.”
+“You'll want to pack that one yourself.”
 
-I went through who I could send. My assistant would have a firm by nine the next morning. It would be a good one. It would pack a kitchen in an afternoon. I tried to think what I would tell it to keep. I had lived in that house for eighteen years and eaten dinner in that kitchen almost every night. I could not name one dish.
+I went through who I could send. My assistant would have a firm by nine the next morning. By lunch the kitchen would be in boxes. All the crew would need from me was a list of what to keep. I had lived in that house for eighteen years and eaten dinner in that kitchen almost every night. I could not name one dish.
 
 I looked at the card. I squared it to the edge of the table. She watched me do it.
 
@@ -238,7 +238,7 @@ I took it. “Janice.”
 
 “Calvin. Are you hurt?”
 
-“Not that I can find.”
+“Not that I know of.”
 
 “Your car has been at the curb for an hour and forty minutes. Remy thinks you've been taken.”
 
@@ -252,7 +252,7 @@ There was a pause. In the seventeen years Janice has worked for me, I have heard
 
 “With the same woman.”
 
-“You sound surprised.”
+“She is not hurt either.”
 
 She paused again. That made six.
 
@@ -274,8 +274,6 @@ Jo was looking at the phone. “Is that who crosses her sevens?”
 
 “It's a truck.”
 
-The bar closed at eleven. I had not known that. I had never been in it past 8:45.
-
 She stood up before I did. She had a six a.m. load in Pacifica, she said. By the time I found my jacket, the pencil was in her purse and she was halfway to the door. I did not want her to go. I noted it, which she would have counted.
 
 The truck was on Minna Street in a yellow zone, a pickup with a steel rack over the bed. The door said SILVEIRA MOVING & ESTATE. Under that: SOUTH SAN FRANCISCO SINCE 1987, a license number and a telephone number.
@@ -296,7 +294,7 @@ I wanted to put my hand back on her hair. I put it in my pocket instead, on the 
 
 “Because you're a man I'd never met.” She said it without heat. “My sister didn't need your picture. She drives under your billboard.”
 
-It was a sound procedure. I had come with a car at minute forty-five and a call that would get me out. I had not thought of myself as the risk at that table.
+It was a sound procedure. I had come with a car at minute forty-five and a call that would get me out. I had not thought of myself as the risk.
 
 “Will you text?”
 
@@ -316,7 +314,7 @@ I did not go to the car. It had been out front since 8:45. I stood in the alley 
 
 ***
 
-The car was on 280 before I turned my phone face up.
+The car was on 280 before I looked at my phone.
 
 ```
 REMY · 11:49 PM
@@ -352,6 +350,6 @@ I took her card out of my shirt pocket. There were two lines on the back in carp
 
 I called Dawn Pruitt at midnight. I got her machine.
 
-The reservoir was going by on the right, dark and stirred by the wind. It had been still for as long as I could remember. So had I.
+Crystal Springs Reservoir was going by on the right, dark and stirred by the wind. It had been still for as long as I could remember. So had I.
 
 “Two of the twelve are wrong so far,” I said. “She says the house is a job. I would like to take her to dinner.”

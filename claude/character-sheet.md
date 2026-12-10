@@ -240,7 +240,7 @@ Todd, November 5, 8:55 AM: "make sure Janice, Dawn, Pat and Denise have distinct
 |  | Janice Louie | Dawn Pruitt | Pat Dolan | Denise Silveira |
 | --- | --- | --- | --- | --- |
 | Age | 61 | 54 | 79 | 41 |
-| Who she is | Cal's assistant for seventeen years. She does it for him. | Cal's matchmaker, a family lawyer for fifteen years before that. She makes him do it himself. | Darlene's neighbor on Remington since 1974. The witness. | Jo's younger sister. Runs the office. |
+| Who she is | Cal's assistant for seventeen years. She does it for him. | Cal's matchmaker, a divorce lawyer for fifteen years before that. She makes him do it himself. | Darlene's neighbor on Remington since 1974. The witness. | Jo's younger sister. Runs the office. |
 | Where we meet her | His phone, his office, and paper in his handwriting. | The phone, at hours nobody else calls (6:20 a.m., midnight, a bike at her gym). Her office over the map shop once, in 31. | In person. She comes in without knocking. Her front window. | In person, in heels, with two coffees. Her texts are all capitals. |
 | One look | Small and upright, reading glasses pushed up into gray hair, a folder on her knee. | Tall and long-boned, silver hair cropped close, a black sweater whatever the weather, and the gym shoes from her six o'clock bike. A cup or a pen in her hand, never neither. (new) | About eighty, a quilted vest, a folding luggage cart. She looks at a person twice. | Dressed by six: earrings, lipstick on the coffee lid, good shoes that have never been on a ramp. |
 | What she calls them | "Calvin," only when he is wrong. | "Cal." "Joanna," and she is the only one who does. | "Calvin," because Darlene did. | "Cal Brennan" and "Joanna Marie," for effect. |
@@ -292,7 +292,7 @@ Lines: "Calvin. Ask her first." "Good for her." "It's a gift, Calvin. You can't 
 
 ### Dawn Pruitt, 54
 
-Dawn is the matchmaker. She practiced family law for fifteen years first, and while she practiced, sent Jo one of the wives to move, out of a four-bedroom in Hillsborough; she packed her bracelets in a shoebox herself and would not let the crew carry it (ch 13). So she was still practicing law after Jo carried her mother's dresser. Her office is over a map shop in Jackson Square, with two armchairs and no desk.
+Dawn is the matchmaker. She was a divorce lawyer for fifteen years first, and while she practiced, sent Jo one of the wives to move, out of a four-bedroom in Hillsborough; she packed her bracelets in a shoebox herself and would not let the crew carry it (ch 13). So she was still practicing law after Jo carried her mother's dresser. Her office is over a map shop in Jackson Square, with two armchairs and no desk.
 
 |  |  |
 | --- | --- |
@@ -318,7 +318,7 @@ Lines: "You've told me how tall she is. Tell me what she does when she's wrong."
 Todd, 10:56 PM: "make sure we have a character sheet for dawn, a voice, and a belief." 10:58 PM: "Make the best decision for the book." Built from what she does on the page (4, 13, 20, 23, 30, 31) and the plan for 32.
 
 - **Core belief:** if I wait until I have it in order, it comes out right. Court taught her that, and in court it is true. In her marriage it was wrong: she was through treatment in March, and he had moved out in February (31). (Changed November 13, 8:55 PM, Todd: the affair is gone. "She had breast cancer and mastectomy. We see a lot of abandonment by men when women get sick." She was forty-four, the year after her mother died: mastectomy on the left, chemo, six weeks of radiation. She ran it like a trial, with a binder. Her husband sat with her for two rounds, waited in the car for the third, then had meetings; he never looked at the scar. The chemo ended any talk of children (Todd: she could no longer have kids; chemo, not radiation, is what does that); he has two boys now. "I told myself we'd talk when I was through treatment. I was declared cancer free in March. He moved out in February." She went back to work in a wig, decided fifteen years in that room was what made her sick, and left the firm; her hair grew in silver. She is not at fault in it. He did love her in small things, the back row in 20 and the hot coffee in 31: "That was love, Joanna. He left anyway. I'd still take the coffee." With the therapist's rule in 32 she was the third kind: she loved him more and did all of it, and when she got sick nobody did.)
-- **How it has paid off:** fifteen years of family law; a matchmaking record no couple has broken; she has the closing notes pulled before anyone asks (20).
+- **How it has paid off:** fifteen years as a divorce lawyer; a matchmaking record no couple has broken; she has the closing notes pulled before anyone asks (20).
 - **Her rule:** she puts other people's lives in order and keeps her own off the table. She asks; she does not answer.
 - **Counter-belief:** Denise, "If you say a thing out loud, it cannot hurt anybody." Jo, saying "It's not over" before she has anything in order (31).
 - **On an ordinary day:** half a cup at a time, only hot; the first thing a woman says, written down before she has thought; a call to the women at the end of every file, because everybody calls the man; nothing carried from one client to the other ("He won't hear that from me").

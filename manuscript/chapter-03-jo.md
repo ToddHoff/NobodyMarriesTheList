@@ -20,7 +20,7 @@ Accepted: open slot.
 
 I hadn't booked it.
 
-I had gotten home late the night before. I didn't text him that I was in, because I didn't have his number. To Denise I texted one word, HOME. I left her row of question marks alone.
+I had gotten home late the night before. I didn't text him that I was in, because I didn't have his number. To Denise I texted one word, HOME. I left her row of question marks unread.
 
 When he booked the job, I was lying in the dark, not sleeping. I was thinking about a hand on the top of my head and telling myself I was thinking about Pacifica.
 
@@ -226,11 +226,11 @@ I'd meant to say it once and be square.
 
 “I drive by on Sundays.”
 
-“What's kept it shut?”
+“So what's the problem?”
 
 He looked down at his shoes. They had wet grass on them already.
 
-“I have,” he said.
+“I am,” he said.
 
 He hadn't pretended last night either.
 
@@ -252,7 +252,7 @@ He lowered the envelope.
 
 “I have not been inside since October,” he said. “I thought I could this morning. I cannot.”
 
-This time he looked at me when he said it. My throat went tight. I wanted that envelope out of his hand. Taking it was the one thing I couldn't do.
+This time he looked at me when he said it. My throat went tight. Every son wants the same thing, never to see the inside. I wanted to give him that. Taking it was the one thing I couldn't do.
 
 “Nobody goes in today,” I said. “Tell me what's in it and I'll give you a rough number out here.”
 
@@ -282,7 +282,7 @@ Inside the truck the pads were folded in stacks and the straps hung on the rail.
 
 “And what if I do not know?”
 
-“It sits there with no tape on it until you do. I don't guess for people.”
+“It sits there with no tape on it until you do. I don't guess for clients.”
 
 He took the green roll out of my hand and turned it over. I think he was looking for instructions.
 
@@ -364,7 +364,7 @@ He didn't answer that. He looked at the house then, for the first time since I h
 
 I watched him look. I'd been trying not to watch him all morning. He looked at the roof. Sons always look at the roof first, so they don't have to look at the door. My hand could still feel his arm above the elbow, where I'd caught him on the ramp.
 
-He hadn't said the fast way. Anybody would have by now. That made me want to be the one who got him through that door.
+He hadn't said the fast way. Most would have by now. That made me want to be the one who got him through that door.
 
 I knew how the slow way would go too. A man with a car at the curb has somebody for everything. He'd say yes on the sidewalk. On the first Saturday I'd get the woman who crosses her sevens.
 

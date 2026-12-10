@@ -164,7 +164,7 @@ The last half mile was a paved road along the ridge, past a water tank, and then
 
 He said it to the road.
 
-“I did not do anything,” I said. “Nobody could make it go.”
+“I did not do anything,” I said. “Nobody could make the volcano go.”
 
 “You came, though.” He walked a few steps. “I don't have a volcano. This is where they found the bay. I got Remy to tell me all of it, so it'd be right.”
 
@@ -292,7 +292,7 @@ The transmission had gone on the twenty-seventh. The next night she had lain on 
 
 “I didn't ask you to LIE. I asked you not to say I CALLED.”
 
-“Are those not the same thing?”
+“Jo would think those are the same thing.”
 
 The signal ticked for a while.
 
@@ -418,7 +418,7 @@ At 10:22 Remy put it back on my screen.
 
 *J. Louie declined to process. You can confirm it yourself. Confirm?*
 
-In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three days off. I was there for all of them.
+In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three days off. I was there for all three.
 
 On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid. She went up it anyway, for one evening, because Owen was taking me. With the house paid she could go up any evening she wanted.
 
@@ -450,7 +450,9 @@ She had been going to stay until December. I had watched her give Jo the nod she
 
 She had worked for me since the company was nine people. In seventeen years I have been handed a great many resignations and had a sentence ready for each of them, about the work and the next thing. I looked for one now. I looked at her sevens.
 
-“I understand,” I said.
+“I did not want her life to be half a sandwich,” I said. “This I can carry.”
+
+Janice took her glasses down out of her hair and looked at me through them. Then she put them back up. Whatever I meant was not on her calendar.
 
 She went out and pulled the door to behind her.
 

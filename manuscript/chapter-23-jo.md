@@ -424,9 +424,11 @@ Cal looked up when I came through the door.
 
 He looked at me a second longer.
 
-“All right,” he said.
+“Is there anything I can do?”
 
-I sat down. Across the table Kevin was watching me. He'd put his fork down.
+“I've got it.”
+
+I sat down. Across the table Kevin laughed into his napkin. He'd heard that one in our kitchen.
 
 ***
 
