@@ -30,7 +30,7 @@ I asked if this one was funny. It wasn't. A woman he'd been seeing sold the stor
 
 7. ~~Comfortable being looked after~~ *I will tell you this one myself.*
 
-He did, at my kitchen table, the night after the last Saturday. He'd sent things all his life. He'd wanted somebody who would want them. I asked him what about now. He said he was in my kitchen.
+He didn't have to. The night after the last Saturday he asked could he pay off my house, and I said yes. I wrote this one on the back of his card and put the line through it myself.
 
 8. ~~No kids. Wants them~~ *7/25*
 

@@ -1,11 +1,511 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: December 10, 2026, 9:46 AM
+Last updated: December 11, 2026, 12:35 PM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
 
+### Reviewer's second list (December 11, 2026, 12:35 PM)
+
+- Todd pasted seven notes at 12:34; checked; Todd, 12:35: "all". Chapter files, Vellum and doc:
+  - Ch 33: "I'd had it in the dark at Carmel" now "in the dark in Big Sur" (the night scene in ch 27 is at Ventana).
+  - Ch 34: "In the line I called her ma'am, like everybody else." now "Darlene" (ch 4: students used her first name).
+  - Ch 34: "She had held me up for thirty-six years." now "forty years" (1985 to October 2025).
+  - Ch 25: "Denise would have the invoice by Friday." now "the quote" (the part is ordered in ch 35).
+  - Ch 34: "two links of linguiça... stood over them" now "a link of linguiça... stood over it" (matches the paragraph and the recipe).
+  - Ch 38: "In August she lost that argument" (the dress, 2027) now "Over the summer she lost that argument"; the other three "In August" mean 2026.
+- Not changed: ch 26 pie at Alice's (already planted: "A white box went on the dash").
+
+### Ch 21: "one night" (December 11, 2026, 12:33 PM)
+
+- Todd, 12:32, a reviewer's note: "I'd slept with him twice now" reads like two occasions (both were the one night of ch 18, Saturday and Sunday 7:02). Options; 12:33: "1". Now "I'd known the man since May. I'd spent one night with him. I had no business missing a man's back." Chapter file, Vellum and doc.
+
+### Outside reviewer's notes (December 11, 2026, 12:27 PM)
+
+- Todd pasted a reviewer's list at 12:24; Claude checked each against the files; Todd, 12:25: "ye" (all recommendations).
+- Abby's date (Sept in ch 2 and 3, August 18 in ch 20 on): deliberate. Ch 20 line 471, "I had it as September... I had not read it." Unchanged.
+- Promissory note ($5,891.81 on the note, the bank's $3,991.81 in Denise's sum and in ch 34): fixed. Ch 33, new paragraph after “Something always breaks.”: "I put a line through the fifty-eight ninety-one, wrote thirty-nine ninety-one eighty-one over it and initialed it." Chapter file, Vellum and doc.
+- “What else was you?” (ch 13, ch 16): correct as written ("what else" is the subject: which other thing was you). Unchanged.
+- Ch 2: pronouns in italics, "called it *she*... between *she* and *he*... I call it *it*." Chapter file, Vellum (italic runs) and doc.
+- Logline (project claude/logline.md, short version): "four inches too short" now "almost six inches too short" (ch 1: 62¼ inches, short by 5¾). The folder's claude/logline.md is the older November 14 draft and has no height; left alone. The Amazon description already matches the book.
+
+### Check pass, and back matter line 7 (December 11, 2026, 12:09 PM)
+
+- Todd, 12:05: "do a quick check to make sure there are no problems with the manuscript and vellum is up to date". Chapters 1 to 38 and the epilogue: all 7,914 paragraphs match between the files, Vellum and the doc; no leftovers in Vellum. Fixed in Vellum only: ch 30 Remy's "5′2” to 5′5”" now "5′2″ to 5′5″" (inch marks, as elsewhere).
+- Found: back matter "The List", line 7, still described the cut ch 35 exchange. Options; 12:09: "1". Now "He didn't have to. The night after the last Saturday he asked could he pay off my house, and I said yes. I wrote this one on the back of his card and put the line through it myself." back-01-list.md, Vellum and doc.
+
+### Epilogue: they meet halfway on the breath (December 11, 2026, 11:58 AM)
+
+- Todd: "I think they should do it at the same time" on Jo's "This time it was me." at the loving tree. Options; "1". Jo now: "This time we both did. I held a breath and he cut one short, and we breathed out together." Cal now opens: "I cut a breath short to meet her. She had held one to meet me. I love her. Then I felt the tree…" Chapter file, Vellum and doc.
+- Todd, 12:00: "Should this be at the end of the paragraph" on Cal's "I love her." Opinion: keep it after the breath (the couples line sets up Jo's “Four for four?”). Unchanged.
+- Todd, 12:01: "ok, she should say it to". Options; "1". Jo's half now ends "…and we breathed out together. I love him."
+- Todd, 12:01: "These a very statement like. Better way to say it?" Hearts-going options rejected ("No we don't need hearts going"). 12:03: "1". Jo's half now ends "…we breathed out together. I hooked my little finger over his." Cal's: "…She had held one to meet me. Her little finger came over mine. I kept still. Then I felt the tree." (both "I love" lines gone).
+
+### Ch 38: "Frank ate it" (December 11, 2026, 11:47 AM)
+
+- Todd: "Who?" on "He" (after two untagged lines). Options; "1". Now "Frank ate it in four bites and held out his hand for another." Chapter file, Vellum and doc.
+- Vellum: the book-wide replace also hit ch 21's "He ate it in four bites with his…"; reverted at once and checked.
+- Todd, 11:48: "went in for what" on "Jo went in for it." Options; 11:49: "1". Now "Jo headed inside for a second roll."
+- Todd, 11:49: "why put the heel on omne eye" (she's crying: her mother's rolls). Options; "1". Now "At the screen door she wiped her eyes with the back of her wrist and went on in."
+
+### Ch 38: Denise's finger down the book (December 11, 2026, 11:41 AM)
+
+- Todd: "odd" on "with a fingernail". Options; "1". Now "She ran her finger down every Saturday in the book from July to Christmas and stopped at the one with only a three-bedroom in Hillsborough on it." Chapter file, Vellum and doc.
+
+### Ch 37: "held it out to him" (December 11, 2026, 11:38 AM)
+
+- Todd: "doesn't make sense" on "held it down to him". Options; "1". Now "I turned the card around and held it out to him." Chapter file, Vellum and doc.
+
+### Ch 37: "a year after she died" (December 11, 2026, 11:32 AM)
+
+- Todd: "year to the day of what?" on "a year to the day" (Darlene died October 8, ch 34). Options; "1". Now "On the eighth of October, a year after she died, he'd played his mother's message again, on my couch." Chapter file, Vellum and doc.
+- Todd, 11:32: "Cal" on "he'd". Now "…a year after she died, Cal played his mother's message again, on my couch."
+
+### Ch 36: Cal's going-away gift for Janice (December 11, 2026, 11:14 AM)
+
+- Todd: "He should choose a going away gift for her. His idea. His choice. Not Remy" on the elevator card. Options (rosebush for Rose, ch 10; fountain pen; engraved tape gun); "1". Now "On the twenty-eighth, at the elevator, I gave her a rosebush in a five-gallon can. I had picked it out myself, at a nursery in Redwood City. Remy did not know about it. Her mother's name was Rose. With it I gave her a card I had written myself. *Janice. Thank you for seventeen years. You were right every time. Cal.*" Chapter file, Vellum and doc.
+- Todd, 11:15: "Janice" on "her". Now "…at the elevator, I gave Janice a rosebush…"
+- Todd, 11:16: "cut" on "On the twenty-eighth, ". Now "At the elevator, I gave Janice a rosebush…"
+
+### Ch 36: cut the rest of the card-file paragraph (December 11, 2026, 11:11 AM)
+
+- Todd: "cut" on "There is a card in the file for everyone I have met since 2009. There are two for Jo. There is one for Owen, from June, in Janice's printing, with her sevens crossed. I have not read it." The paragraph now ends "…in the same order. I watched all of it." Chapter file, Vellum and doc.
+
+### Ch 35: "claimed the post as his" (December 11, 2026, 11:03 AM)
+
+- Todd: "claimed the post as his" on "finished with the post". Now "Pancake claimed the post as his." Chapter file, Vellum and doc.
+- Todd, 11:00: "maybe 7 needs to be crossed off in the house instead?" Opinion: keep it in ch 35 (in ch 34 she's still refusing, with the 7 percent note; the cross-off follows her "I could use the help"). Unchanged.
+
+### Ch 35: cut the "I can tell you seven" exchange (December 11, 2026, 11:00 AM)
+
+- Todd, 10:56: "I don't recall her sending anything back and this seems duplicative anyway" ("For three months I'd sent back everything he sent."); 10:57: "Why is this here at all? We went through this is in detail earlier" (ch 34 hearth); 10:59: "What does 7 have to do with being in the kitchen"; 11:00: "cut". Cut eleven paragraphs, “I can tell you seven,” he said. through “I am in your kitchen,” he said. "Nine lines in my capitals. Nine lines through them." now goes straight to "I got my pencil out of the drawer by the stove…" Chapter file, Vellum and doc.
+
+### Ch 35: "touched his to mine" (December 11, 2026, 10:53 AM)
+
+- Todd: "mine" on "it". Now "He touched his to mine. We drank." Chapter file, Vellum and doc.
+
+### Ch 35: Pancake answers Jo (December 11, 2026, 10:46 AM)
+
+- Todd: "Pancake should approve" after Jo's “Owen says you're still first… The head only makes you cuter.” Options; "1". New paragraph after it: "His tail went twice on my floor." (answers ch 32's "His tail moved once on the boards"). Chapter file, Vellum and doc.
+- Todd: "went is not how people speak." Options; "1". Now "He thumped his tail twice." (also drops a third "floor" in four lines).
+
+### Ch 34: "ten years and two months" (December 11, 2026, 10:09 AM)
+
+- Todd: "This number is wrong I think" on Cal's “ten years”. Checked: right (ch 18, July 19: "ten years and four months" to November 2036; ch 34 is Saturday, August 22, 2026), but round. Options; Todd: "I guess he doesn't have her revised numbers based on lower payment. So 1". Now “I did not want to wait ten years and two months to see you rest.” Chapter file, Vellum and doc.
+
+### Ch 34: thirteen steps (December 11, 2026, 10:06 AM)
+
+- Todd: "something other than 11" on the piano ramp steps. Now "I called every step. There were thirteen." (fourteen-foot ramp, short loaded steps; avoids the book's loaded numbers). Chapter file, Vellum and doc.
+
+### Ch 34: the garage bet paid (December 11, 2026, 10:02 AM)
+
+- Todd: "A little generic" on “Oh, you're on the low end,” with his idea: consider your bet paid / we didn't bet / we did, you just didn't know it (the ch 4 garage bet, “Bet you an extra Saturday it's not.” / “I do not gamble.”). Options; "1". After Cal's “Put me on the low end.” now: “We'll call that your bet paid,” she said. / “We did not bet.” / “We did. You just didn't know it.” She tipped her head at Vili. “Low end, with him. You've never moved a piano.” Kept “Good thing you don't gamble” earlier as the setup. Chapter file, Vellum and doc.
+
+### Ch 34: "about her mortgage" (December 11, 2026, 9:53 AM)
+
+- Todd: "a little vague" on "the wire" (could be read as the copper wire on Jo's glass, ch 31). Options; "2". Now "It had been ten days since Jo had said anything to me about her mortgage." Chapter file, Vellum and doc.
+
+### Ch 33: "Then out of them." (December 11, 2026, 9:39 AM)
+
+- Todd: "Append: Then out of them." Now "I remembered the box. Owen grew into them. Then out of them." Chapter file, Vellum and doc.
+
+### Ch 33: "Owen grew into them." (December 11, 2026, 9:38 AM)
+
+- Todd: "Owen" on "He". Now "I remembered the box. Owen grew into them." Chapter file, Vellum and doc.
+
+### Ch 33: "He grew into them." (December 11, 2026, 9:37 AM)
+
+- Todd: "maybe a month or two later is better than a specifc month? That sounds like cal" on "I'd used them in May." (Kevin's diaper box). Options; "1". Now "I remembered the box. He grew into them." Chapter file, Vellum and doc.
+
+### Ch 33: Cal's letter adds Jo's father (December 11, 2026, 9:31 AM)
+
+- Todd, 9:29 AM: "Maybe better: she was right?" on "I let her." (Gilroy). Opinion: keep "I let her." (Cal giving up the wheel; echoes Jo's "I let her." with Denise in the same chapter; "She was right" is used in ch 34). Unchanged.
+- Todd, 9:30 AM: "Maybe add: I wanted your dad to save his knees". Options (Cal says "your father"); 9:31 AM: "1". The letter now reads "…go up Sweeney Ridge whenever you liked. I wanted your father off the truck. I wanted you to have your party in your driveway." Chapter file, Vellum and doc.
+
+### Ch 33: Abby's lunch text gets the jelly (December 11, 2026, 9:28 AM)
+
+- Todd: "I think it said jelly, but is should say both" on Abby's text *He made me a lunch. Peanut butter out to the edge.* (ch 32's lunch: peanut butter on both pieces out to the edge, jelly between). Now *He made me a lunch. Peanut butter and jelly, out to the edge.* Chapter file, Vellum and doc.
+
+### Ch 32: cut “They were” (December 10, 2026, 11:09 PM)
+
+- Todd: "This doesn't fit the previous few sentences" on Cal's “They were,” I said. (it answered “Which of you was more in love?” three lines back). Options; "1". Cut; "I did not have one." now goes straight to Dawn's “If it was you on that floor tonight…” Chapter file, Vellum and doc.
+
+### Ch 32: “I would not have thought to.” (December 10, 2026, 11:05 PM)
+
+- Todd: "deepen and reword" on Cal's “All right.” (answer to Jo's “You should call Abby. When it's light.”). Options; "1". Now “I would not have thought to.” Chapter file, Vellum and doc.
+
+### Ch 32: "Let them help you" (December 10, 2026, 11:04 PM)
+
+- Todd: "help you" on "do it". Jo to Pancake now: “Stay down,” … “Let them help you.” Chapter file, Vellum and doc.
+
+### Ch 32: "kept him steady" (December 10, 2026, 11:00 PM)
+
+- Todd: "him steady" on "it on him". Now "I put my right arm back between the seats and kept him steady." Chapter file, Vellum and doc.
+
+### Ch 32: "ever had before" (December 10, 2026, 10:59 PM)
+
+- Todd: "had before" on "took them". Now "I took them faster than I ever had before." Chapter file, Vellum and doc.
+
+### Ch 32: cut "of mine," (December 10, 2026, 10:56 PM)
+
+- Todd: "cut" on "of mine,". Now "Stephanie's lawyer had everything correct to the share." Chapter file, Vellum and doc.
+
+### Ch 32: the prenup paragraph cut down (December 10, 2026, 10:55 PM)
+
+- Todd: "This is long a duplicative" on the paragraph "Stephanie's lawyer had my share count…Everything in it that was mine was right." Options; "1". Now "Stephanie's lawyer had everything of mine, correct to the share. Page eleven waived support, in capitals." (cut: the SEC filing, Woodside, Maui, the West Remington trust and the nine Saturdays, page nineteen, "a careful document", "Everything in it that was mine was right"). Chapter file, Vellum and doc.
+
+### Ch 32: "took the prenup" (December 10, 2026, 10:53 PM)
+
+- Todd: "this?" on Cal's “Does your mother know you have this?” (nearest nouns were the tape and marker; Abby's “this tape” follows). Options; "2". Now “Does your mother know you took the prenup?” Chapter file, Vellum and doc.
+
+### Ch 32: cut "go" (December 10, 2026, 10:48 PM)
+
+- Todd: "cut" on "go". Now "That was as close as they would let me." Chapter file, Vellum and doc.
+
+### Ch 32: "lowered him onto" (December 10, 2026, 10:47 PM)
+
+- Todd: "lowered him onto" on "put him on". Now "…at 1:52 and lowered him onto the front counter…" Chapter file, Vellum and doc.
+
+### Ch 32: "into an exam room" (December 10, 2026, 10:46 PM)
+
+- Todd: "into an exam room." on "through the door." Now "Two of them took him into an exam room. I sat down on the floor by the door." Chapter file, Vellum and doc.
+
+### Ch 32: cut the name on the tag (December 10, 2026, 10:44 PM)
+
+- Todd: "cut" on "and said his name before I had told her what it was. It was on his tag." Now "…came around the end of the counter with a gray stretcher. Two of them took him through the door." Chapter file, Vellum and doc.
+
+### Ch 32: "by the door" (December 10, 2026, 10:43 PM)
+
+- Todd: "it?" on "I sat down on the floor beside it." Options; "2". Now "I sat down on the floor by the door." Chapter file, Vellum and doc.
+
+### Ch 32: cut "I was not in any of them" (December 10, 2026, 10:41 PM)
+
+- Todd: "Not how people talk" on "I was not in any of them." (the floor is already in line 5 and at the paragraph's end). Options; "1, remove had". Now "There were ten chairs. I carried Pancake in from the car at 1:52…" Chapter file, Vellum and doc.
+
+### Ch 32: "carried Pancake" (December 10, 2026, 10:40 PM)
+
+- Todd: "Pancake" on "him". Now "I had carried Pancake in from the car at 1:52…" Chapter file, Vellum and doc.
+
+### Ch 32: "ten chairs" (December 10, 2026, 10:39 PM)
+
+- Todd: "eleven is used a lot. How about ten chairs". The vet waiting room now has ten chairs. Chapter file, Vellum and doc.
+
+### Ch 31: "Line twelve" (December 10, 2026, 10:17 PM)
+
+- Todd: "twelve what" on “Why'd you check twelve?” (the line-twelve reference was 90 lines back, before Dawn's marriage story). Options; "2". Now “Line twelve,” I said. “Why'd you check it?” Chapter file, Vellum and doc.
+
+### Ch 31: "That hit me" (December 10, 2026, 10:16 PM)
+
+- Todd: "That" on "It". Now "That hit me in the stomach. In eleven years I'd never asked." Chapter file, Vellum and doc.
+
+### Ch 31: cut "I was forty-four, and" (December 10, 2026, 10:15 PM)
+
+- Todd: "cut" on "I was forty-four, and " (it echoed Dawn's "I was forty-four." two lines up). Now "It hit me in the stomach. In eleven years I'd never asked." Chapter file, Vellum and doc.
+
+### Ch 31: Dawn's "That isn't what I asked you" cut (December 10, 2026, 10:13 PM)
+Todd: "cut". The paragraph "“That isn't what I asked you,” Dawn said. “But that's what I'm writing down.”" is gone; "She wrote it at the bottom of a page…" now follows Jo's meteor line.
+
+### Ch 31: Dawn's question (December 10, 2026, 10:11 PM)
+Todd: "how was what?", then "How did it end?" Dawn: "But I'll ask. How was it?" now "But I'll ask. How did it end?" (Jo answers "It's not over.")
+
+### Ch 31: cut "of a file" (December 10, 2026, 10:08 PM)
+Todd: "cut". Dawn: "I call the women at the end of a file," now "I call the women at the end,".
+
+### Ch 31: Denise shakes her head (December 10, 2026, 9:59 PM)
+Todd: "might be better to say: shook her head", then "yes". "She looked at me a second longer. Then she went." now "She shook her head. Then she went."
+
+### Ch 31: "It's beautiful." back (December 10, 2026, 9:58 PM)
+Todd: "Add back: It's beautiful." Now "“Thank you for the necklace. It's beautiful. Ask next time.”" (Earlier "I opened my mouth to tell her she should have asked first." unchanged; Todd has not decided.)
+
+### Ch 31: "Ask next time." (December 10, 2026, 9:57 PM)
+Todd: "She should say: Ask next time." Jo to Denise at the door: "“Thank you for the necklace. It's beautiful.”" now "“Thank you for the necklace. Ask next time.”" (Echoes ch 16 "I said next time, ask.")
+
+### Ch 31: "she should have asked first" (December 10, 2026, 9:54 PM)
+Todd: "This is empty. Deepen and reword", then "1". "I opened my mouth." now "I opened my mouth to tell her she should have asked first." (Mirrors Cal and the payoff.)
+
+### Ch 31: iced coffees (December 10, 2026, 9:52 PM)
+Todd: "since her hands are cold these should be iced". "Denise put two coffees on the counter" now "two iced coffees" (later: "Her fingers were cold from the coffee").
+
+### Ch 30: "remembered" (December 10, 2026, 9:49 PM)
+Todd: "remembered". "Her voice was lower than I had it." now "Her voice was lower than I remembered."
+
+### Ch 30: Dawn's answer (December 10, 2026, 9:47 PM)
+Todd: "deepen and reword", then "1". After "I will do it myself," Dawn's "“All right.”" now "“Good. You've let enough people listen for you.”"
+
+### Ch 30: "the others" (December 10, 2026, 9:45 PM)
+Todd: "others". Dawn's "when the other seven wrote to thank you?" now "when the others wrote to thank you?"
+
+### Ch 30: cut "She meant hers." (December 10, 2026, 9:44 PM)
+Todd: "cut". The paragraph "She meant hers. I gave her all eleven." is gone.
+
+### Ch 30: "nothing on it to approve" (December 10, 2026, 9:43 PM)
+Todd: "odd", then "2". "I had the phone in my hand with nothing queued on it." now "I had the phone in my hand and nothing on it to approve."
+
+### Ch 30: the two lists (December 10, 2026, 9:40 PM)
+Todd: "Maybe append something like: The two lists looked nothing alike?", then "1". Appended after "I agreed with it.": "The two lists did not describe the same woman. I agreed with both."
+
+### Ch 30: cut "two" (December 10, 2026, 9:38 PM)
+Todd: "cut". "from the back of a car between two meetings" now "between meetings".
+
+### Ch 30: "to be there for her" (December 10, 2026, 9:37 PM)
+Todd: "to be there for her". "does not need me to come" now "does not need me to be there for her".
+
+### Ch 30: cut "I could remember" (December 10, 2026, 9:36 PM)
+Todd: "cut". "every month I could remember" now "every month".
+
+### Ch 30: Pancake and the pot roast (December 10, 2026, 9:35 PM)
+Todd: "Can't sneak Pancake anything if he is asleep", then "1". Now "Abby sneaked Pancake the last piece when she thought I was not looking. Now he was snoring under the desk."
+
+### Ch 30: cut "plumb" (December 10, 2026, 9:32 PM)
+Todd: "cut". "held it plumb with my knee" now "held it with my knee".
+
+### Ch 30: hall lines cut (December 10, 2026, 9:29 PM)
+Todd: "Why is he thinking of his phone?", "Nothing comes of standing in the hall so why say it", then "1". Cut "I did not know what the word was." and "I stood in the hall with my hands in my pockets so that I would not take my phone out." The section now ends on "Every one of them was afraid of what came out of his own mouth."
+
+### chapter-30-cal.md: "the twelfth woman" (December 10, 2026, 9:23 PM)
+Todd: "one what?", then "woman". "That is what a man says about the twelfth one." now "...about the twelfth woman."
+
+### Ch 29: walking Sharon's house (December 10, 2026, 9:18 PM)
+Todd: "cut". "I walked the house, every room, garage last." now "I walked the house."
+
+### Ch 29: cut "myself" (December 10, 2026, 9:17 PM)
+Todd: "cut: myself". Now "“One more. I'll carry it.”"
+
+### Ch 29: cut "thing" (December 10, 2026, 9:16 PM)
+Todd: "cut: thing". Now "“One more. I'll carry it myself.”"
+
+### Ch 29: Frank at the ramp (December 10, 2026, 9:15 PM)
+Todd: "Two more and one what", then "1". "“Two more?” he said. / “One.”" now "“Anything else coming down?” he said. / “One more thing. I'll carry it myself.”"
+
+### Ch 28: "Jo" (December 10, 2026, 9:10 PM)
+Todd: "Jo". "I knew this woman's loan number by heart." now "I knew Jo's loan number by heart."
+
+### Ch 28: Cal to Janice (December 10, 2026, 9:09 PM)
+Todd: "You know that is not the point." Cal's reply to "You can't even deduct it" was "“That is not what I am trying to accomplish.”", now "“You know that is not the point.”"
+
+### Ch 28: "Let me help." (December 10, 2026, 9:08 PM)
+Todd: "Append: Let me help." Cal on the dock: "“You do not have it,” I said. “Your father is driving your truck. Let me help.”"
+
+### Ch 28: the transmission (December 10, 2026, 9:07 PM)
+Todd: "reword", then "1". Denise: "The white truck's transmission went on 92." now "The white truck lost second gear on 92 at Belmont." Cal's echo "The transmission had gone on the twenty-seventh." now "The transmission failed on the twenty-seventh." (Matches ch 23 "White truck, second gear, 92, Belmont.")
+
+### Ch 28: "Double no." (December 10, 2026, 9:04 PM)
+Todd: "Double no." Jo's second "No." (to "May I pay for the transmission?") now "“Double no.”"
+
+### Ch 24: "I used to be." (December 10, 2026, 8:58 PM)
+Todd: "I used to be", "Replaces Not at all". Jo's "You sure?" now gets "“I used to be.”"
+
+### Ch 24: "Not at all." (December 10, 2026, 8:53 PM)
+Todd: "Not at all". At the last wrap, Jo's "You sure?" now gets "“Not at all.”" (was "“I think so.”").
+
+### chapter-24-cal.md: "There they were." (December 10, 2026, 4:53 PM)
+Todd: "There they were". "I looked. They were there." now "I looked. There they were."
+
+### Ch 23: water heater, again (December 10, 2026, 4:51 PM)
+Todd: "a split seam requires replacement and that takes longer than a few hours", then "1". Now "When the pilot on the water heater kept blowing out, I replaced the thermocouple myself. Kevin came home to a hot shower and never heard about it."
+
+### Ch 23: the water heater (December 10, 2026, 4:50 PM)
+Todd: "Only AI says went", then "1". "When the water heater went, Kevin came home to a hot shower" now "When the water heater split a seam and flooded the garage, Kevin came home to a dry floor and a hot shower". Offered, not done: ch 14 "my father's knees went", ch 19 "the south vent went".
+
+### "I have" pass, 44 lines (December 10, 2026, 3:55 PM)
+Todd: "add it" (the no-"I have" rule, now in standing.md), "look for all the cases where it can be easily removed and show me", then "make all 44". All 44 from claude/i-have-list-2026-12-10.md applied (ch 2, 4, 5, 6, 8, 9, 12, 15, 18, 19, 20, 22, 24, 28, 30, 32, 34, 36, 38). Lines with since / a running span / "yet" left alone. Not changed: the repeated "I have sat across tables from... since I was twenty-three" (ch 18 says twenty-four), flagged to Todd.
+
+### Ch 21: "It does not matter." (December 10, 2026, 3:38 PM)
+Todd: ""I have" is used a lot like "I had"", then "1". "“I have no idea.”" now "“It does not matter.”"
+
+### Ch 21: "What time is it?" (December 10, 2026, 3:36 PM)
+Todd: "I have no idea". Cal's "“I do not know.”" (after Jo wakes and asks the time) now "“I have no idea.”" Jo's next line, "I'd never heard him say that about the time," still fits.
+
+### Ch 15: "Where?" (December 10, 2026, 3:35 PM)
+Todd: "deepen and reword", then "1". "“I do not know yet. I have not booked anything." now "“Nowhere yet. I have not booked anything."
+
+### Ch 22: cut "She has kept it there." (December 10, 2026, 3:32 PM)
+Todd: "cut: She has kept it there." Now "Her hair was the length it was the day we married, in 2007."
+
+### Ch 22: X's hair (December 10, 2026, 3:31 PM)
+Todd: "deepen and reword", then "1". "Her hair was the length it was in 2007. I do not know how she does that." now "Her hair was the length it was the day we married, in 2007. She has kept it there." (Married five years, lawyers in 2012, so the wedding is 2007.)
+
+### Ch 22: Abby's party (December 10, 2026, 3:29 PM)
+Todd: "deepen and reword", then "2". "“I do not know,” I said. “I have not been to one.”" now "“I have never been to one,” I said."
+
+### Ch 21: the bed (December 10, 2026, 3:27 PM)
+Todd: "deepen and reword", then "1". "“I do not know what to do about the bed,” he said after a while." now "“I have not decided about the bed,” he said after a while." (Sets up "I have decided about the bed" at the end of ch 21.)
+
+### chapter-20-cal.md: phone in hand (December 10, 2026, 3:25 PM)
+Todd: "I don't remember taking". "I do not know when I had taken it out." now "I do not remember taking it out." (Cal does not use contractions, so "don't" became "do not".)
+
+### Ch 19: cut "have" (December 10, 2026, 3:23 PM)
+Todd: "cut". "“I have never paid attention.”" now "“I never paid attention.”"
+
+### Ch 19: naming the stars (December 10, 2026, 3:22 PM)
+Todd: "Cal could tease him by saying weird names. Maybe truck dog", then "1". Stargazing: "“I do not know,” Cal said. / “I do not know that one either.” / Owen thought about it. “You don't know any of them.”" now "“Truck Dog,” Cal said. / “Which one's that?” / “Pancake.” / Owen looked at him. “You're making them up.”" "I have never paid attention." kept.
+
+### Ch 16: "strike" to "give up" (December 10, 2026, 3:19 PM)
+Todd: "strike is odd", then "1". "I am not ready to strike line seven." now "I am not ready to give up line seven."
+
+### Ch 16: line seven at the fence (December 10, 2026, 3:18 PM)
+Todd: "deepen and reword", then "1". "“The clock can go. I do not know yet about line seven.”" now "“The clock can go. I am not ready to strike line seven.”" (Jo's "Until then it stays on." still answers it.)
+
+### Ch 16: fence, counting cut (December 10, 2026, 3:15 PM)
+Todd: "cut". "I counted the dogs. I did not count the minutes." cut. Now "We stood at the fence a long time. Each time one of the big dogs came down the wire…"
+
+### Ch 16: fence paragraphs merged (December 10, 2026, 3:14 PM)
+Todd: "cut and merge this line with the paragraph below". "We stood at the fence a long time. I counted the dogs. I did not count the minutes." now opens the next paragraph ("Each time one of the big dogs came down the wire…").
+
+### Ch 16: at the dog park fence (December 10, 2026, 3:13 PM)
+Todd: "deepen and reword", then "2". "We stood at the fence a long time. I do not know how long. I did not check." now "We stood at the fence a long time. I counted the dogs. I did not count the minutes." (Calls back to "The big side had eleven dogs in it. I counted.")
+
+### Ch 16: the zeppelin ride (December 10, 2026, 3:10 PM)
+Todd: "deepen and reword", then "1". "“I do not know. I answered email.”" now "“I never looked out the window. I answered email.”" (Sets up ch 19: "Cal wasn't looking out the window. He was looking at me.")
+
+### chapter-14-cal.md: Cal repeats "Thirty years" (December 10, 2026, 3:07 PM)
+Todd: "Thirty years". After Jo's "Thirty years," Cal's "Yes." is now "Thirty years."
+
+### chapter-14-cal.md: cut "I do not know." (December 10, 2026, 3:06 PM)
+Todd: "cut". "“I do not know. She was on the line at Libby's…" now starts "“She was on the line at Libby's…"
+
+### Ch 12: why it was easier (December 10, 2026, 3:05 PM)
+Todd: "deepen and reword", then "1". "It was easier with her there. I do not know why." now "It was easier with her there. She read that label in my mother's house and did not say a word about it." (Points back to ch 4, where Jo reads the Mother's Day box label and keeps her eyes on the boxes.)
+
+### Ch 10: who packed it (December 10, 2026, 3:02 PM)
+Todd: "yes" (to varying the ch 5 echo; option 1 taken). "By who?" / "I do not know. It is on the counter in the morning." now "Rita. I asked her this week." (Rita is first named here now; ch 16 "Rita buys my food", ch 17 Jo meets her.)
+
+### Ch 5: who brings lunch (December 10, 2026, 3:01 PM)
+Todd: "deepen and reword". Picked 1: "I do not know. It is there." now "Janice's office. I have never asked who." (Ch 10 repeats the beat with "I do not know"; offered next.)
+
+### Ch 3: past the door (December 10, 2026, 2:58 PM)
+Todd typed it: "I do not know what I will do with the house." now "I have not thought past getting through the door." Then "done": Jo's "Decide when it's empty." now "Decide when it's done."
+
+### Ch 3: saver (December 10, 2026, 2:54 PM)
+Todd: "He couldn't know... How about something like: Not when I lived here." Picked 1: Cal's answer to "Was she a saver?" now "Not when I lived here."
+
+### Ch 3: cleared (December 10, 2026, 2:51 PM)
+Todd: "empty doesn't seem like the word a mover would use". Picked 1: Jo's "When do you want it empty?" now "When do you need it cleared?" (Her later "Decide when it's empty." unchanged.) Then Todd: "completed": Cal's "I want it empty before my daughter leaves" now "I want it completed before my daughter leaves". Then "cut: I want it completed": "Before my daughter leaves for college."
+
+### Ch 3: the garage (December 10, 2026, 2:49 PM)
+Todd: "deepen and reword". Picked 1: Cal's answer to "Is the garage full?" was "I do not know." now "My mother kept it locked." Jo's "He'd said that about the garage too." cut. (Plants the piano, ch 34.)
+
+### Ch 2: the alley (December 10, 2026, 2:45 PM)
+Todd: "deepen and reword". Picked 1: "I stood in the alley instead. I do not know for how long. I did not look." now "I stood in the alley instead, looking at the corner she had turned, until the cold came through my jacket."
+
+### Ch 2: "I have not asked her." (December 10, 2026, 2:31 PM)
+Todd: "deepen and reword" / "try again". Picked 1: Cal's answer to "What does she want to build?" was "I do not know." now "I have not asked her."
+
+### Ch 2: Nice things (December 10, 2026, 2:28 PM)
+Todd: "deepen and reword". Picked 2: "I do not know. They were chosen." now "Nice things. They were chosen."
+
+### Ch 36: "She never said." (December 10, 2026, 2:25 PM)
+Todd: "cut". "I do not know." cut from "I do not know. She never said. I never asked her." Then "cut: her": "She never said. I never asked."
+
+### Ch 34: afraid to ask her (December 10, 2026, 2:24 PM)
+Todd: "deepen and reword". Picked 1: Cal to Vili, "I do not know." now "I am afraid to ask her."
+
+### Ch 32: that word (December 10, 2026, 2:22 PM)
+Todd: "deepen and reword". Picked 1: "I do not know that love is the right word," now "I did not use that word with any of them," I said.
+
+### Ch 30: Abby writes it down (December 10, 2026, 2:17 PM)
+Todd: "Have her write it down". Picked 1: after "She didn't write down the potato chips." added "She found a pen and wrote *potato chips on top* at the bottom of the tuna card, under her grandmother's blue ballpoint. Now the card had both their hands on it." Then fixed (Cal's 2 is on the card; the pot roast note later is her second): "...under her grandmother's blue ballpoint and my 2." Then "cut": Abby's "She didn't write down the potato chips." gone; the paragraph opens "She found a pen".
+
+### Ch 30: the tuna one (December 10, 2026, 2:14 PM)
+Todd: "deepen and reword"; cafeteria and card options rejected. Picked: "I do not know what was wrong with the tuna one." now "I do not remember her ever making it for me." Then "cut: one": "The tuna." (Abby's potato chips then show Grandma made it for her.)
+
+### Ch 26: kiss at the hood (December 10, 2026, 2:11 PM)
+Todd: "cut". "I do not know what time it was when she stopped." gone.
+
+### Ch 24: the last wrap goes blue (December 10, 2026, 1:57 PM)
+Todd: "he should change his mind and say blue on the last one. Jo should ask are you sure... it would be a lie to take one now." Picked 1. Now: "Everything went blue until the last wrap." / "Green," I said. Then, "Blue." / Jo looked up from the clipboard. "You sure?" / "I think so." / "She kept them until I came. I never came. Taking one home now would be a lie." / "Jo wrote it down." No later chapter mentions a kept box.
+
+### Ch 24: the end piece (December 10, 2026, 12:29 PM)
+Todd: "deepen and reword". Picked 1: "I did not know which piece she liked." now "Maybe the end was the piece she wanted, and she gave it to me." (Sets up the shoeboxes.)
+
+### Ch 22: She watched (December 10, 2026, 12:27 PM)
+Todd: "deepen and reword". Picked 2: "I did not know she did it." now "My daughter does it too. Nobody taught her. She watched."
+
+### Ch 22: Kevin's in mine as Kevin (December 10, 2026, 12:24 PM)
+Todd: "deepen and reword". Picked 1: "I did not know what she had filed it under." now "She did not say I was wrong. She told me what she did and let me hear the difference."
+
+### Ch 22: nothing to turn down but me (December 10, 2026, 12:22 PM)
+Todd: "deepen and reword". Picked 1: "I did not know what I would do if she said no. I had planned the sentence and not what came after it." now "Without the ifs, I had given her nothing to turn down but me."
+
+### Ch 22: care (December 10, 2026, 12:19 PM)
+Todd: "care". "I did not know what time it was." now "I did not care what time it was." Then "cut": "My watch was face down on the desk where I had put it. I did not reach for it." gone.
+
+### Rule: no "had" unless needed (December 10, 2026, 12:18 PM)
+Todd: "Notice you included two uses of had. Add a rule to avoid had unless necessary." Added to standing.md.
+
+### Ch 20: who I wanted to be (December 10, 2026, 12:16 PM)
+Todd: "deepen reword". Picked 1: "I did not know what to make of that either." now "I had a list of who I wanted. I had never asked who I wanted to be." Then Todd: "made": "I made a list of who I wanted." Then "cut: had": "I never asked who I wanted to be."
+
+### Ch 20: undertaker (December 10, 2026, 12:14 PM)
+Todd: "undertaker". Dawn: "I'm a matchmaker, Cal, not your undertaker." (was "bouncer")
+
+### Ch 20: "end" for "close" (December 10, 2026, 12:12 PM)
+Todd: "closes kind of comes out the blue here." Picked 1: Cal "I do not want this one to end. You are the one who ends them for me." Dawn "Ends them," she said. (was "Closes things")
+
+### Ch 20: call to Dawn (December 10, 2026, 12:10 PM)
+Todd: "deepen and reword". Picked 1: Cal's "I did not know." now "I do not want this one to close." before "You are the one who closes things for me."
+
+### Ch 20: built or I pay (December 10, 2026, 12:07 PM)
+Todd: "deepen and reword". Picked 1: "I did not know where to put that in a meeting." now "Eight of them were sitting at the table." (Plants ch 34's "everything that had ever held me up, I built or I paid.")
+
+### Ch 18: waking at her house (December 10, 2026, 12:04 PM)
+Todd: "deepen and reword". Picked 2: "For about four seconds I did not know whose ceiling it was. Then I knew." now "For a second the ceiling was a stranger's. Then I remembered whose it was, and I did not want to get up."
+
+### Ch 18: the wink (December 10, 2026, 12:01 PM)
+Todd: "deepen and reword". Picked 1: "I did not know what to do with my face." now "That morning I bought a company with a steady pulse. I did not have one now."
+
+### Ch 16: the zeppelin laugh (December 10, 2026, 12:00 PM)
+Todd: "deepen and reword". Picked 1: "I wanted to do it again. I did not know how I had done it." now "I had told her the truth about my life, and she thought it was funny. So did I, a little, for the first time."
+
+### Ch 14: the twelve inches (December 10, 2026, 11:58 AM)
+Echo fix, Todd picked 1: knee paragraph's "I did not move." now "I left the twelve inches to her." (Shoe paragraph keeps "I did not move.")
+
+### Ch 14: waiting on the bench (December 10, 2026, 11:57 AM)
+Todd: "deepen and reword" / "yes to both". Picked 1: "I did not know whether she would come." now "She had not answered my message. I watched the kitchen door." Echo "I did not move." (shoe paragraph and knee paragraph) proposed next.
+
+### Ch 14: eighteen inches (December 10, 2026, 11:55 AM)
+Todd: "deepen and reword". Picked 1: "I did not know whether she had noticed how close she was. I did not move, in case she had not." now "If she had noticed how close she was, she was letting it stay that way. I did not move."
+
+### Ch 14: Abby can tell (December 10, 2026, 11:52 AM)
+Todd: "deepen and reword"; pride rejected ("a minor thing to have pride about"). Picked 1: "I did not know what she could tell from four words." now "If Abby could tell my words from Janice's, she had been reading Janice's for a long time." The rest of the paragraph stays. Plants ch 22 ("Janice crosses her sevens").
+
+### Ch 12: at the elevator (December 10, 2026, 10:37 AM)
+Todd: "deepen and reword". Picked 2: "I did not know what I was allowed to do with my hands now, so I kept them at my sides." now "I wanted to reach for her. I had just given her every reason to step away." ("hands at my sides" was also in ch 4, 8, 10.)
+
+### Ch 11: "She never told me." (December 10, 2026, 10:36 AM)
+Todd: "deepen and reword" at Cal's "I did not know about the others." Picked 1: "“She never told me.” He said it to the door, not to me." (First crack in ch 4's "My mother did not hide things"; ends at the piano, ch 34.)
+
+### Ch 10: the bread (December 10, 2026, 10:34 AM)
+Todd: "reword". Picked 1: "I did not know where the bread was kept in my own kitchen. I would look on Friday night." now "I would find the bread on Friday night. I wanted her to check my sandwich and find nothing wrong." (Sets up ch 15, Jo checking the bread.)
+
+### Ch 10: "four things" paragraph cut (December 10, 2026, 10:32 AM)
+Todd: "I don't see what this adds" / "yes". Cut: "I had said four things to her that morning. The last one was a count of lunches. I did not know which of the four she was writing down." Her minute of writing on the clipboard carries it.
+
+### Ch 10: hand coming up (December 10, 2026, 10:29 AM)
+Todd: "reword" at "I did not know whether I was allowed." Picked 1: "I wanted to check her the same way. My hand was already coming up."
+
+### Ch 2: happy he made her laugh (December 10, 2026, 10:26 AM)
+Todd: "change the sense of this to that he was happy he could make her laugh." Picked 3. "I went back over the sentence and could not find the joke in it. I wanted her to do it again. I did not know what caused it, so I had no way to repeat it." now "People nod at my numbers. She had laughed at one. I wanted to hear that laugh again."
+
+### Ch 2: watch port line cut (December 10, 2026, 10:23 AM)
+Todd: "cut". "I did not know where the port was." gone; the paragraph ends "I had never charged it."
+
+### Ch 30: "I had not known" cut (December 10, 2026, 10:19 AM)
+Todd: "cut the I didn't know, it's used too often and makes him sound autistic." Now: "Dawn laughed at that, once, low." Rule added to standing.md. 88 more in Cal's chapters, listed in `claude/did-not-know-list-2026-12-10.md`. Todd: "no, i'll do it."
+
+### Rock tumbler gone from the book (December 10, 2026, 10:16 AM)
+Todd, at ch 30: "This is no longer true." / "the rock tumbler is old." Cut from ch 30 ("I told her about the jar of coins on our refrigerator...") and ch 34 ("She bought me materials for all my projects without asking why. She bought my daughter a piano..."). Notes brought up to date: standing.md (book fact), character-sheet.md, book-plan.md (ch 27 summaries), proposals-ch27-sea-glass-source.md.
+
+### Ch 30: "never asked how it ended" (December 10, 2026, 10:10 AM)
+Todd: "had check this." Second "had" dropped: "I had said yes to it eleven times before. I never asked how it ended."
+
+### "had" pass, all chapters (December 10, 2026, 10:05 AM; DONE)
+Todd: "Do all the chapters." 87 more edits in Cal's chapters 2 to 38 (ch 30 was already done), in the files, Vellum and the doc. Jo's chapters and the epilogue were checked and left alone: they run 5 to 16 "had" per 1,000 words and nearly all are needed. Nine "had had" lines are gone (ch 12, 14, 16, 20, 22 twice, 32, 34, 38). Full list in `claude/had-pass-2026-12-10.md`.
+
 ### Rule: the fact gate (December 9, 2026, 8:58 PM)
 Todd: options keep being facts that do not deepen story or character. The old rules (Nov 13, Nov 18) are now a gate at the top of standing.md: before any option, state what it does to the other person or what feeling it shows; a fact-only option is cut.
+
+### "had" pass, ch 30 (December 10, 2026, 9:58 AM; DONE)
+Todd: thin the past perfect in Cal's chapters without messing up the text, and show the changes. Ch 30: 44 edits, 140 "had" to 81. List in `claude/had-pass-ch30.md`. Next: the other even chapters, one at a time.
 
 ### Ch 30 "I did not." (December 10, 2026, 9:46 AM; DONE)
 Todd cut "save them" from "I did not save them." Applied to the chapter file, Vellum and the doc.

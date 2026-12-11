@@ -34,7 +34,7 @@ The driver checked me before he checked his phone. He had driven for my account 
 
 “That's all it says, ma'am.”
 
-I knew what the usual was. It was the car that waited at a woman's curb when I had her on my calendar for a Saturday. It had waited at eleven curbs before hers. I had never had to order it. I wanted it gone from her curb before she asked me anything else about it.
+I knew what the usual was. It was the car that waited at a woman's curb when I had her on my calendar for a Saturday. It had waited at eleven curbs before hers. I never had to order it. I wanted it gone from her curb before she asked me anything else about it.
 
 Jo was looking at my face. She looked at it for about as long as she looks at a staircase before she puts a crew on it.
 
@@ -54,7 +54,7 @@ She unfolded her arms, went down the walk to the driver and took a twenty out of
 
 He looked at me. I said nothing. He took the twenty, shut the door he had been holding and drove away.
 
-He had looked at me because I was the account. It was her curb. I had my hands in my pockets so that I would not wave him off myself.
+He looked at me because I was the account. It was her curb. I had my hands in my pockets so that I would not wave him off myself.
 
 She came back up the walk and stopped in front of me.
 
@@ -150,9 +150,9 @@ When the big hangar at Moffett came up on the left, she pointed at it with two f
 
 She turned her head. “What was it like?”
 
-“I do not know. I answered email.”
+“I never looked out the window. I answered email.”
 
-She laughed with her whole body, both hands on the wheel. She was still laughing when she took the exit for 85. I wanted to do it again. I did not know how I had done it.
+She laughed with her whole body, both hands on the wheel. She was still laughing when she took the exit for 85. I had told her the truth about my life, and she thought it was funny. So did I, a little, for the first time.
 
 I wanted to buy her a ride. Nobody flies one here now, so I could not. She had not asked me to.
 
@@ -270,7 +270,7 @@ She looked at me for a second. Then she slid the twenties across. When the boy a
 
 She picked up the bag with the sandwiches in it. I held the door.
 
-My ears were hot all the way out to the truck. The boy at the register had watched her pay for my lunch and had thought nothing of it.
+My ears were hot all the way out to the truck. The boy at the register watched her pay for my lunch and thought nothing of it.
 
 She did not turn back toward 17. She kept going east and turned off Summit Road. Half a mile on she took a narrower road that climbed through the trees.
 
@@ -416,9 +416,7 @@ She keeps a truck door between herself and every dog she meets. On the mountain 
 
 “He was before the rule.”
 
-We stood at the fence a long time. I do not know how long. I did not check.
-
-Each time one of the big dogs came down the wire, her hand closed on mine. When it had gone by, her hand opened again. She did not step back from the fence. I would have stood there until dark if she had wanted to.
+We stood at the fence a long time. Each time one of the big dogs came down the wire, her hand closed on mine. When it had gone by, her hand opened again. She did not step back from the fence. I would have stood there until dark if she had wanted to.
 
 “What's seven?” she said.
 
@@ -454,7 +452,7 @@ She smiled at me, tilting her head the way she does when a client swears a box i
 
 “Isn't that the same clock you marked blue?”
 
-“It is.” I watched the gray dog take its ball back up the fence. “The clock can go. I do not know yet about line seven.”
+“It is.” I watched the gray dog take its ball back up the fence. “The clock can go. I am not ready to give up line seven.”
 
 “Until then it stays on.”
 

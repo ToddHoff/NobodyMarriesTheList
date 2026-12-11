@@ -282,7 +282,7 @@ Cal looked at the left column first.
 
 “And the others?”
 
-“I did not know about the others.”
+“She never told me.” He said it to the door, not to me.
 
 He put a finger on the line that said ABBY 3 and went up them one at a time.
 

@@ -14,7 +14,7 @@ Approve?
 
 I opened it and read the whole message, which I do not usually do.
 
-At 7:30 I had given Janice eleven minutes on the day, with times. I had told her about the labels, Pancake and the half sandwich. I had told her that he has never said why he leans on people.
+At 7:30 I had given Janice eleven minutes on the day, with times. I told her about the labels, Pancake and the half sandwich. I told her that he has never said why he leans on people.
 
 Janice had an answer for that. It was in the draft, after a semicolon. *He leans on the people he intends to keep.*
 
@@ -24,7 +24,7 @@ I tested Janice's sentence. At lunch I had told Jo what Pancake does and that I 
 
 “Approve,” I said. It went at 9:14.
 
-I had not told Janice about my thumb. Jo had wrapped it in green tape and kept hold of my wrist afterward. She had looked at my forearm for six seconds. I had seen her look. I could still feel where her hand had been, rough across the middle. I left all of that out of the eleven minutes. Everything I tell Janice comes back to me better written. I did not want that part improved.
+I had not told Janice about my thumb. Jo wrapped it in green tape and kept hold of my wrist afterward. She looked at my forearm for six seconds. I saw her look. I could still feel where her hand had been, rough across the middle. I left all of that out of the eleven minutes. Everything I tell Janice comes back to me better written. I did not want that part improved.
 
 Her answer came at 9:21.
 
@@ -32,13 +32,13 @@ Her answer came at 9:21.
 
 “Janice has signed off,” Remy said. “Draft a reply?”
 
-I had already sent one. I typed it with my thumbs in nine seconds, including the one word I have been told not to use.
+I had already sent one. I typed it with my thumbs in nine seconds, including the one word I was told not to use.
 
 She did not answer it. For eleven minutes I looked at the phone, while my watch reported twice.
 
-I read her five words as a spec. There was a day and an item. There was no end time. On the bench she had told me I was done at eleven. I had stayed until the door came down on the truck. Her crew eats at eleven. If I brought a lunch, I would be there at eleven to eat it. She was telling me to stay. I looked for another reading and did not find one.
+I read her five words as a spec. There was a day and an item. There was no end time. On the bench she had told me I was done at eleven. I stayed until the door came down on the truck. Her crew eats at eleven. If I brought a lunch, I would be there at eleven to eat it. She was telling me to stay. I looked for another reading and did not find one.
 
-My own four words were harder to account for. I had kept her count since the bar without being asked. At 9:21 I had meant her to see that I kept it.
+My own four words were harder to account for. I had kept her count since the bar without being asked. At 9:21 I meant her to see that I kept it.
 
 Then Remy had something else.
 
@@ -52,7 +52,7 @@ Start the usual plan?
 
 “Yes,” I said.
 
-I did not open it. I have said yes to that plan eleven times.
+I did not open it. I said yes to that plan eleven times.
 
 “Started. Three items scheduled.”
 
@@ -244,7 +244,7 @@ Jo looked at me. I went to the middle of the ramp and took hold there.
 
 “Not there,” she said. “That's not how you carry one. You take an end. Palms up.”
 
-I took one end and she took the other. It was heavier than its dimensions suggested. I have lifted more than that in a gym four mornings a week for ten years. I have never had to walk anywhere with it.
+I took one end and she took the other. It was heavier than its dimensions suggested. I have lifted more than that in a gym four mornings a week for ten years. I never had to walk anywhere with it.
 
 “On three,” she said. “I say three. You don't.”
 
@@ -262,11 +262,11 @@ The old man had watched the whole thing.
 
 “Hm,” he said, and went back to the tide book.
 
-I have presented to sovereign wealth funds. I could not have told you how that had gone.
+I present to sovereign wealth funds. I could not have told you how that had gone.
 
 “That's my father,” Jo said. “That was friendly.”
 
-The big man from Saturday had come out of the warehouse with a hand truck. That was Vili. He was looking at the empty wrapper on the dock.
+The big man from Saturday came out of the warehouse with a hand truck. That was Vili. He was looking at the empty wrapper on the dock.
 
 “He brought lunch?”
 
@@ -288,7 +288,7 @@ Vili gave her a look I knew from my own board.
 
 He went, taking his time.
 
-I had brought one sandwich into a yard where seven people worked. I had not thought about the other six until Vili said the number. I had been thinking about the half I owed, and about her. I had not gotten any further than that. Vili had. He wanted to know what I was doing in her yard on a Tuesday. The wrapper was all he had to go on.
+I had brought one sandwich into a yard where seven people worked. I did not think about the other six until Vili said the number. I had been thinking about the half I owed, and about her. I had not gotten any further than that. Vili had. He wanted to know what I was doing in her yard on a Tuesday. The wrapper was all he had to go on.
 
 She walked me toward my car and stopped short, at the fender of the white truck.
 

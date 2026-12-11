@@ -2,15 +2,15 @@
 
 **Cal**
 
-Abby's car came up my drive at 4:58 on Friday afternoon, two minutes before she had said. I had the oven on at 350 and my mother's tin open on the counter.
+Abby's car came up my drive at 4:58 on Friday afternoon, two minutes before she said. I had the oven on at 350 and my mother's tin open on the counter.
 
 She came in through the front hall with one bag on her shoulder and stopped at the table by the door.
 
-Since she was four there has been something on that table the night before anything of hers. A birthday. A recital. It was a box, wrapped better than anything else in the house, with a card on top in an envelope with her name on it. It was there when she came in. I had not put it there. I had walked past it on my way to wherever I was going.
+Since she was four there has been something on that table the night before anything of hers. A birthday. A recital. It was a box, wrapped better than anything else in the house, with a card on top in an envelope with her name on it. It was there when she came in. I did not put it there. I walked past it on my way to wherever I was going.
 
 The table had nothing on it.
 
-Janice was working out her three weeks. Since the seventh she had done everything I asked her to do. She had done it well. She had done nothing I did not ask. I had not asked her for this. I had not known until I saw Abby look at the table that there was anything to ask.
+Janice was working out her three weeks. Since the seventh she had done everything I asked her to do. She did it well. She did nothing I did not ask. I did not ask her for this. I did not know until I saw Abby look at the table that there was anything to ask.
 
 Abby put her bag down on it.
 
@@ -18,7 +18,7 @@ Abby put her bag down on it.
 
 “It is chicken and rice. It has been in for forty minutes.”
 
-She went past me into the kitchen and looked at the card propped against the tin. It was in my mother's blue ballpoint, CHICKEN AND RICE across the top, 350 for an hour and a quarter, covered. In the corner my mother had written how many it served. She had put a line through the 2 and written a 1 beside it. I had put a line through her 1 and written a 2 beside that.
+She went past me into the kitchen and looked at the card propped against the tin. It was in my mother's blue ballpoint, CHICKEN AND RICE across the top, 350 for an hour and a quarter, covered. In the corner my mother had written how many it served. She put a line through the 2 and wrote a 1 beside it. I put a line through her 1 and wrote a 2 beside that.
 
 Abby looked at the corner for eleven seconds.
 
@@ -34,7 +34,7 @@ I hoped she would have a chance to find out.
 
 ***
 
-At an hour and a quarter the foil came off. The top was white and the rice on it was hard. Under it the bottom had stuck to the pan, brown going black at the corners. The card said to cook it until the rice was done. It did not say how my mother had known.
+At an hour and a quarter the foil came off. The top was white and the rice on it was hard. Under it the bottom had stuck to the pan, brown going black at the corners. The card said to cook it until the rice was done. It did not say how my mother knew.
 
 I put it on two plates at the counter. Abby took the corner piece before I could give it to her.
 
@@ -51,13 +51,13 @@ Monday 8:00 AM without your markup.
 Accept?
 ```
 
-Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened the quarter's numbers. Renewals in Europe were down four points, and the reason was in the second column. It was a price I had approved in June, one of forty-some things that day, set for the wrong country.
+Our general counsel does not ask for Sundays unless a number has moved. Only one number could have moved since Thursday. I opened the quarter's numbers. Renewals in Europe were down four points, and the reason was in the second column. It was a price I approved in June, one of forty-some things that day, set for the wrong country.
 
 I typed four lines. *Roll the price back tonight. Credit every account that paid it, before they ask. Put it on page one of the pre-read with my name on it. No meeting.* Remy sent it to four people. The first answer came in under a minute. *Done.*
 
 On Monday eight people would read that the mistake was mine and that it had been fixed. I put the phone face down beside the plate.
 
-Abby had watched me do it. “Was that bad?” she said.
+Abby watched me do it. “Was that bad?” she said.
 
 “It was nineteen million dollars.”
 
@@ -75,13 +75,13 @@ Then she got down off the stool and took the tin. She went through the cards wit
 
 “Which ones were bad?”
 
-“The meat loaf, the first time. It was raw in the middle. The tuna one. I do not know what was wrong with the tuna one.”
+“The meat loaf, the first time. It was raw in the middle. The tuna. I do not remember her ever making it for me.”
 
 “Grandma used potato chips on the top.”
 
 “The card does not say potato chips.”
 
-“She didn't write down the potato chips.” She put the cards back in the tin.
+She found a pen and wrote *potato chips on top* at the bottom of the tuna card, under her grandmother's blue ballpoint and my 2. She put the cards back in the tin.
 
 She sat back down and ate the last of the corner piece.
 
@@ -119,11 +119,11 @@ She looked at the card propped against the tin. CHICKEN AND RICE, in her grandmo
 
 I did not have an answer for her.
 
-From the outside it was the same. My mother had not asked me to. Jo had not asked me to. Both times I knew the balance to the cent. Neither woman knew I knew.
+From the outside it was the same. My mother did not ask me to. Jo did not ask me to. Both times I knew the balance to the cent. Neither woman knew I knew.
 
-I thought it was not the same. In 2012 I paid off my mother's house between two meetings and did not think about it again. With Jo I had thought about nothing else for a week. I had not been there for one line on my daughter's side of that door. I wanted Jo to have her days off while Owen was nine. For Jo I did not let Remy pick. For my mother I had approved a standing order of gifts in 2014 and never read what it sent her.
+I thought it was not the same. In 2012 I paid off my mother's house between two meetings and did not think about it again. With Jo I had thought about nothing else for a week. I was not there for one line on my daughter's side of that door. I wanted Jo to have her days off while Owen was nine. For Jo I did not let Remy pick. For my mother I approved a standing order of gifts in 2014 and never read what it sent her.
 
-I looked for a way to say that to Abby. Every way I found came out as *this time I meant it.* That is what a man says about the twelfth one. Abby had sat at the end of the table for the other eleven.
+I looked for a way to say that to Abby. Every way I found came out as *this time I meant it.* That is what a man says about the twelfth woman. Abby sat at the end of the table for the other eleven.
 
 Abby got up. She took the tin and went through it again and pulled one card and put it on the counter in front of me.
 
@@ -133,7 +133,7 @@ POT ROAST. Four hours. In the corner, a 2 with a line through it and a 1.
 
 She put her plate in the sink and ran water into the pan. At the bottom of the stairs she stopped. “The chicken was good, Dad.” Then she went upstairs. I heard her door, and then music, low, through the ceiling.
 
-I sat at the counter with the card. She had not said she would be here for dinner tomorrow.
+I sat at the counter with the card. She did not say she would be here for dinner tomorrow.
 
 ***
 
@@ -147,7 +147,7 @@ The first thing I wrote was *Abby, I am so proud of the young woman you have bec
 
 I read it back and heard it. It was the voice I use from a stage, the one Jo can hear me switch to. It was a sentence anyone could have written to any girl on any Tuesday in August. Janice would have written it better. I tore the card in half.
 
-The second card had facts on it. The bed in her room is a twin extra-long, eighty inches. The walk from her hall to the architecture building is eleven minutes. I had looked them up. I read it back. It was a schedule. I tore that one too.
+The second card had facts on it. The bed in her room is a twin extra-long, eighty inches. The walk from her hall to the architecture building is eleven minutes. I looked them up. I read it back. It was a schedule. I tore that one too.
 
 The third card said *Abby. Call me when you want to. I will answer it myself. Dad.*
 
@@ -155,13 +155,13 @@ I read it four times. I did not tear it.
 
 I put it in the envelope and wrote ABBY on the front.
 
-Before the three letters in July, the last envelope I had addressed myself went to the school district office in Sunnyvale, in June of 2020.
+Before the three letters in July, the last envelope I addressed myself went to the school district office in Sunnyvale, in June of 2020.
 
 I put this one on the table in the front hall. It looked small on there. I left it.
 
 ***
 
-At 5:00 on Saturday morning Pancake and I walked down to the gate. There was no moon. He took six minutes at the post. I stood beside him in the dark and did not open her thread. I had not sent her anything since the pads. On Wednesday afternoon at 4:25 she had not answered me in my own office, in front of sixty desks. I had nothing to send her that was right.
+At 5:00 on Saturday morning Pancake and I walked down to the gate. There was no moon. He took six minutes at the post. I stood beside him in the dark and did not open her thread. I had not sent her anything since the pads. On Wednesday afternoon at 4:25 she did not answer me in my own office, in front of sixty desks. I had nothing to send her that was right.
 
 On the way back Pancake stopped at the bottom of the steps and looked up them. I carried him up the last three. He put his chin on my shoulder.
 
@@ -213,13 +213,9 @@ I watched her. I have sat across a table from a great many people who did not wa
 
 Jo did not look at me once. Twice she started to. The first time was over a hatbox, at 7:52. She turned her head toward me with a breath already in and her mouth open on the first word. Then she turned it the rest of the way, to Vili, and said “Vili.” The second time was at 8:30, in the hall, with nobody between us. She stopped with the breath in. Then she let it out through her nose and went back into the bedroom.
 
-On Skyline in the dark, after the rock, she had taken a breath like that four times before Saratoga Gap. Nothing had come after any of them.
+On Skyline in the dark, after the rock, she had taken a breath like that four times before Saratoga Gap. Nothing came after any of them.
 
 She did not trust her next word. I have seen founders at the end of a down round look like that, with the term sheet in front of them. Every one of them was afraid of what came out of his own mouth.
-
-I did not know what the word was.
-
-I stood in the hall with my hands in my pockets so that I would not take my phone out.
 
 ***
 
@@ -239,17 +235,17 @@ He came down the hall with a hammer and a flat screwdriver. He looked at the hin
 
 He set the screwdriver under the head of the bottom pin and tapped it up. It did not move. He tapped harder. When the paint cracked around the knuckle in a ring, the pin came up an inch. He pulled it with his fingers. He did the middle one. Jo put her shoulder to the door on the handle side and held it. Vili did the top one last, with her holding the weight. Her forearm went hard from the wrist to the elbow. I watched it the whole time Vili worked the top pin. I wanted to put my hand on it.
 
-In June I had put green on this door. This was the ninth Saturday of ten.
+In June I put green on this door. This was the ninth Saturday of ten.
 
-They walked the door out of its frame and stood it against the hall wall. My mother's robe swung on the hook on the back. Above everybody's head was the strip of green tape I had torn in June.
+They walked the door out of its frame and stood it against the hall wall. My mother's robe swung on the hook on the back. Above everybody's head was the strip of green tape I tore in June.
 
 Jo put her hand in the robe's left pocket and took out the tissue. She put it back. She put her hand in the right pocket and took out the pen, my mother's blue ballpoint. She looked at it. She put it back in the pocket.
 
 She left the robe on the door with the pen in it.
 
-She and Vili wrapped the door in two pads, with the robe under them, and taped the pads at the top and the bottom and twice in the middle. She took the low end. The hall is thirty-six inches wide. I put my back flat against the wall so they could get the door past me. Jo went by close enough that I could smell the tape and her sunscreen. In June she had kissed me at that door, with her son thirty feet away. She did not look at me going past. They walked it out to the truck and up the ramp, where Manny strapped it to the wall in the green section, standing up.
+She and Vili wrapped the door in two pads, with the robe under them, and taped the pads at the top and the bottom and twice in the middle. She took the low end. The hall is thirty-six inches wide. I put my back flat against the wall so they could get the door past me. Jo went by close enough that I could smell the tape and her sunscreen. In June she kissed me at that door, with her son thirty feet away. She did not look at me going past. They walked it out to the truck and up the ramp, where Manny strapped it to the wall in the green section, standing up.
 
-Nobody asked me. Nobody had to. It was mine, so it went where I had said. The only person she had needed to tell was Vili.
+Nobody asked me. Nobody had to. It was mine, so it went where I said. The only person she needed to tell was Vili.
 
 ***
 
@@ -265,7 +261,7 @@ She had not said anything. She was sitting on the tailgate eating hers, looking 
 
 I opened it. It was turkey, on the bread she buys, buttered to the edge on both slices. The tomato was in the middle where it could not get to the bread.
 
-She had made it last night at her counter.
+She made it last night at her counter.
 
 I ate it on the bench in the atrium. I ate the whole sandwich. It was the best thing I had eaten since Wednesday.
 
@@ -305,13 +301,13 @@ She was looking at the door against the wall, in its pads.
 
 “It is the bathroom door from Grandma's.”
 
-She did not go to it. She stood with her bag still on her shoulder. In July, in that hall, she had hung the robe back over the lines so that nobody would see them. Three weeks ago I had asked to do hers. She had not answered. She was not going to ask me now.
+She did not go to it. She stood with her bag still on her shoulder. In July, in that hall, she hung the robe back over the lines so that nobody would see them. Three weeks ago I asked to do hers. She did not answer. She was not going to ask me now.
 
 I put the towel down. I took hold of the top pad and pulled. The tape came away in a long strip. The pad fell open. The robe was blue in the hall light, on its brass hook. I put my hand in the right pocket and took out the pen. My mother had always kept it there.
 
-The lines went up the right side in my mother's blue ballpoint, ABBY 3 to ABBY 14. Mine went up the left, CALVIN 4 to CALVIN 12. On her side, half an inch over her nine, in Jo's carpenter's pencil, OWEN 9. I had drawn that one in June, along the edge of Jo's hand on her son's head.
+The lines went up the right side in my mother's blue ballpoint, ABBY 3 to ABBY 14. Mine went up the left, CALVIN 4 to CALVIN 12. On her side, half an inch over her nine, in Jo's carpenter's pencil, OWEN 9. I drew that one in June, along the edge of Jo's hand on her son's head.
 
-I stood the door up off the wall and held it plumb with my knee. It had hung an inch off my mother's floor. On mine every line on it was an inch lower than it had been in her hall.
+I stood the door up off the wall and held it with my knee. It had hung an inch off my mother's floor. On mine every line on it was an inch lower than it had been in her hall.
 
 I did not ask again. I held my hand out flat, at about the height of her head, and waited.
 
@@ -341,17 +337,17 @@ The pot roast came out at 7:30. It fell apart when I put the fork in it. Abby ha
 
 ***
 
-At 10:48 that night I took the 2012 shoebox down from the shelf in my study, where I had put all fourteen shoeboxes in July.
+At 10:48 that night I took the 2012 shoebox down from the shelf in my study, where I put all fourteen shoeboxes in July.
 
-Abby had gone up at 10:30. Before that she and I had stood at the counter and eaten what was left of the pot roast cold, out of the pan, with two forks. I was still full. I could not remember the last time I had eaten anything out of a pan. Pancake was snoring under the desk. Abby had sneaked him the last piece when she thought I was not looking.
+Abby had gone up at 10:30. Before that she and I stood at the counter and ate what was left of the pot roast cold, out of the pan, with two forks. I was still full. I could not remember the last time I had eaten anything out of a pan. Abby sneaked Pancake the last piece when she thought I was not looking. Now he was snoring under the desk.
 
 I opened November 2012. Thirty twenties, a ten and two ones. *Calvin, house.*
 
-On the slab in my mother's hall I had called her stubborn. I had looked at a hundred and fifty-six envelopes and seen ninety-five thousand dollars earning nothing on a shelf. Jo had looked at the same boxes and known what they were before I opened the first one. I had watched her decide not to tell me.
+On the slab in my mother's hall I had called her stubborn. I looked at a hundred and fifty-six envelopes and saw ninety-five thousand dollars earning nothing on a shelf. Jo looked at the same boxes and knew what they were before I opened the first one. I watched her decide not to tell me.
 
 I read the front of November again. It did not say savings. It said my name.
 
-I did not know why. My mother had made that payment every month I could remember. Most people would have been glad to stop. At dinner Abby had told me my mother was looking forward to telling me no. I filed it where I would have filed it for a board. Pride. A habit she could not break. Pride does not last thirteen years and a hundred and fifty-six envelopes. A habit does not write your son's name on the front. I did not have a reading for it. I had the shoebox in my lap.
+I did not know why. My mother had made that payment every month. Most people would have been glad to stop. At dinner Abby told me my mother was looking forward to telling me no. I filed it where I would have filed it for a board. Pride. A habit she could not break. Pride does not last thirteen years and a hundred and fifty-six envelopes. A habit does not write your son's name on the front. I did not have a reading for it. I had the shoebox in my lap.
 
 Line seven was *Comfortable being looked after.*
 
@@ -361,9 +357,9 @@ I had read the line a hundred times since. I read it again. Thirty-four boxes, a
 
 In April a machine had told me what I wanted: a woman who would use what I sent. Remy had known that about me. I had not.
 
-A woman who uses what I send does not need me to come. I could send it from the back of a car between two meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back.
+A woman who uses what I send does not need me to be there for her. I could send it from the back of a car between meetings. I could choose it, and know to the day when it would arrive. Nothing I sent could ask me anything back.
 
-The eleven had used what I sent. My mother had put hers in a closet with the tape on. Jo had walked to the elevator.
+The eleven used what I sent. My mother put hers in a closet with the tape on. Jo walked to the elevator.
 
 On Wednesday morning Jo would have called her bank and asked them to send the money back. I knew that the way I knew her loan number. They would have told her they could not. Somewhere a check for about forty-five hundred dollars was coming to her in the mail, in her name. I did not know what she would do with it. I did not think she would cash it.
 
@@ -395,25 +391,25 @@ learned from relationship 12:
 Save?
 ```
 
-It had twelve lines, one for each on the list Remy wrote in April. I read every one. It was right about all of them. It had her height from the bar to the quarter inch and had put a range around it. It had the Saturdays from my calendar.
+It had twelve lines, one for each on the list Remy wrote in April. I read every one. It was right about all of them. It had her height from the bar to the quarter inch and put a range around it. It had the Saturdays from my calendar.
 
 I read line twelve twice.
 
-It was a better description of Jo Silveira than I could have written. Remy had written it in under a second, to send to Dawn Pruitt so that she could find me a wife.
+It was a better description of Jo Silveira than I could have written. Remy wrote it in under a second, to send to Dawn Pruitt so that she could find me a wife.
 
-In April I had asked it who to love. It told me in nine seconds. I agreed with it.
+In April I asked it who to love. It told me in nine seconds. I agreed with it. The two lists did not describe the same woman. I agreed with both.
 
 I closed it. It asked whether I wanted to save the criteria. I did not.
 
 ***
 
-Line ten on that list was *Divorced.* Line ten on the April list was *Never married.* Jo had struck it in pencil at Carmel, on the log, after I told her about the counseling.
+Line ten on that list was *Divorced.* Line ten on the April list was *Never married.* Jo struck it in pencil at Carmel, on the log, after I told her about the counseling.
 
 I went into my phone and found X.
 
 I named her X in 2012 and never changed it. Under the name there is a field for notes. I had typed one note in it, in May of 2013, in the car outside a restaurant on University Avenue in Palo Alto. I had not opened it since. I knew what it said. I opened it.
 
-It was our first dinner without lawyers since she filed. Abby was at my mother's. Stephanie had picked the restaurant. It was loud. The bread came in a paper bag. I had one question. I asked it once the waiter had gone.
+It was our first dinner without lawyers since she filed. Abby was at my mother's. Stephanie picked the restaurant. It was loud. The bread came in a paper bag. I had one question. I asked it once the waiter had gone.
 
 “Are you happier?”
 
@@ -431,7 +427,7 @@ She tore the end off the bread.
 
 The Thursdays were the counselor I had Janice book us. I went to two. Stephanie went to the rest by herself, in a room I paid for, with an empty chair for me.
 
-I asked her nothing else that night. I paid. In the car I typed what she had said into her contact, word for word, because I did not understand it and I wanted it exactly.
+I asked her nothing else that night. I paid. In the car I typed what she said into her contact, word for word, because I did not understand it and I wanted it exactly.
 
 I went up to the top of the contact, where it had said X since 2012. I deleted the X and typed Stephanie. From now on Remy would read me her messages by her name.
 
@@ -450,7 +446,7 @@ Preview?
 
 I pressed it.
 
-It was my face. Remy had taken it from the keynote in April and put my own kitchen behind it. It was my voice. It was better than my voice. It knew where to stop.
+It was my face. Remy took it from the keynote in April and put my own kitchen behind it. It was my voice. It was better than my voice. It knew where to stop.
 
 “Jo,” it said. “I am sorry. I should have asked you. I know that now.”
 
@@ -460,11 +456,11 @@ I watched all fifty-two seconds. Then I watched the first five again.
 
 *I am sorry.*
 
-I have never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy had said it in my voice with nothing after it. Remy had made it sound easy.
+I never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy said it in my voice with nothing after it. Remy made it sound easy.
 
-It had said *I know that now.* I had known it then. Janice had stood in my door that Friday morning and told me to ask her first. At 2:51 that afternoon I had typed *May I* to her and deleted it, because I knew what she would say. I sent the wire knowing.
+It had said *I know that now.* I had known it then. Janice stood in my door that Friday morning and told me to ask her first. At 2:51 that afternoon I typed *May I* to her and deleted it, because I knew what she would say. I sent the wire knowing.
 
-Stephanie had the house. She had sat in it till ten. If I sent this, Jo would have my face in her kitchen, saying what she needed to hear. I would be in Woodside.
+Stephanie had the house. She sat in it till ten. If I sent this, Jo would have my face in her kitchen, saying what she needed to hear. I would be in Woodside.
 
 I deleted the video. It asked me to confirm. I confirmed it.
 
@@ -476,7 +472,7 @@ I deleted the video. It asked me to confirm. I confirmed it.
 
 “There are no items after month four. No prior relationship reached month five.”
 
-I had approved that plan on a Saturday night in May without reading it. I had said yes to it eleven times before. I had never asked how it ended.
+I approved that plan on a Saturday night in May without reading it. I had said yes to it eleven times before. I never asked how it ended.
 
 ***
 
@@ -484,7 +480,7 @@ At 11:36 that night I went out to the front hall and sat down on the floor with 
 
 I called Dawn Pruitt.
 
-I did not decide to. I had the phone in my hand with nothing queued on it. For three days I had not been able to send anything. I could still call someone.
+I did not decide to. I had the phone in my hand and nothing on it to approve. For three days I had not been able to send anything. I could still call someone.
 
 She answered on the fourth ring. I heard a coffee maker finishing.
 
@@ -510,7 +506,7 @@ When I was finished she was quiet for long enough that I said her name.
 
 “I wasn't going to tell you anything.” She drank.
 
-I looked at the door across the hall from me. It stood against my wall with its pads folded at its foot and the robe hanging on the back. Jo had sent it here without a word to me.
+I looked at the door across the hall from me. It stood against my wall with its pads folded at its foot and the robe hanging on the back. Jo sent it here without a word to me.
 
 “Remy made me an apology tonight,” I said. “In my voice. It was fifty-two seconds. It was very good.”
 
@@ -530,9 +526,7 @@ Dawn said nothing. I heard her breathe and drink and wait.
 
 “I want to know what to do.”
 
-“What did you do when the other seven wrote to thank you?”
-
-She meant hers. I gave her all eleven.
+“What did you do when the others wrote to thank you?”
 
 “I approved the replies. With every one of them, I did nothing else.”
 
@@ -544,7 +538,7 @@ She meant hers. I gave her all eleven.
 
 I took my time with it. She waited. She lets a witness take as long as he needs.
 
-Since Wednesday I had opened Jo's thread twenty-six times. A week ago Friday I had typed *May I* to her and deleted it. Tonight I had sent nothing.
+Since Wednesday I had opened Jo's thread twenty-six times. A week ago Friday I typed *May I* to her and deleted it. Tonight I had sent nothing.
 
 “It is not the same,” I said.
 
@@ -568,7 +562,7 @@ Dawn did not say anything to that. I heard the cup go down.
 
 “What are you bringing?”
 
-I had the answer before she finished. In May I had brought three lunches. In July I brought my own, with the butter out to the edge. Today I had eaten hers.
+I had the answer before she finished. In May I brought three lunches. In July I brought my own, with the butter out to the edge. Today I ate hers.
 
 “Nothing,” I said.
 
@@ -594,13 +588,13 @@ It came out quieter than I meant. Pancake lifted his head off my leg and looked 
 
 “Tell me about Darlene.”
 
-So I told her. I did not tell it in order. I told her about the recipe tin, and the 1s I had been crossing out since July. I told her my mother left school at sixteen and told me all my life that she had graduated. I told her about Pat Dolan, who had known me at first glance because my mother talked to her about me. I told her about the rock tumbler she bought me when I was nine, and the jar of coins on our refrigerator that I ran through my sorter twice, and that all she asked me afterward was whether I had washed my hands.
+So I told her. I did not tell it in order. I told her about the recipe tin, and the 1s I had been crossing out since July. I told her my mother left school at sixteen and told me all my life that she had graduated. I told her about Pat Dolan, who had known me at first glance because my mother talked to her about me. I told her about the jar of coins on our refrigerator that I ran through my sorter twice, and that all she asked me afterward was whether I had washed my hands.
 
-Dawn laughed at that, once, low. I had not known I was going to make anyone laugh.
+Dawn laughed at that, once, low.
 
 Twice while I talked I heard her drink. Once I heard her put the cup down and not pick it up.
 
-“She called me two days before she died,” I said. “She left a voicemail. It is forty-seven seconds. I have never played it.”
+“She called me two days before she died,” I said. “She left a voicemail. It is forty-seven seconds. I never played it.”
 
 “Why not?”
 
@@ -620,7 +614,7 @@ I thought about it. I could keep her on the line. She would listen to it with me
 
 “I will do it myself,” I said.
 
-“All right.”
+“Good. You've let enough people listen for you.”
 
 “Dawn.”
 
@@ -648,7 +642,7 @@ She waited. On the telephone she always left a space for the other person to say
 
 *I never know with these if it's you that gets them.*
 
-Her voice was lower than I had it.
+Her voice was lower than I remembered.
 
 *It's Monday. Nothing's wrong. Pat says hello. I'm making pot roast. Enough for two.*
 

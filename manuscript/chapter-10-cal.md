@@ -104,7 +104,7 @@ I looked at her. But she would not look at me. She was looking past me at my car
 
 I let go of the door frame. It had left a line across my palm.
 
-Her head had gone back against the seat. On the first Saturday she had taken my wrist and turned my cut thumb to the light. I wanted to check her the same way. I did not know whether I was allowed. Vili and Manny were getting down from the cab. I kept my hands at my sides.
+Her head had gone back against the seat. On the first Saturday she had taken my wrist and turned my cut thumb to the light. I wanted to check her the same way. My hand was already coming up. Vili and Manny were getting down from the cab. I kept my hands at my sides.
 
 She came down past me and walked to the back of the truck. Vili came around the other side and whistled, two notes. She looked at the fender, and then at the headlight. Most of the headlight was in the street.
 
@@ -139,8 +139,6 @@ I could see the rest in how she stood. She was ready to be given a number and to
 
 She looked at me for four seconds. Then she wrote on her clipboard for most of a minute and went into the house.
 
-I had said four things to her that morning. The last one was a count of lunches. I did not know which of the four she was writing down.
-
 The job that day was the living room.
 
 I put blue on the couch and both end tables in under a minute. Once Vili and Manny took the couch out, the room answered my boots. Janice was right about that.
@@ -149,7 +147,7 @@ I stopped in the middle of the room. Then I took one more step, to test it. The 
 
 The table under the globe lamp was where she sat. I could not give it a color. It sat with no tape on it, which is permitted.
 
-Jo worked across the room from me. She worked with her sleeves pushed up, tucking her shirt in again without looking whenever a reach for the top of a shelf pulled it loose at the back. By ten she had done that four times. I had watched all four.
+Jo worked across the room from me. She worked with her sleeves pushed up, tucking her shirt in again without looking whenever a reach for the top of a shelf pulled it loose at the back. By ten she had done that four times. I watched all four.
 
 It was two inches of her back above her belt, a second at a time. On Wednesday my hand had been on the side of her face and nowhere else. Each time she reached, I knew where else I wanted it.
 
@@ -187,7 +185,7 @@ She tore the tape with her teeth and pressed it down on the lid with her thumb.
 
 She set it on the table and went out to the truck.
 
-I did not ask what she had been looking at. On the first Saturday my boots had stopped at the strip of aluminum. She had looked at me without asking.
+I did not ask what she had been looking at. On the first Saturday my boots had stopped at the strip of aluminum. She looked at me without asking.
 
 I opened the tin while she was gone. The cards were in my mother's hand, in blue ballpoint. In the top corner of each one she had written how many it served. On the older cards the number was 2. It had a line through it and a 1 beside it.
 
@@ -213,11 +211,11 @@ I opened my lunch. It was a sandwich with the crusts cut off, an apple in eight 
 
 “By who?”
 
-“I do not know. It is on the counter in the morning.”
+“Rita. I asked her this week.”
 
 “I said bring a lunch.” She bit into hers. “Next Saturday you make it. Two slices of bread, Cal. I'm not asking for a carrot that looks like a different carrot.”
 
-I did not know where the bread was kept in my own kitchen. I would look on Friday night.
+I would find the bread on Friday night. I wanted her to check my sandwich and find nothing wrong.
 
 She had her sandwich in one hand and her phone in the other, typing with her thumb.
 

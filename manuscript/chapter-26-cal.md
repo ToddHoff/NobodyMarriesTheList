@@ -40,7 +40,7 @@ She came back with a paper bag and set it on my knees. The bag was hot through m
 
 “A waterfall.”
 
-I added it to the half a linguiça sandwich I had owed her since May 16. At the winery she had carried her own bag. At SFO she had carried hers and Owen's and let me carry Owen. Three hours before, across her tailgate, she had made me put my name in every place hers was. *Mutual. Or nothing.* Her own books ran only one way.
+I added it to the half a linguiça sandwich I had owed her since May 16. At the winery she had carried her own bag. At SFO she carried hers and Owen's and let me carry Owen. Three hours before, across her tailgate, she had made me put my name in every place hers was. *Mutual. Or nothing.* Her own books ran only one way.
 
 We ate on her tailgate in the lot, with the bikes ticking beside us. The Hog came apart in my hands. Jo ate the Harley bent over the paper so whatever fell would land in it. When she was done she wiped my chin with her thumb.
 
@@ -124,7 +124,7 @@ There was one copy. She folded it in thirds and put it in her glove box, on top 
 
 The shoes were in a bag on her back seat with a crash pad, a chalk bag and two headlamps.
 
-I had bought the shoes myself at REI in San Carlos at 4:24. The pad, the chalk bag and the headlamps were mine, out of a bin in my garage. At 2:12 I had sent her one line. *What size shoe do you wear?* She wrote back *7.5. Why.* My own climbing shoes were in the same bin, the pair I had bought in 2008. The rubber had gone hard. I bought two pairs. At the register I asked the man to leave the receipt in her box.
+I had bought the shoes myself at REI in San Carlos at 4:24. The pad, the chalk bag and the headlamps were mine, out of a bin in my garage. At 2:12 I sent her one line. *What size shoe do you wear?* She wrote back *7.5. Why.* My own climbing shoes were in the same bin, the pair I bought in 2008. The rubber had gone hard. I bought two pairs. At the register I asked the man to leave the receipt in her box.
 
 She opened the box on the tailgate and found the receipt under the tissue. She got her wallet out of the cab and counted the number onto the tailgate, to the cent, in bills and change. I had known she would want to pay for her own shoes.
 
@@ -268,7 +268,7 @@ Jo put her forehead down on her knees and laughed until she had to wipe her eyes
 
 The sun went down behind the ridges to the west at 8:18. The sandstone under us went orange and then a dull red. The bank of fog went pink on top. Monterey Bay went gray. Jo watched the fog with her chin on her knees. There was chalk on her cheekbone again. Her mouth was a little open. The light was going off her face one degree at a time. I watched it go.
 
-I have a word for most things. Since May I had been trying to find the one for this and file it. I had tried *test condition*, and *anomaly*, and *the evening I did not want to end*. None of them held. At 12:31 that morning I had sat down at her table. I had read three hundred and twelve reviews to find nine people. I would have read three thousand.
+I have a word for most things. Since May I had been trying to find the one for this and file it. I had tried *test condition*, and *anomaly*, and *the evening I did not want to end*. None of them held. At 12:31 that morning I had sat down at her table. I read three hundred and twelve reviews to find nine people. I would have read three thousand.
 
 I had nothing written down. I bring a card to everything that matters and run what is on it until I know where each line will land. Everything I have said that mattered since 2009 I said first to Janice, or to a room, or to the mirror in a hotel bathroom. The only card I had on that rock was in my shirt pocket. It was hers. Seven of my lines were struck through on the back in her pencil.
 
@@ -304,7 +304,7 @@ On Skyline her truck was the only one left on the shoulder. My pulse had been no
 
 “I love you,” I said.
 
-She came around the front of the truck and kissed me. She put her hands on my face. They still had chalk on them. Her mouth was warm. She kissed me for a long time with her headlamp still on, so that the trees behind me lit up and went dark when she moved. I do not know what time it was when she stopped. She kept her forehead against my chest.
+She came around the front of the truck and kissed me. She put her hands on my face. They still had chalk on them. Her mouth was warm. She kissed me for a long time with her headlamp still on, so that the trees behind me lit up and went dark when she moved. She kept her forehead against my chest.
 
 I stood still and waited for her to say it. Under her forehead my pulse was up again.
 
@@ -312,7 +312,7 @@ I stood still and waited for her to say it. Under her forehead my pulse was up a
 
 She drove us down Skyline in the dark with her high beams on and both hands on the wheel. She did not talk. I watched the road come at us in the lights. Four times before Saratoga Gap she took a breath through her mouth. Each time I held mine so I would hear her over the engine.
 
-In between I went back over everything she had said to me since May, looking for a second condition. I read a contract that way, for the clause that will cost me. On the rock she had given me one condition. I had met it at her hood. I could not find another. Her hands stayed at ten and two. I could see them in the light off the dash. I could not see her face.
+In between I went back over everything she had said to me since May, looking for a second condition. I read a contract that way, for the clause that will cost me. On the rock she had given me one condition. I met it at her hood. I could not find another. Her hands stayed at ten and two. I could see them in the light off the dash. I could not see her face.
 
 I kept still from Saratoga Gap to 84. I had a question ready the whole way. I did not ask it, because I did not know what I would do with the answer.
 
@@ -330,6 +330,6 @@ It took two seconds.
 
 I had approved all eleven of those gifts. I could not have named one of them.
 
-Line ten of the list said *Never married*. None of the eleven had been. I had approved it in April in about a minute. Jo had been married for eleven years. She was driving me home with her eyes on the road. There was chalk on my face where she had held it.
+Line ten of the list said *Never married*. None of the eleven had been. I approved it in April in about a minute. Jo had been married for eleven years. She was driving me home with her eyes on the road. There was chalk on my face where she had held it.
 
 I closed the screen.

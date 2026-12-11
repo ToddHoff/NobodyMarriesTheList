@@ -250,11 +250,11 @@ Every one of those dollars had Cal's name on it. I wasn't putting a driver in my
 
 I carried the lamps down the stairs and out to the ramp myself. My father took them from me and walked them up and set them on top, where lamps go. He looked at me a second longer than the lamps needed.
 
-“Two more?” he said.
+“Anything else coming down?” he said.
 
-“One.”
+“One more. I'll carry it.”
 
-By the middle of the afternoon Vili had the last of the blue on the truck, Sharon her green in four boxes by the front door with the picture on top. I walked the house, every room, garage last. In the front room I stood in the brighter square on the carpet where her father's couch had been, and listened. All I could hear was Rochelle telling me congratulations. I gave Sharon back her keys at the curb.
+By the middle of the afternoon Vili had the last of the blue on the truck, Sharon her green in four boxes by the front door with the picture on top. I walked the house. In the front room I stood in the brighter square on the carpet where her father's couch had been, and listened. All I could hear was Rochelle telling me congratulations. I gave Sharon back her keys at the curb.
 
 ***
 

@@ -98,6 +98,8 @@ I got down on my kitchen floor. I had his head in both hands. He breathed out th
 
 “Owen says you're still first,” I told him. “The head only makes you cuter.”
 
+He thumped his tail twice.
+
 I got up and filled my big mixing bowl at the tap and set it on the floor by the table. He drank with his head over. Half went on my floor.
 
 I heard Cal stop behind me, and I shivered.
@@ -196,33 +198,11 @@ He ate the second one slower. Pancake was under the table on my feet, asleep.
 
 “He's off the truck.” I held my glass out across the table.
 
-He touched his to it. We drank.
+He touched his to mine. We drank.
 
 He nodded once. Then he took the card out of his shirt pocket and laid it on my table with the pencil side up and squared it to the edge.
 
 Nine lines in my capitals. Nine lines through them.
-
-“I can tell you seven,” he said.
-
-I put my spoon in the bowl.
-
-“You heard most of it on my mother's hearth,” he said. “I sent things. I wanted someone who would use them.”
-
-He said it to my face.
-
-I put my hands under the table.
-
-For three months I'd sent back everything he sent.
-
-“And when she doesn't?” I said.
-
-“I did not have that answer in June.”
-
-“Now?”
-
-He looked at Pancake on my feet. Then at me.
-
-“I am in your kitchen,” he said.
 
 I got my pencil out of the drawer by the stove. I turned the card over to the back and wrote *COMFORTABLE BEING LOOKED AFTER* under GOOD FAMILY, in capitals, and drew the line through it. I pressed hard enough that it showed on the front.
 
@@ -340,4 +320,4 @@ I held out my hand for the leash.
 
 Cal looked at my hand. Then he put the loop in my palm and let go.
 
-Pancake finished with the post. He turned around and went back up my street the way he'd come, slow, with me on the end of the leash. Cal and I walked behind him arm in arm.
+Pancake claimed the post as his. He turned around and went back up my street the way he'd come, slow, with me on the end of the leash. Cal and I walked behind him arm in arm.

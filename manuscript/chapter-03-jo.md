@@ -302,11 +302,11 @@ We went back down the ramp. I made him go first, so that if he fell he would fal
 
 “Is the garage full?”
 
-“I do not know.”
+“My mother kept it locked.”
 
-“When do you want it empty?”
+“When do you need it cleared?”
 
-“I want it empty before my daughter leaves for college. That is the middle of September.”
+“Before my daughter leaves for college. That is the middle of September.”
 
 I did the weeks in my head. From a Friday in May to the middle of September is about eighteen. Last night his eyes had filled over that girl. He'd blamed the horseradish. Now she was the deadline on a work order.
 
@@ -320,9 +320,7 @@ I did the weeks in my head. From a Friday in May to the middle of September is a
 
 “A hoarder. Most people's mothers would rather be called a saver.”
 
-“I do not know.”
-
-He'd said that about the garage too.
+“Not when I lived here.”
 
 “If she was, add two thousand. That's a second truck and a lot more dump runs. Do you want it deep cleaned? Carpets, inside the cabinets, oven, everything.”
 
@@ -330,9 +328,9 @@ He'd said that about the garage too.
 
 “Twelve hundred.”
 
-“I do not know what I will do with the house.”
+“I have not thought past getting through the door.”
 
-“Decide when it's empty.”
+“Decide when it's done.”
 
 He nodded. It was nothing to him, which he had the sense not to say.
 

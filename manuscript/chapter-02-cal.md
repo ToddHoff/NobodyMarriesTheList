@@ -4,19 +4,19 @@
 
 ~~2. Age 30 to 36~~
 
-I have turned my phone face down on a table once in my life. It was at 8:45 last night. I wanted another forty-five minutes with her.
+I turned my phone face down on a table once in my life. It was at 8:45 last night. I wanted another forty-five minutes with her.
 
 The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At minute forty-five Remy sends the car, and my phone says I have a meeting at nine. There is no meeting. That hurts nobody, because nobody is told.
 
-Remy wrote the list too. A woman at the bar had called it she. Our users split about evenly between she and he. I built it, so I call it it.
+Remy wrote the list too. A woman at the bar had called it *she*. Our users split about evenly between *she* and *he*. I built it, so I call it *it*.
 
 In April I asked Remy to read fourteen years of my history and describe the woman I would choose. It took nine seconds and came back with twelve lines. I read them. They were right. I approved them.
 
 The woman across from me failed every line.
 
-She was beautiful. The list never used the word. Remy had written tall and thirty-six and well dressed, and I had taken those for the long way of saying beautiful. She had dark hair tied back for work and coming loose from it, brown eyes that went straight at whatever she was looking at, and a wide mouth that had not decided yet whether I was funny. She had been in the sun. She wore no makeup that I could find. I looked.
+She was beautiful. The list never used the word. Remy had written tall and thirty-six and well dressed, and I took those for the long way of saying beautiful. She had dark hair tied back for work and coming loose from it, brown eyes that went straight at whatever she was looking at, and a wide mouth that had not decided yet whether I was funny. She had been in the sun. She wore no makeup that I could find. I looked.
 
-Without noticing, she had tucked a carpenter's pencil behind her ear. She was eating my shrimp.
+Without noticing, she tucked a carpenter's pencil behind her ear. She was eating my shrimp.
 
 “How old was I supposed to be?” she said.
 
@@ -44,11 +44,11 @@ She slid the card back with two lines on it, both crossed out. She was forty-fou
 
 My watch tapped my wrist. *Heart rate 104. No workout detected.*
 
-It looked like a plain steel watch. Our hardware group had spent two years making it look that way. When Remy had something for me, the hands moved aside and the words came up from under the dial. I had never charged it. I did not know where the port was.
+It looked like a plain steel watch. Our hardware group spent two years making it look that way. When Remy had something for me, the hands moved aside and the words came up from under the dial. I had never charged it.
 
 I put my watch hand in my lap, where she could not read it.
 
-At 8:31 she had corrected my card in pencil. She had been right about every line. I needed her talking about something else before she looked at my wrist.
+At 8:31 she corrected my card in pencil. She was right about every line. I needed her talking about something else before she looked at my wrist.
 
 “Tell me about the widow,” I said.
 
@@ -82,7 +82,7 @@ Then she told me. A two-bedroom in Daly City, hers for forty-one years, going do
 
 “You gave it back.”
 
-She frowned at me. It was the first time that night she had not followed something I had said.
+She frowned at me. It was the first time that night she did not follow something I said.
 
 “Back to who? It was hers.”
 
@@ -114,13 +114,13 @@ By then she had put a second twenty on the table. A third came later. Nobody bri
 
 “On a first date!”
 
-“She asked at minute thirty-one. I asked for the folder at thirty-two. It is the only one I have ended early.”
+“She asked at minute thirty-one. I asked for the folder at thirty-two. It is the only one I ended early.”
 
 “You have a dog?”
 
 “His name is Pancake. He is a cream golden retriever. Eleven. My daughter named him when she was seven, over my objection.”
 
-I did not tell her that he can no longer manage the last three steps to my door, or that I carry him up them every morning. I have not told anyone that.
+I did not tell her that he can no longer manage the last three steps to my door, or that I carry him up them every morning. I never told anyone that.
 
 “I'm not good with dogs,” Jo said. “I got bit on a job when I was twenty-six. Keep him behind a railing.”
 
@@ -136,7 +136,7 @@ I had nothing to file that under.
 
 “The things you sent your mother,” she said. “What were they?”
 
-“I do not know. They were chosen.”
+“Nice things. They were chosen.”
 
 “By who?”
 
@@ -198,13 +198,13 @@ I had said that sentence four times that week, once in a board meeting. At that 
 
 She pulled the napkin out from under her beer and passed it across. She did not look away and she did not look harder. She waited until I had used it.
 
-The four times before, somebody had said congratulations. Each time I had said thank you and gone on to the next thing. Jo had asked about the girl who named Pancake.
+The four times before, somebody had said congratulations. Each time I said thank you and went on to the next thing. Jo asked about the girl who named Pancake.
 
 “What does she want to build?”
 
 I opened my mouth. My daughter had spent four months drawing a portfolio.
 
-“I do not know.”
+“I have not asked her.”
 
 “Ask her before she goes,” Jo said. “I pack up a lot of mothers. Half the time nobody comes but me. They go fast.”
 
@@ -228,7 +228,7 @@ She did the subtraction faster than I would have liked. “You were twenty-three
 
 She looked at me to see whether I was joking. I was not. She laughed anyway.
 
-The laugh was low. It went on in her shoulders after the sound had stopped. My ears went hot. I went back over the sentence and could not find the joke in it. I wanted her to do it again. I did not know what had caused it, so I had no way to repeat it.
+The laugh was low. It went on in her shoulders after the sound had stopped. My ears went hot. People nod at my numbers. She had laughed at one. I wanted to hear that laugh again.
 
 The bartender came to the table with a telephone on a tray.
 
@@ -282,7 +282,7 @@ The truck was on Minna Street in a yellow zone, a pickup with a steel rack over 
 
 “It's my father's. He handed me the keys and the work.”
 
-She got her keys out. We were standing closer than the table had let us. The top of her head came to my collarbone. I knew how tall she was to the quarter inch because I had put my hand on her hair to find out.
+She got her keys out. We were standing closer than the table had let us. The top of her head came to my collarbone. I knew how tall she was to the quarter inch because I put my hand on her hair to find out.
 
 I wanted to put my hand back on her hair. I put it in my pocket instead, on the watch.
 
@@ -310,7 +310,7 @@ She put out her hand. The cut on her thumb had a strip of green tape over it now
 
 She had not used my name all night. She left first. I stood in an alley behind a museum and watched a truck with her father's name on it go around the corner.
 
-I did not go to the car. It had been out front since 8:45. I stood in the alley instead. I do not know for how long. I did not look.
+I did not go to the car. It had been out front since 8:45. I stood in the alley instead, looking at the corner she had turned, until the cold came through my jacket.
 
 ***
 
@@ -344,7 +344,7 @@ Each of the three matched all twelve lines I had approved. I did not ask for the
 
 I had not been inside that house in seven months. I had just agreed to stand in front of that house in seven hours.
 
-I had asked for the first opening because it was the soonest I could see her again. I pictured the walk up to my mother's front door and got as far as the door. I felt a sudden, quiet panic. I put it down to the third drink.
+I asked for the first opening because it was the soonest I could see her again. I pictured the walk up to my mother's front door and got as far as the door. I felt a sudden, quiet panic. I put it down to the third drink.
 
 I took her card out of my shirt pocket. There were two lines on the back in carpenter's pencil, both struck out. I tried the second one with my thumb. It stayed.
 

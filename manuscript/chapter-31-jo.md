@@ -16,7 +16,7 @@ The sea glass Cal picked up out of a wave at Carmel had sat on the sill over the
 
 “I dropped something,” I said.
 
-Denise put two coffees on the counter, one on either side of my mortgage statement, which was face down. She looked at Cal's fleece on the back of the kitchen chair, where it had been since Wednesday. Then she looked at me on the floor.
+Denise put two iced coffees on the counter, one on either side of my mortgage statement, which was face down. She looked at Cal's fleece on the back of the kitchen chair, where it had been since Wednesday. Then she looked at me on the floor.
 
 “Get up. Wipe your hands.”
 
@@ -36,7 +36,7 @@ My glass was in it, on a square of cotton, wrapped in copper wire. The wire went
 
 “Thursday. I came by for the Westlake folder you left on the counter. You'd have said NO.” She held up the chain by both ends. “Rob's needle-nose. Twenty minutes of a girl on YouTube. I ruined two of the craft-store ones first.”
 
-I opened my mouth.
+I opened my mouth to tell her she should have asked first.
 
 She put it over my head and lifted my hair out from under the chain with both hands. When she was nine she used to do my hair for Mass, because she'd decided it was her job. Her fingers were cold from the coffee. The glass came down on my breastbone, over my T-shirt.
 
@@ -66,9 +66,9 @@ Her phone rang. She looked at it and answered.
 
 “I'm going.” She took her coffee and left mine. At the door she turned around. “What did he DO?”
 
-“Thank you for the necklace. It's beautiful.”
+“Thank you for the necklace. It's beautiful. Ask next time.”
 
-She looked at me a second longer. Then she went.
+She shook her head. Then she went.
 
 I put the trap back on and ran the water to check it. It held. I put the glass inside my shirt.
 
@@ -336,17 +336,15 @@ I had my hand on the arm of mine. I held on to it.
 
 Out her window a man from the map shop was carrying a framed map to a van, flat, with both hands under it. Glass goes on its edge. I didn't open the window and tell him.
 
-“I call the women at the end of a file,” Dawn said. “I ask one thing.”
+“I call the women at the end,” Dawn said. “I ask one thing.”
 
 “Is that what this is?”
 
-“You came to me.” She picked a pen up off the cabinet and opened a folder on her knee. “But I'll ask. How was it?”
+“You came to me.” She picked a pen up off the cabinet and opened a folder on her knee. “But I'll ask. How did it end?”
 
 “It's not over.”
 
 It came out of me the way the meteor came over the yard. No warning, and the whole way across.
-
-“That isn't what I asked you,” Dawn said. “But that's what I'm writing down.”
 
 She wrote it at the bottom of a page that already had lines on it. I didn't read up the page.
 
@@ -356,7 +354,7 @@ She put the pen down. “You know how my marriage ended?”
 
 “You never asked,” Dawn said. “Breast cancer, the year after my mother died. I was forty-four.”
 
-It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
+That hit me in the stomach. In eleven years I'd never asked.
 
 “They took the left one. Then chemo. Then radiation, six weeks, every weekday.” She turned the pen over. “I ran it like a trial. I had a binder with tabs. My husband sat with me for the first two rounds. The third one he waited in the car. After that he had meetings.”
 
@@ -370,7 +368,7 @@ It hit me in the stomach. I was forty-four, and in eleven years I'd never asked.
 
 “I know what a man looks like when he's going, Joanna. Fifteen years I heard it from the wives and from the husbands. Then I watched one do it a little at a time.”
 
-“Why'd you check twelve?” I said.
+“Line twelve,” I said. “Why'd you check it?”
 
 “Because you would tell me no before I've finished asking,” she said. “I had that down as a woman who says what she wants.”
 

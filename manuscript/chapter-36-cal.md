@@ -108,7 +108,7 @@ I crossed Civic Center Plaza at a run. City Hall was on my left with the gold on
 
 I was on 101 at 10:46.
 
-I have given a hundred and thirty-nine keynotes. I had finished all of the others. Behind me Brandon was giving the Hour to four thousand people and a million more on the stream. By noon there would be a clip of a man in a gray shirt reading his phone in front of all of them and walking off. I knew how it would be cut. I waited to mind. My watch said a hundred and four.
+I gave a hundred and thirty-nine keynotes. I had finished all of the others. Behind me Brandon was giving the Hour to four thousand people and a million more on the stream. By noon there would be a clip of a man in a gray shirt reading his phone in front of all of them and walking off. I knew how it would be cut. I waited to mind. My watch said a hundred and four.
 
 At Cesar Chavez the car told me Jo was calling.
 
@@ -132,7 +132,7 @@ She did not say anything. I heard the dolly again and some gulls.
 
 “You asked me first.”
 
-Her voice on a phone goes in under my collarbone and stays there. Her boots had left two scuffs on my dash in July. I had told the man who details the car to leave them.
+Her voice on a phone goes in under my collarbone and stays there. Her boots had left two scuffs on my dash in July. I told the man who details the car to leave them.
 
 “I can be on the road in twenty minutes,” she said. “I'd be home by one.”
 
@@ -358,11 +358,11 @@ He said it to the ceiling, as he says which dog is first.
 
 “Can you do the rest?” he said. “From one fifty-two.”
 
-It was the first thing he had ever asked me for. In June he had come to my mother's house with eleven questions and a rule against asking me for anything. The questions had been allowed.
+It was the first thing he had ever asked me for. In June he had come to my mother's house with eleven questions and a rule against asking me for anything. The questions were allowed.
 
 “Yes,” I said. “You can have a front row seat.”
 
-I got up off the floor. I have never given it sitting down.
+I got up off the floor. I never gave it sitting down.
 
 I started where I had stopped. It came out in my own voice, the one I use in kitchens.
 
@@ -482,9 +482,9 @@ I texted Jo one word, HOME.
 
 At 8:15 that night I sat down at my own kitchen table under the light. Pancake was asleep against the dishwasher.
 
-I carry blank cards now. Janice left me her file on August 28. That morning Jo, Vili and Manny moved her fourteen cabinets twenty-two feet, from her office into mine. Every card came out and went back in, in the same order. I watched all of it. There is a card in the file for everyone I have met since 2009. There are two for Jo. There is one for Owen, from June, in Janice's printing, with her sevens crossed. I have not read it.
+I carry blank cards now. Janice left me her file on August 28. That morning Jo, Vili and Manny moved her fourteen cabinets twenty-two feet, from her office into mine. Every card came out and went back in, in the same order. I watched all of it.
 
-On the twenty-eighth, at the elevator, I gave her a card. I had written it myself. *Janice. Thank you for seventeen years. You were right every time. Cal.*
+At the elevator, I gave Janice a rosebush in a five-gallon can. I had picked it out myself, at a nursery in Redwood City. Remy did not know about it. Her mother's name was Rose. With it I gave her a card I had written myself. *Janice. Thank you for seventeen years. You were right every time. Cal.*
 
 She read it. Then she took her glasses down and folded them. That was ten.
 
@@ -502,7 +502,7 @@ I owe you 0:41.
 CAL
 ```
 
-Under it I drew a pufferfish. I have seen one only on a screen. In Hawaii Owen drew the circle one makes, in the sand, with a stick. I drew a circle and an eye and spines all the way around. It looked like a sea urchin. I left it the way it was.
+Under it I drew a pufferfish. I saw one only on a screen. In Hawaii Owen drew the circle one makes, in the sand, with a stick. I drew a circle and an eye and spines all the way around. It looked like a sea urchin. I left it the way it was.
 
 At 9:06 she called. I could hear the truck around her and the road under it.
 
@@ -636,7 +636,7 @@ Jo laughed. “She never opened one of your boxes,” she said. “I'd have like
 
 “Did she know?”
 
-“I do not know. She never said. I never asked her.”
+“She never said. I never asked.”
 
 She held out her hand.
 

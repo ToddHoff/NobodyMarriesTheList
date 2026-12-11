@@ -90,11 +90,11 @@ The call had lasted four minutes and twelve seconds.
 
 On Friday it would be month four.
 
-At 9:30 I sat down at the counter with my laptop. On Saturday she had let me get one night at Ventana. She had paid for Pancake herself. She had said yes to the room. It was the first thing she had let me pay for without Owen as the reason. I took it as a number I could build on.
+At 9:30 I sat down at the counter with my laptop. On Saturday she had let me get one night at Ventana. She paid for Pancake herself. She said yes to the room. It was the first thing she had let me pay for without Owen as the reason. I took it as a number I could build on.
 
 Kevin has Owen from Sunday. I worked it to the hour. We would leave on Tuesday the eleventh at nine. It is eleven hours to Tokyo going and about nine and a half coming back. The date line hands the day back on the way home. We would land at SFO on Friday the fourteenth at 10:40 in the morning. Abby comes to me at five.
 
-I have been to Tokyo fourteen times. I have seen the inside of one hotel, two office towers and a stage, and a great many cars in between. From the hotel you can see Mount Fuji on a clear morning. I had been told so fourteen times. At 11:20 I looked it up. In August the air is too wet. On most days you cannot see it at all.
+I went to Tokyo fourteen times. I saw the inside of one hotel, two office towers and a stage, and a great many cars in between. From the hotel you can see Mount Fuji on a clear morning. I had been told so fourteen times. At 11:20 I looked it up. In August the air is too wet. On most days you cannot see it at all.
 
 The eleven had gone to Napa. Nobody had been to Tokyo with me. It was not in the plan. I wanted four days with her somewhere I could see everything coming.
 
@@ -108,7 +108,7 @@ Her pickup came in at 7:04. Jo got out in my fleece.
 
 It was the one I had held out to her at my gate on Saturday morning. She had it zipped to the collar with the sleeves pushed up past her wrists. My stomach dropped and stayed down.
 
-She had kept it. She had worn it where she knew I would see it. I wanted that to be an answer. I did not know whether it was one.
+She had kept it. She wore it where she knew I would see it. I wanted that to be an answer. I did not know whether it was one.
 
 She stood by her door and looked at a row of spaces along the buildings.
 
@@ -168,7 +168,7 @@ He said it to the road.
 
 “You came, though.” He walked a few steps. “I don't have a volcano. This is where they found the bay. I got Remy to tell me all of it, so it'd be right.”
 
-“I have never been up here,” I said.
+“I never came up here,” I said.
 
 “She's never been up here,” Owen said. “I asked her in June. She said she'd come when the house is paid. She's here now, so it counts.”
 
@@ -182,7 +182,7 @@ On the other side it was clear. The whole bay was below us, flat and silver in t
 
 “Tamalpais,” Owen said, reading the post.
 
-I have taken off from the airport under that ridge more than four hundred times. I had my laptop open for most of them. I had never stood up here.
+I took off from the airport under that ridge more than four hundred times. I had my laptop open for most of them. I had never stood up here.
 
 Jo had stopped on the gravel behind me. She was looking at the bay with her mouth a little open and her hands still in the pockets of my fleece.
 
@@ -262,7 +262,7 @@ Denise called me at 12:46 on Thursday afternoon. I could hear her turn signal.
 
 “Hello, Denise.”
 
-“The white truck's transmission went on 92. Monday the twenty-SEVENTH.”
+“The white truck lost second gear on 92 at Belmont. Monday the twenty-SEVENTH.”
 
 “How much?”
 
@@ -278,7 +278,7 @@ Denise called me at 12:46 on Thursday afternoon. I could hear her turn signal.
 
 She had written it down before she dialed. I could hear her turn the page.
 
-The transmission had gone on the twenty-seventh. The next night she had lain on the slab in my mother's hall with her head against mine. On Thursday I had sat at her table until 2:41 reading reviews with her. She had driven me to Carmel and back with a truck down in her yard, and paid eighty-one fifty for our lunch, and made me coffee on Sunday with the statement face down beside my mug. In ten days she had not said one word about any of it.
+The transmission failed on the twenty-seventh. The next night she lay on the slab in my mother's hall with her head against mine. On Thursday I sat at her table until 2:41 reading reviews with her. She drove me to Carmel and back with a truck down in her yard, and paid eighty-one fifty for our lunch, and made me coffee on Sunday with the statement face down beside my mug. In ten days she had not said one word about any of it.
 
 “I knew about the house,” I said. “I read her statement on her counter.”
 
@@ -320,7 +320,7 @@ Jo looked at the office. Then she looked at me. “Course she did.”
 
 “May I pay for the transmission?”
 
-“No.”
+“Double no.”
 
 She said both of them to the white truck, not to me. Behind her Frank had rolled up the back of the sixteen-footer and was pulling pads off the load one at a time and dropping them on the dock. He kept his eyes on the pads and listened to every word.
 
@@ -330,9 +330,9 @@ She looked at me then. Her eyes were red at the rims from the wind. She had a pa
 
 “I've got it,” she said.
 
-She had said it to me over a fourteen-dollar beer on the first night, with a twenty on the table. She had said it about her bag at her curb in June, and on Saturday about lunch. Each of those times it had been about a thing I could see. I had asked her what was wrong. She had told me she had it.
+She had said it to me over a fourteen-dollar beer on the first night, with a twenty on the table. She had said it about her bag at her curb in June, and on Saturday about lunch. Each of those times it had been about a thing I could see. I asked her what was wrong. She told me she had it.
 
-“You do not have it,” I said. “Your father is driving your truck.”
+“You do not have it,” I said. “Your father is driving your truck. Let me help.”
 
 She had started past me. She stopped on the top step with the pad on her shoulder. Behind us Frank quit pulling pads.
 
@@ -392,7 +392,7 @@ At 10:06 I typed the name of her lender and her loan number. I had read them ups
 
 *The lender accepts payments to a loan from anyone. It gives the payoff figure only to the borrower or someone she authorizes. Statement balance: $518,395.69. Interest at 7.000 percent: about $99.42 a day. A wire of $521,000.00 with the loan number in the reference exceeds the statement balance by $2,604.31. The lender applies it, refunds any excess to the borrower and mails her the release of the lien. Routed to J. Louie for processing. Approve?*
 
-She had written August's check on July 19 with the nineteen hundred on top. I had watched her lick the envelope and make a face at the glue. With that in, she owed about $515,500, and $99 a day on top. I was sending about $4,500 more than the payoff. The excess would go back to her by check, in her name.
+She had written August's check on July 19 with the nineteen hundred on top. I watched her lick the envelope and make a face at the glue. With that in, she owed about $515,500, and $99 a day on top. I was sending about $4,500 more than the payoff. The excess would go back to her by check, in her name.
 
 I approved it.
 
@@ -400,7 +400,7 @@ Janice was at my door at 10:19 with her glasses in her hand and nothing else.
 
 “It's a gift, Calvin,” she said. “You can't even deduct it.”
 
-“That is not what I am trying to accomplish.”
+“You know that is not the point.”
 
 Janice paused before she answered. Most days she has my answers ready a day before I need them.
 
@@ -424,13 +424,13 @@ On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid.
 
 On July 19 at her table she told me she would have a party in her driveway when it was paid. She would not invite the bank. She would be fifty-five. Owen would be nineteen. She could have it in August. She would be forty-four. Owen would be nine.
 
-In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. I had counted them ten days before. She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I had wanted my mother to stop making a payment. I wanted Jo to have her party in August.
+In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. I had counted them ten days before. She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I wanted my mother to stop making a payment. I wanted Jo to have her party in August.
 
-I had approved eleven gifts in fourteen years and could not have named one of them. Remy had picked every one. I knew this woman's loan number by heart.
+I had approved eleven gifts in fourteen years and could not have named one of them. Remy picked every one. I knew Jo's loan number by heart.
 
 In Hawaii I sat on the ground beside Owen for an hour because nobody could make a volcano erupt. This was a number. I have been making numbers go where I want them since the fourth grade.
 
-I had promised her at my own sink, with my hands wet. *I will not pay for anything of yours without asking you first.* I had asked her on a ridge and on her dock. She had said no on both.
+I had promised her at my own sink, with my hands wet. *I will not pay for anything of yours without asking you first.* I had asked her on a ridge and on her dock. She said no on both.
 
 At 2:51 that afternoon I opened her thread. Under my message about the pads I typed *May I*.
 

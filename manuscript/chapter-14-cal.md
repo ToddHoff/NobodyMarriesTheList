@@ -26,7 +26,7 @@ She was at her desk with her glasses pushed up into her hair. She took them down
 
 I knew what I sounded like. The one about Pancake was hers. When Jo read that one, her voice caught on the last word.
 
-Janice had stopped on Tuesday, when Jo told her she already had her sister's name. I had been standing there. I had heard it as a correction. Janice had heard an instruction. She had followed it before I knew there was one.
+Janice had stopped on Tuesday, when Jo told her she already had her sister's name. I had been standing there. I heard it as a correction. Janice heard an instruction. She had followed it before I knew there was one.
 
 At 9:14 that night I looked at my phone. There was nothing on it to approve. I looked at it again at 9:20.
 
@@ -76,7 +76,7 @@ I turned the phone so she could read it. She read it and looked at me.
 
 “I could tell,” Abby said, and went down the hall.
 
-I did not know what she could tell from four words. I thought about going down the hall to ask her. I did not go, because she would have told me.
+If Abby could tell my words from Janice's, she had been reading Janice's for a long time. I thought about going down the hall to ask her. I did not go, because she would have told me.
 
 She was going to her mother's in the morning. Her bag was already by the front door.
 
@@ -92,7 +92,7 @@ I had made my lunch at 5:35. I buttered both pieces of bread out to the edge, wh
 
 Her truck turned onto Remington at 6:59. She was driving it herself, for the first time since my fender. She took it past the driveway and backed it in. It took one pass. I could see her face in the side mirror, not looking at me.
 
-My watch had tapped when her truck came around the corner. I had not looked at it. On June 6 she had smiled at me in that mirror and put the back corner of the truck into my front fender. The fender was still as she had left it.
+My watch tapped when her truck came around the corner. I did not look at it. On June 6 she had smiled at me in that mirror and put the back corner of the truck into my front fender. The fender was still as she had left it.
 
 Vili got down with Manny and went around to the back to pull the door up. The clipboard was on its hook inside, with the found sheet from Tuesday on top, facing out. My signature was at the bottom.
 
@@ -200,7 +200,7 @@ She waited.
 
 Jo did not say anything. She did not tell me what it meant.
 
-I was glad she did not. The reason I had always had for it was gone. I did not have another one yet. I wanted to be the one who found it.
+I was glad she did not. The reason I always had for it was gone. I did not have another one yet. I wanted to be the one who found it.
 
 “I did two years at Skyline,” she said. “Business. Then my father's knees went.”
 
@@ -222,11 +222,11 @@ She did not give the card back right away. She was looking at the form in my oth
 
 “Where did she go?” she said. “At sixteen.”
 
-“I do not know. She was on the line at Libby's until the cannery closed in 1985, the year I was born. Then she went across the street, to the middle school cafeteria.”
+“She was on the line at Libby's until the cannery closed in 1985, the year I was born. Then she went across the street, to the middle school cafeteria.”
 
 “Thirty years,” Jo said.
 
-“Yes.”
+“Thirty years.”
 
 I watched her add it.
 
@@ -248,7 +248,7 @@ Jo crouched and picked up the oldest pair. The tread was gone on the outside edg
 
 I crouched beside her. She was eighteen inches from me and did not move off.
 
-I could smell the cab of her truck on the sweatshirt. I did not know whether she had noticed how close she was. I did not move, in case she had not.
+I could smell the cab of her truck on the sweatshirt. If she had noticed how close she was, she was letting it stay that way. I did not move.
 
 “Green or blue?” she said.
 
@@ -266,9 +266,9 @@ I took the oldest pair from her and put green on the left heel. She put blue on 
 
 ***
 
-At eleven she called lunch. I let Pancake in from the yard and went out to sit on my end of the bench in the atrium. I did not know whether she would come.
+At eleven she called lunch. I let Pancake in from the yard and went out to sit on my end of the bench in the atrium. She had not answered my message. I watched the kitchen door.
 
-She came. She sat on her end. Her knee was twelve inches from mine, which is where it was on May 16. I wanted it back where it had been on June 6, against mine. I did not move.
+She came. She sat on her end. Her knee was twelve inches from mine, which is where it was on May 16. I wanted it back where it had been on June 6, against mine. I left the twelve inches to her.
 
 I opened my lunch. She looked at the bread.
 
@@ -292,7 +292,7 @@ I signed under *Paper, folded, top drawer, under liner.* It was the second found
 
 At the truck she stopped with her hand on the door, long enough that I thought she would say something. She got in.
 
-I had stopped at the end of the front walk, because on Tuesday she had told me not to walk her to her truck. I could have said her name. I did not.
+I stopped at the end of the front walk, because on Tuesday she had told me not to walk her to her truck. I could have said her name. I did not.
 
 ***
 
@@ -304,4 +304,4 @@ At 9:14, when Janice's messages used to go, she answered the one I had sent on W
 
 *It's linguiça.*
 
-She had put the accent mark under the c. I had not known there was one. I found out how to make it. You hold down the c.
+She put the accent mark under the c. I had not known there was one. I found out how to make it. You hold down the c.

@@ -20,7 +20,7 @@ Abby was at the refrigerator when I came down. She had the door open and was eat
 
 She is eighteen. She has my habit of being exact and has had it pointed at me since she was about twelve.
 
-There was an index card on the counter, in blue ink. Janice had sent it over that afternoon. When Abby looked at the card and then at me, I put it in my pocket.
+There was an index card on the counter, in blue ink. Janice sent it over that afternoon. When Abby looked at the card and then at me, I put it in my pocket.
 
 The last real question between us had been hers. At seven she asked me how computers think. I drew her a network on a napkin at my kitchen table. We were at it for an hour. I have counted it as our best hour since.
 
@@ -132,7 +132,7 @@ I asked her the thing I had planned to ask. It comes from a list of questions Da
 
 She did not laugh. She took it as an estimate to be worked out.
 
-“Pay off my house. Buy a fourth truck, a twenty-six-footer with a liftgate. Put money away for Owen's college. Give my guys a real Christmas.” She had counted them on her fingers. “That's about one of the ten. I'd keep working.”
+“Pay off my house. Buy a fourth truck, a twenty-six-footer with a liftgate. Put money away for Owen's college. Give my guys a real Christmas.” She counted them on her fingers. “That's about one of the ten. I'd keep working.”
 
 “Why would you keep working?”
 
@@ -150,7 +150,7 @@ She looked at me. She did not have an answer ready and did not hurry one.
 
 “It is less than a Tuesday.”
 
-I had not run that number from my side of the table. Ten million dollars is less than a tenth of one percent of what I have. When I told her I would do nothing, I had thought it was a good answer.
+I had not run that number from my side of the table. Ten million dollars is less than a tenth of one percent of what I have. When I told her I would do nothing, I thought it was a good answer.
 
 “Your robot answers my phone,” she said, at the sixth course. “What do people pay you for?”
 
@@ -186,7 +186,7 @@ She did not go back to her plate.
 
 I squared my knife to the edge of the table, because Janice's card was in the console, sixty yards away, with four questions on it.
 
-There is an answer. I have never said it out loud. I was not going to start at the sixth course.
+There is an answer. I never said it out loud. I was not going to start at the sixth course.
 
 So I gave her Dawn's question instead.
 
@@ -210,7 +210,7 @@ It was what I had told her about my mother, at Oak. I heard how it sounded after
 
 “I've got things,” she said. “I bought them myself. What else have you got?”
 
-I went through what I had. It took some time. She had crossed off the top of the list in two sentences.
+I went through what I had. It took some time. She crossed off the top of the list in two sentences.
 
 “I will have to get back to you as well,” I said.
 
@@ -240,7 +240,7 @@ The lines at the corners of her eyes came out.
 
 “Is there more bread? I'm starving!”
 
-“The bread was the fifth course,” I said, faster than I have answered anything in a board meeting.
+“The bread was the fifth course,” I said, faster than I ever answered anything in a board meeting.
 
 “I've been up since four-thirty. I moved a dentist's office today, with chairs. I've had eight plates and one roll. All together it's about half a sandwich.”
 
@@ -274,7 +274,7 @@ She looked at the phone, and then at me.
 
 It was the first time I had asked her before I sent for something. My hands were not quite steady on the phone.
 
-I typed one line under the edge of the table in eleven seconds. I asked for food that did not need a fork. Before that night I had seen her eat three times, at a bar, on a bench and on a loading dock. Each time she had used her hands. Remy came back with an amount to confirm. I confirmed it. I did not read what the amount was for.
+I typed one line under the edge of the table in eleven seconds. I asked for food that did not need a fork. Before that night I had seen her eat three times, at a bar, on a bench and on a loading dock. Each time she used her hands. Remy came back with an amount to confirm. I confirmed it. I did not read what the amount was for.
 
 The tenth course arrived. She ate it in one bite.
 
@@ -374,7 +374,7 @@ She opened her purse. I could see the tape measure in it. She took out three twe
 
 “That's for the kid who brought the bread,” she said.
 
-I did not tell her what three twenties were against that dinner. I have learned a few things.
+I did not tell her what three twenties were against that dinner. I learned a few things.
 
 We stood up. She was close enough that I could see where the sun had caught her nose.
 

@@ -4,11 +4,11 @@
 
 At 2:06 on Tuesday morning I was sitting on the floor of the lobby at SAGE, on Charter Street in Redwood City, with my phone in my hand. Pancake was on the other side of a door with a keypad on it.
 
-There were eleven chairs. I was not in any of them. I had carried him in from the car at 1:52 and put him on the front counter, because there was nowhere else to put him. A woman in blue scrubs came around the end of the counter with a gray stretcher and said his name before I had told her what it was. It was on his tag. Two of them took him through the door. I sat down on the floor beside it. That was as close as they would let me go.
+There were ten chairs. I carried Pancake in from the car at 1:52 and lowered him onto the front counter, because there was nowhere else to put him. A woman in blue scrubs came around the end of the counter with a gray stretcher. Two of them took him into an exam room. I sat down on the floor by the door. That was as close as they would let me.
 
 The room smelled of disinfectant with something sweet sprayed over it, and under both of them, dog. A television on the wall was showing a cooking program with the sound off. I had shoes on and no socks. I did not know when I had put the shoes on.
 
-Remy had found the hospital before I was out of my gate. It had the route on the dashboard and the front desk knew I was coming by 1:41. I had not had to ask it twice. It would have called anyone I named.
+Remy had found the hospital before I was out of my gate. It had the route on the dashboard and the front desk knew I was coming by 1:41. I did not have to ask it twice. It would have called anyone I named.
 
 I went through the names.
 
@@ -24,7 +24,7 @@ I pressed her name.
 
 She answered before the second ring. I heard her breathe in. She did not say hello.
 
-“It is Pancake,” I said. My voice came out higher than I have ever heard it on a recording. “I did not know who else to call.”
+“It is Pancake,” I said. My voice came out higher than I ever heard it on a recording. “I did not know who else to call.”
 
 “Where are you.”
 
@@ -90,7 +90,7 @@ She pulled a strip off the roll of green tape, tore it against her thumb and lai
 
 Green goes with the owner.
 
-“Does your mother know you have this?” I said.
+“Does your mother know you took the prenup?” I said.
 
 “She will.” Abby held up the roll. “Jo gave Mom this tape for me. With good luck.”
 
@@ -108,7 +108,7 @@ At 11:52 that night I took the envelope to the kitchen counter and read the agre
 
 I read it from the first page to the last, the way Jo had.
 
-Stephanie's lawyer had my share count from my last filing with the SEC. It was correct to the share. He had the house in Woodside, the house on Maui, and the trust that holds the house on West Remington Drive, which Jo had spent nine Saturdays emptying for me. Page eleven waived support, in capitals. Page nineteen kept Abby's trust whole. It was a careful document. Everything in it that was mine was right.
+Stephanie's lawyer had everything correct to the share. Page eleven waived support, in capitals.
 
 Schedule B was the last page. *Separate Property of,* and her name. Under it there was one line. It had been left blank for her.
 
@@ -148,13 +148,13 @@ Golden retrievers live ten to twelve years. I had read that the week Abby named 
 
 I was sure it was his brain.
 
-I had a hand on his side. His heart was going fast. Mine was going faster than I have seen it on my watch.
+I had a hand on his side. His heart was going fast. Mine was going faster than I ever saw it on my watch.
 
 I carried him down the stairs and out to the car. At the bottom of the stairs he was sick again, down the front of my shirt. I put him on the back seat beside Abby's lamp, on the towels Rita keeps in the hall closet. He lay with his head tipped and his eyes going and looked at the roof of the car.
 
 The fog had come over the ridge. It was on my windshield in drops.
 
-Woodside Road goes down the hill in curves. I took them faster than I have ever taken them. At every curve I heard him slide on the towels, so I put my right arm back between the seats and kept it on him. Nobody was on the road. The lights at the bottom were all red. At each one I slowed and went through, with my arm between the seats. I had never run a red light in my life.
+Woodside Road goes down the hill in curves. I took them faster than I ever had before. At every curve I heard him slide on the towels, so I put my right arm back between the seats and kept him steady. Nobody was on the road. The lights at the bottom were all red. At each one I slowed and went through, with my arm between the seats. I had never run a red light in my life.
 
 ***
 
@@ -216,7 +216,7 @@ The woman in blue scrubs came through the door with a clipboard. She looked at t
 
 I took the pen. Jo looked at the clipboard in my hands.
 
-I turned back to the first page and read it. The exam. The panel. The line in his leg. The overnight, and the second night, priced separately. The deposit, half. It was a page and a half. The woman in scrubs waited with her hands on her knees. Jo waited beside me. When I had read the last line I signed it and handed it back.
+I turned back to the first page and read it. The exam. The panel. The line in his leg. The overnight, and the second night, priced separately. The deposit, half. It was a page and a half. The woman in scrubs waited with her hands on her knees. Jo waited beside me. When I read the last line I signed it and handed it back.
 
 “Thank you,” I said to the woman. “Please tell me when I can see him.”
 
@@ -292,7 +292,7 @@ Pancake turned his head into her hand. He could not hold it straight, so he lean
 
 She did not move her hand.
 
-“Stay down,” she said to him, in the voice she uses on a crew. “Let them do it.”
+“Stay down,” she said to him, in the voice she uses on a crew. “Let them help you.”
 
 He breathed out through his nose.
 
@@ -304,7 +304,7 @@ Jo took her hand off him. She looked at it. There was dog hair all over her palm
 
 “You should call Abby,” she said. “When it's light.”
 
-“All right.”
+“I would not have thought to.”
 
 She got up.
 
@@ -456,13 +456,11 @@ I had wanted to ask her since the bar. I had never asked.
 
 “Which of you was more in love?”
 
-“I do not know that love is the right word,” I said.
+“I did not use that word with any of them,” I said.
 
 “What word would you use?”
 
 I did not have one.
-
-“They were,” I said.
 
 “If it was you on that floor tonight,” Dawn said, “who would Abby call?”
 

@@ -100,7 +100,7 @@ Some of them read like people I could have moved. If I'd moved them, I owed them
 
 I looked at the street. There was nobody on it, no van, no camera. Denise had already looked twice.
 
-The white truck was up against the back fence where the tow had left it Monday, hood up. I'd called the shop at seven on Tuesday. Seventy-six hundred dollars and three weeks for the part. Denise would have the invoice by Friday.
+The white truck was up against the back fence where the tow had left it Monday, hood up. I'd called the shop at seven on Tuesday. Seventy-six hundred dollars and three weeks for the part. Denise would have the quote by Friday.
 
 The keys to the sixteen-footer weren't on the board. My father was in the cab with the window down and the tide book on the dash, reading the tides like he was going sailing instead of to Burlingame with Manny.
 

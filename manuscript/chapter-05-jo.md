@@ -88,7 +88,7 @@ He gave it honest thought. “There is usually something.”
 
 “Who brings it?”
 
-“I do not know. It is there.” He took out his phone. “I can have lunch here for everyone in twenty minutes.”
+“Janice's office. I never asked who.” He took out his phone. “I can have lunch here for everyone in twenty minutes.”
 
 “Put that away.”
 
@@ -196,7 +196,7 @@ Cal tore a corner off his half and tossed it across the atrium. My father's ling
 
 “Why?”
 
-“I have asked him. He has not said.”
+“I asked him. He did not say.”
 
 That got half a laugh out of me. “Who else has he picked?”
 

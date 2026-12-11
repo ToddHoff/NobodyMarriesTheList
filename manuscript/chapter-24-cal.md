@@ -86,7 +86,7 @@ When I turned around with the dish she had stopped on the carpet, with the toes 
 
 “Plates are left of the sink,” she said. “Second shelf.”
 
-She had not opened a cupboard in that kitchen. I had lived in the house for eighteen years. I looked. They were there.
+She had not opened a cupboard in that kitchen. I had lived in the house for eighteen years. I looked. There they were.
 
 ***
 
@@ -126,7 +126,7 @@ She laughed with her mouth full and had to put her hand over it.
 
 She looked at me to see whether I meant it. I meant it.
 
-When there was one piece left she took it without asking. It was the end, with the crust on three sides. My mother gave me the end every time. I had not remembered that until I watched Jo eat it. My mother cut the loaf from the far end, so the first slice was mine. She ate from the middle. I ate the end at her table every time she made it, until I left in 2003. I did not know which piece she liked.
+When there was one piece left she took it without asking. It was the end, with the crust on three sides. My mother gave me the end every time. I had not remembered that until I watched Jo eat it. My mother cut the loaf from the far end, so the first slice was mine. She ate from the middle. I ate the end at her table every time she made it, until I left in 2003. Maybe the end was the piece she wanted, and she gave it to me.
 
 Jo ate it in three bites and wiped her fingers on her jeans.
 
@@ -204,11 +204,11 @@ There was a heated throw, and a picture frame that showed photographs on a scree
 
 Seven of the receipts had the same item number.
 
-I sat on the slab with the seventh wrap in my lap. I own forty of the same gray shirt. I had not known what my office was sending my mother. I had approved the standing order once, in 2014. It had run without a failure since.
+I sat on the slab with the seventh wrap in my lap. I own forty of the same gray shirt. I had not known what my office was sending my mother. I approved the standing order once, in 2014. It had run without a failure since.
 
 My mother had carried every one of these in from the porch herself. She would not let the driver. She had never opened one.
 
-I did not need to look up where I had been on those days. Most of them I had spent on a plane.
+I did not need to look up where I had been on those days. Most of them I spent on a plane.
 
 “Nobody keeps thirty-four boxes for what's in them,” Jo said. “She was keeping them till you came.”
 
@@ -216,11 +216,17 @@ I had not come.
 
 Jo called every item out loud. Each time I said green or blue, she wrote it down and read it back. It took two hours and four minutes. Pancake came and lay down across the hall with his chin on Jo's boot. She let him.
 
-Everything went blue except one wrap.
+Everything went blue until the last wrap.
 
-“Green,” I said, of the last wrap.
+“Green,” I said. Then, “Blue.”
 
-Jo wrote it down. I did not know what I wanted with it.
+Jo looked up from the clipboard. “You sure?”
+
+“I used to be.”
+
+She kept them until I came. I never came. Taking one home now would be a lie.
+
+Jo wrote it down.
 
 ***
 
@@ -250,7 +256,7 @@ Jo had not written anything down yet. She was looking at the row of shoeboxes on
 
 “I paid off the house in October 2012. She did not ask me to.”
 
-Jo looked at me. I knew the look. Abby has it, for when I have done the thing I do.
+Jo looked at me. I knew the look. Abby has it, for when I do the thing I do.
 
 I put the twenties back in November and closed the flap. My hands were not steady, so I squared the envelope to the edge of the shoebox until they were.
 
@@ -262,7 +268,7 @@ I knew how many envelopes there were, and what was in each one, and the month sh
 
 Jo looked at me for a long time. “I'd have kept paying too,” she said. She looked down at the clipboard and wrote it out in her square capitals, the number of envelopes and the number of dollars, and turned the board around and held it out with her pencil.
 
-She knew why my mother had filled those envelopes. I could see that in her face. She had known since I opened November, maybe since she saw the years on the boxes. She did not tell me. I had watched her decide not to tell me something before, in June, with the recipe tin in both hands. Her face had looked the same.
+She knew why my mother had filled those envelopes. I could see that in her face. She had known since I opened November, maybe since she saw the years on the boxes. She did not tell me. I had watched her decide not to tell me something before, in June, with the recipe tin in both hands. Her face looked the same.
 
 I signed the found sheet under her line. It was called, seen and signed for. It went green.
 

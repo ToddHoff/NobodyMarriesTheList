@@ -1,7 +1,9 @@
 # Ch 27: how Cal knows sea glass
 
-Last updated: December 9, 2026, 1:09 PM
+Last updated: December 10, 2026, 10:16 AM
 Status: CLOSED (Todd picked 1)
+
+December 10, 10:16 AM: the rock tumbler is gone from the whole book. Todd: "the rock tumbler is old." Cut from ch 30 ("I told her about the rock tumbler she bought me when I was nine, and the jar of coins" now "I told her about the jar of coins") and ch 34 ("She bought me a rock tumbler when I was nine." cut). The book check below is out of date.
 
 Todd: "I want to change how he knows sea glass from his mom buying a rock tumbler to him doing research based on her story."
 

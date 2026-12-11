@@ -16,7 +16,7 @@ I had my phone in my back pocket all day. I took it out four times. In Denise's 
 
 The fourth time, I typed his name. Then I stood there with the phone in one hand and a stack of her salad plates in the other. I couldn't find a next word that didn't sound like a thank-you note. You don't send a man a thank-you note for a volcano. I put the phone back in my pocket and the plates in the box.
 
-I wanted my hand on his back. I'd had it there three hours at the rim, through his sweatshirt. I could still feel his ribs move when he breathed. I stood in a dead woman's kitchen in the fog and missed that under my palm. I'd known the man since May. I'd slept with him twice now. I had no business missing a man's back.
+I wanted my hand on his back. I'd had it there three hours at the rim, through his sweatshirt. I could still feel his ribs move when he breathed. I stood in a dead woman's kitchen in the fog and missed that under my palm. I'd known the man since May. I'd spent one night with him. I had no business missing a man's back.
 
 The last cupboard was the one over the refrigerator, where people put what they don't use. I got the step stool. There was a roasting pan, a punch bowl with the cups stacked inside it, and a white CorningWare dish with blue flowers on the side.
 
@@ -184,7 +184,7 @@ I turned my head on the slab and looked at him. He was looking at the ceiling. H
 
 I didn't say anything to that. His mother's his business. I looked back up at the beams running out over the windows. His arm was an inch from mine on that cold floor. I could feel his heat. I didn't move. I lay there and wanted him, sweaty on his mother's floor in the middle of a job. My whole body knew where his arm was. If I moved an inch I'd stop being on a job. I'd just told Vili we were behind.
 
-“I do not know what to do about the bed,” he said after a while.
+“I have not decided about the bed,” he said after a while.
 
 “It stays till you do,” I said.
 
@@ -232,7 +232,7 @@ He wasn't on his phone. He wasn't doing anything.
 
 “What time is it?” I said.
 
-“I do not know.”
+“It does not matter.”
 
 I'd never heard him say that about the time. He knows it to the minute. On a job he could tell you how long you were in the bathroom.
 

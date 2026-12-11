@@ -4,7 +4,7 @@
 
 On Sunday I woke in my old bed with my feet past the end and Jo's hand on my back.
 
-It was getting light at the slider. A mourning dove was calling from the neighbor's roof, low, the same call again and again. I did not know what time it was. My watch was face down on the desk where I had put it. I did not reach for it. Pancake was standing in the doorway looking at me. He does not need a watch. When he stands in a doorway like that, it is after five.
+It was getting light at the slider. A mourning dove was calling from the neighbor's roof, low, the same call again and again. I did not care what time it was. Pancake was standing in the doorway looking at me. He does not need a watch. When he stands in a doorway like that, it is after five.
 
 I lay still. Her hand was heavier than it is when she means it. She was asleep. Her knee was against the back of mine. Her hair was across my neck. It smelled like my mother's dryer sheet. The night had come in every slider she opened and was still in the house. If I turned over, my mouth would be under her ear. I had every reason to and one reason not to. I did not move, because if I moved she would take the hand back.
 
@@ -60,13 +60,13 @@ I looked at my wrist. There was nothing on it.
 
 She waited.
 
-On the walk I had built a sentence for it. It had the word *if* in it twice and left her a way out at the end. It was a good sentence. I have said a thousand like it to rooms. I did not use it.
+On the walk I had built a sentence for it. It had the word *if* in it twice and left her a way out at the end. It was a good sentence. I said a thousand like it to rooms. I did not use it.
 
 “Will you come?”
 
 She looked across the street at the school for a while.
 
-I did not know what I would do if she said no. I had planned the sentence and not what came after it.
+Without the ifs, I had given her nothing to turn down but me.
 
 “Who's going to be there?”
 
@@ -84,11 +84,11 @@ She turned her head and looked at me.
 
 “Kevin's in mine as Kevin,” Jo said.
 
-She looked back at the school. I did not know what she had filed it under.
+She looked back at the school. She did not say I was wrong. She told me what she did and let me hear the difference.
 
 “What do people wear to that?”
 
-“I do not know,” I said. “I have not been to one.”
+“I never went to one,” I said.
 
 She stopped with the plum pit in her hand and looked at me.
 
@@ -120,7 +120,7 @@ Before she got in she looked at the front fender. It was still the way she had l
 
 “I did not want to.”
 
-She looked at me over the roof of the car for a second. Then she got in and put her seat back two notches and her boots up on the dash. I did not say anything about the boots. Pancake put his head between the seats. He had not had breakfast. I keep a box of biscuits in the console. I gave him one at a time until he stopped asking. Then he laid his chin on her shoulder. She went still. I waited for her to tell me to call him back. After a mile she put her own head back against the seat.
+She looked at me over the roof of the car for a second. Then she got in and put her seat back two notches and her boots up on the dash. I did not say anything about the boots. Pancake put his head between the seats. He had not eaten breakfast. I keep a box of biscuits in the console. I gave him one at a time until he stopped asking. Then he laid his chin on her shoulder. She went still. I waited for her to tell me to call him back. After a mile she put her own head back against the seat.
 
 She was asleep before Palo Alto.
 
@@ -150,7 +150,7 @@ A gray sedan was pulling away from her curb. A boy in the back seat had his face
 
 It was Owen. I lifted mine. I saw nothing of the man driving except the back of his head, which turned once toward my car and once back. Then they were up the hill and gone. Owen would be at his father's for seven days.
 
-Jo came out at 4:30. She had on the green dress. I had seen it once, across twelve courses in Los Gatos. Her hair was down past her shoulders. I had had my hands in it the night before. She had a paper bag in one hand. I got out to open her door. She had it open before I was around the front of the car.
+Jo came out at 4:30. She had on the green dress. I had seen it once, across twelve courses in Los Gatos. Her hair was down past her shoulders. The night before, my hands were in it. She had a paper bag in one hand. I got out to open her door. She had it open before I was around the front of the car.
 
 I got back in and put my hands on the wheel at ten and two. I had not held a wheel that way since my driving test.
 
@@ -166,7 +166,7 @@ The lamp was in my trunk.
 
 On 280 she asked how many times I had been inside X's house.
 
-“I have been inside it four times.”
+“I was inside it four times.”
 
 “In how many years?”
 
@@ -184,7 +184,7 @@ Jo got out under the trees and stood looking up into them. In that light the gre
 
 A girl opened the door with her phone already up. She was filming everyone who came in. She filmed the couple ahead of us for about a second each. She kept it on me for four.
 
-X came down the hall from the kitchen. She had on a white shirt with the sleeves turned back twice, exactly. Her hair was the length it was in 2007. I do not know how she does that.
+X came down the hall from the kitchen. She had on a white shirt with the sleeves turned back twice, exactly. Her hair was the length it was the day we married, in 2007.
 
 “Abby said you were coming,” X said.
 
@@ -218,7 +218,7 @@ She went back down the hall with Jo's tape on her pocket. I took my box out to t
 
 ***
 
-There were forty-three people in the back yard. I knew six of them. X had set a long table on the lawn, with a card at every place in her handwriting. She had put Jo and me at the far end. The end is where I would have put me.
+There were forty-three people in the back yard. I knew six of them. X had set a long table on the lawn, with a card at every place in her handwriting. She put Jo and me at the far end. The end is where I would have put me.
 
 Jo went in to wash her hands and was back in a minute.
 
@@ -292,7 +292,7 @@ After the cake Abby opened her presents at the patio table, with her friends aro
 
 When she was done she came down to our end with my card in her hand and sat across from us with a plate of cake. She put the card on the cloth in front of me and squared it to the edge of the table.
 
-I have squared every card I have ever put down. I did not know she did it.
+I square every card I put down. My daughter does it too. Nobody taught her. She watched.
 
 “The lamp's perfect,” she said. “Tell Janice.”
 
@@ -420,7 +420,7 @@ At the San Bruno exit she said, “My father's taking his boat out tomorrow.”
 
 I knew how to have two men who race sailboats on a dock at Oyster Point by five in the morning. I had the call half made before she finished the sentence. It was her father's boat. If I asked anyone, I would ask him.
 
-“I have been on a sailboat once,” I said. “It was a board retreat in 2014. I sat where they put me.”
+“I was on a sailboat once,” I said. “It was a board retreat in 2014. I sat where they put me.”
 
 “Not on this one.”
 

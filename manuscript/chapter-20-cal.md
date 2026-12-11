@@ -34,7 +34,7 @@ Janice took her glasses down and folded them. She does that when she is pleased 
 
 “She told me.” She put a folder on my desk. “Your nine o'clock.”
 
-Abby has told Janice things first since she was twelve. Janice tells me what she decides I need to know. I have never asked her what she leaves out.
+Abby has told Janice things first since she was twelve. Janice tells me what she decides I need to know. I never asked her what she leaves out.
 
 At nine I sat at the end of a table with eight people who wanted to talk about the quarter. Nobody asked about the volcano. On the second slide I found I was tapping the table with one finger. It was the song. Owen had played it from somewhere over the ocean until the fog. *Pancake. Make no mistake.* Our general counsel was looking at my finger.
 
@@ -42,7 +42,7 @@ On the fourth slide our chief financial officer said the margin in Asia was twen
 
 Then one of the eight asked, for the third time this year, whether we should raise the price of Remy by two dollars. He had a slide for it. I told him two dollars was nine hundred and sixty million dollars a year, that my mother would not have paid two dollars more for anything, and that the answer was no. Nobody at that table can outvote me. He went to his next slide.
 
-Somewhere in the revenue slides I was back in the water on Maui with my arms out, Owen telling me not to do anything. I had sunk twice. Both times I had been helping. The third time I did nothing at all. The Pacific Ocean held me up for a minute and a half. Everything else that has held me up, I built or I pay. I did not know where to put that in a meeting.
+Somewhere in the revenue slides I was back in the water on Maui with my arms out, Owen telling me not to do anything. I had sunk twice. Both times I had been helping. The third time I did nothing at all. The Pacific Ocean held me up for a minute and a half. Everything else that has held me up, I built or I pay. Eight of them were sitting at the table.
 
 ***
 
@@ -96,7 +96,7 @@ Jo looked at the bed.
 
 “At my father's. Owen's showing him the volcano videos. My father's watched them six times. He still hasn't said what he thinks.”
 
-Her nose was peeling. It had been in the sun on Maui for two days. She had on the gray crew shirt and the boots, her hair tied back tight. On Tuesday night it had been loose in the wind at the rim. She had put her hand on my back and left it there. I felt it through the sweatshirt for three hours. Now she was on a job. On a job she talks in colors and directions. She looks at you for as long as a color takes. I wanted to put my mouth on the peeling place anyway.
+Her nose was peeling. It had been in the sun on Maui for two days. She had on the gray crew shirt and the boots, her hair tied back tight. On Tuesday night it had been loose in the wind at the rim. She put her hand on my back and left it there. I felt it through the sweatshirt for three hours. Now she was on a job. On a job she talks in colors and directions. She looks at you for as long as a color takes. I wanted to put my mouth on the peeling place anyway.
 
 “Green or blue?” she said, in the door of my old room.
 
@@ -282,7 +282,7 @@ Jo turned around on the bench. She looked at me. Then she looked at her sister. 
 
 “Hall,” Jo said. She stood up and folded her foil into a square and went in past me without looking at me.
 
-Denise had looked straight at the kitchen at 11:06 and smiled into her coffee. She had asked about the text at 11:21. I had been arranged. I knew what it looked like. Janice has done it for me since 2009.
+Denise had looked straight at the kitchen at 11:06 and smiled into her coffee. She asked about the text at 11:21. I had been arranged. I knew what it looked like. Janice has done it for me since 2009.
 
 At 11:45 I walked Denise to her car. She put the tote on the passenger seat and stood with the door open and the heat coming out.
 
@@ -308,9 +308,9 @@ She picked up on the second ring. When a door closed behind her, the street nois
 
 “Cal.”
 
-“Denise Silveira just asked me what happens after the house is empty,” I said. “I did not know. You are the one who closes things for me.”
+“Denise Silveira just asked me what happens after the house is empty,” I said. “I do not want this one to end. You are the one who ends them for me.”
 
-“Closes things,” she said. “I'm a matchmaker, Cal, not your bouncer. Seven times. The first four, ask somebody else.”
+“Ends them,” she said. “I'm a matchmaker, Cal, not your undertaker. Seven times. The first four, ask somebody else.”
 
 I almost told her what I paid her. I heard how that would sound before it got out. “I am sorry,” I said. “Tell me about the seven.”
 
@@ -352,7 +352,7 @@ It sounded like a number that was too good. I could not find what was wrong with
 
 “It means she spent four months with Remy.”
 
-I ran the seven. I could not see their faces. Every one of them was the same weekend in Napa. Remy had chosen the boxes. I had approved them in about a second each. Each of the seven had written to thank me for them. I had approved the replies.
+I ran the seven. I could not see their faces. Every one of them was the same weekend in Napa. Remy had chosen the boxes. I approved them in about a second each. Each of the seven wrote to thank me for them. I approved the replies.
 
 “What do I do with that?” I said.
 
@@ -400,7 +400,7 @@ She took a while with that one.
 
 “Everything. Who you are. Who you want to be. How you want to act.”
 
-I did not know what to make of that either.
+I made a list of who I wanted. I never asked who I wanted to be.
 
 “You think you have to send something,” she said. “The first case I ever tried, my husband sat in the back row. All day. He took a vacation day for it. He didn't understand a word.” She poured. “I don't remember the ruling. I remember turning around at five and he was still there. That was love, Cal. I didn't realize it then.”
 
@@ -482,7 +482,7 @@ Abby had come for the kite boy. She told Jo so in the hall. There were nine fram
 
 “Grandma kept him,” Abby said, “because she said he looked like Dad at seven.”
 
-I had never had a kite.
+I never had a kite.
 
 Abby lifted the kite boy off his nail. She looked at him for a while.
 
@@ -556,7 +556,7 @@ She hung the robe back on its hook over the marks.
 
 I could have found out where I was for every one of her lines. It is all on a calendar. Janice would have it by the end of the day. I did not need Janice for her nine. On most days in 2017 I was somewhere with a podium.
 
-My phone was in my hand. I do not know when I had taken it out. It lit while she was looking at me.
+My phone was in my hand. I do not remember taking it out. It lit while she was looking at me.
 
 ```
 REMY · 12:41 PM

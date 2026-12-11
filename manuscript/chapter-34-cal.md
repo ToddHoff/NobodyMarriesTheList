@@ -4,9 +4,9 @@
 
 ~~9. Good family~~
 
-At 4:52 on Saturday morning I put two links of linguiça in a pan in my kitchen in Woodside and stood over them with a fork.
+At 4:52 on Saturday morning I put a link of linguiça in a pan in my kitchen in Woodside and stood over it with a fork.
 
-I had bought them on Thursday, in a grocery store in Redwood City, in a package of five. I had stood in front of the case for six minutes. There were four brands. I chose the one with a Portuguese name on it and a town in California under the name, because Jo's father would have had an opinion about the others and I did not want to hear it. The sweet rolls were in a bag of six on the shelf above. I had carried the package and the bag to the register myself.
+I had bought them on Thursday, in a grocery store in Redwood City, in a package of five. I stood in front of the case for six minutes. There were four brands. I chose the one with a Portuguese name on it and a town in California under the name, because Jo's father would have had an opinion about the others and I did not want to hear it. The sweet rolls were in a bag of six on the shelf above. I carried the package and the bag to the register myself.
 
 Pancake lay on the kitchen floor with his head tilted to the left. Dr. Ramos had said he might keep a little of the tilt. He watched the pan with one eye higher than the other.
 
@@ -22,9 +22,9 @@ Rita came in at 6:05. I had called her to come early. She sat down on the floor 
 
 I parked across the street from my mother's house at 6:44. The sun was not on the street yet. It was on the top of the church sign at the corner and on the roof of the school.
 
-I had a sandwich in foil on the seat and her card in my shirt pocket. Last Saturday night Dawn had asked me what I was bringing. I had said, “Nothing.” The sandwich was what I owed.
+I had a sandwich in foil on the seat and her card in my shirt pocket. Last Saturday night Dawn had asked me what I was bringing. I said, “Nothing.” The sandwich was what I owed.
 
-It had been ten days since Jo had said anything to me about the wire. She had not answered my letter.
+It had been ten days since Jo had said anything to me about her mortgage. She had not answered my letter.
 
 The sixteen-footer came around the corner from Bernardo at 6:56 with Vili driving and Manny beside him, and her pickup behind it. Vili backed the truck into the driveway in one pass and stopped it straight in line with the garage door instead of the front walk. I did not know what it meant.
 
@@ -80,7 +80,7 @@ She ate it before she opened her own bag. She ate it in four bites, looking at t
 
 “You broke the yolk,” she said.
 
-“I have not made one before.”
+“I never made one before.”
 
 “Next time don't break it.” She took the fourth bite. “It runs into the bread.”
 
@@ -122,7 +122,7 @@ I put my hand in my pocket for my phone. There is a locksmith on El Camino who w
 
 Then my thumb was on the other thing in my pocket.
 
-It was a key on a loop of red yarn. Pat Dolan had put it in my hand on May 16 with a bag of my mother's mail. I had put it on my ring with the front-door key that night and carried it for fourteen weeks. I had never asked Pat what it opened. I had not wanted to know.
+It was a key on a loop of red yarn. Pat Dolan had put it in my hand on May 16 with a bag of my mother's mail. I put it on my ring with the front-door key that night and carried it for fourteen weeks. I never asked Pat what it opened. I did not want to know.
 
 “Wait,” I said.
 
@@ -184,7 +184,7 @@ I read it twice.
 
 In September 2012, the month before I paid off her house, she had bought a piano for my daughter on payments. Abby was four. My mother had paid a hundred dollars a month for eighteen months and checked off every one. The last line said *Feb. 2014.* Under it, in her capitals: *PAID.*
 
-Abby had come every summer until she was fourteen. She had sat at this bench with her book open on the stand. She had never told me.
+Abby had come every summer until she was fourteen. She sat at this bench with her book open on the stand. She had never told me.
 
 In May I had told Jo that my mother did not hide things.
 
@@ -208,7 +208,11 @@ It had not been on her estimate. On any other job she would have had the paper o
 
 “Put me on the low end.”
 
-“Oh, you're on the low end,” she said. “With Vili. You've never moved a piano.”
+“We'll call that your bet paid,” she said.
+
+“We did not bet.”
+
+“We did. You just didn't know it.” She tipped her head at Vili. “Low end, with him. You've never moved a piano.”
 
 Vili looked at her. He had been on the low end of everything I had watched him carry for three months. He looked at me before he went and got the dolly.
 
@@ -242,7 +246,7 @@ We stepped.
 
 “Step.”
 
-I called every step. There were eleven. I did not look at my feet. I looked at her. At the top she got it over the lip and into the box of the truck and rolled it to the wall with Manny, face to the wall. They took it off the dolly and belted it to the rail twice and then a third time.
+I called every step. There were thirteen. I did not look at my feet. I looked at her. At the top she got it over the lip and into the box of the truck and rolled it to the wall with Manny, face to the wall. They took it off the dolly and belted it to the rail twice and then a third time.
 
 I stood at the bottom of the ramp with my hands open. My arms were shaking. I could hear my pulse in my ears.
 
@@ -258,7 +262,7 @@ They closed the truck at 2:50 that afternoon. Vili came down the walk with the t
 
 “The front room by the window.” He wrote it down. Then he looked at the house, where Jo had gone back in. “She's staying?”
 
-“I do not know.”
+“I am afraid to ask her.”
 
 “She's staying.” He put the pencil in the clip. “She already walked it.” He looked at me. “Lift on three next time too.”
 
@@ -284,7 +288,7 @@ Under my palm, under the cotton, there was something small and hard on the chain
 
 She held my hand there.
 
-Her heart was going hard. It was going harder than mine had been on the rock. I could feel it in the heel of my hand, fast and uneven. On the rock off Skyline she had told me to say it again when my heart was not going like that. I had walked half a mile and said it across her hood.
+Her heart was going hard. It was going harder than mine had been on the rock. I could feel it in the heel of my hand, fast and uneven. On the rock off Skyline she had told me to say it again when my heart was not going like that. I walked half a mile and said it across her hood.
 
 She did not wait for hers.
 
@@ -300,7 +304,7 @@ She kept my hand where it was. I left it there. I could feel the thing on the ch
 
 “You didn't let Remy pick it,” she said. “You picked it yourself. It wasn't the money.”
 
-“I did not want to wait ten years to see you rest.”
+“I did not want to wait ten years and two months to see you rest.”
 
 “I know. I read your letter.” She took a breath. “Three times.”
 
@@ -324,7 +328,7 @@ Then she let go of my hand. I took it back slowly. She stepped back, one step, t
 
 “Denise was bringing a sheet cake.” Her mouth went tight. “It was mine. I'd have had it on my own.”
 
-I had a sentence ready. I had had it since August 12. *If I had asked you, you would have said no.* It was true. It was the whole of my case. I had been making it to myself in the car for ten days.
+I had a sentence ready. I had kept it since August 12. *If I had asked you, you would have said no.* It was true. It was the whole of my case. I had been making it to myself in the car for ten days.
 
 She said it before I could.
 
@@ -354,7 +358,7 @@ She was looking at me hard. “I sat in my kitchen for a week thinking I was sup
 
 “I know that *now.*” She pressed the heel of her hand to one eye, fast, and took it away. “I didn't know that on the twelfth.”
 
-The sentence I say is *That is on me. I will fix it.* I have said it to boards and to a reporter and to Stephanie. I had it in my mouth. I had the second half ready.
+The sentence I say is *That is on me. I will fix it.* I said it to boards and to a reporter and to Stephanie. I had it in my mouth. I had the second half ready.
 
 I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. I do not often meet that in a problem. This was the third time since May.
 
@@ -578,7 +582,7 @@ I held it on my knees.
 
 She sat back down.
 
-“She handed me a tray five days a week for three years. In the line I called her ma'am, like everybody else. I put it on the list so I would stop being the lunch lady's son.”
+“She handed me a tray five days a week for three years. In the line I called her Darlene, like everybody else. I put it on the list so I would stop being the lunch lady's son.”
 
 “Can I see the card?” she said.
 
@@ -626,7 +630,7 @@ Jo waited.
 
 “She knew whose name it was,” Jo said. “She called it every night anyway.”
 
-In July I had lain on the ocean and decided that everything that had ever held me up, I built or I paid. I did not build that dog. I did not pay for him. My mother drove to the county shelter and got him. She bought me materials for all my projects without asking why. She bought me a rock tumbler when I was nine. She bought my daughter a piano at a hundred dollars a month and never told me. She had held me up for thirty-six years.
+In July I had lain on the ocean and decided that everything that had ever held me up, I built or I paid. I did not build that dog. I did not pay for him. My mother drove to the county shelter and got him. She bought me materials for all my projects without asking why. She bought my daughter a piano at a hundred dollars a month and never told me. She had held me up for forty years.
 
 Jo looked at the back of the card. There were nine lines on it now, in her capitals, struck. Twelve was not one of them.
 

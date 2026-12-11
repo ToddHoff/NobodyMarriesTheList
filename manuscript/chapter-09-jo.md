@@ -144,7 +144,7 @@ He picked it up and bit into it.
 
 “You were right both times.”
 
-He finished it. “That was the best thing I have eaten tonight.”
+He finished it. “That was the best thing I ate tonight.”
 
 I ate the other two. They were hot and they dripped, so I leaned out over my knees to keep them off the dress. He watched me eat them with his elbows on his knees.
 
@@ -188,7 +188,7 @@ He laughed, that one syllable from the first night. He stayed where he was, down
 
 “You did.”
 
-“I have kept to that.”
+“I kept to that.”
 
 “I noticed.”
 

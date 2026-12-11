@@ -6,7 +6,7 @@ On Saturday evening at 5:52 I was on Jo Silveira's front step in San Bruno with 
 
 On Thursday I had written to ask what time and what I should bring. She wrote back *6. Nothing.* I read it four times looking for a second meaning. There was not one. I had not walked into anyone's house empty-handed since I was twenty-four.
 
-I had thought about wine on the drive up. I had thought about flowers. In May Janice had sent her sweet peas in my name. In June Jo had found out who chose them. She writes what she means. When I got out of the car my hands went to my pockets for something to carry.
+I thought about wine on the drive up. I thought about flowers. In May Janice had sent her sweet peas in my name. In June Jo found out who chose them. She writes what she means. When I got out of the car my hands went to my pockets for something to carry.
 
 It had been eighty-one degrees in Woodside when I left. On her street it was fifty-nine, with the fog coming over the ridge to the west. Her pickup was in the driveway. I had parked behind it at 5:44 and walked to the end of her street and back, twice.
 
@@ -104,7 +104,7 @@ She put the phone face down and looked at me across her table for a while.
 
 “A company before lunch and two shirts after,” she said. “Let's hope tonight's more fun than Meridian's.” She winked.
 
-Nobody in a boardroom has ever winked at me. I did not know what to do with my face.
+Nobody in a boardroom has ever winked at me. That morning I bought a company with a steady pulse. I did not have one now.
 
 She went back to her sandwich, both hands and her elbows on the table, and let me work it out. A plane went over. The glasses in her cupboard rang against each other.
 
@@ -118,7 +118,7 @@ Jo put her sandwich down.
 
 I had arranged it on Thursday morning, before I wrote to ask what time.
 
-I had asked Rita myself, in my own kitchen. On June 27 a car had waited at her curb with her name on it and the usual. I had watched her look at my face to see whether I had sent it.
+I had asked Rita myself, in my own kitchen. On June 27 a car had waited at her curb with her name on it and the usual. I watched her look at my face to see whether I had sent it.
 
 “I wanted to be able to stay, if you asked me to,” I said.
 
@@ -140,7 +140,7 @@ I squared my plate to the edge of her table.
 
 She took my hand and walked me down the hall, past a shut door with a dog drawn on it in marker. Her room was at the end. She turned on the lamp and not the overhead. There was a pair of drugstore reading glasses folded on a library book on her nightstand. I had not known she wore them. Her work boots stood by the closet with the laces tucked in. The fog was against the window.
 
-Janice has a card on Jo in her file. I have never opened the drawer it is in. It would not say that she reads in bed in drugstore glasses. I had found that out by walking into her room. I wanted to know what the book was.
+Janice has a card on Jo in her file. I never opened the drawer it is in. It would not say that she reads in bed in drugstore glasses. I had found that out by walking into her room. I wanted to know what the book was.
 
 I had decided two things on the drive up 280. I would go slowly. I would not look at my watch.
 
@@ -202,7 +202,7 @@ The clock on her side of the bed said 11:14. I do not sleep in other people's ho
 
 ***
 
-The clock on her side said 7:02. It was light. For about four seconds I did not know whose ceiling it was. Then I knew. I lay there a while and listened to her house. A cupboard shut. The coffee maker finished and clicked off.
+The clock on her side said 7:02. It was light. For a second the ceiling was a stranger's. Then I remembered whose it was, and I did not want to get up. I lay there a while and listened to her house. A cupboard shut. The coffee maker finished and clicked off.
 
 Her crew shirt was on the chair by her boots. Mine was missing. I went down the hall in my underwear.
 
@@ -270,7 +270,7 @@ She saw me reading it. She turned it around on the table so it was right side up
 
 “If you're going to read it,” she said, “read it right.”
 
-I read it right. I ran it, nineteen hundred a month extra at seven percent, from that balance. The loan was paid off in November 2036. She had worked it out to the month. I have run companies that could not do that.
+I read it right. I ran it, nineteen hundred a month extra at seven percent, from that balance. The loan was paid off in November 2036. She had worked it out to the month. I ran companies that could not do that.
 
 “It is paid off in November 2036,” I said.
 

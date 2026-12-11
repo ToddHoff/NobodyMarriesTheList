@@ -482,7 +482,7 @@ Cal came around and stood next to me in my father's driveway.
 
 He stood there with his hands in his pockets.
 
-Kevin wasn't wrong. When the water heater went, Kevin came home to a hot shower and never heard about it. I used to tell it at my father's table for a laugh, with Kevin sitting right there.
+Kevin wasn't wrong. When the pilot on the water heater kept blowing out, I replaced the thermocouple myself. Kevin came home to a hot shower and never heard about it. I used to tell it at my father's table for a laugh, with Kevin sitting right there.
 
 Now I had a dead truck in my yard. The man standing in my father's driveway didn't know it. I could have told him then. White truck, second gear, 92, Belmont. I didn't.
 

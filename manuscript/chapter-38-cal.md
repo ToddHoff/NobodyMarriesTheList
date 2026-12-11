@@ -4,7 +4,7 @@
 
 The sixteen-footer was free on the twenty-third of October.
 
-Denise found the date in June. She went through the book with a fingernail on every Saturday from July to Christmas, and stopped at the one with only a three-bedroom in Hillsborough on it. She wrote WEDDING across it in pen. Then she called the family and moved them to the Friday. Jo found out in September and did not speak to her until lunch.
+Denise found the date in June. She ran her finger down every Saturday in the book from July to Christmas and stopped at the one with only a three-bedroom in Hillsborough on it. She wrote WEDDING across it in pen. Then she called the family and moved them to the Friday. Jo found out in September and did not speak to her until lunch.
 
 At 7:10 that morning Vili backed the truck down my drive in Woodside for the piano.
 
@@ -76,7 +76,7 @@ Frank's chair was at the top of the drive with his cushion on it. He sat. Jo bro
 
 “She never did what was on her card.”
 
-He ate it in four bites and held out his hand for another. Jo went in for it. At the screen door she put the heel of her hand to one eye, quickly, and went on in.
+Frank ate it in four bites and held out his hand for another. Jo headed inside for a second roll. At the screen door she wiped her eyes with the back of her wrist and went on in.
 
 ***
 
@@ -88,7 +88,7 @@ They talked for twenty minutes. Then they both looked up at me at once.
 
 Pat had carried in the last three boxes my office sent my mother, the ones that came after she died. Janice had run my office. I watched them work it out from across the driveway, the two of them with their heads together and their hands going. After a while Janice put her glasses on and took Pat's hand in both of hers. Pat let her.
 
-Kevin came at two with a folding table from his garage. Nobody had asked him to. He set it up beside the garage door, put a salt and pepper on it and went to stand at the back. Jo saw the salt and laughed out loud, by herself, at the screen door. I did not know why. I have not asked.
+Kevin came at two with a folding table from his garage. Nobody had asked him to. He set it up beside the garage door, put a salt and pepper on it and went to stand at the back. Jo saw the salt and laughed out loud, by herself, at the screen door. I never asked her why.
 
 Then the street came down with the food.
 
@@ -100,7 +100,7 @@ Then she came to mine.
 
 I had taken it out of her oven at a quarter to two and put it at the end. It was my mother's chicken and rice, in her dish, the one Jo had wrapped in my mother's kitchen and taped green for Woodside. She knew the dish. She tipped it up to look underneath.
 
-I had put a strip of green tape on the bottom. On it, in my printing, it said JO.
+I put a strip of green tape on the bottom. On it, in my printing, it said JO.
 
 She read it. She set it back down level, carefully, so the chips would not slide.
 
@@ -110,7 +110,7 @@ She cut the first corner piece herself and ate it.
 
 ***
 
-Dawn Pruitt had been sworn in as a deputy marriage commissioner for one day. She had driven to the county clerk to do it. She arrived at half past three in a suit and running shoes, carrying a folder and a thermos, and asked for a chair she could put the thermos on.
+Dawn Pruitt had been sworn in as a deputy marriage commissioner for one day. She drove to the county clerk to do it. She arrived at half past three in a suit and running shoes, carrying a folder and a thermos, and asked for a chair she could put the thermos on.
 
 At ten to four Stephanie came and sat in the last row on the end, with her sleeves turned back twice.
 
@@ -122,7 +122,7 @@ She played it at about two-thirds of the tempo on the page. I shivered. I felt m
 
 Jo came out the front door on her father's arm. It was 4:03. On the first night she had been twenty minutes late.
 
-She had on a long silk dress I had never seen, with her shoulders bare and her hair down. It was green, the green of her tape. Green goes with you. Denise had wanted white. In August she lost that argument and the one about the boots. The glass was on the outside, on its chain. My ring was on her hand. She had both hands on Frank.
+She had on a long silk dress I had never seen, with her shoulders bare and her hair down. It was green, the green of her tape. Green goes with you. Denise had wanted white. Over the summer she lost that argument and the one about the boots. The glass was on the outside, on its chain. My ring was on her hand. She had both hands on Frank.
 
 Frank came down the ramp one step at a time with his other hand on the rail. Pancake lay across the bottom and watched them come. He did not get up. Frank stepped over him. So did she. Abby played the last line over again until they were down.
 
@@ -182,7 +182,7 @@ The license had two lines for witnesses. Denise signed the first in her good pen
 
 Jo went to her father's barbecue.
 
-It was a kettle grill older than Owen, at the top of the drive by the garage. Frank had had the coals going since three. She reached into the pocket of the green dress. Denise had lost that argument too. She took out a sheet of yellow paper, folded in thirds, torn off a pad along the top.
+It was a kettle grill older than Owen, at the top of the drive by the garage. Frank had kept the coals going since three. She reached into the pocket of the green dress. Denise had lost that argument too. She took out a sheet of yellow paper, folded in thirds, torn off a pad along the top.
 
 I had never seen it. I knew what it was. In August she had told me what was on it. It was five hundred and sixteen thousand at seven percent, the first of every month, with a line at the bottom for my name. She had told me she was not going to give it to me.
 

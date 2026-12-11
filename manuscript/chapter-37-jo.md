@@ -68,7 +68,7 @@ He stayed on all the way up. Neither of us had anything to say. I could hear the
 
 At Oyster Point I went under his billboard. CALL YOUR MOTHER, forty-eight feet wide. The rest of him was on my speaker, saying nothing.
 
-On the eighth of October, a year to the day, he'd played his mother's message again, on my couch. When she said *Calvin*, he said, “Thank you, Mom,” into the space she'd left him.
+On the eighth of October, a year after she died, Cal played his mother's message again, on my couch. When she said *Calvin*, he said, “Thank you, Mom,” into the space she'd left him.
 
 ***
 
@@ -202,7 +202,7 @@ I didn't trust my voice. At the bottom of the card I printed what I wanted in pe
 
 *YES. IN MY DRIVEWAY.*
 
-I turned it around and held it down to him.
+I turned the card around and held it out to him.
 
 He read it twice. Then he took the ring out of the box and put it on me. It went over my knuckle on the second try. It was heavier than it looked. Good gold is.
 

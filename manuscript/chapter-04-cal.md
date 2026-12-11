@@ -18,7 +18,7 @@ In 1990 she took a loan against the house. She paid $612 a month on that loan un
 
 At 6:21 my phone rang. It was Dawn Pruitt.
 
-At midnight on the seventh I had left her eleven minutes on her machine, from the car, with the times in them. At 6:20 the next morning she had reached me on 280 to tell me that Jo had said no to dinner. I had said all right. She had not called since.
+At midnight on the seventh I had left her eleven minutes on her machine, from the car, with the times in them. At 6:20 the next morning she reached me on 280 to tell me that Jo had said no to dinner. I said all right. She had not called since.
 
 “You're in the car,” she said.
 
@@ -26,7 +26,7 @@ At midnight on the seventh I had left her eleven minutes on her machine, from th
 
 “You booked Joanna's Saturdays. Her crew starts at seven. You're early to everything. And if you were in the house you wouldn't have picked up on the first ring.”
 
-I heard her pour her half cup. On 280 on the eighth she had poured three of them before she told me Jo had said no.
+I heard her pour her half cup. On 280 on the eighth she poured three of them before she told me Jo had said no.
 
 “You left me eleven minutes,” Dawn said. “Not one of them said whether you had a good time.”
 
@@ -34,7 +34,7 @@ I heard her pour her half cup. On 280 on the eighth she had poured three of them
 
 “That's a duration.”
 
-“It is the longest I have stayed.”
+“It is the longest I ever stayed.”
 
 “Did you have a nice time?”
 
@@ -64,7 +64,7 @@ I looked at the house. From the car I could see the front door and the edge of t
 
 She poured again.
 
-Over the shrimp Jo had asked about the girl who named Pancake. My eyes filled at the table. I had blamed the horseradish. Jo had passed me a napkin and waited until I used it.
+Over the shrimp Jo had asked about the girl who named Pancake. My eyes filled at the table. I blamed the horseradish. Jo passed me a napkin and waited until I used it.
 
 “Tell me about her,” Dawn said.
 
@@ -80,7 +80,7 @@ I waited for the rest. I had lived eighteen years in that house. What came was t
 
 “What was her name?”
 
-I had it. It is on the deed and on the trust. It was on the program at the funeral, under a photograph Janice had chosen.
+I had it. It is on the deed and on the trust. It was on the program at the funeral, under a photograph Janice chose.
 
 “Everyone at the school called her by her first name,” I said. “The students too. She did not like Mrs.”
 
@@ -130,9 +130,9 @@ The line went quiet. She had hung up.
 
 It was 6:44. Pancake put his chin on my shoulder from the back seat. I sat with the phone in my hand and looked at my mother's door.
 
-I had walked Pancake at five. Nobody has ever asked me for a meeting at five. By 5:30 I was dressed and standing in my kitchen with my keys. I drove. He rode with his chin on my shoulder from the back seat. I have never tried to break him of it. At 6:50 I lifted him down from the back seat, sixty-four pounds, and put him in the back yard through the side gate. Jo had told me where she wanted a dog. A gate does the work of a railing.
+I walked Pancake at five. Nobody has ever asked me for a meeting at five. By 5:30 I was dressed and standing in my kitchen with my keys. I drove. He rode with his chin on my shoulder from the back seat. I never tried to break him of it. At 6:50 I lifted him down from the back seat, sixty-four pounds, and put him in the back yard through the side gate. Jo had told me where she wanted a dog. A gate does the work of a railing.
 
-I had a plan for the door. On the sidewalk she had told me that she did not go through a house without the owner. I had been over that sentence for eight days, looking for the edge case. It said nothing about who went in first. I would give her the key. She would open the door. I would come in behind her. Behind her was still in the house. I had run it on the drive down and again in the car. It held every time.
+I had a plan for the door. On the sidewalk she had told me that she did not go through a house without the owner. I had been over that sentence for eight days, looking for the edge case. It said nothing about who went in first. I would give her the key. She would open the door. I would come in behind her. Behind her was still in the house. I ran it on the drive down and again in the car. It held every time.
 
 Her truck turned onto Remington at 6:59.
 
@@ -170,7 +170,7 @@ She waited. When people wait, I explain.
 
 “Never mind.” She pointed the clipboard at my feet. “Those are new.”
 
-They were work boots. I had asked Janice what movers wear, Janice had asked a man at a store in Redwood City, and they had come on Thursday. They were the right boots. I had a blister on each heel from the walk to the car.
+They were work boots. I had asked Janice what movers wear, Janice asked a man at a store in Redwood City, and they came on Thursday. They were the right boots. I had a blister on each heel from the walk to the car.
 
 “They came on Thursday,” I said.
 
@@ -222,13 +222,13 @@ The bigger of the two men came in behind us with a roll of runner on his shoulde
 
 He whistled, two notes. Then he stood there with the roll on his shoulder, waiting on the sliding door.
 
-Jo was waiting on it too. She had stopped a step short of the door, without touching the handle.
+Jo was waiting on it too. She stopped a step short of the door, without touching the handle.
 
 “It is not locked,” I said.
 
 “I know. I'll wait.”
 
-She had found my edge case and turned it around. She would have stood there until eleven.
+She found my edge case and turned it around. She would have stood there until eleven.
 
 I had told her eight days earlier that I could not go in. That was still true. But two people were waiting in my mother's atrium, neither of whom could start until I did.
 
@@ -240,7 +240,7 @@ I was standing in my mother's living room.
 
 I stayed where I was, one step inside the door. I still had hold of the pull. I let go. My mother's chair was where I had seen it from the atrium. I did not go any closer to it. She used to say my name from that chair before I had the door shut behind me. I waited for it. Jo was still out in the atrium.
 
-She stopped on the threshold and smelled the house before she came in. I have since learned that she does that at every job.
+She stopped on the threshold and smelled the house before she came in. I learned later that she does that at every job.
 
 “Slab floor,” she said. “No attic. No crawl space.”
 
@@ -347,7 +347,7 @@ you have a minute. Not urgent.
 
 I had a minute on the ninth. She died on the eighth.
 
-The message is still on my phone. I have read the summary two hundred and twenty times. Remy keeps count. I have never played it.
+The message is still on my phone. I read the summary two hundred and twenty times. Remy keeps count. I never played it.
 
 Jo was at the sink with her back to me, counting cabinets. She turned to ask me something and saw where my boots were.
 
@@ -359,7 +359,7 @@ She looked at the strip of aluminum. She looked at the telephone, for no reason 
 
 “You need the coffee maker till the end. Everybody does.” She came back across the linoleum and stepped over the strip to my side. “We start in the hall closet. I need forty boxes built while Vili's on the runners.”
 
-She had given my boots a reason to be there. She was close enough to touch. I wanted to take hold of her arm above the elbow, where she had taken hold of mine on the ramp. She was on a job. I kept my hands at my sides.
+She gave my boots a reason to be there. She was close enough to touch. I wanted to take hold of her arm above the elbow, where she had taken hold of mine on the ramp. She was on a job. I kept my hands at my sides.
 
 She put a tape gun in my hand.
 
@@ -375,7 +375,7 @@ It had a handle, a roller and a row of teeth. I held it by the wrong end until s
 
 “That's 'noted' in a different shirt.”
 
-She did not say five. I had gone more than an hour without the word. She had caught the replacement the first time I used it.
+She did not say five. I had gone more than an hour without the word. She caught the replacement the first time I used it.
 
 She built one to show me. It took her six seconds. I counted.
 

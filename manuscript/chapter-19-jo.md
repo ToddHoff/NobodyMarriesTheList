@@ -348,15 +348,15 @@ I'm from San Bruno. We have planes. I'd heard about the Milky Way. I'd never see
 
 “Which one's that?” Owen said, pointing.
 
-“I do not know,” Cal said.
+“Truck Dog,” Cal said.
 
 “Which one's that?”
 
-“I do not know that one either.”
+“Pancake.”
 
-Owen thought about it. “You don't know any of them.”
+Owen looked at him. “You're making them up.”
 
-“I have never paid attention.”
+“I never paid attention.”
 
 Owen fell asleep in the middle of telling us which ones he'd name. Cal picked him up off the towel. He bent his knees to do it and kept him close to his chest. He carried him up the lawn and into the house. I heard him trying doors until he found the right bedroom.
 
@@ -364,7 +364,7 @@ He came back out and lay down next to me on the towel.
 
 “Six years of milk,” I said.
 
-“I know. I have seen the invoices.”
+“I know. I saw the invoices.”
 
 I laughed. He waited until I was done.
 

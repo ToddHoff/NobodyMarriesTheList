@@ -228,7 +228,7 @@ Cal started again. This time it was his own voice, which isn't any good at this.
 
 “Where?”
 
-“I do not know yet. I have not booked anything. I have not told Remy. Or Janice.” He looked around at Vili, Manny and the Delgados' son, who had come out onto the porch. Then he looked at me. “That is my whole plan.”
+“Nowhere yet. Nothing is booked. Remy does not know. Or Janice.” He looked around at Vili, Manny and the Delgados' son, who had come out onto the porch. Then he looked at me. “That is my whole plan.”
 
 His hands were shaking at his sides. It could have been the boxes.
 

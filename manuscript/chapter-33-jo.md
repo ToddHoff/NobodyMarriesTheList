@@ -42,7 +42,7 @@ I didn't answer her. What do you say to an eighteen-year-old who has taken your 
 
 On Wednesday she wrote again. I was on the dock pulling pads.
 
-*He made me a lunch. Peanut butter out to the edge.*
+*He made me a lunch. Peanut butter and jelly, out to the edge.*
 
 *He hugged me at check-in. I had to let go first.*
 
@@ -98,7 +98,7 @@ I picked it up again.
 
 *Month four was August. Remy had three gifts ready. I did not look at them. I paid off your house myself.*
 
-*In June Owen told me you have not had a day off since he was born. He said you would take one when the house was paid. At your table in July you said that was November 2036. You will be fifty-five. Owen will be nineteen. I wanted it to be this year, while he is nine. I wanted you to go up Sweeney Ridge whenever you liked. I wanted you to have your party in your driveway.*
+*In June Owen told me you have not had a day off since he was born. He said you would take one when the house was paid. At your table in July you said that was November 2036. You will be fifty-five. Owen will be nineteen. I wanted it to be this year, while he is nine. I wanted you to go up Sweeney Ridge whenever you liked. I wanted your father off the truck. I wanted you to have your party in your driveway.*
 
 *Janice told me to ask you first. I did not ask you, because I knew what you would say. I sent it myself on Friday, August 7, at 3:12 in the afternoon. That is the part I did.*
 
@@ -192,7 +192,7 @@ I didn't say anything.
 
 “Then you hung up.” He turned his keys over. “I could hear him crying when you did it. I bought the big box anyway. You put it in the hall closet. You didn't say a word about it. They were the size up.”
 
-I remembered the box. I'd used them in May.
+I remembered the box. Owen grew into them. Then out of them.
 
 “I didn't call you from a store after that,” Kevin said.
 
@@ -470,6 +470,8 @@ I'd be sixty-four. Owen would be twenty-nine, with his own driveway.
 
 “Something always breaks.”
 
+I put a line through the fifty-eight ninety-one, wrote thirty-nine ninety-one eighty-one over it and initialed it.
+
 “So that's your plan,” Denise said. “A check to Cal Brennan on the first of every month till you're sixty. His name on every one.”
 
 I looked at the pad.
@@ -494,7 +496,7 @@ Denise pulled out the chair across from me and sat down. She pushed the calculat
 
 “And if you love him, it's a house.” She put her hand on the pad, on his fifty-eight ninety-one. “So?”
 
-I'd had it in my mouth on that rock. I'd had it in the dark at Carmel, and in Janice's office with her tape gun going behind me. Every time, I refused to say it. I'd told myself I was waiting to be sure. I wasn't waiting. If I never said it, I never had to let him buy me anything. Not a truck. Not a sandwich.
+I'd had it in my mouth on that rock. I'd had it in the dark in Big Sur, and in Janice's office with her tape gun going behind me. Every time, I refused to say it. I'd told myself I was waiting to be sure. I wasn't waiting. If I never said it, I never had to let him buy me anything. Not a truck. Not a sandwich.
 
 Now there was a house. If I said it, it would sound like the house.
 

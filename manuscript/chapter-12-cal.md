@@ -108,7 +108,7 @@ She had caught one of three. I had left out the bathroom door with my daughter's
 
 Her message went to Jo at 9:14. I read it before I approved it. It was about butter. It was good.
 
-I had my thumb over the screen for forty seconds. Every one I have read since the fifth of June has been kinder to her than I would have been. I have approved all of them. I approved that one.
+I had my thumb over the screen for forty seconds. Every one I have read since the fifth of June has been kinder to her than I would have been. I approved all of them. I approved that one.
 
 ***
 
@@ -166,7 +166,7 @@ I knew where Jo was without looking. She had stopped counting.
 
 “My office has done this for my mother since 2014,” I said. “It sent her a gift for Mother's Day, on the fifth of May. She died in October. This does not ship until it has a field for whether the person is alive.”
 
-I had not said that out loud to anyone who works for me. I said it at the volume I use for a schedule change. It was easier with her there. I do not know why.
+I had not said that out loud to anyone who works for me. I said it at the volume I use for a schedule change. It was easier with her there. She read that label in my mother's house and did not say a word about it.
 
 “We ship Thursday,” Brandon said. “To forty million phones.”
 
@@ -180,7 +180,7 @@ Brandon stayed where he was. Having worked on it for a year, he was waiting to f
 
 He nodded and went after the others.
 
-Janice had brought Jo the long way around. They were standing at the edge of the review, six feet from me. Jo was looking at me.
+Janice brought Jo the long way around. They were standing at the edge of the review, six feet from me. Jo was looking at me.
 
 “I counted thirty-four gifts in your mother's hutch,” she said, quietly. “Every one said *Love, Cal*. None of them were from you. That was.”
 
@@ -354,7 +354,7 @@ When she walked to the elevator, I went with her. She did not tell me not to. Sh
 
 She pushed the button herself.
 
-We stood a foot apart, looking at the numbers over the door. She smelled like cardboard and the cab of her truck. Three days earlier I had had my hand in her hair. I did not know what I was allowed to do with my hands now, so I kept them at my sides.
+We stood a foot apart, looking at the numbers over the door. She smelled like cardboard and the cab of her truck. Three days earlier my hand was in her hair. I wanted to reach for her. I had just given her every reason to step away.
 
 Her jaw was set. There was a muscle in it I had not seen move before.
 
