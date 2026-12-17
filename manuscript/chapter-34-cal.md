@@ -6,7 +6,7 @@
 
 At 4:52 on Saturday morning I put a link of linguiça in a pan in my kitchen in Woodside and stood over it with a fork.
 
-I had bought them on Thursday, in a grocery store in Redwood City, in a package of five. I stood in front of the case for six minutes. There were four brands. I chose the one with a Portuguese name on it and a town in California under the name, because Jo's father would have had an opinion about the others and I did not want to hear it. The sweet rolls were in a bag of six on the shelf above. I carried the package and the bag to the register myself.
+I had bought them on Thursday, in a grocery store in Redwood City, in a package of five. I stood in front of the case for six minutes. There were four brands. I chose the one with a Portuguese name on it and a town in California under the name, because Jo's father would have had an opinion about the others. The sweet rolls were in a bag of six on the shelf above. I carried the package and the bag to the register myself.
 
 Pancake lay on the kitchen floor with his head tilted to the left. Dr. Ramos had said he might keep a little of the tilt. He watched the pan with one eye higher than the other.
 
@@ -68,7 +68,7 @@ She took her bag out to the atrium. Vili and Manny went out to the truck, where 
 
 I took the foil out of the kitchen and went out and sat down on the other end of the bench.
 
-It is a short bench. That morning there were about eighteen inches between us, with her bag in them.
+It is a short bench. That morning there were about eighteen inches between us, and she had put her bag there.
 
 I unfolded the foil. The sandwich was flatter than it had been at five. The roll had soaked up some of the egg. I tore it in half. It came apart worse than hers had in May. I held one half out across the bench.
 
@@ -110,9 +110,9 @@ She came out to the atrium. Vili was in the front doorway.
 
 “It is empty.”
 
-“You said that in May. You wouldn't bet on it then either.” She turned the clipboard around so I could see it. In her capitals, under the date: *GARAGE. LOCKED. OWNER SAYS EMPTY.* “Everybody forgets the garage.”
+“You said that in May. The bet's still open.” She turned the clipboard around so I could see it. In her capitals, under the date: *GARAGE. LOCKED. OWNER SAYS EMPTY.* “Everybody forgets the garage.”
 
-“I do not have a key to it.”
+“I still do not gamble. Especially when I would lose.” She waited. “I do not have a key to it either.”
 
 Vili had already gone to the truck. He came back with a hammer and a thin steel punch and went through the kitchen to the garage door to look at the hinges.
 
@@ -360,7 +360,7 @@ She was looking at me hard. “I sat in my kitchen for a week thinking I was sup
 
 The sentence I say is *That is on me. I will fix it.* I said it to boards and to a reporter and to Stephanie. I had it in my mouth. I had the second half ready.
 
-I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. I do not often meet that in a problem. This was the third time since May.
+I ran it. The house was paid. The bank could not send it back. Anything I did next would be another thing I had sent. Every fix made it worse. This was the third time since May.
 
 I kept my mouth shut and stood there.
 
@@ -416,9 +416,7 @@ She was quiet for a second. Then she said, “My dad said in the truck, what you
 
 She looked at me when she said it. I did not look away.
 
-“In April I moved a wife in San Carlos. Kept his books nineteen years. He never put her on the payroll. I made the bed for her in the new place.” She stopped. “I walk every house last. By myself. That's why I was paying off mine myself. So nobody could ever move me out of it.”
-
-I thought of line seven. *Comfortable being looked after.*
+“In April I moved a wife in San Carlos. Kept his books nineteen years. He never put her on the payroll. I made the bed for her in the new place.” She stopped. “I walk every house last. By myself.” She looked at the paneling. “Nobody's moving me out of mine.”
 
 “There's more,” she said. “I've never told this one to anybody. Not Denise. Denise was five.”
 
@@ -512,7 +510,7 @@ It rang twice. Then my voice said, “You have reached the office of Calvin Bren
 
 “Remy made it,” I said. “That is what she would have heard.”
 
-I ended the call. I had built that, and I had sent it to my mother.
+I ended the call. I had built that. I had sent my mother something to call me on, and it would always answer with a machine instead of me.
 
 “Blue,” I said. Then: “All three. Blue.”
 
@@ -536,7 +534,7 @@ She came and sat down on the hearth next to me, with the boxes between us and th
 
 “Mothers are like that.”
 
-“She fed four hundred children a day. She did not ask for one thing. After a while I stopped asking her. I sent things. I kept hoping one of them would be what she wanted.” I looked at the boxes with the blue tape on them. “By the end I think I just gave up. That is why line twelve is on the list. I did not want to guess again what someone I loved wanted.”
+“She fed four hundred children a day. She did not ask for one thing. After a while I stopped asking her. I sent things. I kept hoping one of them would make her happy.” I looked at the boxes with the blue tape on them. “I got tired of guessing.”
 
 Jo looked down at her hands, at the tape-gun callus across the palm of the left one.
 
@@ -566,7 +564,7 @@ Jo shut her eyes.
 
 “*You, Calvin. Not Janice.*”
 
-“I never thanked her,” I said. “Not once, out loud. I sent her things for twenty years. What she wanted was for me to call.”
+“I never thanked her,” I said. “Not once, out loud.”
 
 She opened her eyes and got up off the hearth. I thought she was going out to her truck. She went into the kitchen, to the yellow phone, and she reached up and slid it up off its plate, and unclipped the cord from the jack with her thumbnail, and wrapped the cord around it twice. She came back and held it out to me in both hands.
 
@@ -606,7 +604,7 @@ She waited.
 
 “You're presenting,” she said. “I'm asking you.”
 
-I looked at the boxes with the blue tape on them.
+I looked at the front door.
 
 “My father's name was Jeremy,” I said.
 

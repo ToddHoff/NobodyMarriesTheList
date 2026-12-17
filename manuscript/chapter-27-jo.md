@@ -30,9 +30,9 @@ He looked at me. Then he looked at the white truck against the back fence with i
 
 “I know, kid,” he said.
 
-He went to his chair by the office door, in the shade, and sat down. There wasn't any cushion on it.
+He went to his chair by the office door, in the shade, and sat down on the bare wood. The cushion was gone.
 
-I didn't have it. With Vili on the big truck in Daly City Monday, somebody had to run the small one back and forth to Foster City all day while the crew packed. I could pack or I could drive. My father knew that before I did. He'd be in at five-thirty. He'd have the keys off the board before I got my coffee.
+I didn't have it. With Vili on the big truck in Daly City Monday, somebody had to run the sixteen-footer back and forth to Foster City all day while the crew packed. I could pack or I could drive, not both. My father knew that before I did. He'd be in at five-thirty. He'd have the keys off the board before I got my coffee.
 
 ***
 
@@ -122,11 +122,17 @@ We went over the hill on 84 and down through La Honda in the half dark under the
 
 He sat with his fleece on the seat between us and looked at the fog. Every time I opened my mouth he turned his whole head. All I talked about was the fog and how far it was to Santa Cruz.
 
-I wanted to say it back. On the rock his heart had been going hard. I wanted it said with his heart going normal. At my hood I got that. I kissed him instead.
+I wanted to say it back. I kissed him instead.
 
 On Wednesday night I'd asked him to tell me which of my reviews were people. It was the first thing I'd asked anybody for since I asked Kevin to sign. If I said it back, Denise would call him next about the white truck sitting in my yard with its hood up. He'd ask me nice. I'd say yes. There'd be a new one in its place by Monday with my father's name already on both doors.
 
-I drove. Past Pescadero and Davenport, and through Santa Cruz before it was awake, and past the strawberry crews already bent over in the fields outside Watsonville at eight in the morning. The fog came and went on the road. Twice Cal reached back without looking and put his hand on Pancake's head.
+I drove. In Pescadero we went past Duarte's Tavern with the sign still dark.
+
+“Everybody says that's the best breakfast on the coast,” I said.
+
+Cal took out his phone and looked it up. “Not on a Saturday,” he said. “They only serve breakfast on Sunday.”
+
+Past Davenport, and through Santa Cruz before it was awake, and past the strawberry crews already bent over in the fields outside Watsonville at eight in the morning. The fog came and went on the road. Twice Cal reached back without looking and put his hand on Pancake's head.
 
 ***
 
@@ -332,9 +338,11 @@ He stopped. He didn't turn around. He reached back with one hand and held my wri
 
 I waited for him to say he loved me again. He didn't. When a family came around the bend behind us, he let go of my wrist so they could get by.
 
-South of Point Lobos the road climbs out onto the side of the mountains and stays there. On my side the hills went up gold, grazed short, with cows standing on them sideways to the slope. On Cal's side there was nothing but air, and a long way down, the water. It was green over sand and dark over kelp, with a white edge on every cove where it broke. The fog had gone back out and sat on the ocean a few miles off, flat and white. Cal had his window down and his arm out in the wind.
+South of Point Lobos the road climbs out onto the side of the mountains and stays there. On my side the hills went up gold, grazed short, with cows standing on them sideways to the slope. On Cal's side there was nothing but air, and a long way down, the water. It was green over sand and dark over kelp, with a white edge on every cove where it broke. The fog had gone back out and sat on the ocean a few miles off, flat and white.
 
-I'd lived three hours north of this my whole life. I'd never driven it.
+Cal had his window down and his arm out in the wind, his hand riding the air up and down like a boy's. He'd flown over this coast a hundred times. I didn't think he'd ever once had his hand out a car window on Highway 1.
+
+I'd lived three hours north of the most beautiful road in the country my whole life. What else was I missing?
 
 At Bixby Creek the road crosses the canyon on one gray arch, from one side to the other. I'd seen it sell me a car on TV a hundred times. Thirty people were stopped on the shoulder at the north end, taking the same picture. There was a new NO PARKING sign on a post in the middle of them. I pulled in with them.
 
@@ -394,7 +402,7 @@ He looked at me a second longer. “I will have the same.”
 
 Two burgers and two beers came to eighty-one fifty before the tax. I could do eighty-one fifty.
 
-The burger came on a French roll with their sauce on it. I ate it with both hands. The juice ran down to my wrist. I didn't stop for it. The beer was cold enough to hurt my teeth. The sun was on the side of his face and on the gray at his temple. He ate his in bites all the same size. A jay came down on the rail, bluer than the glass in my pocket, with a black crest, and looked at our plates. Cal set a piece of his roll out on the rail for it.
+The burger came on a French roll with their sauce on it. I ate it with both hands. The juice ran down to my wrist. I licked my wrist and kept eating. The beer was cold enough to hurt my teeth. The sun was on the side of his face and on the gray at his temple. He ate his in bites all the same size. A jay came down on the rail, bluer than the glass in my pocket, with a black crest, and looked at our plates. Cal set a piece of his roll out on the rail for it.
 
 When the plates were empty he picked up the menu again.
 
@@ -410,7 +418,7 @@ He paid for the cake. I paid for the rest, five twenties, and didn't wait for th
 
 “Thank you,” he said. He'd had his phone out under the edge of the table while I paid. He put it in his shirt pocket, behind the card.
 
-“Ventana is a mile and seven-tenths back up the road,” he said. “It takes dogs. It is three hours home. You have been driving since before six.”
+“Ventana is a mile and seven-tenths back up the road,” he said. “The hotel takes dogs. Home is four hours with Saturday traffic. You have been driving since before six.”
 
 I knew the place. I'd moved two couples who went there every anniversary. A night up there was a mortgage payment.
 
@@ -494,7 +502,7 @@ When we were done I started stacking our plates. Cal put his hand over mine. I l
 
 We left when the fog lifted and came home up 1, the way we came. He fell asleep past Moss Landing with his head against the window. I'd never seen him sleep sitting up. I drove with the radio off. At San Gregorio I didn't turn up 84 for Woodside. I stayed on 1 and took him home with me for coffee. In my kitchen I took the sea glass out of my jeans pocket and set it on the sill over the sink. The sun came through it blue onto the faucet.
 
-By the middle of the afternoon Cal was at my counter in the shirt from Carmel, with the fold lines still in it, and a mug of my coffee, standing where there's no room. Owen was due back at four.
+By the middle of the afternoon Cal was at my counter in the shirt from Carmel, with the fold lines still showing, and a mug of my coffee, standing where there's no room. Owen was due back at four.
 
 My mortgage statement was on the counter by the coffee maker, where it lives till the next one comes. On Friday night, after the yard, I'd sat right there and written *skip Sept* in pen under the NOV 2036 I'd circled twice, for the check I'd mail in August. Skipping September moved the last payment to December 2036. I'd done the four months for the transmission in my head too, and stopped at February 2037, and gone to bed.
 

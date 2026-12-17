@@ -2,7 +2,7 @@
 
 This is my app. It has every dog I've met, in order. The order is what I say. Here's the top ten.
 
-Owen Silveira, age 10
+Owen Silveira, age 11
 
 1. **Pancake.** Golden retriever, the cream kind. Woodside.
 

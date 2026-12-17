@@ -14,13 +14,11 @@ I went through the names.
 
 Janice would come. She would come anywhere I said, at any hour, with a folder on her knee. By three o'clock there would be nothing left for me to do. She had ten days left.
 
-Abby was at her mother's in Menlo Park, asleep, with her bags by the door. At seven I was to drive her to San Luis Obispo. Abby had named him. I would call her when I had something to tell her. I had nothing to tell anyone.
+Abby was at her mother's in Menlo Park, asleep, with her bags by the door. At seven I was to drive her to San Luis Obispo. I would call her when I had something to tell her. I had nothing to tell anyone.
 
 I opened Jo's thread. The last thing in it was mine. *Your father and I folded forty-eight pads.* August 6, 10:02 PM. There was nothing under it.
 
-I did not type anything. Anything I typed, she would have to answer.
-
-I pressed her name.
+I did not type anything. I pressed her name.
 
 She answered before the second ring. I heard her breathe in. She did not say hello.
 
@@ -98,7 +96,11 @@ She put the tape in her bag.
 
 At the door she stopped with her hand on the frame. She looked at the table where her box always was, and at the robe hanging on my mother's door against the wall, and at me.
 
-“I'll call you when I want to,” she said. “I'll want to.”
+“See you at a quarter to seven,” she said.
+
+“We said seven.”
+
+“I know.”
 
 Then she went down the steps to her car. I stood in my doorway and watched her taillights go down the drive and through the gate and right, toward her mother's.
 
@@ -303,8 +305,6 @@ The tech came in to check the line. She said we could stay a few minutes more, a
 Jo took her hand off him. She looked at it. There was dog hair all over her palm and the inside of her fingers, cream colored. She did not wipe it on anything.
 
 “You should call Abby,” she said. “When it's light.”
-
-“I would not have thought to.”
 
 She got up.
 
@@ -512,7 +512,7 @@ She had sat on a hospital floor at two in the morning in my fleece and put her h
 
 I knew which one I was. I had not done the work.
 
-Behind Dawn, a man's voice said her last name.
+Behind Dawn, her trainer was back with the water. He said her last name.
 
 “Pruitt. Phone or bike.”
 

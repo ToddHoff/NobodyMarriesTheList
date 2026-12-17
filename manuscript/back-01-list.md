@@ -4,7 +4,7 @@ It's on my fridge, under the magnet from the yard. He mailed it to me in August,
 
 *I did not write this. I agreed with it. That is worse.*
 
-1. ~~5'8″ or taller~~ *5/7*
+1. ~~5′8″ or taller~~ *5/7*
 
 He measured me in the bar at Oak with my own tape. Sixty-two and a quarter. I own six ladders.
 

@@ -348,7 +348,7 @@ Jo put the pencil behind her ear.
 
 “Thank you, Ms. Silveira.”
 
-“Her name's Denise,” Jo said. “You have it.”
+“Her name's Denise,” Jo said. “So you have it.”
 
 When she walked to the elevator, I went with her. She did not tell me not to. She walks fast when she has decided something, so I had to lengthen my stride.
 

@@ -20,7 +20,7 @@ Accepted: open slot.
 
 I hadn't booked it.
 
-I had gotten home late the night before. I didn't text him that I was in, because I didn't have his number. To Denise I texted one word, HOME. I left her row of question marks unread.
+I came home late the night before. I didn't text him that I was in, because I didn't have his number. To Denise I texted one word, HOME. I left her row of question marks unread.
 
 When he booked the job, I was lying in the dark, not sleeping. I was thinking about a hand on the top of my head and telling myself I was thinking about Pacifica.
 
@@ -60,7 +60,7 @@ Dawn Pruitt called before any of my trucks had left the yard. She knows what tim
 
 “Fine.”
 
-“He was fine. The beer was fine.”
+“He was fine. The beer was fine. The shrimp was fine.” I stopped. “The shrimp was excellent.”
 
 “He left me eleven minutes on my machine at midnight,” Dawn said. “With times in them. I know you corrected his card at 8:31 and made him measure you at 8:38.”
 
@@ -86,7 +86,7 @@ I heard her pour. Dawn only drinks coffee hot, so she pours half a cup at a time
 
 “And I'm saying no to dinner.”
 
-“All right.”
+“No to dinner.”
 
 She didn't push. After fifteen years of divorces, she knows when a witness is finished.
 
@@ -122,7 +122,7 @@ She read the card. Denise is forty-one and does my books on Tuesdays and Fridays
 
 “He SENT these?”
 
-“Somebody did.”
+“His name's on the card.”
 
 “And you said what?”
 
@@ -148,7 +148,7 @@ She looked at the screen. She looked at me.
 
 I took the sixteen-footer, which is the truck I keep back for estimates and small jobs. I spent the forty minutes to Sunnyvale telling myself an estimate is an estimate.
 
-I know how those go at seven in the morning. A son in the driveway with a key in an envelope, who wants a number by lunch so he can be on a plane by dinner. Eleven billion dollars gets the same number as a two-bedroom in Daly City. Somewhere around Redwood City I caught myself working out what I'd say to him first. I made myself do dump fees instead.
+I know how those go at seven in the morning. A son in the driveway with a key in an envelope, who wants a number by lunch so he can be on a plane by dinner. Eleven billion dollars gets the same number as a two-bedroom in Daly City. Somewhere around Redwood City I caught myself working out what I'd say to him first. I made myself calculate dump fees instead.
 
 The house was on West Remington Drive, a wide street with old trees and a church on the corner. The house was one of the low glass ones with a flat roof that they built out there sixty-some years ago. I've cleared four of them. There was a black car at the curb with a driver in it.
 
@@ -254,7 +254,7 @@ He lowered the envelope.
 
 This time he looked at me when he said it. My throat went tight. Every son wants the same thing, never to see the inside. I wanted to give him that. Taking it was the one thing I couldn't do.
 
-“Nobody goes in today,” I said. “Tell me what's in it and I'll give you a rough number out here.”
+“Nobody goes in today,” I said. “Tell me what's in it and I'll give you a rough estimate out here.”
 
 He put the envelope away.
 
@@ -310,7 +310,7 @@ We went back down the ramp. I made him go first, so that if he fell he would fal
 
 I did the weeks in my head. From a Friday in May to the middle of September is about eighteen. Last night his eyes had filled over that girl. He'd blamed the horseradish. Now she was the deadline on a work order.
 
-“All right. There's a fast way and a slow way.” I held up one finger. “Fast, I send three guys and a truck. They walk in on a Monday with boxes. By Wednesday night there's nothing in that house but carpet. You never set foot in it. I mail you a bill and a set of keys.”
+“All right. There's a fast way and a slow way.” I held up one finger. “Fast, I send three guys and a truck. They walk in on a Monday with boxes. By Wednesday night there's nothing in that house but carpet. You never set foot in it. I know what I said last night. I lied. If you're not in the room, everything goes. I mail you a bill and a set of keys.”
 
 “How much is that?”
 
@@ -338,7 +338,7 @@ He nodded. It was nothing to him, which he had the sense not to say.
 
 “Why would you rather not?”
 
-“It's your mother's house. You're who's left. You should see what's in it before it goes.”
+“Fast is for people who said everything they had to say.”
 
 He didn't answer right away. He looked down the street, where he'd been looking when I pulled up.
 
@@ -352,7 +352,7 @@ He didn't answer right away. He looked down the street, where he'd been looking 
 
 “That is nine rooms.”
 
-“The garage gets two. Nobody's looked in it. You're looking at fifteen hundred a Saturday, with the truck and the dump runs. Once I've walked the house with you in it, I'll write you a top price. It can come in under that. It can't go over.”
+“The garage gets two. Nobody's seen it. You're looking at fifteen hundred a Saturday, with the truck and the dump runs. Once I've walked the house with you in it, I'll write you a top price. It can come in under that. It can't go over.”
 
 “That is fifteen thousand dollars against forty-five hundred. It is for the same house.”
 

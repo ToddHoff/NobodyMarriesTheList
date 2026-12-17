@@ -160,7 +160,7 @@ I waited.
 
 “She told me on Saturday that he paid off your house.”
 
-The glass was under my shirt. I kept my hands on the desk.
+The glass was under my shirt. I picked up a pen and wrote tomorrow's date on the top work order, like she was a customer.
 
 “I was married to him for five years,” she said. “I've watched the rest since. There have been eleven. Around the second month there's a weekend in Napa. Around the fourth there's something very large. Then she writes him a thank-you. Every one of them did. Somebody in his office answers it. That's the end. Nobody fights. He's on to the next thing on his calendar.”
 
@@ -176,17 +176,17 @@ Around the fourth month. We'd had a beer at Oak in early May. The wire went in o
 
 He'd never taken me to Napa. He'd taken me to a dog park in Los Gatos. I'd driven him to Carmel in my truck.
 
-“If it's going to end,” she said, “I'd like it ended before she goes. I don't want her in a dorm in San Luis Obispo, waiting to find out. I'm asking you to let it end the way the others did. Quietly.”
+“If it's going to end,” she said, “I'd like it ended before Abby goes. I don't want her in a dorm in San Luis Obispo, waiting to find out. I'm asking you to let it end the way the others did. Quietly.”
 
 She took a manila envelope out of her bag and set it on my desk. She squared it to the edge. I'd seen her daughter do that, and her daughter's father.
 
 “And if it doesn't end,” she said. “When I married him, nobody asked me to sign anything. There was nothing to sign. He's known you three months. If there's a ring, it comes with this.”
 
-At *ring* my hand moved on the desk. I didn't want it doing that for a word out of her mouth. I put it flat on the envelope to keep it still.
+At *ring* my fingers moved on the desk. Not for a word out of her mouth, they weren't. I pressed them flat on the envelope.
 
 I opened the envelope. It was forty pages, stapled at the corner, with tabs. PREMARITAL AGREEMENT across the top, and his name, and a blank where mine went.
 
-“I had it drawn in July,” she said. “After Abby's party. My lawyer still had his numbers from our divorce.”
+“I had it drawn in July,” she said. “After Abby's party. My lawyer has Cal's numbers from our divorce.”
 
 I read it there at the desk.
 
@@ -196,7 +196,7 @@ Everything he had before the wedding was his. So was everything he made after it
 
 When I was seven I watched a wife in Millbrae leave with only what was hers. The prenup said a wife of Cal's would leave the same way. I'd never planned on anything else.
 
-Schedule A was his. Four pages. Recall Technologies, a number of shares with more commas in it than I wanted to read twice. A house in Woodside. A house on Maui. A company that owned restaurants and other properties. A trust holding a house on West Remington Drive in Sunnyvale. I'd emptied most of that one.
+Schedule A was his. Four pages. Recall Technologies, a number of shares with commas I didn't stop to count. A house in Woodside. A house on Maui. Many more lines than I felt like reading in front of her. Then a trust holding a house on West Remington Drive in Sunnyvale. I'd emptied most of that one.
 
 Schedule B was one page. It said *Separate Property of* and my name, with one line under it, blank.
 
@@ -234,7 +234,7 @@ She looked at me.
 
 “Will you let it end?”
 
-“You came into my yard with forty pages and a day you want it over by,” I said. “I'll talk to him when I've got something to say. It won't be tomorrow at seven.” I could have stopped there. “You drove up from Menlo Park for your kid. I respect that.”
+“You came into my yard with forty pages and a day you want it over by,” I said. “I'll talk to him when I've got something to say. It won't be tomorrow at seven.” I could have stopped there. “You drove up from Menlo Park for your kid. I respect that. But you don't know me. I'm not one of the eleven.”
 
 “He'll let you go now,” she said. “He always does.”
 
@@ -302,11 +302,9 @@ She didn't answer right away.
 
 “What is Stephanie doing with a prenup?”
 
-“She had it drawn in July. In case.”
+“She had it drawn up. In case.”
 
-Dawn laughed, once, low.
-
-“I drew those for fifteen years,” she said. “I had a mother in Los Altos pay for her son's. Came in by herself with her checkbook. He didn't know she was there. Did you read it?”
+Dawn snorted into her cup. “I wrote those for fifteen years,” she said. “I had a mother in Los Altos pay for her son's. Came in by herself with her checkbook. He didn't know she was there. Did you read it?”
 
 “All forty pages.”
 
@@ -474,7 +472,7 @@ My throat had gone tight. I looked at my boots.
 
 He nodded at the second shelf.
 
-“That fella folded with me the other Thursday,” he said. “Forty-eight. I didn't have to fix one.”
+“That fella folded with me the other Thursday,” he said. “I didn't have to fix one.”
 
 Then he put his hand out to me, palm up.
 
@@ -488,7 +486,7 @@ I sat on the dock with my boots over the edge.
 
 I hadn't said a word to Cal since Wednesday. That was six days.
 
-Kevin's longest was Tuesday to Sunday. Six.
+Kevin's longest was six days.
 
 ***
 

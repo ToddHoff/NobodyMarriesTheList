@@ -76,7 +76,7 @@ She was quiet for a second. “Okay.”
 
 “Long. Everybody moves in August.” She yawned. I heard a chair go back and her weight go into it. “How was yours?”
 
-“I sat at the end of a table with eight people for six hours. I opened your thread twenty-two times. Our general counsel noticed.”
+“I sat at the end of a table with eight people for six hours. I opened your thread twenty-two times today. Our general counsel noticed.”
 
 She laughed, low, with her mouth close to the phone. I was standing at my counter in the dark. I shut my eyes. I wanted her in my kitchen and I wanted her to say it back.
 
@@ -170,7 +170,7 @@ He said it to the road.
 
 “I never came up here,” I said.
 
-“She's never been up here,” Owen said. “I asked her in June. She said she'd come when the house is paid. She's here now, so it counts.”
+“She's never been up here,” Owen said. “I asked her earlier. She said she'd come when the house is paid. She's here now, so it counts.”
 
 The wind hit us at the water tank. It came over the ridge from the ocean, steady, cold enough to make my eyes run, with the fog in it. I could feel the wet on my face.
 
@@ -236,7 +236,7 @@ She said it to the bay. Her back was against my chest. I felt her say it more th
 
 I heard it after I said it.
 
-“My dad still has to work,” she said.
+“My dad still works,” she said.
 
 Under my hands her hands closed into fists in the pockets of my fleece. The back of her neck went red from the collar up. Her face does that when she has been caught at something. I did not know what I had caught her at.
 
@@ -386,13 +386,13 @@ At 9:00 on Friday morning Remy put it on my screen.
 
 *Relationship 12. Month four begins today. The last item in the plan is a gift. Prior large gifts: 11. Average value: $31,400. Options ready: 3. View?*
 
-I read it three times. I did not open the options. Fourteen days from today was August 21. I sat at my desk with both hands on it until 10:06.
+I read *The last item in the plan is a gift* three times. I did not open the options. Fourteen days from today was August 21. I took her card out of my shirt pocket and read the back, her pencil through eight of my lines, until 10:06.
 
-At 10:06 I typed the name of her lender and her loan number. I had read them upside down on her table on July 19 and again on Sunday at her counter. Under them I typed the balance from her July statement, $518,395.69, and the rate.
+At 10:06 I typed the name of her lender and her loan number. I had read them upside down on her table on July 19. Under them I typed the balance from her July statement, $518,395.69.
 
 *The lender accepts payments to a loan from anyone. It gives the payoff figure only to the borrower or someone she authorizes. Statement balance: $518,395.69. Interest at 7.000 percent: about $99.42 a day. A wire of $521,000.00 with the loan number in the reference exceeds the statement balance by $2,604.31. The lender applies it, refunds any excess to the borrower and mails her the release of the lien. Routed to J. Louie for processing. Approve?*
 
-She had written August's check on July 19 with the nineteen hundred on top. I watched her lick the envelope and make a face at the glue. With that in, she owed about $515,500, and $99 a day on top. I was sending about $4,500 more than the payoff. The excess would go back to her by check, in her name.
+She had written August's check on July 19 with the nineteen hundred on top. I watched her lick the envelope and make a face at the glue. Once August's check posted, she owed about $515,500, with interest running $99 a day. I was sending about $4,500 more than the payoff. The excess would go back to her by check, in her name.
 
 I approved it.
 
@@ -418,19 +418,21 @@ At 10:22 Remy put it back on my screen.
 
 *J. Louie declined to process. You can confirm it yourself. Confirm?*
 
-In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three days off. I was there for all three.
+In June, in my mother's back yard, Owen asked me nine questions. Question six was whether I take days off. He told me his mother had not had one since he was born. He told me she would take one when the house was paid. He told me that in November she had fallen asleep on her kitchen floor with the sponge in her hand. He had put the blanket on her and gone to bed. In Hawaii she took three days off. We were together for all three.
 
-On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid. She went up it anyway, for one evening, because Owen was taking me. With the house paid she could go up any evening she wanted.
+On Wednesday Owen told me she would go up Sweeney Ridge when the house was paid. She went up it anyway, for one evening, because Owen was taking me. With the house paid she could go any evening she wanted.
 
 On July 19 at her table she told me she would have a party in her driveway when it was paid. She would not invite the bank. She would be fifty-five. Owen would be nineteen. She could have it in August. She would be forty-four. Owen would be nine.
 
-In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. I had counted them ten days before. She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I wanted my mother to stop making a payment. I wanted Jo to have her party in August.
+On Sunday her statement said *skip Sept*. That moved the party to December 2036. The transmission would move it again. Every time something on her lot broke, the party moved.
+
+In 2012 I had paid off my mother's house from the back of a car, between two meetings. Janice sent the wire. For thirteen years after that my mother put six hundred and twelve dollars in a shoebox on the first of every month. She was stubborn. Jo was stubborn too. I had told her I loved her, on a rock and across the hood of her truck. In 2012 I wanted my mother to stop making a payment. I wanted Jo to have her party in August.
 
 I had approved eleven gifts in fourteen years and could not have named one of them. Remy picked every one. I knew Jo's loan number by heart.
 
 In Hawaii I sat on the ground beside Owen for an hour because nobody could make a volcano erupt. This was a number. I have been making numbers go where I want them since the fourth grade.
 
-I had promised her at my own sink, with my hands wet. *I will not pay for anything of yours without asking you first.* I had asked her on a ridge and on her dock. She said no on both.
+I had promised her at my own sink, with my hands wet. *I will not pay for anything of yours without asking you first.* I had asked her on a ridge about Tokyo, and on her dock about a truck and a transmission. She said no three times.
 
 At 2:51 that afternoon I opened her thread. Under my message about the pads I typed *May I*.
 

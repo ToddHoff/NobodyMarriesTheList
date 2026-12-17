@@ -4,11 +4,9 @@
 
 ~~11. Doesn't need to work. Free to travel~~
 
-At 10:34 on Tuesday morning, September 15, I walked to the front of the stage in the Civic Auditorium in San Francisco and let four thousand people wait for me.
+At 10:34 on Tuesday morning, September 15, I was thirty-four minutes into my keynote at the Civic Auditorium in San Francisco. I walked to the front of the stage and let four thousand people wait for me.
 
-The Civic holds 8,500. We had set it for 4,112, with the floor in rows and the balcony closed past the third row, so it would look full on the stream. The stream had 1,304,118 people on it. In December 1968 Douglas Engelbart sat at a console on a stage in this building for ninety minutes and showed a thousand engineers a mouse. I read the transcript when I was nineteen. I had asked for this room every fall since we were big enough to fill it.
-
-I had been on for thirty-four minutes of forty-five. At minute nineteen Remy had sat on hold with an airline for eleven minutes while I talked about something else. When an agent picked up, Remy moved a woman in row 31 to an aisle seat. Four thousand people cheered for a seat. My watch said sixty-one. It says sixty-one on a stage.
+At minute nineteen Remy had sat on hold with an airline for eleven minutes while I talked about something else. When an agent picked up, Remy moved a woman in row 31 to an aisle seat. Four thousand people cheered for a seat. My watch said sixty-one. It says sixty-one on a stage.
 
 I can tell when a room is mine. It goes quiet from the back first. In the second row there was a woman from the Chronicle who had written about the photograph in July. She had come to see whether I was worse at this than I used to be. She was watching my board in the front row, not me. At minute twenty-six they were nodding. She put her pen down on her knee.
 
@@ -24,7 +22,7 @@ The laugh started at the back.
 
 They laughed again. The woman from the Chronicle picked up her pen and wrote that down.
 
-My phone moved against my left leg.
+My phone knocked against my left leg.
 
 It was one minute and fifty-two seconds into the Hour, which is what we call that speech. The long version runs four minutes and ten seconds. Owen knows where every one of the seconds goes.
 
@@ -46,13 +44,13 @@ Janice had filled in Abby's card every August from kindergarten on. My name went
 
 She wrote my name on the third line and my number beside it, from memory. On the fourth she wrote Denise.
 
-That night I made a contact for the front office of Owen's school and set my phone so that four numbers could reach me at any hour: Jo's, Abby's, Owen's and that one. On Friday I drove to the school from my office and from my house and timed both. Remy would do nothing for any of them. I had set it that way in August.
+That night I made a contact for the front office of Owen's school and set my phone so that four numbers could reach me at any hour: Jo's, Abby's, Owen's and that one. On Friday I drove to the school from my office and from my house and timed both.
 
-The phone moved against my leg again. I finished the sentence about the years.
+The phone knocked against my leg again. I finished the sentence about the years.
 
 If I let it go, the school would call the fourth line. Denise was ten minutes from that school. Owen would be all right with Denise. If Janice had been in the wing, she would have answered it on the second ring. A car would have been at the school in twenty minutes with a nurse in the back seat. I would have come off at 10:45 and read her note about it in the car.
 
-It moved a third time.
+It knocked a third time.
 
 I took it out of my pocket.
 
@@ -104,7 +102,7 @@ A woman from audio walked beside me down the corridor with her hand on my belt, 
 
 At 10:38 that morning I came out of a side door into the sun in stage makeup.
 
-I crossed Civic Center Plaza at a run. City Hall was on my left with the gold on its dome. A tour group turned around to watch me go by. A man was asleep on a bench with his shoes under it, side by side and square. My car was in the Civic Center Garage on McAllister, where I had left it at 6:20, after Pancake's five o'clock.
+I crossed Civic Center Plaza at a run. City Hall was on my left with the gold on its dome. A tour group turned around to watch me go by. A man was asleep on a bench with his shoes under it, side by side and square. My car was in the Civic Center Garage on McAllister.
 
 I was on 101 at 10:46.
 
@@ -118,7 +116,7 @@ Behind her a dolly went over a threshold. Somebody called a lift on three. She w
 
 “I am at Cesar Chavez. I will be at the school at 11:06.”
 
-“You were on. Owen told me ten.”
+“You were on. Owen's been talking about ten o'clock all week.”
 
 “I was one minute and fifty-two seconds into the speech.”
 
@@ -260,7 +258,7 @@ There is a gray lockbox on Jo's gate, for the days Owen gets home before she doe
 
 “Turn around,” he said.
 
-I turned around and looked at the street. A plane went out over the hill from the airport, climbing. Behind me four buttons clicked. The box let go.
+I turned around and looked at the street. Behind me four buttons clicked. The box let go.
 
 When I turned back he had the key. He went up the walk and over her step. Then he went in.
 
@@ -462,13 +460,11 @@ Pancake was lying at the gate with his head over on the left side, as it has bee
 
 Rita came out of the kitchen door with a dish towel over her shoulder.
 
-“I saw you on Channel 7,” she said. “I called my sister at noon.”
-
 “How long has he been at the gate?”
 
 “Since three. Lying down. Looking out.”
 
-I opened the gate. He leaned the whole of his weight against my knee. I got one arm under his chest and one behind his back legs and lifted him. He weighs what Owen weighs. I carried him up the three steps.
+I opened the gate. He leaned the whole of his weight against my knee. I got one arm under his chest and one behind his back legs and lifted him. I carried him up the three steps.
 
 “I bring him around by the garage,” Rita said. “It's flat that way.”
 
@@ -488,9 +484,7 @@ At the elevator, I gave Janice a rosebush in a five-gallon can. I had picked it 
 
 She read it. Then she took her glasses down and folded them. That was ten.
 
-“You spelled everything right,” she said. The doors closed before I could answer.
-
-For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better.
+“It sounds like you,” she said. The doors closed before I could answer.
 
 I took out a blank card and wrote on it.
 

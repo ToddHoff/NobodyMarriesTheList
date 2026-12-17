@@ -98,11 +98,11 @@ Rita took the oven mitts off their hook.
 
 Rita looked at him. She hung the mitts back up.
 
-He opened three cabinets before he found the plates. He got the bread out of a drawer and the butter out of the refrigerator. He buttered every slice out to the edge with the knife flat, every corner. I watched him do it from a stool on the other side of the island.
+He opened three cabinets before he found the plates. He put on Rita's mitts and took the halibut out of the oven. The rice was on the back burner with a lid on it. The salad was in the refrigerator under plastic. He got each piece of fish onto a plate with a spatula, slow, so nothing broke.
 
-I watched his hands more than the bread. I'd have told Denise I was checking his work.
+I watched his hands from a stool across the island. When he brought the plates over I said, “Hands.” He held them out across the island, palms up, like Owen at the sink. I took the right one and bent the fingers down myself. They closed all the way. “You'll live,” I said. “Probably.” He held out the left one. “You have not checked this one.” I checked it. I'd have told Denise I was checking his work.
 
-The Thursday before the dog park, on the Delgados' ramp, those hands wouldn't close. He'd sat down when I told him to and looked at them. I wanted them on me. I'd asked for his guest room myself, in writing. I sat on his stool and wanted them anyway.
+I wanted those hands on me. I'd asked for his guest room myself, in writing. I sat on his stool and wanted them anyway.
 
 We ate Rita's halibut in the gazebo by his pool. He tore the plastic off two of the cushions first. Pancake stretched out under the table. I cleaned my plate. He told me the board would ask him about margins for an hour and he would answer the same question eleven ways. I told him about the coffee can. He asked what kind of screws.
 
@@ -124,7 +124,7 @@ Pancake put his head on my knee while I waited. I left it there.
 
 “Abby sleeps in one. She is at her mother's this week. She starts at Cal Poly in September.” He looked out at the oaks. “The schedule is on the refrigerator.”
 
-That was the form on his refrigerator, then. I'd been a foot from it and hadn't read it. I didn't go back in and read it now. He knew which magnet it was under. I'd have bet he hadn't read it either. Owen's nine. I put that away before I could work out what year I'd be packing his room.
+That was the form on his refrigerator, then. I'd been a foot from it and hadn't read it. I didn't go back in and read it now. He knew which magnet it was under. I'd have bet he hadn't read it either. Owen's nine. I stopped myself before I could work out what year I'd be packing his room.
 
 “And you.”
 
@@ -408,7 +408,7 @@ When I came into the kitchen before it was light, his hair was wet from the show
 
 He could have had Rita make breakfast. He had the board at eight. He was looking up how to scramble an egg.
 
-“I can do it,” I said.
+“I got it,” I said.
 
 I had my hand on the pan before I said it. I'm good at eggs. I've made them for Owen since he had teeth. I could have had us both fed in four minutes.
 

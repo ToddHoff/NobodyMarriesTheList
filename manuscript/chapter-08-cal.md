@@ -112,9 +112,9 @@ The room is small and low, fourteen tables with candles in glass, and a wall of 
 
 The first course was one pea in a glass spoon. The second was an oyster about the size of my thumbnail. The third came under a glass dome full of smoke. When the smoke cleared, there was a radish.
 
-Each course came with its own wine, two ounces in a clean glass, and a woman to tell us about its terroir. Jo tasted every one and left the rest. She had to drive back to San Bruno. I left mine too.
+Each course came with its own wine, two ounces in a new glass, and a woman to tell us about its terroir. Jo tasted every one and left the rest. She had to drive back to San Bruno. I sipped mine too.
 
-She ate each one in a single bite. Then she put her fork down and looked at the place where it had been. At the oyster she shut her eyes for two seconds. I left mine on its plate until she opened them.
+She ate each dish in a single bite. Then she put her fork down and looked at the place where it had been. At the oyster she shut her eyes for two seconds. I left mine on its plate until she opened them.
 
 “Is that the food,” she said at the fourth, “or is that what comes with the food?”
 
@@ -122,7 +122,7 @@ She ate each one in a single bite. Then she put her fork down and looked at the 
 
 “Okay.”
 
-The fifth course was the bread. A boy of about nineteen brought it, one roll apiece and a spoon of butter. The roll was warm enough to steam when she tore it open. It was the first plate she took two bites to finish. She watched him all the way back to the kitchen.
+The fifth course was bread. A boy of about nineteen brought it, one roll apiece and a spoon of smoked salted butter. The roll was warm enough to steam when she tore it open. It was the first plate she took two bites to finish. She watched him all the way back to the kitchen.
 
 I had eaten in that room since it was Manresa. I could not have told you who had ever brought me the bread.
 
@@ -218,19 +218,37 @@ I went through what I had. It took some time. She crossed off the top of the lis
 
 The ninth course was a carrot that had been made to look like a different carrot.
 
-“Can I ask you something?” she said, when the plate had gone. “Don't get me wrong. I love Dawn like a second sister. But why's a man who made Remy paying her to find him a wife?”
+“Can I ask you something?” she said, when the plate had gone. “I love Dawn like a second sister. But why does a man who invented Remy need to pay her to find him a wife?”
 
-I had an answer. It was the one I gave Dawn in April, about whose time was worth more. I could hear my voice getting ready to drop for it.
+I had an answer. It was the one I had given Dawn in April, about whose time was worth more. I could hear my voice getting ready to drop for it.
 
-I did not give it. In the kitchen somebody said *Yes, chef*, twice.
+I let it go.
 
-“So that I do not have to ask,” I said.
+In the kitchen, somebody said *Yes, chef*. Twice.
+
+“In February, we had the best quarter in the company's history. Fourteen years of work. The numbers came at 9:40 at night. I read them at my kitchen counter, eating cereal over the sink. And there was nobody to tell.”
 
 She waited.
 
-“If Dawn asks and they say no, they are saying it to Dawn.”
+“I told Pancake.”
+
+The lines at the corners of her eyes went away.
+
+“I was married five years. I never told my wife what I was thinking. My mother and I talked about the weather. Abby and I have never been close.” I turned the stem of my wine glass between my fingers. “I have never had a best friend.”
+
+I looked at her.
+
+“I think I would like to marry one. I do not know how to find one. So I pay Dawn.”
 
 She turned her glass a quarter turn.
+
+“Well,” she said, smiling. “You're not the only one eating over the sink.”
+
+She reached across and put her hand over mine, where it held the stem.
+
+“Next time you have a good quarter, call me before you tell the dog.”
+
+She left her hand there.
 
 “Can I ask you something else?”
 

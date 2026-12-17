@@ -1,8 +1,462 @@
 # Nobody Marries the List: Handoff (current)
 
-Last updated: December 11, 2026, 12:35 PM
+Last updated: December 17, 2026, 10:40 AM
 
 This file is the log. Read `claude/standing.md` first: it has the standing rules and where the book lives (November 12). Open this file to look up the history of a line or a decision. New entries go here, newest first. `claude/handoff.md` is the older archive (October 5 to October 19). The log records only what was discussed and decided.
+
+### Ch 4: Dawn's “Moving on” (December 11, 2026, 4:24 PM)
+
+- Todd: "Moving on" on Dawn's “All right,” (after Cal dodges his mother's name). Now “Moving on,” she said. Chapter file, Vellum and doc.
+
+### Ch 4: "I said I understood." (December 11, 2026, 4:23 PM)
+
+- Todd: "I understood" on "all right". Now "…to tell me that Jo had said no to dinner. I said I understood. She had not called since." Chapter file, Vellum and doc.
+- 4:25, Todd: "ok" to Claude's note that it echoed Cal's later “Understood.” / “That's 'noted' in a different shirt.” Now "I said I would not ask again."
+- 4:28, Todd: "cut" on "I said I would not ask again." Now "…to tell me that Jo had said no to dinner. She had not called since."
+- 4:29, Todd: "Dawn" on "She". Now "…said no to dinner. Dawn had not called since."
+- 4:30, Todd: "cut" on "I filed it." Now "I did not see how that followed."
+- 4:32, Todd: "cut" on "It is" (after “Hundred?”). Now “Three million.”
+- 10:28, Todd: "hundreds of" on "two hundred" (ch5). Now "I've cleared hundreds of houses."
+- 10:30, Todd: "cut" on "had" (ch5, Cal on the MRI). Now “He held very still.”
+- 10:31, Todd: "came" on "had come" (ch5). Now “He held still for forty minutes. He came to ask me for money.”
+- 10:34, Todd: "I don't think she would count" / "Her heart wouldn't slow down." Picked 1. Ch5 Pancake-on-leg paragraph now ends "Pancake's breathing went slow and even against my calf. Mine didn't." (Counting breaths is Cal's tool; her heart stays going into "My face went hot.")
+- 10:36, Todd: "that's used a few times" ("had the sense not to", also ch3). Picked 2 and merge. Ch5: cut "He had the sense not to say anything." and merged with the next paragraph: "…with the look from the tape measure. I'd first seen that look at Oak…" Open item: "did/didn't say anything" ~50 uses book-wide; offered a separate pass.
+- 10:38, Todd: "you don't hear a bar". Picked 1. Ch1 "I stopped hearing the bar." → "I stopped hearing anybody else."; ch5 callback "I had stopped hearing the bar." → "I had stopped hearing anybody else."
+- 10:39, Todd: "cut" on ", and" (ch5). Now "He didn't get up. Neither did Pancake." (period added so it reads.)
+- 10:41, Todd: "cereal bowl" (ch5, so it isn't read as Darlene's mixing bowl). Now "I rinsed the cereal bowl and set it in the rack."
+- 10:45, Todd: "I am listening" on "Yes" (ch6, the woman in the cardigan: “Can I give you some advice?”). Now “I am listening,” I said.
+- 10:47, Todd: "lasted a year" (ch6 halves paragraph). Now "Eleven women, 4.1 months each, not one of them lasted a year."
+- 10:49, Todd: "always have to be right." (ch6, Jo on the dock). Now “…The text was right. You don't always have to be right.”
+- 10:50, Todd: "cut" on "has" (ch6, the thumb). Now “It healed.”
+- 10:51, Todd: "Move 'probably' to after she said" (ch6, the thumb). Now “You'll live,” she said. “Probably.”
+- 11:05, Todd: "new" on "clean" (chapter-08-cal.md, tasting menu wine). Now "two ounces in a new glass".
+- 11:06, Todd: "sipped" on "left" (ch8, same paragraph). Now "I sipped mine too."
+- 11:07, Todd: "dish" on "one" (ch8). Now "She ate each dish in a single bite."
+- 11:08, Todd: "cut" on "the" (ch8). Now "The fifth course was bread."
+- 11:09, Todd: "smoked salted butter" (ch8 bread course). Now "one roll apiece and a spoon of smoked salted butter."
+- Dec 12, 11:03 AM, Todd: "cut" on "I watched all four." (chapter-10-cal.md). Paragraph now ends "By ten she had done that four times."
+- Dec 12, 11:06 AM, Todd: "it?" then "A second at a time makes no sense." Picked 1. Ch10 now "Two inches of her back showed above her belt."
+- Dec 12, 11:07 AM, Todd: "it?" Picked 1. Ch10 now "Each time she reached, I knew where else I wanted my hand."
+- Dec 12, 11:09 AM, Todd: "The 'it' pass we did earlier missed a lot I think." Claude offered a 7th pass (nearest-noun check + 140 paragraph-opening "It"s, ch10 on first). Todd: "no". Not run; catch "it" problems in the line edit as he goes.
+- Dec 12, 11:10 AM, Todd: "it?" Picked 1. Ch10 now "Twice I started a sentence. Each time I heard Janice's version first and stopped."
+- Dec 12, 11:19 AM, Todd: "It?" Picked 1. Ch10 Cal now "…sold nineteen hundred words about my custody hearing. The story had the name of Abby's school in it." (matches "the story" in ch25 and back-01.)
+- Dec 12, 11:20 AM, Todd: "included" on "had". Dropped the now-doubled "in it". Ch10 now "The story included the name of Abby's school."
+- Dec 12, 11:21 AM, Todd typed the line. Ch10, Cal's answer to “You know, technically Yelp isn't social media.” is now “Yelp might disagree with you.” (was “We will have to agree to disagree.”)
+- Dec 12, 11:25 AM, Todd: append something like "original hyper-local social graphs" for Cal's tech bona fides. Picked 1. Now “Yelp might disagree with you. They built one of the original hyper-local social graphs.”
+- Dec 12, 11:28 AM, Todd asked whether ch10 “Am I most people?” should be “I am not most people.” Picked 1: keep the question (sets up “Now you're most people”). No change.
+- Dec 12, 11:30 AM, Todd: "those sorts of things" on "that" (ch11, Jo to Owen). Now “It has. Your dad's good about those sorts of things.”
+- Dec 12, 11:31 AM, Todd: "cut" on ", in order" (ch11, Owen's dog app). Now "It has every dog he has ever met."
+- Dec 12, 11:33 AM, Todd: "she wouldn't say this" ("three minutes early", Jo counting minutes). Picked 1. Ch11 now "Cal Brennan was already at the curb on Saturday morning, with three paper bags."
+- Dec 12, 11:36 AM, Todd: "In order doesn't fit with what does it sort on." Picked 1. Ch11 Owen now “Dogs I've met. Ranked. I made it with Remy.” OPEN: back-02-dogs line 3 still "in order. The order is what I say." (offered "ranked. The ranking is what I say."; not applied).
+- Dec 12, 11:39 AM, Todd suggested ch11 "seen it in him" for "watched for it in him". Picked 1: keep "watched for" (ties to Kevin going quiet, ch7/27/33). No change.
+- Dec 12, 11:41 AM, Todd: "this sound like ai" (ch11 door frame, "I stopped standing for it at twelve"). Picked 2. Now “Those are mine,” he said. “At twelve I said I was too old for it.”
+- Dec 12, 11:42 AM, Todd: "told my mom" on "said". Applied as "told my mother" (Cal never says "mom"; flagged). Now “At twelve I told my mother I was too old for it.”
+- Dec 12, 11:45 AM, Todd: "better?: A minute ago, he was." Picked 1. Ch11 Jo to Owen now “A minute ago, he was.”
+- Dec 12, 12:31 PM, Todd: "Insert: So" (ch12, Jo to Janice). Now “Her name's Denise,” Jo said. “So you have it.”
+- Dec 12, 12:34 PM, Todd: "I don't think he did say this anymore" (ch13 Dawn quoting Cal "All right"; ch4 no longer says what Cal answered at 6:20). Picked 1. Dawn now “He didn't argue. In twenty-three years I've seen a man do that about four times.”
+- Dec 12, 12:35 PM, Todd: "cut" on "eleven" (ch13 Denise). Now “Kevin's been fine for years.”
+- Dec 12, 1:39 PM, Todd: "on what?" (ch15, the shirt). Picked 1. Now "I wanted to put my hand on my name anyway, between his shoulders, and leave it there."
+- Dec 12, 1:42 PM, Todd: "how many times have we said this before this line" (low man calls the lift: ch6 shown, ch7 title + dialogue). Picked 1. Ch15 now "Then Vili put him on the high end of a dresser. Vili called the lift. Cal lifted when he was told and not before."
+- Dec 12, 2:10 PM, Todd: "where did that come from" (ch16 "4.1 months"; source ch6 Remy) then "i don't think that kind of number is necessary here". Picked 1. Ch16 now "It was the eleven before her, item by item, and when each one ended."
+- Dec 12, 3:19 PM, Todd: "Something better than please" (ch16 winery dog). Rejected "Keep him on your side"; "combine 1 & 2". Jo now “God, yes. Thanks for asking.” (pays off ch6 "Next time, ask.")
+- Dec 12, 3:27 PM, Todd: "?" on "it" (ch16 creek trail). Picked 1. Now "…where the trees close overhead and the light comes through green."
+- Dec 12, 3:36 PM, Todd: "He's not making a sandwich. They are eating halibut." Picked 1. Ch17 now "He opened three cabinets before he found the plates. He put on Rita's mitts and took the halibut out of the oven. He got each piece onto a plate with a spatula, slow, so nothing broke. I watched him do it from a stool…" and "I watched his hands more than the fish."
+- Dec 12, 3:39 PM, Todd: "There has to be a salad rice etc with the meal." Picked 1. Ch17 adds "The rice was on the back burner with a lid on it. The salad was in the refrigerator under plastic." and "each piece of fish".
+- Dec 12, 3:42 PM, Todd: "she could check his hands here" / "ask to inspect them so they can touch". Picked 1 + "you'll live probably" (callback to ch6). Ch17 now "…more than the fish. When he brought the plates over I said, “Hands.” He held them out across the island, palms up, like Owen at the sink. I took the right one and bent the fingers down myself. They closed all the way. “You'll live,” I said. “Probably.” I'd have told Denise…"
+- Dec 12, 3:43 PM, Todd: "cut" on " more than the fish". Ch17 now "I watched his hands. When he brought the plates over…"
+- Dec 12, 3:44 PM, Todd: "He should respond some way because he would like it." Picked 1. Ch17 adds after “Probably.”: He held out the left one. “You have not checked this one.” I checked it.
+- Dec 12, 3:45 PM, Todd: "This line is a fact that adds nothing." Picked 1. Ch17 cut "I watched him do it from a stool on the other side of the island."; next para now "I watched his hands from a stool across the island. When he brought…"
+- Dec 12, 3:50 PM, Todd: "does this now make sense" (ch17 ramp backstory after the new hand check). Picked 1. Paragraph now "I wanted those hands on me. I'd asked for his guest room myself, in writing. I sat on his stool and wanted them anyway."
+- Dec 12, 3:52 PM, Todd: "that?" Picked 1. Ch17 now "Owen's nine. I stopped myself before I could work out what year I'd be packing his room."
+- Dec 12, 3:59 PM, Todd: "got" on "can do" (ch17 breakfast, the eggs). Now “I got it,” I said.
+- Dec 13, 11:28 AM, Todd: "A lot of its" (ch19 Owen on Pompeii). Picked 1. Now “We did Pompeii in third grade.” He thought for a second. “I'll decide when I see the lava.”
+- Dec 13, 11:29 AM, Todd: "With" on "It had" (ch19 zeppelin bathroom). Now "It did. With a window in it."
+- Dec 13, 11:30 AM, Todd: "cut" on " in it". Ch19 now "It did. With a window."
+- Dec 13, 11:33 AM, Todd: "expaind" on "it" (ch19). Picked 2. Now "Owen went to his room and shut the door. From the hall I could hear a woman explaining lava."
+- Dec 13, 8:41 PM, Todd: "erupted" on "went" (handoff-current.md). Now “It last erupted about five hundred years ago.”
+- Dec 13, 8:45 PM, Todd: "unclear" (ch19 Maui house entry). Picked 1. Now "Whoever built the house had put the ocean where the front door should be."
+- Dec 13, 8:49 PM, Todd: "reword or remove it"; rejected clearing angle and three awe rewrites ("this is about awe and wonder", keep the idea). Picked 1. Ch19 now "I've never been in a house that lets the weather walk straight through."
+- Dec 13, 8:50 PM, Todd: "cut" on " it" (ch19 koa floor). Now "a gold wood with the grain running through in waves."
+- Dec 13, 8:51 PM, Todd: "cut" on "Each board was most of a tree." (ch19 koa floor).
+- Dec 13, 8:51 PM, Todd: "reword to remove it". Picked 1. Ch19 now "On the ocean side there was no wall."
+- Dec 13, 8:55 PM, Todd: "reword remove it" / "remove all the its… create an image" / "what the hell is the little one". Picked 1. Ch19 now "Behind the bangle, a long brown island lay low on the water with red dust blowing off the top." (Kaho'olawe behind Molokini.)
+- Dec 13, 8:55 PM, Todd: "swirling" on "blowing". Now "…with red dust swirling off the top."
+- Dec 13, 8:57 PM, Todd: "remove the its". Picked 1. Ch19 now "He'd never stood in that room before either."
+- Dec 13, 8:58 PM, Todd: "cut" on " at all". Ch19 now "Owen didn't look at the room. He looked at the water."
+- Dec 13, 8:59 PM, Todd: "it removal" (ch19 Gil). Picked 1. Now “You want the tour?” he said. / “Every room.”
+- Dec 13, 9:02 PM, Todd: "we've used this quoting idea before" / "maybe she could just enjoy looking at it without working". Picked 1. Ch19 now "It was my first day off in nine years. I took off my boots and walked his house barefoot." (No footwear mentioned earlier in ch19.)
+- Dec 13, 9:05 PM, Todd: "Again, shouldn't be working." Picked 1. Ch19 now "I opened every door because nobody was going to stop me."
+- Dec 13, 9:10 PM, Todd: "reword" / "nobody has used it idea is done" / "idea is fine, just lazy with it". Picked 2. Ch19 now "The only thing hanging there was a white robe, with the belt tied in a hotel bow at the front." Todd: "do" (as in "the way hotels do") is just another "it"; avoid pro-verbs as pronoun stand-ins.
+- Dec 13, 9:12 PM, Todd: "I want real visual scenes people can visualize. Not abstractions piled." Picked 1. Ch19 master bedroom now "The big bedroom was open to the ocean too. Light came up off the water and wobbled on the ceiling over the bed. A green gecko no longer than my thumb held still on the wall above the headboard. The closet was bigger than my kitchen. One white robe hung there, the belt tied in a hotel bow."
+- Dec 13, 10:09 PM, Todd: "nobody ever stops here" / maybe "every door without any green or blue tape. Imagine that." Picked 1. Ch19 now "I opened every door with no tape in my hand, green or blue. Imagine that."
+- Dec 13, 10:16 PM, Todd: add "every time I watch for falling stars I see exactly zero. I'm not optimistic." (ch29 Perseids). Picked 3. Paragraph now opens "Every time I've watched for a falling star, I've seen exactly zero. I gave it four minutes anyway. I watched a plane…"
+- Dec 13, 10:20 PM, Todd: add "I had just enough time to make my wish." Picked 2. Ch29 meteor paragraph now ends "…before the sky closed up behind it. I had just enough time for one wish. I didn't spend the wish on the house."
+- Dec 13, 10:21 PM, Todd: "my wish on a house". Ch29 now "I didn't spend my wish on a house."
+- Dec 13, 10:34 PM, Todd: "what" on "it" (ch19 infinity pool). Picked 1. Now “Where's the water go?” I said. OPEN: four more loose "it"s just after (one water / never see it / Whoever built it / had built it); offered a batch.
+- Dec 13, 10:35 PM, Todd: "Maybe something more interesting: Try it. You would be the first" (ch19 hanging bed). Picked 1. Now “Climb in,” Gil said. “You'd be the first.”
+- Dec 13, 10:36 PM, Todd: "or her" after "his" (ch19 pool builder). Now "I'd have liked to shake his or her hand."
+- Dec 13, 10:50 PM, Todd: "Unused food" on "The old" (ch19 Gil, fridge). Now “Unused food goes to the food bank. Six years. We keep it ready.”
+- Dec 13, 10:51 PM, Todd: "clarify" on "They stock it Thursday". Picked 1. Now “A truck comes up from Kahului every Thursday and fills the refrigerator,” Gil said behind me.
+- Dec 13, 10:52 PM, Todd: "Seems a lot?" (ch19 Gil "Six of us"; three sixes in four lines). Picked 1. Now “Me, my wife, and my two nephews on the yard. He keeps us on. Full pay.” (Gil's staff is now four, no later references.)
+- Dec 13, 10:53 PM, Todd: "paint a picture" (ch19 Gil's office). Picked 1. Paragraph rewritten: coffee can of pens, two-way radio, schedules filled in by hand, billboard printout curling at the corners, "forty-eight feet of Cal shrunk to a sheet of paper, CALL YOUR MOTHER across the bottom. I drive under the real billboard every morning on 101."
+- Dec 13, 10:56 PM, Todd: "reword" / "the laugh is extraneous". Picked 1. Ch19 now "In the printout he wore the smile he uses on a stage. For six years that smile was all Gil had of him."
+- Dec 13, 10:58 PM, Todd: "reword to remove its" (ch19 bathroom door). Picked 1. Now "The paint was clean to the hinges. No kid had ever stood against that door with a pencil flat on his head."
+- Dec 13, 10:59 PM, Todd: "again you use his" / "their". Ch19 now "No kid had ever stood against that door with a pencil flat on their head."
+- Dec 13, 11:02 PM, Todd: "Reword. Too many its" (ch19 eleven billion paragraph). Picked 1. Now "I'd known since May that he had eleven billion dollars, the way you know how far away the moon is. On that lanai I saw what the money was for. Every Thursday for six years a truck had come up from Kahului with fresh milk, in case he walked in." (Doc rev 8245→8264 between turns: checked, no text change.)
+- Dec 13, 11:03 PM, Todd: "meant" on "was for". Ch19 now "On that lanai I saw what the money meant."
+- Dec 13, 11:06 PM, Todd: add "the money only mattered to me" (her money she kept paying so as not to owe him; meaningless to him). Picked 1. Ch19 adds "Every twenty I put on a counter so I wouldn't owe him had only ever meant something to me."
+- Dec 13, 11:17 PM, Todd: "I never stopped to think every". Ch19 now "I never stopped to think every twenty I put on a counter so I wouldn't owe him had only ever meant something to me."
+- Dec 13, 11:18 PM, Todd: "cut" on "and other nightmares". Ch19 now "dark enough to hide sea monsters."
+- Dec 13, 11:20 PM, Todd: "one and it" (ch19 snorkel). Picked 1. Now "The water here was warm all the way down. I put my face under."
+- Dec 13, 11:20 PM, Todd: "Maui water" on "The water here". Now "Maui water was warm all the way down. I put my face under."
+- Dec 13, 11:22 PM, Todd: "is she looking here? She would need goggles". Picked 1. Ch19 now "I pulled on a mask and put my face under." (sets up "came right up to my mask").
+- Dec 13, 11:24 PM, Todd: "That's a lot of its" (ch19 turtle). Picked 1. Now "The turtle went to a rock and started eating the green off the stone. I could hear the beak scraping."
+- Dec 13, 11:24 PM, Todd: "a" on "the" (stone). Now "started eating the green off a stone."
+- Dec 13, 11:25 PM, Todd: "clarify" (ch19 turtle). Picked 1. Now "When the rock was scraped clean, the turtle swung around and came straight at Owen."
+- Dec 13, 11:26 PM, Todd: "its" on "the" (beak). Now "I could hear its beak scraping."
+- Dec 13, 11:28 PM, Todd: "deepen and reword" (ch19 turtle surfaces by Jo). Picked 1. Paragraph now: beak breathes, "One old black eye looked me over. I didn't back off. I keep a truck door between me and every dog in San Mateo County, and I floated there with an animal bigger than Pancake close enough to touch. Then the shell tipped down into the blue, in no hurry."
+- Dec 13, 11:30 PM, Todd: "deepen and reword" (ch19 Owen, pufferfish nest). Picked 1. Now “The fish is as long as your hand,” Owen said. “He works a whole week on the nest, for one girl fish. She swims down and checks the ridges. If they're not good enough, she leaves.”
+- Dec 13, 11:31 PM, Todd: ch19 nest lines (option 1): “Do we fix the nest?” / Owen “He builds a new nest every time. That's the rule.” / Cal “A new nest every time,” then smooths the sand flat and starts over.
+- Dec 14, 8:49 AM, Todd: "filled what?" (ch19 plane window). Picked 1. Now "Then a mountain filled the window. Green slopes came straight up out of the water and turned rust red higher up, with a cloud sitting on the peak. I tipped my head back against the glass and still couldn't see the top."
+- Dec 14, 8:51 AM, Todd: "deepend and reword" (ch19 Owen/Cal, Haleakalā). Picked 1, cut "Nobody wrote down the year." Now "Owen searched the cloud on the peak for smoke. “When did the volcano last go?”" / "“About five hundred years ago,” Cal said. “Sometime between 1480 and 1600.”"
+- Dec 14, 8:52 AM, Todd: "behind" on "with" (ch19 house). Now "at the end of a road behind a gate."
+- Dec 14, 8:54 AM, Todd: "Two white robes" (ch19 bedroom closet). Now "Two white robes hung there, the belts tied in hotel bows."
+- Dec 14, 8:55 AM, Todd: "Never opened" on "Nobody had ever opened one of them" (ch19 library). Now "The glue in the spine crackled. Never opened. I put it back."
+- Dec 14, 8:56 AM, Todd: "cut" on "an inch" (ch19 library). Now "I took a book down and opened it."
+- Dec 14, 8:58 AM, Todd: "their" on "his or her" (ch19 pool). Now "I'd have liked to shake their hand."
+- Dec 14, 9:00 AM, Todd: "had is lazy" (ch19 Gil's printout). Picked 1. Now "For six years Gil started every morning under that smile."
+- Dec 14, 9:02 AM, Todd: "writing their age and height" (ch19 Maui bathroom door). Picked 1. Now "Nobody had ever stood a kid against that door, drawn a line over their head, and written their name and age beside it."
+- Dec 14, 9:03 AM, Todd: "that" on "the" (ch19 lanai). Now "On that lanai I saw what that money meant."
+- Dec 14, 9:07 AM, Todd: "build the case" (ch19 lanai money paragraph). Picked 1 plus the airship (called "zeppelin" to match the book). Now after "I saw what that money meant.": "A zeppelin put on a ship in June because Owen had told him about a volcano. A plane with eight seats and nobody else in them. Gil, his wife and his two nephews on full pay, keeping one house ready for a man who never came. And every Thursday for six years a truck had come up from Kahului with fresh milk, in case he walked in."
+- Dec 14, 9:07 AM, Todd: "she does not [know] the details remove the how". Now "A zeppelin, because Owen had told him about a volcano."
+- Dec 14, 9:08 AM, Todd: "private plane". Now "A private plane with eight seats and nobody else in them."
+- Dec 14, 9:08 AM, Todd: "one man". Now "keeping one house ready for one man who never came."
+- Dec 14, 9:09 AM, Todd: "cut: who never came". Now "keeping one house ready for one man."
+- Dec 14, 9:10 AM, Todd: "A family". Now "A family on full pay, keeping one house ready for one man."
+- Dec 14, 9:10 AM, Todd: comma for parallel. Now "A private plane, with eight seats and nobody else in them."
+- Dec 14, 9:12 AM, Todd: "replace with week and add a comma". Now "And every week for six years, a truck had come up from Kahului with fresh milk, in case he walked in."
+- Dec 14, 9:12 AM, Todd: "cut: from Kahului". Now "And every week for six years, a truck had come up with fresh milk, in case he walked in."
+- Dec 14, 9:19 AM, Todd: "the pants is a bit silly" (ch19 snorkel). Picked 1. Gil left navy swim trunks with the vests; Cal changes: "He went up to the house and came back down the lawn in the trunks. Gil had guessed his size. Gil had guessed right." Nest scene now "He was on his knees in the sand in Gil's trunks, his back already going pink." (Wading in good pants at the start and at the volcano rim kept.)
+- Dec 14, 9:21 AM, Todd: "He would have brought the clothes back up to the house". Picked 1. Now "Cal carried his wet shoes and shirt up to the house. He came back down the lawn barefoot, in the trunks."
+- Dec 14, 9:23 AM, Todd: "cut: Gil had guessed his size. Gil had guessed right." Now "He came back down the lawn barefoot, in the trunks. He put on a vest and buckled it."
+- Dec 14, 9:23 AM, Todd: "cut" on "with the tags still on". Now "and a pair of navy swim trunks."
+- Dec 14, 9:26 AM, Todd: "She doesn't comment on how good he looks". Picked 1, made concrete. Now "He came back down the lawn barefoot, in the trunks. He had shoulders like Vili's and a stomach flat enough to set a level on. Men who sit behind desks aren't built like that. He put on a vest and buckled it, which was a shame. It was orange."
+- Dec 14, 9:31 AM, Todd: "cut: and not wiped it up" (ch19 Milky Way). Now "like somebody had spilled sugar on a black counter."
+- Dec 14, 9:36 AM, Todd: "skip the mowing... make it a romantic moment" (ch19 lawn kiss). Picked 1. Now "I didn't say that. I rolled onto my elbow so my hair came down around both our faces and shut out the stars, and I kissed him. He still tasted like salt from the afternoon. His hand came up into my hair and stayed. Neither of us looked at the sky again for a long time."
+- Dec 14, 10:14 AM, Todd: replace "did it" (ch19 rim chant). Now "Nobody along that rope said anything while she sang."
+- Dec 14, 10:15 AM, Todd: "We" on "People" (ch19 Pele's hair). Now “This one's hers,” Dr. Okamura said. “We don't take it.”
+- Dec 14, 10:21 AM, Todd: "replace it and deepen and reword" (ch19 Pele's hair). Picked 1. Now "Owen looked at the gold thread on his sleeve a long time, the way he looks at a dog he isn't allowed to pet. Then he turned his arm over. The wind took Pele's hair back toward the fire."
+- Dec 14, 10:26 AM, Todd: "ok" to the callback fix (ch19, after the volcano). Now "Cal carried him in again. This time he found the right door on the first try."
+- Dec 14, 10:29 AM, Todd: "remember there's a time difference" (ch19 last morning; Maui is 3 hours behind in July, Cal is up at five Pacific). Picked 1. Now "Cal had been up since two. In Woodside it was five, and his body thought Pancake was waiting at the door."
+- Dec 14, 10:33 AM, Todd: "why would he be delayed going back in the water" (ch20; nothing in 19 set it up). Picked 1. Now "On Maui Owen had told me to the minute, with the minutes left until the sun went down and the green flash."
+- Dec 14, 10:34 AM, Todd: "now knew" (ch20). Now "I now knew which drawer the sweet bread went in."
+- Dec 14, 11:56 AM, Todd: "That's what the contract says" (ch20, Cal to Denise). Picked 1, uncontracted. Now “That is what the contract says.”
+- Dec 14, 11:59 AM, Todd: "make of" (chapter-20-cal.md). Now “What do I make of that?” I said.
+- Dec 14, 12:13 PM, Todd: "The dead woman's" on "Her" (chapter-21-jo.md). Now "The dead woman's son had flown in from Phoenix."
+- Dec 14, 12:15 PM, Todd: "cut" on "dead" (ch21). Now "The woman's son had flown in from Phoenix."
+- Dec 14, 12:19 PM, Todd: love-language idea (ch21 Denise's payroll text). Picked 2 with "Couples". Now "...the Friday payroll with nothing else on it. Couples have a love language. My sister has a yelling one. A payroll with no comment is the loudest thing she says."
+- Dec 14, 12:25 PM, Todd: "replace all right. It reveals nothing" (ch21, Cal after Jo's no to the air conditioning). Picked 1. Now “I could never sleep with that fan on,” he said. “I never told her.” He put his phone in his pocket.
+- Dec 14, 12:33 PM, Todd: "deepen and reword" (ch21 trophy box). Picked 1. Now "Grown kids never take the trophies. I carried the box out to the hall anyway, in case he was the first."
+- Dec 14, 12:36 PM, Todd: "I was afraid of the answer, but we have to talk about it" (ch21 line eight). Picked 1. Now “I didn't want the answer at thirty thousand feet with Owen in the next seat. I'm asking now.”
+- Dec 14, 12:44 PM, Todd: "went over isn't real" then "show her emotion and empathy" (ch21, after 412 times). Picked 2. Now "I wanted to go back sixteen years and hand him that little girl myself. I reached over and put my hand on his."
+- Dec 14, 10:29 PM, Todd: "How could I? I think of you whenever I see it." (ch22, the fender). Picked 2, cut "on my way to the car". Now “I look at that dent every morning.”
+- Dec 14, 10:33 PM, Todd: "I have been inside four times" (ch22, X's house). Now “I have been inside four times.”
+- Dec 14, 10:37 PM, Todd: "He should have some internal response to her question" (ch22, after "See, that wasn't so bad"). Picked 1, shorter. Now "It had not been bad. That was the worst part. Fourteen years, and her name came out like any other word. When I sat down, Jo did not say anything. She moved her chair two inches closer to mine."
+- Dec 14, 10:43 PM, Todd: "I expected her name to get stuck in my throat"; drop the fourteen years; say something new, not a repeat (ch22). Picked 1, no "had". Now "I expected her name to stick in my throat. I never once thought about what X sounded like to Abby."
+- Dec 14, 10:45 PM, Todd: "like a curse" (ch22). Now "I expected her name to stick in my throat. I never once thought X sounded like a curse to Abby."
+- Dec 14, 10:50 PM, Todd: "odd and a bit cruel" on Abby's "account manager" (ch22). Picked 1 as "you sent a lot of things". Now “You weren't a bad dad,” she said. “You sent a lot of things.” Book-plan line updated.
+- Dec 14, 10:54 PM, Todd: "less direct" / "parallels Jo saying not until her house" (ch22, line nine). Picked 1. Now “Ask me at my mother's house,” I said. (echoes Jo's "Ask me at my house" in ch17; paid off ch34)
+- Dec 14, 10:57 PM, Todd: "makes him look like a wimp" (ch22, sailboat). Picked 1. Now “I have never sailed,” I said. “I learn fast.” / “Good. He likes to teach.” (Jo's reply was “Not on this one.”)
+- Dec 14, 11:00 PM, Todd: "She already knows he learns fast" (ch22, Jo's reply). Picked 1. Now “I know,” she said. “Don't tell him. He likes to teach.”
+- Dec 15, 9:10 AM, Todd: "You know him, she said, he likes to teach" (ch22; Cal folded pads Frank's way in ch13). Picked 1. Now “You know him,” she said. “He likes to teach.”
+- Dec 15, 9:11 AM, Todd: cut "I learn fast" and add the old board-retreat line as a thought (ch22). Now “I have never sailed,” I said. Strictly, I had been on a sailboat once, at a board retreat in 2014. All I did was sit.
+- Dec 15, 9:12 AM, Todd: "Insert, No worries" (ch22). Now “No worries. You know him,” she said. “He likes to teach.”
+- Dec 15, 9:14 AM, Todd: "Insert something about folding pads excellently" (ch22; callback to ch13). Picked 1. Now “I fold an excellent pad,” I said. “Your father said so. What time should I be there?”
+- Dec 15, 9:17 AM, Todd: "have him buy new ones instead of going over the retreat" (ch23 boat shoes). Picked 1. Three lines (2014 retreat, "sat where they put you", "in a box since then") now one: “I bought them last night. A store in Sausalito stayed open for me.”
+- Dec 15, 11:09 AM, Todd: "saved" on "had" (chapter-26-cal.md). Now “You saved me,” she said.
+- Dec 15, 11:20 AM, Todd: Cal asks Jo for something embarrassing from childhood; she played Juliet (ch26 Castle Rock, after the coin sorter). Picked A. Five new paragraphs after her laugh, ending “I can see that,” I said. New fact: Jo played Juliet in eighth grade, cafeteria stage, bedsheet.
+- Dec 15, 11:21 AM, Todd: Jo reacts by hitting him (ch26). Picked 1. Added after “I can see that,” I said.: "She hit me in the arm with the back of her hand. “Sure you can.”"
+- Dec 15, 11:24 AM, Todd: typed the line (ch26, Romeo). Now "She went back to the fog. I kept looking at her hair coming loose in the wind. That would make me her Romeo. I wanted a different ending." (also drops the repeated chalk on her cheekbone)
+- Dec 15, 11:26 AM, Todd: "I would write us a different ending." (ch26). Now "That would make me her Romeo. I would write us a different ending."
+- Dec 15, 11:29 AM, Todd: "Add more yearning" / "this is still a romance novel" (ch26). Picked 1. Added after the hair: "I wanted her on that warm rock. I wanted her at my kitchen counter on a Tuesday when she was sixty. I could not tell which I wanted more."
+- Dec 15, 11:35 AM, Todd: "say he can see it in a way that makes her his Juliet" (ch26). Picked 2. Now “I can see that,” I said. “I would have stood under that balcony all night.”
+- Dec 15, 11:35 AM, Todd: "would" (ch26). Now “Sure you would.”
+- Dec 15, 11:36 AM, Todd: "He would say child?" (ch26). Yes. Now “Did you do anything embarrassing when you were a child?”
+- Dec 15, 11:39 AM, Todd: "Insert something about choosing to write a different ending" (ch26). Picked 1. Now "Eleven times somebody else had written the ending for me. At 8:19 I wrote my own. I tried the plain word. It held."
+- Dec 15, 11:54 AM, Todd: "A little abstract" then "combine 1 & 2" (ch26, the drive down). Now "On the rock she had asked for one thing: the words again, with my heart going slow. At her hood I put two fingers on my wrist and counted before I opened my mouth. Sixty-four. I said them. I could not find anything else she wanted."
+- Dec 15, 11:58 AM, Todd: "too literal" (ch26, pulse count). Picked 3. Now "On the rock she had asked for one thing: the words again, with my heart going slow. I had done that much. I could not find anything else she wanted."
+- Dec 15, 11:58 AM, Todd: "cut" on "I read a contract that way, for the clause that will cost me." (ch26).
+- Dec 15, 12:01 PM, Todd: "held what?" (ch26). Picked 3. Now "Her chalk was still on my face."
+- Dec 15, 12:02 PM, Todd: typed the line (ch26). Now "I felt her chalk still on my face."
+- Dec 15, 12:04 PM, Todd: "Juliet had fled the balcony to tie it back" (ch26 end of drive). Picked 1. Now "I closed the screen. Juliet had left the balcony without saying the words back. She was still driving me home."
+- Dec 15, 12:05 PM, Todd: "was driving me home instead" (ch26). Now "She was driving me home instead."
+- Dec 15, 12:20 PM, Todd: "home in silence" (ch26). Now "She was driving me home in silence instead."
+- Dec 15, 1:12 PM, Todd: "reword it" (ch27, Frank's chair / "I didn't have it"). Picked 1. Now "...sat down on the bare wood. The cushion was gone." / "I'd lied to my father. With Vili on the big truck in Daly City Monday, somebody had to run the white truck back and forth to Foster City all day while the crew packed. I could pack or I could drive, not both. My father knew that before I did..."
+- Dec 15, 1:14 PM, Todd: typed "I'd lied to my father. I didn't have it." (ch27).
+- Dec 15, 1:16 PM, Todd: "has the transmission gone bad yet" (ch27). Yes, in ch23 (July 27). Caught Claude's own error from 1:12 PM: "the small one" had become "the white truck", which is the broken one. Now "run the sixteen-footer back and forth to Foster City".
+- Dec 15, 1:20 PM, Todd: picked 3 for the ch19/ch23 conflict (ch23: she never works her mother's birthday). Ch19 now "It was the first day I'd taken off for myself in nine years."
+- Dec 15, 1:43 PM, Todd: cut "On the rock his heart had been going hard. I wanted it said with his heart going normal. At my hood I got that." (ch27). Now "I wanted to say it back. I kissed him instead."
+- Dec 15, 1:53 PM, Todd: "deepen and reword" / "you are missing the majesty" (ch27, Highway 1). Todd's lines. Now "I'd lived three hours north of the most beautiful road in the country my whole life. What else was I missing?"
+- Dec 15, 1:55 PM, Todd: "They both need to yearn for what they don't have" (ch27, Highway 1 paragraph). Picked 1. Now ends "Cal had his window down and his arm out in the wind, his hand riding the air up and down like a boy's. He'd flown over this coast a hundred times. I didn't think he'd ever once had his hand out a window on it."
+- Dec 15, 1:57 PM, Todd: "Insert paragraph" (ch27): "Cal had his window down..." now starts its own paragraph. Also: "it is ok if used judiciously and appropriately. Too often it is used instead of better writing." (standing.md updated).
+- Dec 15, 1:59 PM, Todd: "the writing is lazy" on "out a window on it" (ch27). Picked 2. Now "I didn't think he'd ever once had his hand out a car window on Highway 1."
+- Dec 15, 2:02 PM, Todd: "bad" on "I didn't stop for it" (ch27 Nepenthe burger). Picked 1. Now "I licked my wrist and kept eating."
+- Dec 15, 2:03 PM, Todd: "confusing its" (ch27, Cal on Ventana). Picked 1. Now “The hotel takes dogs. Home is three hours. You have been driving since before six.”
+- Dec 15, 2:04 PM, Todd: "four" (ch27). Now “Home is four hours.”
+- Dec 15, 2:05 PM, Todd: traffic (ch27 is Saturday, Aug 1). Picked 1. Now “Home is four hours with Saturday traffic.”
+- Dec 15, 2:12 PM, Todd: ch27 drive, added Duarte's Tavern: dark sign in Pescadero; Jo "best breakfast on the coast"; Cal looks it up on his phone, "Not on a Saturday... They only serve breakfast on Sunday." (Real hours: breakfast Sundays only.) Paragraph now continues "Past Davenport, and through Santa Cruz..."
+- Dec 15, 2:17 PM, Todd: ch27 "with the fold lines still in it" -> "with the fold lines still showing".
+- Dec 15, 2:27 PM, Todd: Owen "I asked her in June." -> "I asked her earlier."
+- Dec 15, 2:28 PM, Todd: Jo "My dad still has to work" -> "My dad still works".
+- Dec 15, 2:30 PM, Todd: ch28 "since July" kept. Wire paragraph: cut "and again on Sunday at her counter" (loan number came from July 19; Sunday reading stays for *skip Sept* in the opening).
+- Dec 15, 2:34 PM, Todd: ch28 Confirm? deliberation, new paragraph after the party paragraph: "On Sunday her statement said *skip Sept*. That moved the party to December 2036. The transmission would move it again. Every time something on her lot broke, the party moved."
+- Dec 15, 5:33 PM, Todd: ch8 dinner, Cal's answer to why he pays Dawn replaced (Todd's idea: lonely; no best friend; never talked to X, his mother or Abby). Now: the February quarter, cereal over the sink at 9:40 p.m., nobody to tell, told Pancake / She waited. / went through everyone he could have called; married five years and never told his wife what he was thinking; talked weather with his mother on Sundays until she died; Abby tells her mother first; "I have never had a best friend. I would like to marry one. I have no idea how to find one, so I pay Dawn." Carrot beat changed to "the place where the plate had been" (plate already cleared). Old "saying it to Dawn" answer cut.
+- Dec 15, 5:34 PM, Todd: ch8 cut "I stood there with the spoon and went through everyone I could have called." Paragraph now opens "I was married five years."
+- Dec 15, 5:35 PM, Todd: ch8 cut "once": "I never told my wife what I was thinking."
+- Dec 15, 5:36 PM, Todd: ch8 cut "on Sundays until she died": "My mother and I talked about the weather."
+- Dec 15, 5:37 PM, Todd: ch8 "Abby tells her mother first." -> "Abby and I have never been close."
+- Dec 15, 5:40 PM, Todd: ch8 Jo's response after "so I pay Dawn": "She turned her glass a quarter turn. 'Sounds like somebody's growing up,' she said. She was smiling, but she had put her hand on the tablecloth, an inch from mine. She left it there."
+- Dec 15, 5:42 PM, Todd: ch8 "I looked at the place where the plate had been." -> "I had my hand on the stem of my wine glass." Jo: "She was smiling. She reached across and put her hand on the back of mine, where it held the stem. She left it there." (Todd: two fingers is awkward on a table.)
+- Dec 15, 5:45 PM, Todd: ch8 Dawn answer rewritten to Todd's sequence (option 3): "why does a man who invented Remy need to pay her"; voice-drop line kept; "I let it go." / Yes, chef. Twice. / quarter + cereal + nobody to tell / She waited. / "I told Pancake." / eye-lines went away / wife, mother (talked), Abby; turned the stem; "I have never had a best friend." / I looked at her. / "I think I would like to marry one. I do not know how to find one. So I pay Dawn." / Jo: "That's a better reason than I was expecting"; hand over his on the stem; "Sounds like you've got an answer for Dawn." Cal's contractions removed.
+- Dec 15, 5:48 PM, Todd: gave the Emotional Revelation rule (discovery, not explanation); saved to claude/standing.md.
+- Dec 15, 5:50 PM, Todd: ch34 per the rule. Cal on his mother: after the blue-tape boxes, "I got tired of guessing." (cut "By the end I think I just gave up. That is why line twelve... loved wanted."). After *You, Calvin. Not Janice.*: "I never thanked her," I said. "Not once, out loud." (cut "I sent her things for twenty years. What she wanted was for me to call."). Jo: "I walk every house last. By myself." She looked at the paneling. "Nobody's moving me out of mine." (cut "That's why I was paying off mine myself. So nobody could ever move me out of it.")
+- Dec 15, 5:51 PM, Todd: ch8 Jo's line "Sounds like you've got an answer for Dawn." -> "Next time you have a good quarter, call me before you tell the dog." (they weren't working on Dawn's question).
+- Dec 15, 5:52 PM, Todd: ch8 Jo "That's a better reason than I was expecting." -> "You're not the only one eating over the sink."
+- Dec 15, 7:36 PM, Todd: ch29 Perseids thread paragraph de-it'd (option 2): "His last text was still Thursday night's, *Your father and I folded forty-eight pads.* I'd typed answers since then and deleted every one. They said too much, or they were a thumbs-up. I put my falling star under his forty-eight pads..." Next: "in case I got lucky twice" (Todd: "another one came" not good); "I'd send him the star after I paid my bank."
+- Dec 15, 7:40 PM, Todd: ch28 Friday 9:00 Remy paragraph: "I read *The last item in the plan is a gift* three times. ... I took her card out of my shirt pocket and read the back, her pencil through eight of my lines, until 10:06." (replaced "I read it" and "both hands on it"; eight lines struck after ch27's line ten).
+- Dec 15, 7:41 PM, Todd: ch28 cut ", and the rate" after the July balance.
+- Dec 15, 7:42 PM, Todd: ch28 "With that in, she owed about $515,500, and $99 a day on top." -> "Once August's check posted, she owed about $515,500, with interest running $99 a day."
+- Dec 15, 7:43 PM, Todd: ch28 "I was there for all three." -> "We were together for all three."
+- Dec 15, 7:44 PM, Todd: ch28 cut "up": "With the house paid she could go any evening she wanted."
+- Dec 15, 7:54 PM, Todd: ch28 cut "I had counted them ten days before." (shoebox).
+- Dec 15, 7:57 PM, Todd: ch28 "I had asked her on a ridge and on her dock. She said no on both." -> "I had asked her on a ridge about Tokyo, and on her dock about a truck and a transmission. She said no three times."
+- Dec 15, 8:01 PM, Todd: ch29 Millbrae memory, cut ", not even my father" ("nobody needed one thing from me.").
+- Dec 15, 8:02 PM, Todd: ch29 cut "in it": "with little dents from the legs".
+- Dec 15, 8:04 PM, Todd: ch29 "Then he leaned on the horn" -> "Then my father leaned on the horn" (antecedent lost after the cut).
+- Dec 15, 8:10 PM, Todd: ch29 Millbrae walk-through paragraph rewritten without ", and" joins and its (option 1): "...the last box... Every room was empty. The carpet was brighter in squares... My sneakers were the loudest thing in the house. I lay down... I put my arms out and listened. Nothing in that house needed moving... For as long as I lay there, nobody needed one thing from me. Then my father leaned on the horn out at the curb. When I came out, the car was gone."
+- Dec 15, 8:13 PM, Todd: ch29 cut "When I came out, the car was gone." (read as her father leaving); paragraph ends on the horn.
+- Dec 15, 8:16 PM, Todd: ch29 "I was going to laugh at her." -> "laugh with her."
+- Dec 15, 8:17 PM, Todd: ch29 "Some girl in a headset" -> "Some young woman in a headset".
+- Dec 15, 8:18 PM, Todd: ch29 spreadsheet: "Every one of them was the regular payment with nineteen hundred on top."
+- Dec 15, 8:20 PM, Todd: ch29 spreadsheet: "It has a line for every payment, all the way to November 2036." (dropped December 2023 start).
+- Dec 15, 8:21 PM, Todd: ch29 "Thirty-three lines had a date in them." -> "Each line had a date."
+- Dec 15, 8:23 PM, Todd: ch29 spreadsheet (3, plus paying it off early): "Every line so far had a date. Every one of those checks was nineteen hundred more than the bank asked for, all of it off what I owed. I was going to pay off the house early."
+- Dec 15, 8:24 PM, Todd: ch29 cut ", all of it off what I owed".
+- Dec 15, 8:28 PM, Todd: ch29 spreadsheet section boiled down ("reads like a book report"; last-line *55* and his-mother/156 reference useless). Now three paragraphs: spreadsheet made the night she signed the refinance, line for every payment to November 2036, every check $1,900 more than the bank asked, "I was going to pay off the house early." / "Every one of those lines had been mine. I'd have typed in the last date myself..." / "I closed the laptop." Cut: columns, bank within cents, notary, September paragraph, 156 lines + found sheet, *55* line, "I knew what each one was going to cost me", "I didn't put anything in September."
+- Dec 15, 8:29 PM, Todd: ch29 what she doesn't get to do: "I'd been going to type the last date in myself, at this counter, on a weeknight, with the dishes done. Now there wasn't a last date. There was a wire from Woodside."
+- Dec 15, 8:30 PM, Todd: ch29 "I put the statement back by the coffee maker, face down, where it lives till the next one comes." -> "I turned the statement face down." (no next statement now; keeps ch31's face-down statement true).
+- Dec 15, 8:31 PM, Todd: ch29 cut "On the fifteenth of July, at a sink as big as a bathtub in a kitchen where he didn't know where his own dish soap was," -> "I'd made him promise."
+- Dec 15, 8:35 PM, Todd: ch29 Sharon "Twenty years, and he paid it to the month." -> "Twenty years, and he never missed a payment."
+- Dec 15, 8:36 PM, Todd: ch29 Sharon "Mom made him do it on a Saturday" -> "Mom made him burn the mortgage on a Saturday".
+- Dec 15, 8:37 PM, Todd: ch29 "did the number" -> "ran the numbers".
+- Dec 15, 8:40 PM, Todd: ch29 "He'd said it to my face on a rock" -> "He'd told me he loved me on a rock".
+- Dec 15, 8:41 PM, Todd: ch29 "if I'd gotten the man on the rock or his office" -> "who had paid off my house, the man on the rock or his office".
+- Dec 15, 8:43 PM, Todd: ch29 cut Jo's "You knew what I'd say." (his "I typed *May I*. I deleted it." carries it).
+- Dec 15, 8:48 PM, Todd: ch30 Abby "Fourteen," -> "You've made fourteen," (cards cooked of 24).
+- Dec 15, 8:50 PM, Todd: ch30 Abby "the day it went through" -> "the day you paid off her house".
+- Dec 15, 9:02 PM, Todd: ch30 pot roast at the counter: "out of the pan, a fork each. I was full. I kept eating as long as she did." (was "with two forks. I was still full. I could not remember the last time I had eaten anything out of a pan.")
+- Dec 15, 9:03 PM, Todd: ch30 "a fork each" -> "with two forks".
+- Dec 15, 10:12 PM, Todd: ch31 Stephanie scene: "I kept my hands on the desk." (AI gesture) -> "I picked up a pen and wrote tomorrow's date on the top work order, like she was a customer."
+- Dec 15, 10:17 PM, Todd: ch31 Stephanie "before she goes" -> "before Abby goes".
+- Dec 15, 10:19 PM, Todd: ch31 its: "At *ring* my fingers moved on the desk. Not for a word out of her mouth, they weren't. I pressed them flat on the envelope."
+- Dec 15, 10:20 PM, Todd: ch31 Stephanie "My lawyer still had his numbers" -> "My lawyer has his numbers".
+- Dec 15, 10:21 PM, Todd: ch31 "has his numbers" -> "has Cal's numbers".
+- Dec 15, 10:23 PM, Todd: ch31 Schedule A: cut "A company that owned restaurants and other properties."; added "More than I felt like reading in front of her."; "Then a trust holding a house on West Remington..."; "commas ... than I wanted to read twice" -> "than I wanted to count".
+- Dec 15, 10:24 PM, Todd: ch31 "More than I felt like reading" -> "Many more lines than I felt like reading".
+- Dec 15, 10:25 PM, Todd: ch31 "more commas in it than I wanted to count" -> "commas I didn't stop to count" (the "more" idea was used twice).
+- Dec 15, 10:28 PM, Todd: ch31 Jo to Stephanie, bite against her presumption: "I respect that. But you've never met me. I'm not one of the eleven."
+- Dec 15, 10:29 PM, Todd: ch31 "But you've never met me." -> "But you don't know me." (they met at Abby's party, ch22).
+- Dec 15, 10:32 PM, Todd: ch31 Dawn "I drew those for fifteen years" -> "I wrote those for fifteen years".
+- Dec 15, 10:33 PM, Todd: ch31 Jo "She had it drawn in July" -> "drawn up in July".
+- Dec 15, 10:35 PM, Todd: fix: "up" replaced the selected "in July": Jo now "She had it drawn up. In case." (I had misapplied it as "drawn up in July").
+- Dec 15, 10:36 PM, Todd: ch31 "Dawn laughed, once, low." (repeats ch30) -> merged into next: "Dawn put her cup down. 'In case,' she said. 'I wrote those for fifteen years. I had a mother in Los Altos...'"
+- Dec 15, 10:37 PM, Todd: ch31 now "Dawn snorted into her cup. 'I wrote those for fifteen years,' she said. 'I had a mother...'" (dropped the "In case" echo).
+- Dec 15, 10:43 PM, Todd: pads count checked, always forty-eight. Frank's line: cut "Forty-eight." -> "That fella folded with me the other Thursday," he said. "I didn't have to fix one."
+- Dec 15, 10:44 PM, Todd: ch31 cut "Tuesday to Sunday.": "Kevin's longest was six."
+- Dec 15, 10:45 PM, Todd: ch31 "Kevin's longest was six days."
+- Dec 15, 10:49 PM, Todd: ch32 cut "Abby had named him." (vet-hospital names paragraph).
+- Dec 15, 10:53 PM, Todd: ch32 cut "Anything I typed, she would have to answer." and merged: "I did not type anything. I pressed her name."
+- Dec 15, 10:58 PM, Todd: ch32 Abby at the door (he drives her at seven): "See you at a quarter to seven," she said. / "We said seven." / "I know." (replaced "I'll call you when I want to... I'll want to.")
+- Dec 15, 11:04 PM, Todd: ch32 cut Cal's "I would not have thought to." (he had thought to, earlier in the chapter).
+- Dec 16, 8:28 AM, Todd: "It wasn't a number I had." -> "It wasn't a number I recognized."
+- Dec 16, 8:32 AM, Todd: ch33 "taken your number out of her father's phone" -> "fished your number out of her father's phone".
+- Dec 16, 8:33 AM, Todd: ch33 "On Wednesday she wrote again" -> "On Wednesday Abby wrote again".
+- Dec 16, 8:40 AM, Todd: ch33 the list: "Beside the other four... he'd written the same thing four times." -> "Seven, nine, eleven and twelve had no date. I'd never struck those, because he'd never told me who they were about. Next to each one he'd written:" (then *I will tell you this one myself.*)
+- Dec 16, 8:43 AM, Todd: ch33 after "He'd spelled approved with one p." added Jo's guess (ch25 reviews callback): "*This one is a person,* he'd said at my table, over a woman who couldn't spell Silveira. Maybe he'd left it there for me to find."
+- Dec 16, 8:44 AM, Todd: ch33 "over a woman who couldn't spell Silveira" -> "from a woman...".
+- Dec 16, 8:47 AM, Todd: ch33 "The last one was March 2017. A Saturday. The Costco..." -> "The last one was at the Costco in South City. Owen was five weeks old." (no specific date).
+- Dec 16, 8:53 AM, Todd: ch33 after Denise's "Did he guess wrong?": "I didn't have anything for that." -> "He hadn't. I put my hand on the glass under my shirt and kept it there."
+- Dec 16, 8:57 AM, Todd: ch33 Denise "done the books in that office for twenty years" -> "since our father handed her a shoebox of receipts".
+- Dec 16, 8:58 AM, Todd: ch33 "with his own driveway" -> "with his own Owen".
+- Dec 16, 8:59 AM, Todd: ch33 "'No,' I said. I didn't like where this was going." -> "'Not twenty years,' I said."
+- Dec 16, 9:02 AM, Todd: ch33 "'Not twenty years,' I said." -> "'Another twenty years…' I said." (ellipsis character, as in ch18).
+- Dec 16, 9:05 AM, Todd: ch33 "I'm letting him help" -> "I'm going to say yes" (keep "carry" for Cal later).
+- Dec 16, 9:10 AM, Todd: bench: "with her bag in them" -> "and she had put her bag there".
+- Dec 16, 9:13 AM, Todd: ch34 garage: "You wouldn't bet on it then either." -> "The bet's still open." (calls back the ch4 bet; no 'one more Saturday', they're done).
+- Dec 16, 9:15 AM, Todd: ch34 garage reply: "I do not have a key to it." -> "I still do not gamble." She waited. "I also do not have a key to it." (Cal doesn't change his mind).
+- Dec 16, 9:17 AM, Todd: ch34 garage reply: "I also do not have a key to it." -> "I do not have a key to it either."
+- Dec 16, 9:19 AM, Todd: ch34 garage reply: added "Especially when I would lose." after "I still do not gamble."
+- Dec 16, 9:52 AM, Todd: ch34 cut "I do not often meet that in a problem."
+- Dec 16, 9:58 AM, Todd: ch34 tablet: "I had built that, and I had sent it to my mother." -> "I had built that. I had sent my mother something to call me on, and it would always answer with a machine instead of me."
+- Dec 16, 10:01 AM, Todd: ch34 gifts: "would be what she wanted" -> "would make her happy".
+- Dec 16, 10:08 AM, Todd: ch35 cut "It does in August." from the fog paragraph.
+- Dec 16, 10:10 AM, Todd: ch35 "Denise did the wire" -> "Denise wrapped the wire".
+- Dec 16, 10:13 AM, Todd: ch35 yes: "I could use the help." -> "I didn't tell him I'd pay him back." (pays off ch31 Al Furtado story; growth through what she holds back).
+- Dec 16, 10:14 AM, Todd: ch35 yes: added "Thank you." (pays off ch31 'Ask next time' and unsent thank-yous; ch34 Cal never thanked his mother out loud).
+- Dec 16, 10:20 AM, Todd: ch36 cut the Civic stats paragraph (8,500 seats, 4,112, 1,304,118 on the stream, Engelbart).
+- Dec 16, 10:22 AM, Todd: ch36 opening now says he's thirty-four minutes into the keynote; cut "I had been on for thirty-four minutes of forty-five."
+- Dec 16, 10:25 AM, Todd: ch36 cut "Remy would do nothing for any of them. I had set it that way in August."
+- Dec 16, 10:26 AM, Todd: ch36 phone "moved" -> "knocked" (all three: left leg / again / a third time).
+- Dec 16, 10:29 AM, Todd: ch36 cut ", where I had left it at 6:20, after Pancake's five o'clock".
+- Dec 16, 10:31 AM, Todd: ch36 Jo: "Owen told me ten." -> "Owen's been talking about ten o'clock all week."
+- Dec 16, 10:43 AM, Todd: ch36 cut "A plane went out over the hill from the airport, climbing." (lockbox).
+- Dec 16, 10:47 AM, Todd: ch36 cut Rita's "I saw you on Channel 7… I called my sister at noon."
+- Dec 16, 10:49 AM, Todd: ch36 cut "He weighs what Owen weighs."
+- Dec 16, 10:53 AM, Todd: ch36 Janice: "You spelled everything right" -> "It sounds like you" (answers her ch14 'She already knows what you sound like').
+- Dec 16, 10:54 AM, Todd: ch36 cut "For fourteen years she wrote Abby's birthday cards in my handwriting. Hers was better."
+- Dec 16, 11:01 AM, Todd: ch37 line 11 reason: "could leave when he left" -> "could travel when he traveled".
+- Dec 16, 11:03 AM, Todd: ch37 line 11 reason: "so nobody would be at home waiting" -> "so nobody would be sitting by a yellow phone the way his mother had, waiting".
+- Dec 16, 11:07 AM, Todd: STANDING: story gate added to standing.md (read whole scene + the earlier scene it calls back to; open every options reply with 'In the story, this moment is…'). Prompted by ch37 "I came at seven" options made from nearby lines.
+- Dec 16, 11:11 AM, Todd: ch37 phone: "I came at seven." -> "I had a plan to go over with the chef. Remy is not in this one." (plants the dome; answers ch33 Relationship 12 plan).
+- Dec 16, 11:21 AM, Todd: ch37 proposal: Jo says it out loud ("I went looking for the no. It wasn't there." / “Yes,” I said. “In my driveway.”); card-writing and "I turned the card around" cut; "He read it twice" -> "He didn't move for a second"; Owen text "She wrote YES" -> "She said YES", "In pencil?" -> "Out loud?". Todd: "people say yes. They dont write".
+- Dec 16, 11:55 AM, Todd: ch38 Abby: "Can Grandma's piano come?" -> "I want Grandma's piano at the wedding."
+- Dec 16, 11:57 AM, Todd: ch38 Abby: "You'll find out." -> "I hear you're good at gambling. Want to bet?"
+- Dec 16, 11:59 AM, Todd: ch38 order: Abby's September call now comes before "At 7:10 that morning Vili backed the truck…"; "Abby had asked for it" -> "Abby had asked for my mother's piano".
+- Dec 16, 12:02 PM, Todd: ch38 Cal answers Abby's bet: “I am bad at gambling,” I said. “That piano is how I learned. We will move the piano.” Also: Cal's “I don't know. You turned it in.” at the end of ch38 is a DELIBERATE contraction (his last line, shows change); never uncontract or flag it.
+- Dec 16, 12:04 PM, Todd: ch38 "At 7:10 that morning" -> "At 7:10 on our wedding day" (context lost after the reorder).
+- Dec 16, 12:09 PM, Todd: ch38 cut "down": "Then the street came with the food."
+- Dec 16, 12:10 PM, Todd: ch38 "the street came with the food" -> "the street turned out with the food".
+- Dec 16, 12:11 PM, Todd: ch38 "Janice came at one" -> "Janice arrived at one".
+- Dec 16, 12:12 PM, Todd: ch38 Janice: added "There was a rose pinned to her jacket. I knew which bush it came from." (ch36 rosebush).
+- Dec 16, 12:13 PM, Todd: ch38 "It came in glass dishes" -> "Every house brought something, in glass dishes".
+- Dec 16, 12:14 PM, Todd: ch38 cut "from across the street" (lasagna).
+- Dec 16, 12:15 PM, Todd: ch38 "I watched her walk the table" -> "I watched Jo walk the table" (last woman named was Vili's mother).
+- Dec 16, 12:19 PM, Todd: ch38 Stephanie: "with her sleeves turned back twice" -> "where she could leave without anyone standing up" (Todd: nobody remembers the sleeves tag).
+- Dec 16, 12:24 PM, Todd: ch38 piano: added "That was another bet I would have lost." after "She did not look at it." (pays off Abby's "Want to bet?").
+- Dec 16, 12:26 PM, Todd: ch38 moved "That was another bet I would have lost." to after "She played the bridal chorus from Lohengrin." (she hadn't played yet).
+- Dec 16, 12:30 PM, Todd: ch38 "On the first night" -> "On our first night".
+- Dec 16, 12:41 PM, Todd: ch38 Jo's entrance, Cal's reaction before the watch tap: "She was the most beautiful woman I have ever seen. I have stood on the rim of Kīlauea at night with the lava under me. I remembered to breathe there. Here I did not. I wanted the length of the driveway gone." (1, but say it, yearning). NOTE: 'My watch tapped against my wrist.' also appears in ch20 and ch28; use a unique find.
+- Dec 16, 12:51 PM, Todd: ch38 cut Dawn's cup: "Dawn signed at the bottom and put the license in her folder."
+- Dec 16, 12:52 PM, Todd: ch38 cut Dawn's thermos ("carrying a folder."); driveway line -> "I wanted to go up the drive and get her. I stayed where Dawn had put me."
+- Dec 16, 12:53 PM, Todd: ch38 "go up the drive" -> "run up the drive".
+- Dec 16, 12:55 PM, Todd: ch38 "run up the drive and get her" -> "and kiss her".
+- Dec 16, 12:55 PM, Todd: ch38 cut "I stayed where Dawn had put me."
+- Dec 16, 2:06 PM, Todd (outside critique, "ok" to Claude's picks): ch37 painting "It hung in the front hall in Woodside. When she sold me the house, she left it there."; ch38 "called the Hillsborough family"; "What else was you?" (ch13, ch16) KEPT.
+- Dec 16, 2:09 PM, Todd: ch32 "Behind Dawn, a man's voice said her last name." -> "Behind Dawn, her trainer was back with the water. He said her last name." (outside critique: who says "Pruitt. Phone or bike.").
+- Dec 16, 2:15 PM, Todd (outside critique): Dogs I Have Met "Owen Silveira, age 11"; Pancake's Song link line now "Listen to Pancake's song" (whole phrase linked to tinyurl.com/4jazjuu2; Vellum only, no md file); review link now https://tinyurl.com/Nobody-Marries-the-List (web link; was ASIN_TBD store link). Review request stays right after the epilogue.
+- Dec 16, 2:22 PM, Todd: chapter-27-jo.md cut "I'd lied to my father." (paragraph now opens "I didn't have it.").
+- Dec 16, 2:23 PM, Todd: chapter-34-cal.md cut "and I did not want to hear it" (linguiça brands).
+- Dec 16, 2:26 PM, Todd: chapter-30-cal.md cut "I built Remy to do that. It had left out" (summary paragraph now ends on *You, Calvin. Not Janice.*).
+- Dec 16, 2:30 PM, Todd: chapter-34-cal.md cut "I thought of line seven. Comfortable being looked after." (critique 3); "Nobody's moving me out of mine." now goes straight to "There's more,".
+- Dec 16, 2:33 PM, Todd: chapter-29-jo.md list discovery (critique 2): Seven now "In April I made up the bed for the wife from San Carlos, in a one-bedroom by the freeway."; cut "She'd sent me on one line of his list." Eleven unchanged.
+- Dec 16, 2:35 PM, Todd: chapter-30-cal.md apology video (critique 4): cut "Remy made it sound easy."; paragraph ends "with nothing after it."
+- Dec 16, 2:36 PM, Todd: chapter-13-jo.md garage texts (critique 5): cut "I made myself." after I said “Hers” anyway.
+- Dec 16, 2:38 PM, Todd: chapter-34-cal.md floor line (critique 6) KEPT: "I wanted to say it back. My heart was going, so I waited." It sets up "My heart was going again. I waited." later in ch34 and "Mine's doing the same thing" in ch35. Don't cut.
+- Dec 16, 2:39 PM, Todd: chapter-18-cal.md cut "through my shirt, one on either side"; now "I could still feel each of her thumbs."
+- Dec 16, 2:50 PM, Todd: chapter-22-cal.md continuity: cut "on Friday" from "where Janice had left it" (present bought Wednesday stays).
+- Dec 16, 2:52 PM, Todd: chapter-28-cal.md "I opened your thread twenty-two times today." (added "today"; nineteen Monday, twenty-two Tuesday is deliberate).
+- Dec 16, 2:53 PM: Ten Saturdays VERIFIED, no change: May 16, 23, 30 (off-page; ch10 'three Saturdays'), June 6, 13 (fifth), 20, 27 (seven), July 25 (eight), Aug 15 (ninth), Aug 22 (tenth). Aug 1 Carmel, Aug 8 paying load. Don't flag.
+- Dec 16, 2:54 PM: Late timeline VERIFIED, no change: proposal May 2027 (ch37), ramp asked May / built June 2027, Denise finds date June, wedding Oct 23 2027; Janice left Aug 28 2026 (ch32 'ten days left', ch36) so 'fourteen months' at the wedding holds. Don't flag.
+- Dec 16, 2:55 PM, Todd: chapter-23-jo.md "wet from his hair to the Sausalito shoes." (was "2014 shoes", a slip; shoes bought the night before).
+- Dec 16, 2:58 PM, Todd: chapter-33-jo.md dorm photo: "at the kid, calling the turn." (was "his mouth open on something").
+- Dec 16, 2:59 PM: ch38 "lu pulu" spelling VERIFIED (Tongan, two words). No change.
+- Dec 16, 3:30 PM, Todd: "do a final pass ... before publication". Report in claude/final-pass-2026-12-16.md (OPEN). Files, Vellum (fresh export, claude/tmp/vellum-export-final-pass.docx) and doc match word for word. Must fix: review tinyurl points to Explain the Cloud Like I'm 10. Decisions: Vellum subtitle = tagline; no series set. Four small text items. No manuscript changes made.
+- Dec 16, 3:32 PM, Todd: "1 will change when I publish. Fix 2 & 3." Vellum book info: subtitle cleared (tagline stays on the cover only); series set to Not on the List, position 1 (name from series-bible.md, Nov 22). Use the same in KDP.
+- Dec 16, 3:35 PM, Todd: final-pass item 4, chapter-34-cal.md: second "I looked at the boxes with the blue tape on them." (before "My father's name was Jeremy") is now "I looked at the front door." The first one (after "I sent things") stays.
+- Dec 16, 3:38 PM, Todd: final-pass item 5, chapter-24-cal.md: now "The oven was eleven feet from my boots. It needed to be on by 6:40." (cut the repeated oven line). Items 6 (ch27/ch35 echo) and 7 (song lyric must match the recording) KEPT, no change.
+- Dec 16, 3:40 PM, Todd: final-pass item 6 after all, chapter-35-jo.md: "He must have had the phone in his hand." (was "He answered before I'd put the phone down.", which stays in ch27).
+- Dec 16, 3:42 PM, Todd: final-pass item 7, option 3. chapter-19-jo.md, after "It rhymed *Pancake* with *make no mistake*.": "The chorus had Janice's line about Pancake leaning, with one word changed." Pancake's Song ("plans to keep") stays, to match the recording.
+- Dec 16, 3:44 PM, Todd: final-pass item 8, source files only: prime marks 5′8″ (ch1 x2, ch29, back-01) and 5′2″ to 5′5″ (ch30); curly quotes in back-04 (3 lines). Vellum already had them; doc matched the same way.
+- Dec 16, 4:01 PM, Todd: series name changed to match the cover. Vellum series is now "Dawn Pruitt Matchmaker Romance", position 1 (was "Not on the List", from the Nov 22 series bible). Use the same in KDP. The Vellum file had changed on disk since it was opened (Vellum app?) and the subtitle tagline was back; cleared it again. All of today's text edits checked present in Vellum. Project series-bible.md still says Not on the List (not updated).
+- Dec 16, 4:12 PM, Todd: "The subtitle in kdp is: HIS LIST HAD TWELVE LINES. SHE MATCHED ONE." Vellum subtitle restored to exactly that, to match KDP. Do not clear it again.
+- Dec 16, 8:15 PM, Todd: chapter-01-jo.md, added after "...over his mother's things.": "This one turned his phone face down to look at me." (the sentence didn't connect to "I put my purse back on the floor.").
+- Dec 16, 8:17 PM, Todd: chapter-01-jo.md, cut the sons sentence and the 8:15 addition; the paragraph after "He turned the phone face down." now opens "I put my purse back on the floor."
+- Dec 16, 11:37 PM, Todd ("sounds like ai"; then "all have in it"): chapter-02-cal.md now “I have not been inside.” / “Since October.” / I did not correct her. (was the echo “I have not been in it since October.”).
+- Dec 16, 11:45 PM, Todd: chapter-02-cal.md, after “Since October.”: “I would have to go in her kitchen.” (replaces "I did not correct her."; plants the kitchen strip / yellow phone paid off in ch4).
+- Dec 17, 12:01 AM, Todd: ch2 "Something's leaking. Something always is" KEPT (Todd: "This is really their first bet. This one he would win."). A payoff at the ch34 walk-through was offered and skipped. No change.
+- Dec 17, 10:26 AM, Todd ("sounds like AI"; avoiding the house = avoiding issues with his mother, without saying): chapter-03-jo.md, Jo's answer to “Why would you rather not?” is now “Fast is for people who said everything they had to say.”
+- Dec 17, 10:29 AM, Todd: chapter-04-cal.md cut "The house passed the watch a long time ago." Kept "I own a watch that costs more." (first real sign of his money).
+- Dec 17, 10:30 AM, Todd: chapter-04-cal.md "Buyers fall in love with the glass:" (was "The buyers are paying for the glass:").
+- Dec 17, 10:31 AM, Todd: chapter-04-cal.md “They sell for about three.” (was “They go for about three.”; Cal would not say go).
+- Dec 17, 10:32 AM, Todd: chapter-04-cal.md "You lift it a quarter inch and it opens." (was "goes").
+- Dec 17, 10:34 AM, Todd: chapter-06-cal.md “So she should go on the cruise,” I said. (was “So she goes,”).
+- Dec 17, 10:35 AM, Todd: chapter-04-cal.md cut "She did not open a drawer." (out of place after "Everybody hides things.").
+- Dec 17, 10:37 AM, Todd: chapter-04-cal.md "I knew the voice. I selected it." (was "I had picked it."; "had" cut).
+- Dec 17, 10:39 AM, Todd ("numbers more precise than she is"): chapter-05-jo.md "His mother's kitchen was right there, full of bowls. He wasn't going in there for one."
+- Dec 17, 10:40 AM, Todd: chapter-05-jo.md "He'd carry water in his hands before he'd cross that strip." (was "He wasn't going in there for one.").
+
+### Ch 4: "in the original color" (December 11, 2026, 4:21 PM)
+
+- Todd: "in the original color" on "the color it came in". Now "Hers is the only one still in the original color." Chapter file, Vellum and doc.
+- Todd: "with" on "in". Now "Hers is the only one still with the original color."
+
+### Ch 3: "Nobody's seen it." (December 11, 2026, 4:15 PM)
+
+- Todd: "seen" on "looked in". Jo now: “The garage gets two. Nobody's seen it.” Chapter file, Vellum and doc.
+
+### Ch 3: the fast way keeps him in the room (December 11, 2026, 4:08 PM)
+
+- Todd, 4:07: "does this contradict the he says everything blue or green" on Jo's fast way ("You never set foot in it"). Yes: it broke her contract rule (ch 2, ch 29: "Whoever owns the thing is in the room when it gets decided") and the method ("Who decides which?" "You do."). Options; 4:08: "1" (with "You say keep or go" in place of "Green or blue", since the tape comes out later). Now “Fast, you walk it with me Monday morning and point. You say keep or go, a room at a time, an hour tops. Then I send three guys and a truck. By Wednesday night there's nothing in that house but carpet. I mail you a bill and a set of keys.” Chapter file, Vellum and doc.
+- Todd, 4:11: the walk-through blurred fast and slow; 4:13: "there is a fast way. It's what we had before... not everyone can be there during a move. That's why she lied. He doesn't actually have to be there, but it means everything goes." Options; 4:14: "2". Fast way restored, with Jo's admission: “Fast, I send three guys and a truck. They walk in on a Monday with boxes. By Wednesday night there's nothing in that house but carpet. You never set foot in it. I know what I said last night. I lied. If you're not in the room, everything goes. I mail you a bill and a set of keys.”
+
+### Ch 3: "a rough estimate" (December 11, 2026, 4:04 PM)
+
+- Todd: "estimate" on "number". Jo now: “Tell me what's in it and I'll give you a rough estimate out here.” Chapter file, Vellum and doc.
+
+### Ch 3: "calculate dump fees" (December 11, 2026, 4:01 PM)
+
+- Todd: "calculate" on "do". Now "I made myself calculate dump fees instead." Chapter file, Vellum and doc.
+
+### Ch 3: “His name's on the card.” (December 11, 2026, 4:00 PM)
+
+- Todd, 3:59: "This doesn't work because it kinda says she may be aware he didn't send them which conflicts with her getting mad later" on Jo's “Somebody did.” (to Denise's “He SENT these?”). Options; 4:00: "1". Now “His name's on the card.” Chapter file, Vellum and doc.
+
+### Ch 3: Dawn's “No to dinner.” (December 11, 2026, 3:57 PM)
+
+- Todd: "deepen and reword" on Dawn's “All right.” (after Jo's “And I'm saying no to dinner.”). Options; "1". Dawn now hands it back: “No to dinner.” Chapter file, Vellum and doc.
+
+### Ch 3: the shrimp was excellent (December 11, 2026, 3:56 PM)
+
+- Todd, 3:55: "Maybe add: The shrimp was fine. No, actually the shrimp was excellent." Options; "1". Jo to Dawn now: “He was fine. The beer was fine. The shrimp was fine.” I stopped. “The shrimp was excellent.” Chapter file, Vellum and doc.
+
+### Ch 3: "I came home late" (December 11, 2026, 3:53 PM)
+
+- Todd: "came" on "had gotten". Now "I came home late the night before." Chapter file, Vellum and doc.
+
+### Ch 2: "I liked the sound of it." (December 11, 2026, 3:51 PM)
+
+- Todd, 3:46: "Maybe add: I liked the sound of it." Options; 3:51: "1". Now "She had not used my name all night. I liked the sound of it. She left first." Chapter file, Vellum and doc.
+
+### Ch 2: "a card" (December 11, 2026, 3:44 PM)
+
+- Todd: "a card" on "one". Cal now: “She writes a card for everybody I meet.” Chapter file, Vellum and doc.
+
+### Ch 2: "kidnapped" (December 11, 2026, 3:43 PM)
+
+- Todd: "kidnapped" on "taken". Janice now: “Your car has been at the curb for an hour and forty minutes. Remy thinks you've been kidnapped.” Chapter file, Vellum and doc.
+
+### Ch 2: "Most of the time" (December 11, 2026, 3:13 PM)
+
+- Todd: "Most of the" on "Half the". Jo now: “I pack up a lot of mothers. Most of the time nobody comes but me. They go fast.” Chapter file, Vellum and doc.
+- Todd, 3:14: "shows up" on "comes". Now “Most of the time nobody shows up but me.”
+
+### Ch 2: "I usually bring my own." (December 11, 2026, 3:09 PM)
+
+- Todd, 2:58: "deepen and reword" on "I had nothing to file that under." Two rounds of options rejected ("The dog has nothing to do with it nor does the list. He doesn't know how to react to a person like her is the intent"; "None of those are good. Give it some real effort"). 3:08: "How about something like: Jo thought this might be a deal breaker." (ch 2 is Cal's POV; offered Cal-side versions). 3:09: "or She was giving me a reason not to ask her out again." Options; "2". Now "She was handing me a reason not to ask her out again. I usually bring my own." Chapter file, Vellum and doc.
+- Todd, 3:10: "Jo" on "She" (the paragraph before is about the woman at minute thirty-one). Now "Jo was handing me a reason…"
+
+### Ch 2: "Nobody is hurt" (December 11, 2026, 2:52 PM)
+
+- Todd, 2:51: "I think 'Nobody is hurt' reads better". Options; 2:52: "1". Now "There is no meeting. Nobody is hurt, because nobody is told." Chapter file, Vellum and doc.
+
+### Ch 1: “Does it work?” (December 11, 2026, 2:48 PM)
+
+- Todd: "This reads a little long. How about: Does it work?" on “Does that get you out of all of them?” Now “Does it work?” (Cal: “Every one so far.”). Chapter file, Vellum and doc.
+- Todd, 2:49: "You are supposed to consider changes and respond before making them." (Claude had applied a "How about" without answering first; rule added to claude/standing.md.) Options; "2". Cal's answer now “Every time so far.”
+
+### Ch 1: "No charge." (December 11, 2026, 2:47 PM)
+
+- Todd, 2:46: "Maybe add: No charge. It might be fun" (2:47: "It might be fun" was a comment to Claude). After Cal's “I pay people to check them.” Jo now says “No charge. Let's measure.” Chapter file, Vellum and doc.
 
 ### Reviewer's second list (December 11, 2026, 12:35 PM)
 

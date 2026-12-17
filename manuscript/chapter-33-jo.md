@@ -12,7 +12,7 @@ Nobody talked to me. The fog never came off the hill. By the third cabinet I'd s
 
 I'd washed that hand twice since. There was still hair on it.
 
-I was on the counter with the top cabinet open when my phone buzzed in my back pocket. It wasn't a number I had.
+I was on the counter with the top cabinet open when my phone buzzed in my back pocket. It wasn't a number I recognized.
 
 *This is Abby. I took your number out of Dad's phone while he was carrying box 7.*
 
@@ -20,7 +20,7 @@ Then a picture.
 
 It was a stairwell, cinder block painted white, with a window at the top. A flat box was going up it, long, with a 7 circled on the end in black marker. A boy I didn't know had the top end. Cal had the bottom.
 
-He was in a gray T-shirt, wet down the middle of the back. He had the box on his palms, both of them up, under the bottom edge, the way you carry one. His knees were bent. His face was turned up the stairs at the kid, his mouth open on something.
+He was in a gray T-shirt, wet down the middle of the back. He had the box on his palms, both of them up, under the bottom edge, the way you carry one. His knees were bent. His face was turned up the stairs at the kid, calling the turn.
 
 He'd taken the low end.
 
@@ -36,11 +36,11 @@ Then:
 
 I read that three times.
 
-I didn't answer her. What do you say to an eighteen-year-old who has taken your number out of her father's phone? I put the phone face down on the counter and finished the top cabinet. Then I picked it up again and spread two fingers on the screen until his face filled it. I missed him.
+I didn't answer her. What do you say to an eighteen-year-old who has fished your number out of her father's phone? I put the phone face down on the counter and finished the top cabinet. Then I picked it up again and spread two fingers on the screen until his face filled it. I missed him.
 
 ***
 
-On Wednesday she wrote again. I was on the dock pulling pads.
+On Wednesday Abby wrote again. I was on the dock pulling pads.
 
 *He made me a lunch. Peanut butter and jelly, out to the edge.*
 
@@ -70,7 +70,7 @@ Across the top, over the first line, he'd written in the same blue ink:
 
 *I did not write this. I agreed with it. That is worse.*
 
-He'd gone down the left side in pencil. Beside eight of the lines there was a date, small, the day I'd struck it on the back of his card. He had every one of them right. Beside the other four, seven and nine and eleven and twelve, he'd written the same thing four times.
+He'd gone down the left side in pencil. Beside eight of the lines there was a date, small, the day I'd struck it on the back of his card. He had every one of them right. Seven, nine, eleven and twelve had no date. I'd never struck those, because he'd never told me who they were about. Next to each one he'd written:
 
 *I will tell you this one myself.*
 
@@ -84,7 +84,7 @@ The other two pages were in pen, on paper from a yellow pad, with the ragged edg
 
 *On Saturday, May 16, at 9:33 at night, Remy opened a file on you. It was called Relationship 12. It had a plan in it, the same plan it made for the other eleven. I aproved it. I did not read it.*
 
-He'd spelled approved with one p.
+He'd spelled approved with one p. *This one is a person,* he'd said at my table, from a woman who couldn't spell Silveira. Maybe he'd left it there for me to find.
 
 *The car that came for you in June was the plan. There was a weekend in Napa in July. That was the plan too. Abby read it on my phone. She said, “The usual.” I stopped those two when I saw them. I did not open the third. On July 30, coming down from Castle Rock, I asked Remy how the other eleven ended. You were driving. I held the phone under the dash.*
 
@@ -176,7 +176,7 @@ I'd have walked back in the house. I had my hand on the gate. Kevin doesn't star
 
 “You called me from everywhere.”
 
-“I did.” He turned his keys over. “The last one was March 2017. A Saturday. The Costco in South City. Owen was five weeks old.”
+“I did.” He turned his keys over. “The last one was at the Costco in South City. Owen was five weeks old.”
 
 He said it the way he gives me a pickup time. I stood with my hand on the gate.
 
@@ -378,7 +378,7 @@ I didn't answer.
 
 “So he guessed,” Denise said. “Did he guess wrong?”
 
-I didn't have anything for that.
+He hadn't. I put my hand on the glass under my shirt and kept it there.
 
 “So you'll pay Cal back the money,” Denise said. “Every penny, with interest.” She put the page down. “And the days off? You going to mail those back too?”
 
@@ -452,7 +452,7 @@ Denise put her finger on the fifty-eight ninety-one.
 
 “It's MY name.” She said it quiet, for her. “My name is on the doors too.”
 
-I looked at her. She'd done the books in that office for twenty years. I'd never thought about whose name it was on the doors but his and mine.
+I looked at her. She'd done the books in that office since our father handed her a shoebox of receipts. I'd never thought about whose name it was on the doors but his and mine.
 
 “What did the bank make you pay?” she said.
 
@@ -462,7 +462,7 @@ She ran it on the old calculator with the paper roll, with her nails going on th
 
 “At the bank's thirty-nine ninety-one, two hundred forty-two payments. October first, 2046.”
 
-I'd be sixty-four. Owen would be twenty-nine, with his own driveway.
+I'd be sixty-four. Owen would be twenty-nine, with his own Owen.
 
 “And the nineteen hundred?”
 
@@ -478,7 +478,7 @@ I looked at the pad.
 
 I'd paid Kevin's mother back in one check, with interest. I'd felt clean for about a week. This would be twenty years.
 
-“No,” I said. I didn't like where this was going.
+“Another twenty years…” I said.
 
 “What's your plan B?”
 
@@ -516,7 +516,7 @@ I looked at the pad. Twenty years of checks, with his name on every one. That wa
 
 I tore the page off the pad. I folded it in half, and in half again, and put it in my purse with his letter.
 
-“I'm letting him help,” I said.
+“I'm going to say yes,” I said.
 
 “Tell him why first,” Denise said. “Then the house.”
 

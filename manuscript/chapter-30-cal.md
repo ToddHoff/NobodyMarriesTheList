@@ -69,7 +69,7 @@ She put another piece of hard rice in her row.
 
 Then she got down off the stool and took the tin. She went through the cards with one finger, the way I go through a stack of anything, and pulled out each one that had my 2 on it and laid them on the counter in a line.
 
-“Fourteen,” she said.
+“You've made fourteen,” she said.
 
 “I made two of them twice.”
 
@@ -115,7 +115,7 @@ She has watched eleven of these.
 
 She looked at the card propped against the tin. CHICKEN AND RICE, in her grandmother's hand.
 
-“Grandma called you the day it went through,” she said. “Janice took a message. Grandma said she was very nice about it. She said she'd been looking forward to telling you no.”
+“Grandma called you the day you paid off her house,” she said. “Janice took a message. Grandma said she was very nice about it. She said she'd been looking forward to telling you no.”
 
 I did not have an answer for her.
 
@@ -339,7 +339,7 @@ The pot roast came out at 7:30. It fell apart when I put the fork in it. Abby ha
 
 At 10:48 that night I took the 2012 shoebox down from the shelf in my study, where I put all fourteen shoeboxes in July.
 
-Abby had gone up at 10:30. Before that she and I stood at the counter and ate what was left of the pot roast cold, out of the pan, with two forks. I was still full. I could not remember the last time I had eaten anything out of a pan. Abby sneaked Pancake the last piece when she thought I was not looking. Now he was snoring under the desk.
+Abby had gone up at 10:30. Before that she and I stood at the counter and ate what was left of the pot roast cold, out of the pan, with two forks. I was full. I kept eating as long as she did. Abby sneaked Pancake the last piece when she thought I was not looking. Now he was snoring under the desk.
 
 I opened November 2012. Thirty twenties, a ten and two ones. *Calvin, house.*
 
@@ -376,7 +376,7 @@ Prior relationships at this point: 11.
 Outcome in all 11: ended.
 Revised criteria for D. Pruitt,
 learned from relationship 12:
-1. 5'2" to 5'5"
+1. 5′2″ to 5′5″
 2. Age 40 to 46
 3. Dresses for work
 4. Lifts for a living
@@ -456,7 +456,7 @@ I watched all fifty-two seconds. Then I watched the first five again.
 
 *I am sorry.*
 
-I never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy said it in my voice with nothing after it. Remy made it sound easy.
+I never said that sentence to anyone without the next thing after it, the thing I would do about it. I had said it to boards and to a reporter, each time with the fix in the same breath. Remy said it in my voice with nothing after it.
 
 It had said *I know that now.* I had known it then. Janice stood in my door that Friday morning and told me to ask her first. At 2:51 that afternoon I typed *May I* to her and deleted it, because I knew what she would say. I sent the wire knowing.
 
@@ -662,7 +662,7 @@ The receiver knocked against the hook twice before it went down.
 
 The hall was quiet. Pancake had lifted his head at her voice. He kept it up, with his ears forward, looking at the phone in my hand. I scratched his neck.
 
-Remy had not been wrong. Every word in the summary was hers. She had asked me to call when I had a minute. She had said it was not urgent. A summary leaves out whatever does not change what the person reading it will do. I built Remy to do that. It had left out *You, Calvin. Not Janice.*
+Remy had not been wrong. Every word in the summary was hers. She had asked me to call when I had a minute. She had said it was not urgent. A summary leaves out whatever does not change what the person reading it will do. *You, Calvin. Not Janice.*
 
 I thought of the shoebox on my desk. *Calvin, house.* She had not been paying off a house. She had been waiting for me to come and ask her why. Every first of the month for thirteen years she had written my name on the front, in case I did.
 

@@ -16,7 +16,7 @@ I typed a time. Then I typed what I wanted him to bring.
 
 I sent it before I could fix it.
 
-He answered before I'd put the phone down.
+He must have had the phone in his hand.
 
 *Yes. We will be there at six. He is slow on steps.*
 
@@ -68,7 +68,7 @@ Then I changed my shirt. When I came back I took the glass out from under it and
 
 ***
 
-The fog came over the ridge. It does in August. The street went gray. The sprinkler across the street came on and ticked.
+The fog came over the ridge. The street went gray. The sprinkler across the street came on and ticked.
 
 His car came down my street at six with its one headlight on in the fog. He parked at my curb. The dent I'd put in his fender in June was still there.
 
@@ -82,7 +82,7 @@ Then he looked up at me. His eyes went to the glass on my chest and stayed there
 
 He hadn't seen it since Carmel.
 
-“Denise did the wire,” I said. “Off a video.”
+“Denise wrapped the wire,” I said. “Off a video.”
 
 “You put it on the outside,” he said.
 
@@ -132,7 +132,7 @@ I turned the burner off. I turned around. I put both hands behind me on the edge
 
 Pancake breathed on my floor. A plane went out over the hill.
 
-“Yes,” I said. “I could use the help.”
+“Yes,” I said. “Thank you.” I didn't tell him I'd pay him back.
 
 I let go of the counter.
 

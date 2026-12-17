@@ -147,11 +147,11 @@ I stopped in the middle of the room. Then I took one more step, to test it. The 
 
 The table under the globe lamp was where she sat. I could not give it a color. It sat with no tape on it, which is permitted.
 
-Jo worked across the room from me. She worked with her sleeves pushed up, tucking her shirt in again without looking whenever a reach for the top of a shelf pulled it loose at the back. By ten she had done that four times. I watched all four.
+Jo worked across the room from me. She worked with her sleeves pushed up, tucking her shirt in again without looking whenever a reach for the top of a shelf pulled it loose at the back. By ten she had done that four times.
 
-It was two inches of her back above her belt, a second at a time. On Wednesday my hand had been on the side of her face and nowhere else. Each time she reached, I knew where else I wanted it.
+Two inches of her back showed above her belt. On Wednesday my hand had been on the side of her face and nowhere else. Each time she reached, I knew where else I wanted my hand.
 
-Twice I started a sentence. Each time I heard it against one of Janice's and stopped. The first came out as the width of the couch. The second was “Yes,” and she had not asked me anything.
+Twice I started a sentence. Each time I heard Janice's version first and stopped. The first came out as the width of the couch. The second was “Yes,” and she had not asked me anything.
 
 “You've said forty words since seven,” she said. “I've been counting.”
 
@@ -251,7 +251,7 @@ She put the sandwich down and held out her hand. I gave her the card. She took t
 
 “Tell me.”
 
-“In March of 2013 a woman I had known for four months sold nineteen hundred words about my custody hearing. It had the name of Abby's school in it. Abby was four.”
+“In March of 2013 a woman I had known for four months sold nineteen hundred words about my custody hearing. The story included the name of Abby's school. Abby was four.”
 
 “What did you do?”
 
@@ -269,7 +269,7 @@ Jo looked down at her phone, where Mr. Hagen was.
 
 “You know, technically Yelp isn't social media.”
 
-“We will have to agree to disagree.”
+“Yelp might disagree with you. They built one of the original hyper-local social graphs.”
 
 She drew the line.
 

@@ -14,7 +14,7 @@ Friday was a year to the night.
 
 After he'd gone home I stood at my fridge and read his list. It was the printout he'd mailed me in August. Every line I'd struck on it had come out of the same carpenter's pencil. I'd been sharpening it with my box knife since the night I met him. It was down to an inch and a half.
 
-Eleven of the twelve had a line through them. He'd told me why eleven was there the afternoon we stayed home with Owen. He'd wanted a wife who could leave when he left, so nobody would be at home waiting on him to call.
+Eleven of the twelve had a line through them. He'd told me why eleven was there the afternoon we stayed home with Owen. He'd wanted a wife who could travel when he traveled, so nobody would be sitting by a yellow phone the way his mother had, waiting on him to call.
 
 Twelve was *Says what she wants*. I'd left that one alone.
 
@@ -36,7 +36,7 @@ I stayed on anyway. So did he. Behind him somebody laughed. A glass went down on
 
 “It's at eight.”
 
-“I came at seven.”
+“I had a plan to go over with the chef. Remy is not in this one.”
 
 “What's your heart doing?” I said.
 
@@ -112,7 +112,7 @@ He looked over at it, like he'd forgotten it was there.
 
 “Who painted it?”
 
-“Mrs. Hollis's grandmother, in 1919. It hung in the front hall. Mrs. Hollis left it with the house. She said it went with the tree.”
+“Mrs. Hollis's grandmother, in 1919. It hung in the front hall in Woodside. When she sold me the house, she left it there. She said it went with the tree.”
 
 “So what's it doing here?”
 
@@ -198,13 +198,11 @@ I took the glass out from under my shirt and held it next to the ring. It was th
 
 Behind the bar a man had stopped with a glass halfway to the shelf.
 
-I didn't trust my voice. At the bottom of the card I printed what I wanted in pencil, in capitals, so he couldn't read it two ways.
+I went looking for the no. It wasn't there.
 
-*YES. IN MY DRIVEWAY.*
+“Yes,” I said. “In my driveway.”
 
-I turned the card around and held it out to him.
-
-He read it twice. Then he took the ring out of the box and put it on me. It went over my knuckle on the second try. It was heavier than it looked. Good gold is.
+He didn't move for a second. Then he took the ring out of the box and put it on me. It went over my knuckle on the second try. It was heavier than it looked. Good gold is.
 
 Somebody at the bar started clapping. Then the whole room did. The chef was clapping too.
 
@@ -279,11 +277,11 @@ Cal lifts him up my front step every time, front end and then back.
 
 He typed his answer with one thumb. I read it over his arm.
 
-*I did. She wrote YES.*
+*I did. She said YES.*
 
 Owen answered before he'd put it down.
 
-*In pencil?*
+*Out loud?*
 
 The pencil had about one more line left in it.
 

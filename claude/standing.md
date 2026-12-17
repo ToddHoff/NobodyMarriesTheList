@@ -1,8 +1,18 @@
 # Nobody Marries the List: Standing rules
 
-Last updated: Wednesday, December 9, 2026, 8:58 PM PST
+Last updated: Wednesday, December 16, 2026, 11:07 AM PST
 
 Read this first. `handoff-current.md` is the log: open it only to look up the history of a line or a decision. This file was compiled on November 12 from the log's old Standing section and from its later entries marked standing, rule or lesson. Nothing here is new. When Todd sets a new standing rule, add it here and log it there.
+
+## The story gate (before the fact gate, every note)
+
+Todd, December 16, 11:07 AM: "Do you know what the story is or are you just looking at the current lines… what do I need to do to make you always look at the story first." The rule against working from nearby lines (December 9) and the Book check already existed. They failed because a grep for the selected words is not reading the story. It is now a gate.
+
+Before any option is written:
+1. Read the whole scene the line sits in, from the last *** (or the chapter head) to the next, not just the paragraph.
+2. Find what the scene calls back to: the same place, date, object or line earlier in the book (a year to the night, the corner table, the shrimp, the yellow phone). Read that earlier scene too.
+3. Write one line in the reply before the table: **In the story, this moment is…** It names the callback and what has changed since then. If it cannot be written, the reading is not done.
+Options that would make sense in any book fail this gate.
 
 ## The fact gate (read before every option)
 
@@ -169,3 +179,23 @@ These were written for the October setup. Check each one before relying on it.
 - Before drafting any line rewrite, read the scene around it and write down, in the reply, what the line has to do there: what the narrator wants or fears at that moment, what the other character would do, and what the line before and after already say. Then draft from that. Never draft from the sentence alone, and never offer a word echo as a fix. (Todd, December 4, 2026, 11:41 AM: "Why are you not looking at the scene?")
 
 - When Todd describes an idea in his own words ("he says I felt obligated after Pancake"), his words are the idea, not the text. Write the best line for the scene; use his exact words only when he says that is what he wants. (Todd, December 5, 2026, 5:31 PM: "You are not obligated to take my words unless I say that's what I want.")
+- Suggestions are not instructions (Todd, December 11, 2026, 2:49 PM: "You are supposed to consider changes and respond before making them."). A note phrased "How about X?", "Maybe X", "Should it…?" or "Maybe add: X" gets a book check, an opinion and options; change nothing until Todd picks. Only a bare typed line, a "cut", or a number picked from options is applied directly.
+
+- Pronoun stand-ins (Todd, December 13, 2026, 9:10 PM): when removing an "it", do not swap in another stand-in. "do" ("the way hotels do"), "one", "the little one", "that" count as "it". Name the thing or rebuild the sentence.
+- Concrete images over abstractions (Todd, December 13, 2026, 9:11 PM): "I want real visual scenes people can visualize. Not abstractions piled." Prefer things a reader can see (light, an animal, an object in use) over claims and comparisons.
+- No default "his" (Todd, December 13, 2026, 10:59 PM): for an unknown or generic person (a builder, a kid), do not write "his". Todd uses "their" (or "his or her"); or recast without a pronoun.
+
+- Doc header time stamp: keep updating it with every change (Todd, Dec 14, 12:01 PM). The doc sometimes jumps to the top after an outside edit; Claude has no way to scroll Todd's view, so say so rather than change the workflow.
+
+- The "it" rule is a judgment, not a ban (Todd, Dec 15, 1:57 PM): "it is ok if used judiciously and appropriately. Too often it is used instead of better writing." Keep an "it" whose referent is clear and natural; flag one only when it is ambiguous or stands in where a named thing or a picture would be better writing.
+
+### Added December 15, 5:48 PM: Emotional revelation, discovery not explanation (Todd's rule)
+
+When a character makes an important emotional admission, don't explain, interpret or summarize what it means. Let it come out through concrete details, pauses, gestures and the character's own words.
+1. Specific over abstract (cereal over the sink with nobody to tell, not "lonely").
+2. Dialogue discovers the truth. No rehearsed self-analysis; imperfect, personal words.
+3. Trust silence and reaction: a pause, a changed face, a gesture, an unanswered question.
+4. Restraint at peaks: no sentence after a vulnerable line telling the reader why it matters.
+5. Responses stay character-specific: no generic reassurance, therapy talk or lessons. Their own humor, temperament, awkwardness.
+6. End on an action when possible (a hand on a hand, a glass turned).
+Revision test: does the next sentence deepen or explain? Can an abstraction become a memory or physical detail? Is the character discovering or delivering a speech? Can a gesture or silence replace a line? Does the reader have enough without being told what to feel? When in doubt, cut the explanatory sentence and reread. Governing principle: make the reader feel the realization before asking them to understand it. Model: ch8, Cal's answer about Dawn (Dec 15, 5:45 PM).

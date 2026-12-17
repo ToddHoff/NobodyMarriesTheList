@@ -194,7 +194,7 @@ My hands were where I had read they should be. They took her under the ribs, thu
 
 For about a second she leaned back into them. Then she stepped off the pad.
 
-“You had me,” she said.
+“You saved me,” she said.
 
 She put her right foot back in the pocket, pressed it, and went up. She got it on her third try.
 
@@ -266,6 +266,18 @@ I had not told anyone that. I could still hear it. The sorter sat on the floor o
 
 Jo put her forehead down on her knees and laughed until she had to wipe her eyes on her sleeve.
 
+“How about you?” I said. “Did you do anything embarrassing when you were a child?”
+
+She lifted her head off her knees. “Nothing as embarrassing as a coin sorter.” She was smiling. “I played Juliet. Eighth grade, on the cafeteria stage, in a bedsheet.”
+
+I could not make it fit. Jo, who calls the lift. Jo in a bedsheet, leaning off a balcony for a boy.
+
+She went back to the fog. I kept looking at her hair coming loose in the wind. I wanted her on that warm rock. I wanted her at my kitchen counter on a Tuesday when she was sixty. I could not tell which I wanted more. That would make me her Romeo. I would write us a different ending.
+
+“I can see that,” I said. “I would have stood under that balcony all night.”
+
+She hit me in the arm with the back of her hand. “Sure you would.”
+
 The sun went down behind the ridges to the west at 8:18. The sandstone under us went orange and then a dull red. The bank of fog went pink on top. Monterey Bay went gray. Jo watched the fog with her chin on her knees. There was chalk on her cheekbone again. Her mouth was a little open. The light was going off her face one degree at a time. I watched it go.
 
 I have a word for most things. Since May I had been trying to find the one for this and file it. I had tried *test condition*, and *anomaly*, and *the evening I did not want to end*. None of them held. At 12:31 that morning I had sat down at her table. I read three hundred and twelve reviews to find nine people. I would have read three thousand.
@@ -274,7 +286,7 @@ I had nothing written down. I bring a card to everything that matters and run wh
 
 I could not run this one. She might laugh into her hand, as she had at the falls. She might say nothing at all, get up and drive me home down Skyline. I would sit beside her for forty minutes with it said. In May Remy had told me how long my relationships last. It was four point one months. It was twelve weeks to the day since the night at Oak. My pulse was in my neck. I put my hand on the rock beside her. It was still warm.
 
-At 8:19 I tried the plain word. It held.
+Eleven times somebody else had written the ending for me. At 8:19 I wrote my own. I tried the plain word. It held.
 
 “I love you,” I said.
 
@@ -312,7 +324,7 @@ I stood still and waited for her to say it. Under her forehead my pulse was up a
 
 She drove us down Skyline in the dark with her high beams on and both hands on the wheel. She did not talk. I watched the road come at us in the lights. Four times before Saratoga Gap she took a breath through her mouth. Each time I held mine so I would hear her over the engine.
 
-In between I went back over everything she had said to me since May, looking for a second condition. I read a contract that way, for the clause that will cost me. On the rock she had given me one condition. I met it at her hood. I could not find another. Her hands stayed at ten and two. I could see them in the light off the dash. I could not see her face.
+In between I went back over everything she had said to me since May, looking for a second condition. On the rock she had asked for one thing: the words again, with my heart going slow. I had done that much. I could not find anything else she wanted. Her hands stayed at ten and two. I could see them in the light off the dash. I could not see her face.
 
 I kept still from Saratoga Gap to 84. I had a question ready the whole way. I did not ask it, because I did not know what I would do with the answer.
 
@@ -330,6 +342,6 @@ It took two seconds.
 
 I had approved all eleven of those gifts. I could not have named one of them.
 
-Line ten of the list said *Never married*. None of the eleven had been. I approved it in April in about a minute. Jo had been married for eleven years. She was driving me home with her eyes on the road. There was chalk on my face where she had held it.
+Line ten of the list said *Never married*. None of the eleven had been. I approved it in April in about a minute. Jo had been married for eleven years. She was driving me home with her eyes on the road. I felt her chalk still on my face.
 
-I closed the screen.
+I closed the screen. Juliet had left the balcony without saying the words back. She was driving me home in silence instead.

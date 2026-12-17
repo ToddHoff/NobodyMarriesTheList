@@ -6,7 +6,7 @@
 
 I turned my phone face down on a table once in my life. It was at 8:45 last night. I wanted another forty-five minutes with her.
 
-The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At minute forty-five Remy sends the car, and my phone says I have a meeting at nine. There is no meeting. That hurts nobody, because nobody is told.
+The forty-five minutes is not rudeness. It is a test. Same bar, same table, same order, same length. By minute forty I know. At minute forty-five Remy sends the car, and my phone says I have a meeting at nine. There is no meeting. Nobody is hurt, because nobody is told.
 
 Remy wrote the list too. A woman at the bar had called it *she*. Our users split about evenly between *she* and *he*. I built it, so I call it *it*.
 
@@ -132,7 +132,7 @@ Not another one. I waited for the rest.
 
 The woman at minute thirty-one had told me she loved dogs. She had two. She wanted mine gone because he is old and he sheds.
 
-I had nothing to file that under.
+Jo was handing me a reason not to ask her out again. I usually bring my own.
 
 “The things you sent your mother,” she said. “What were they?”
 
@@ -148,11 +148,11 @@ I had nothing to file that under.
 
 “You assume.”
 
-“I have not been in it.”
+“I have not been inside.”
 
 “Since October.”
 
-“I have not been in it since October.”
+“I would have to go in her kitchen.”
 
 She did not say anything kind. I was grateful. People say kind things to me and then I have to do something with them.
 
@@ -206,7 +206,7 @@ I opened my mouth. My daughter had spent four months drawing a portfolio.
 
 “I have not asked her.”
 
-“Ask her before she goes,” Jo said. “I pack up a lot of mothers. Half the time nobody comes but me. They go fast.”
+“Ask her before she goes,” Jo said. “I pack up a lot of mothers. Most of the time nobody shows up but me. They go fast.”
 
 She was leaving for San Luis Obispo in the middle of September. That was four months off. I had assumed that when the drawings were finished, somebody would show them to me.
 
@@ -240,7 +240,7 @@ I took it. “Janice.”
 
 “Not that I know of.”
 
-“Your car has been at the curb for an hour and forty minutes. Remy thinks you've been taken.”
+“Your car has been at the curb for an hour and forty minutes. Remy thinks you've been kidnapped.”
 
 “I am having a drink.”
 
@@ -266,7 +266,7 @@ I would not have thought of her car. At minute forty-five my car comes for me. I
 
 Jo was looking at the phone. “Is that who crosses her sevens?”
 
-“She writes one for everybody I meet.”
+“She writes a card for everybody I meet.”
 
 “What did she want?”
 
@@ -308,7 +308,7 @@ She put out her hand. The cut on her thumb had a strip of green tape over it now
 
 “Good night, Cal,” she said.
 
-She had not used my name all night. She left first. I stood in an alley behind a museum and watched a truck with her father's name on it go around the corner.
+She had not used my name all night. I liked the sound of it. She left first. I stood in an alley behind a museum and watched a truck with her father's name on it go around the corner.
 
 I did not go to the car. It had been out front since 8:45. I stood in the alley instead, looking at the corner she had turned, until the cold came through my jacket.
 

@@ -42,7 +42,7 @@ He turned on the hose bib by the fence and let it run until it was cold. Then he
 
 Early that morning, with the neighbor's boxes on the hearth, I had turned around at that sink to ask him about the cabinets. His boots were on the hall carpet with the toes against the aluminum strip. I looked at the yellow phone on the wall. It was the one thing in that kitchen that looked like somebody had used it every day. I didn't ask him about it then. He hadn't set foot past that strip since.
 
-There was a kitchen thirty feet from him with thirty bowls in it. He wasn't going in there for one.
+His mother's kitchen was right there, full of bowls. He'd carry water in his hands before he'd cross that strip.
 
 That was seven. It went in the wrong column.
 
@@ -160,7 +160,7 @@ He picked it up. He didn't square it to anything. He held it flat on his palm an
 
 I wanted to put my hand on his back, between the shoulders, the way you steady a man on a ladder. I kept it on the clipboard.
 
-I didn't say anything kind. I've cleared two hundred houses. Say something kind to a man holding his mother's badge and he'll stand there holding it all afternoon. Ask him green or blue and he decides.
+I didn't say anything kind. I've cleared hundreds of houses. Say something kind to a man holding his mother's badge and he'll stand there holding it all afternoon. Ask him green or blue and he decides.
 
 I held out the green roll.
 
@@ -204,27 +204,25 @@ He looked up fast, like Owen when I laugh at one of his jokes, and kept going. �
 
 “What did the senator do?”
 
-“He held still for forty minutes. He had come to ask me for money.”
+“He held still for forty minutes. He came to ask me for money.”
 
 “Did you give him any?”
 
-“The maximum,” he said. “He had held very still.”
+“The maximum,” he said. “He held very still.”
 
 With a dog on my leg and my heart going, I laughed. Pancake didn't move.
 
 I did not pet him. I ate the rest of my half with a dog against my leg and didn't move the leg.
 
-Every part of me that had been in that garage in Pacifica wanted to move that leg. I could feel where each stitch had gone in. If I moved it, Cal would be up off that bench to take Pancake off me. I had just told him to sit. I counted Pancake's breathing against my calf. Somewhere past thirty my heart slowed down.
+Every part of me that had been in that garage in Pacifica wanted to move that leg. I could feel where each stitch had gone in. If I moved it, Cal would be up off that bench to take Pancake off me. I had just told him to sit. Pancake's breathing went slow and even against my calf. Mine didn't.
 
-Cal Brennan was looking at my leg and Pancake with the look from the tape measure. He had the sense not to say anything.
-
-I'd first seen that look at Oak, with his hand on top of my head. I had stopped hearing the bar. Now I stopped hearing Vili and Manny out at the tailgate. My face went hot. I kept my eyes on the foil in my lap.
+Cal Brennan was looking at my leg and Pancake with the look from the tape measure. I'd first seen that look at Oak, with his hand on top of my head. I had stopped hearing anybody else. Now I stopped hearing Vili and Manny out at the tailgate. My face went hot. I kept my eyes on the foil in my lap.
 
 “Eleven forty-five,” I said. “You were done at eleven.”
 
 “I moved my one o'clock.”
 
-He didn't get up, and neither did Pancake.
+He didn't get up. Neither did Pancake.
 
 I could have sent him home. His four hours were up. The coats could sit with no tape on them till next Saturday. With any other client that's what I'd have done. I sat there with Pancake leaning on my scar and didn't want him to go. I wasn't about to say so.
 
@@ -234,7 +232,7 @@ He put blue tape on all fourteen. Vili and Manny packed them in the boxes he had
 
 All afternoon, through two loads of wash and the folding, I thought about the coats. It had taken him about five minutes. The gray car coat went blue with the rest. Most people keep one. I've watched grown sons carry home a raincoat that wouldn't go around them. He had kept the badge out of that coat and sent the coat to the truck. I couldn't make anything of that I liked.
 
-I had told Dawn no eight days before. He was a client for ten Saturdays. After that he was a man I drove under every morning on 101. Nothing that happened on that bench had changed either one. I could still see his two hands cupped under the hose bib. I rinsed the bowl and set it in the rack.
+I had told Dawn no eight days before. He was a client for ten Saturdays. After that he was a man I drove under every morning on 101. Nothing that happened on that bench had changed either one. I could still see his two hands cupped under the hose bib. I rinsed the cereal bowl and set it in the rack.
 
 ***
 

@@ -6,11 +6,11 @@
 
 On Thursday I packed a dead woman's kitchen in Westlake by myself. The fog came in off the ocean and sat on the house all day. My nose was peeling from Maui. Every time I wiped it on my sleeve I was back on that lanai.
 
-Her son had flown in from Phoenix. He sat in the garage with the door up, on a folding chair, with his phone, coming in every hour to ask if I needed anything. I've cleared a lot of houses for people's children. They'll go through their mother's closet and her jewelry and her desk with a box of tissues. The kitchen they call in one word. He'd said blue for the whole room before I had the first box built.
+The woman's son had flown in from Phoenix. He sat in the garage with the door up, on a folding chair, with his phone, coming in every hour to ask if I needed anything. I've cleared a lot of houses for people's children. They'll go through their mother's closet and her jewelry and her desk with a box of tissues. The kitchen they call in one word. He'd said blue for the whole room before I had the first box built.
 
 I built two dish packs on her counter and taped the bottoms in an H. Plates on edge, cups rim down, glasses in their own cells. I can do a kitchen like hers in five hours if nobody talks to me. Nobody did. The house was so quiet I heard the furnace come on twice before noon, in July.
 
-I was three days behind, with two trucks out and me on neither one. Vili had the white truck in Foster City. The other crew had a one-bedroom in San Carlos. Before I was out of bed that morning Denise had texted me the Friday payroll with nothing else on it, which is how she yells.
+I was three days behind, with two trucks out and me on neither one. Vili had the white truck in Foster City. The other crew had a one-bedroom in San Carlos. Before I was out of bed that morning Denise had texted me the Friday payroll with nothing else on it. Couples have a love language. My sister has a yelling one. A payroll with no comment is the loudest thing she says.
 
 I had my phone in my back pocket all day. I took it out four times. In Denise's thread my *HOME* from Wednesday night sat right under her *MARRY HIM* from Monday. It didn't answer hers. She knew it didn't. Cal's was under that, with nothing in it since the terminal. I'd told him Thursday was a workday. He takes what I tell him to the letter.
 
@@ -70,7 +70,7 @@ He looked down the hall at the glass.
 
 “She knew what she was doing.”
 
-“All right,” he said. He put his phone in his pocket.
+“I could never sleep with that fan on,” he said. “I never told her.” He put his phone in his pocket.
 
 I went and got the broom. My shirt was stuck to my back. I'd turned down seventy-two degrees from a man who'd asked me nicely. I'd be standing in ninety-four the rest of the day, knowing it.
 
@@ -210,7 +210,7 @@ Cross country, four seasons of medals on striped ribbons. Two little gold runner
 
 On Maui I'd decided his piano was money. Nobody hands you a box like that. You get up in the dark for it, for years.
 
-Kids never take it. I carried it out to the hall anyway.
+Grown kids never take the trophies. I carried the box out to the hall anyway, in case he was the first.
 
 “Green or blue?”
 
@@ -264,7 +264,7 @@ He'd heard me say something about him to my sister that I hadn't said to him. I 
 
 “On the plane you did not ask me about line eight,” he said.
 
-“I'm asking.”
+“I didn't want the answer at thirty thousand feet with Owen in the next seat. I'm asking now.”
 
 “Remy put it there. I knew why as soon as I read it.”
 
@@ -286,7 +286,7 @@ I didn't say anything. I let him go at his own speed.
 
 “I have watched it four hundred and twelve times.”
 
-My stomach went over.
+I wanted to go back sixteen years and hand him that little girl myself. I reached over and put my hand on his.
 
 I've got a phone full of Owen at two. I hardly look at them. I was there.
 

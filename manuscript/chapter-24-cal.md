@@ -38,7 +38,7 @@ I had stopped there on May 16. Jo saw my boots that morning and said kitchens go
 
 Nothing in the kitchen had tape on it. Her chair still stood a hand's width out from the table. The cup was still upside down on the dish rack. The yellow telephone was on the wall by the back door, with its cord hanging in a loop nearly to the floor.
 
-The oven was eleven feet from my boots. The card did not say to heat the oven first. I had learned that on Monday night. It needed to be on by 6:40.
+The oven was eleven feet from my boots. It needed to be on by 6:40.
 
 At 6:40 I was still on the carpet.
 

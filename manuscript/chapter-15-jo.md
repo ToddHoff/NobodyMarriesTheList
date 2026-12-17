@@ -66,7 +66,7 @@ I'm not going to pretend I looked at the truck. He's built like a man who works 
 
 He put on my shirt. It said my name across his back.
 
-It's my father's name. He had it painted on the first truck in 1987. I've put it on the back of every man I ever hired. I quit seeing it a long time ago. On Cal it went from one shoulder blade to the other. I was still mad at him. I wanted to put my hand on it anyway, between his shoulders, and leave it there. I picked his forms up off the hood instead.
+It's my father's name. He had it painted on the first truck in 1987. I've put it on the back of every man I ever hired. I quit seeing it a long time ago. On Cal it went from one shoulder blade to the other. I was still mad at him. I wanted to put my hand on my name anyway, between his shoulders, and leave it there. I picked his forms up off the hood instead.
 
 Vili pulled in next and looked at Cal in that shirt for a long time.
 
@@ -166,7 +166,7 @@ He went back in for the next box. The son stood on the lawn a while before he we
 
 I heard every word from the back of the truck. I'd been watching him all morning for the piano. A man doing this for my benefit would have checked whether I'd heard. He never looked at the truck. Manny had been standing on the ramp with a box for I don't know how long.
 
-Then Vili put him on the high end of a dresser. On stairs the low man takes the weight, so the low man calls the lift. Vili called it. Cal lifted when he was told and not before. At the turn on the landing Cal said “Wait.” They waited, then brought it around with about a pencil's width between the corner and the wall. I was at the bottom of the stairs holding my breath. I don't do that.
+Then Vili put him on the high end of a dresser. Vili called the lift. Cal lifted when he was told and not before. At the turn on the landing Cal said “Wait.” They waited, then brought it around with about a pencil's width between the corner and the wall. I was at the bottom of the stairs holding my breath. I don't do that.
 
 His watch tapped on every landing. I could hear it from the truck. After a few trips he took it off, put it in his pocket and kept going. After that I watched his neck instead.
 

@@ -100,7 +100,7 @@ Somebody tapped my shoulder. It was the woman behind me, about eighty, in a blac
 
 I could not remember the last time a stranger had offered me advice without an invoice.
 
-“Yes,” I said.
+“I am listening,” I said.
 
 “Life is too short to buy half a sandwich,” she said. “Eat the whole thing while you still have the chance.”
 
@@ -108,7 +108,7 @@ I listen to what people say. I do not usually hear how they say it. She said it 
 
 I bought the whole one.
 
-On the drive north I counted halves. Half the weekends of Abby's childhood, by a schedule two lawyers wrote. My mother's house every Sunday since October, from the street. Eleven women, 4.1 months each, not one of them into the back half of a year. I had called all of it efficient. A woman with a string bag had looked at me for five seconds and seen a man who orders half.
+On the drive north I counted halves. Half the weekends of Abby's childhood, by a schedule two lawyers wrote. My mother's house every Sunday since October, from the street. Eleven women, 4.1 months each, not one of them lasted a year. I had called all of it efficient. A woman with a string bag had looked at me for five seconds and seen a man who orders half.
 
 I had one sentence ready for when I handed her the bag. I worked on it from the bakery north and said it out loud twice in the car. At the bar I had waited most of an hour to see her smile a second time. I wanted it sooner this time.
 
@@ -174,7 +174,7 @@ She unwrapped it on the edge of the dock and lifted the top of the roll.
 
 “Is wrong a problem?”
 
-“The flowers were right. The text was right. You don't have to be right all the time.” She took another bite. “I'm eating, Cal.”
+“The flowers were right. The text was right. You don't always have to be right.” She took another bite. “I'm eating, Cal.”
 
 I watched her eat the whole bifana. I did not think about the product review. She wiped her hands on her jeans.
 
@@ -190,13 +190,13 @@ She looked at my left hand.
 
 “How's the thumb?”
 
-“It has healed.”
+“It healed.”
 
 “Let me see.”
 
 On a Tuesday, in her yard, in front of her father, she took my hand and turned it over. The cut was a thin line. When she pressed beside it once with her own thumb, checking, my watch tapped my other wrist. *Heart rate 108.*
 
-“You'll probably live,” she said.
+“You'll live,” she said. “Probably.”
 
 She let go sooner than she had on Saturday. I noticed, which I think she meant me to.
 
@@ -358,7 +358,7 @@ I ran it. I ran four versions. Every fix made it worse, a property I do not ofte
 
 In the first version she heard from a stranger at my office that it was not him. In the second she heard it from Rowena. In the third the cruise was canceled after she had told everybody at the new place that it was coming. In the fourth a card went out with my name on it. From then on the cruise was from a man she had never met.
 
-“So she goes,” I said.
+“So she should go on the cruise,” I said.
 
 “Maybe. With Rowena, who has a job and gets seasick. Or it sits in a drawer and she looks at it.” She pushed off the fender. “It was a kind thing. I'm not telling you it wasn't. Next time, ask.”
 

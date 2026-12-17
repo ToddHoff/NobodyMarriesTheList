@@ -118,7 +118,7 @@ She looked over at me and back at the road.
 
 “Do you?”
 
-I knew what was in it the way I know what a test will say before I run it. It was the eleven before her, item by item, with 4.1 months at the top. I did not want to read what came next for her in a column.
+I knew what was in it the way I know what a test will say before I run it. It was the eleven before her, item by item, and when each one ended. I did not want to read what came next for her in a column.
 
 “I would rather look at you.”
 
@@ -292,7 +292,7 @@ I knew what she would want now. I asked anyway.
 
 “Do you want me to keep him with me?”
 
-“Please.”
+“God, yes. Thanks for asking.”
 
 I got down on my side and went around the front of the truck. The dog met me at the bumper and put his head under my hand. I found the place behind his ears that Pancake likes. He leaned his whole weight on my leg and stayed there.
 
@@ -380,7 +380,7 @@ She had paid four times that afternoon, counting my driver. I had stopped reachi
 
 ***
 
-Los Gatos is twenty minutes down 17. It was seventy-three degrees there. It had been sixty-four in San Bruno. She pulled into the park by the lake. The water was flat and gold with the late sun on it. A heron stood in the shallows on one leg. Jo stopped to watch it. It took a fish while she watched. She said, “Oh,” out loud. We walked north on the creek trail, where the trees close over it and the light comes through green.
+Los Gatos is twenty minutes down 17. It was seventy-three degrees there. It had been sixty-four in San Bruno. She pulled into the park by the lake. The water was flat and gold with the late sun on it. A heron stood in the shallows on one leg. Jo stopped to watch it. It took a fish while she watched. She said, “Oh,” out loud. We walked north on the creek trail, where the trees close overhead and the light comes through green.
 
 Bicycles came up behind us without bells. The third one came fast. Jo took my hand and pulled me onto the dirt at the edge.
 

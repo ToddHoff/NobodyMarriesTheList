@@ -16,7 +16,7 @@ Vili took the sixteen-footer and Manny. I followed them down 101.
 
 “Dad says graduation's been on the calendar since August,” Owen said.
 
-“It has. Your dad's good about that.”
+“It has. Your dad's good about those sorts of things.”
 
 “He says he sends you the calendar every year.”
 
@@ -60,7 +60,7 @@ My son talks to that thing every day. He tells it what he wants and argues with 
 
 “Owen.”
 
-The app is dogs. It has every dog he has ever met, in order. For a kid whose mother isn't good with dogs, he has a list you have to scroll.
+The app is dogs. It has every dog he has ever met. For a kid whose mother isn't good with dogs, he has a list you have to scroll.
 
 “Vili says he has a dog that leaned on you.”
 
@@ -74,7 +74,7 @@ I had. On Monday I drove under forty-eight feet of that man and fixed my hair in
 
 ***
 
-Cal Brennan was at the curb three minutes early on Saturday morning, with three paper bags.
+Cal Brennan was already at the curb on Saturday morning, with three paper bags.
 
 His car was across the street, with the fender the way I had left it. Vili took the driveway in one pass, watching me in his mirror the whole way.
 
@@ -162,7 +162,7 @@ Showing isn't asking. He got that from me. I don't ask anybody for a job. I put 
 
 “What is it?” Cal said.
 
-“Dogs I've met. In order. I made it with Remy.”
+“Dogs I've met. Ranked. I made it with Remy.”
 
 “What does it sort on?”
 
@@ -278,7 +278,7 @@ He came down the hall with his cuffs turned back. Owen came behind him. I had to
 
 Cal looked at the left column first.
 
-“Those are mine,” he said. “I stopped standing for it at twelve.”
+“Those are mine,” he said. “At twelve I told my mother I was too old for it.”
 
 “And the others?”
 
@@ -382,7 +382,7 @@ Owen was at the end of the hall, where Vili had stood with the dolly. He had the
 
 “You said he was a client.”
 
-“He was, till about a minute ago.”
+“A minute ago, he was.”
 
 “So is he a client or a friend? Because if he's a friend, I can ask him.”
 

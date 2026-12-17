@@ -111,7 +111,7 @@ Cal's two middle lines are placed by Claude; Todd may move them.
 - The breakup keeps them in one room: her father's name is on the contract, so she finishes the job.
 - No secret survives chapter 33. His letter tells her she was filed as relationship twelve, that he approved a plan unread, that the car and Napa were that plan, and that the plan stopped at the month-four gift because none of the other eleven lasted longer. It also tells her that Remy had three gifts ready for that slot and he opened none of them: he picked the payoff himself, and he did not ask (October 17).
 - **How dark it gets** (Todd, October 8). The black moment is as dark as the book goes: love in the wrong currency, a broken promise, and something taken that was hers. Remy is cold; Cal is careless, never cruel. Nothing in the plan was written to end things with Jo, and none of the other eleven was ended by a message.
-- Abby has her own life. She sees through him now and then; she is not his therapist and not his redemption. The verdict that he was "a really good account manager" comes from Abby, never from Jo.
+- Abby has her own life. She sees through him now and then; she is not his therapist and not his redemption. The verdict, "You weren't a bad dad. You sent a lot of things." (ch 22; was "a really good account manager" until December 14, 2026), comes from Abby, never from Jo.
 
 **The counts**
 

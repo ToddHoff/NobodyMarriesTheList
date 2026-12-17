@@ -8,9 +8,9 @@ I reached my mother's house at 6:19 in the morning on the first Saturday, forty-
 
 The house is 15.4 miles from mine. It takes twenty-two minutes. Since the week she died I had driven by every Sunday and not stopped. Until that Friday on the sidewalk I had not gotten out of the car. While she was alive, I made the drive four times in five years.
 
-It is an Eichler on West Remington Drive, a wide street with old trees down both sides. Hers is in the run of Eichlers beside the church on the corner at the Bernardo end, facing the middle school. The front door is orange. Every Eichler on the street came with a door in a loud color. Hers is the only one still the color it came in.
+It is an Eichler on West Remington Drive, a wide street with old trees down both sides. Hers is in the run of Eichlers beside the church on the corner at the Bernardo end, facing the middle school. The front door is orange. Every Eichler on the street came with a door in a loud color. Hers is the only one still with the original color.
 
-My grandfather bought the house new in 1960 for $21,500. I own a watch that costs more. The house passed the watch a long time ago. The buyers are paying for the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
+My grandfather bought the house new in 1960 for $21,500. I own a watch that costs more. Buyers fall in love with the glass: a back wall that is all window and an atrium in the middle of the house with no roof on it.
 
 My mother worked the cafeteria line and the register at that school for thirty years. Every day she handed me my tray, I thanked her exactly as I thanked the woman next to her.
 
@@ -18,7 +18,7 @@ In 1990 she took a loan against the house. She paid $612 a month on that loan un
 
 At 6:21 my phone rang. It was Dawn Pruitt.
 
-At midnight on the seventh I had left her eleven minutes on her machine, from the car, with the times in them. At 6:20 the next morning she reached me on 280 to tell me that Jo had said no to dinner. I said all right. She had not called since.
+At midnight on the seventh I had left her eleven minutes on her machine, from the car, with the times in them. At 6:20 the next morning she reached me on 280 to tell me that Jo had said no to dinner. Dawn had not called since.
 
 “You're in the car,” she said.
 
@@ -86,7 +86,7 @@ I had it. It is on the deed and on the trust. It was on the program at the funer
 
 Dawn waited. I heard what I had done a second after she did. I did not go back and fix it.
 
-“All right,” she said.
+“Moving on,” she said.
 
 She did not ask again.
 
@@ -116,7 +116,7 @@ The street was empty. Two houses down, somebody's sprinkler was ticking against 
 
 “Good. Now she has to,” Dawn said.
 
-I did not see how that followed. I filed it.
+I did not see how that followed.
 
 “What should I send her?” I said.
 
@@ -214,11 +214,11 @@ The bigger of the two men came in behind us with a roll of runner on his shoulde
 
 “What's one of these go for?”
 
-“They go for about three.”
+“They sell for about three.”
 
 “Hundred?”
 
-“It is three million.”
+“Three million.”
 
 He whistled, two notes. Then he stood there with the roll on his shoulder, waiting on the sliding door.
 
@@ -232,7 +232,7 @@ She found my edge case and turned it around. She would have stood there until el
 
 I had told her eight days earlier that I could not go in. That was still true. But two people were waiting in my mother's atrium, neither of whom could start until I did.
 
-I took hold of the pull. That door has stuck at the same place on its track since I was eight. You lift it a quarter inch and it goes. My hand lifted it before I had decided anything.
+I took hold of the pull. That door has stuck at the same place on its track since I was eight. You lift it a quarter inch and it opens. My hand lifted it before I had decided anything.
 
 I was standing in my mother's living room.
 
@@ -252,7 +252,7 @@ She stopped on the threshold and smelled the house before she came in. I learned
 
 “Everybody hides things.”
 
-She walked the house with the clipboard, with me behind her. She counted out loud. Three bedrooms, two baths, eleven doors, nine of them sliding. She did not open a drawer.
+She walked the house with the clipboard, with me behind her. She counted out loud. Three bedrooms, two baths, eleven doors, nine of them sliding.
 
 The door to the garage was locked. My key was for the front door, the only one I had ever had.
 
@@ -292,7 +292,7 @@ They were brown boxes, all one size, with the same label.
 
 “I called the number on the label,” she said. “A very pleasant voice asked if I would like to leave you a message.” She considered me. “I said I didn't think I would.”
 
-I knew the voice. I had picked it.
+I knew the voice. I selected it.
 
 Jo crouched by the cart and tilted the top box to the light. She read its label and the slip in the plastic window. She read the second box and the third. She kept her eyes on the boxes.
 

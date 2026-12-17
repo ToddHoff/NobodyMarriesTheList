@@ -10,11 +10,11 @@ He'd texted me from his father's the night before, after he was supposed to be a
 
 Northeast from my driveway is the yard, three miles off, under the hill with the sign on it. For once there was no fog. There was nothing on the ridge behind the house and nothing on the hill. The sky was black all the way down to the streetlights. It was fifty-seven degrees. I had Cal's fleece on over my T-shirt, the one I'd never given back, zipped to my chin with the sleeves down past my knuckles. The motion light next door came on every time I moved my feet.
 
-I gave it four minutes. I watched a plane come in low over the bay with its lights going, all the way down behind the houses, which wasn't what he meant. I gave it four more, because at seven he'd want to know how long I'd looked. Then I held my phone up to take him a picture of the sky, so he'd have proof.
+Every time I've watched for a falling star, I've seen exactly zero. I gave it four minutes anyway. I watched a plane come in low over the bay with its lights going, all the way down behind the houses, which wasn't what he meant. I gave it four more, because at seven he'd want to know how long I'd looked. Then I held my phone up to take him a picture of the sky, so he'd have proof.
 
 One went right through it.
 
-It came out of nothing over the yard and went the whole way across, over my roof toward the ridge, one long white stroke, faster than anything coming into SFO. It didn't blink or make a sound. At the very end it went green, for about as long as it takes to say green, before the sky closed up behind it.
+It came out of nothing over the yard and went the whole way across, over my roof toward the ridge, one long white stroke, faster than anything coming into SFO. It didn't blink or make a sound. At the very end it went green, for about as long as it takes to say green, before the sky closed up behind it. I had just enough time for one wish. I didn't spend my wish on a house.
 
 “There,” I said out loud, to nobody, in my socks.
 
@@ -22,9 +22,9 @@ On the screen it was a long white line going up from the hill with the sign on i
 
 Cal would be up, though. In ten minutes he'd be walking Pancake down to the gate, at Pancake's speed, which these days is about the speed of a dolly with a bad wheel.
 
-I opened his thread. The last thing in it was his, from Thursday night, *Your father and I folded forty-eight pads,* and I still hadn't answered it, because everything I came up with was either too much or a thumbs-up. I put the picture under it and sat there with my thumb over the arrow until the screen went dark on me.
+I opened his thread. His last text was still Thursday night's, *Your father and I folded forty-eight pads.* I'd typed answers since then and deleted every one. They said too much, or they were a thumbs-up. I put my falling star under his forty-eight pads and sat there with my thumb over the arrow until the screen went dark on me.
 
-I stood out there another minute in case it did it again. Then I went in. I'd send him the picture after I paid my bank.
+I stood out there another minute in case I got lucky twice. Then I went in. I'd send him the star after I paid my bank.
 
 ***
 
@@ -70,7 +70,7 @@ My father tore off a piece of tape, stuck it on the hutch and wrote on it.
 
 Through the window over the sink I could see the son putting another box in the trunk.
 
-When the crew carried out the last of it, my father let me walk through by myself while he did the straps. Every room was empty, and the carpet was brighter in squares where the furniture had stood, with little dents in it from the legs, and my sneakers were the loudest thing in the house. I lay down on my back in the front room, inside the square where the couch had been, with my arms out, and listened to it. Nothing in it needed moving. I could hear my own breathing, and for as long as I lay there nobody needed one thing from me, not even my father. Then he leaned on the horn out at the curb, and when I came out, the car was gone.
+When the crew carried out the last box, my father let me walk through by myself while he did the straps. Every room was empty. The carpet was brighter in squares where the furniture had stood, with little dents from the legs. My sneakers were the loudest thing in the house. I lay down on my back in the front room, inside the square where the couch had been. I put my arms out and listened. Nothing in that house needed moving. I could hear my own breathing. For as long as I lay there, nobody needed one thing from me. Then my father leaned on the horn out at the curb.
 
 We took her things to her sister's in Daly City that afternoon. The back bedroom held the bed and one dresser. The rest went under a tarp in the garage, with the boy's trophies on top. On the way home my father said, “What you hear in a house stays in the house.” He didn't say anything else till we were back at the yard.
 
@@ -122,27 +122,19 @@ She read me the rest off her screen. A letter saying the loan was paid, in about
 
 “Well, congratulations again on paying off your home.”
 
-I'd been going to make this call in 2036. Some girl in a headset was going to tell me congratulations. I was going to laugh at her. Then I was going to hang up and go stand in my driveway.
+I'd been going to make this call in 2036. Some young woman in a headset was going to tell me congratulations. I was going to laugh with her. Then I was going to hang up and go stand in my driveway.
 
 I put the phone face down on the counter. I still had his fleece on. I took it off and hung it over the back of a kitchen chair.
 
-I keep the mortgage on a spreadsheet. I made it in October 2023, at this counter, the night the notary came and I signed for the refinance. It has a line for every payment from December 2023 to November 2036. One column says what I'll owe the bank after each payment. The next one is where I type the date the check clears. The last one is for notes. Every month the bank's number and mine come out within a few cents of each other.
+I keep the mortgage on a spreadsheet. I made it the night I signed for the refinance. It has a line for every payment, all the way to November 2036. Every check so far had been nineteen hundred more than the bank asked for. I was going to pay off the house early.
 
-Thirty-three lines had a date in them. Every one of them had the nineteen hundred on top.
+I'd been going to type the last date in myself, at this counter, on a weeknight, with the dishes done. Now there wasn't a last date. There was a wire from Woodside.
 
-I'd sat down this morning to put a zero in the extra for September and add a line at the bottom for December 2036. It would have been the first line I ever had to add.
+I closed the laptop.
 
-I scrolled to the bottom. There are a hundred and fifty-six lines. Two weeks ago I'd written that number on a found sheet in his mother's hall, in my capitals, with a number of dollars under it.
+I wrote VOID across the check in capitals and put it in the back of the checkbook, where the voids go. I turned the statement face down.
 
-On the last line, in the column where I keep notes, I'd typed *55*. I typed it in 2023. In November 2036 I'll be fifty-five. Owen will be nineteen.
-
-Every line from September down to that one had been mine. I knew what each one was going to cost me and which month I'd feel it. I'd have typed the last date in myself, at this counter, on a weeknight, with the dishes done.
-
-I didn't put anything in September. I closed the laptop.
-
-I wrote VOID across the check in capitals and put it in the back of the checkbook, where the voids go. I put the statement back by the coffee maker, face down, where it lives till the next one comes.
-
-On the fifteenth of July, at a sink as big as a bathtub in a kitchen where he didn't know where his own dish soap was, I'd made him promise. *You don't pay for anything of mine without asking me first. Not a sandwich. Nothing.* He dried his hands on his shirt and said it back to me word for word. *I will not pay for anything of yours without asking you first.*
+I'd made him promise. *You don't pay for anything of mine without asking me first. Not a sandwich. Nothing.* He dried his hands on his shirt and said it back to me word for word. *I will not pay for anything of yours without asking you first.*
 
 It was the only promise I ever asked him for.
 
@@ -222,7 +214,7 @@ The ninth was a five-by-seven in a dime-store frame. A man in a short-sleeved sh
 
 Sharon came down the hall and looked at it over my arm.
 
-“That's the mortgage,” she said. “Nineteen seventy-one. Twenty years, and he paid it to the month. Mom made him do it on a Saturday so the street could come.” She put her finger on the glass over the girl. “That's me.”
+“That's the mortgage,” she said. “Nineteen seventy-one. Twenty years, and he never missed a payment. Mom made him burn the mortgage on a Saturday so the street could come.” She put her finger on the glass over the girl. “That's me.”
 
 I looked at him a while. He had his feet set wide, grinning at the fire with his whole face. He'd made two hundred and forty payments to get to that barbecue.
 
@@ -242,7 +234,7 @@ I wrote it on the sheet. I wrapped it myself, face in.
 
 When the crew broke for lunch my father brought the sixteen-footer back from the donation dock and backed it into the driveway in one pass. He got down sideways, both hands on the door, his good leg first. When the other one hit the ground his knuckles went white on the door. He kept his hand on the mirror and wiggled it. “Mirror's loose,” he said. It wasn't. I'd tightened it Friday.
 
-I stood at the top of the garage stairs with a lamp in each hand and did the number. On the first of September I wasn't sending the bank three thousand nine hundred ninety-one dollars and eighty-one cents. I wasn't sending it on the first of any month, ever again. That was enough to hire a driver for the sixteen-footer until the white truck was fixed, with some left over. My father could be out of that cab by Friday.
+I stood at the top of the garage stairs with a lamp in each hand and ran the numbers. On the first of September I wasn't sending the bank three thousand nine hundred ninety-one dollars and eighty-one cents. I wasn't sending it on the first of any month, ever again. That was enough to hire a driver for the sixteen-footer until the white truck was fixed, with some left over. My father could be out of that cab by Friday.
 
 Kevin's folks gave us the down payment in 2012. I paid them back with interest nobody asked for. This was five hundred and twenty-one thousand dollars.
 
@@ -304,16 +296,16 @@ She picked up the tape gun and taped a box shut, one strip down the middle and o
 
 On the twenty-third of May, in his grandmother's hutch, I'd fanned a stack of packing slips with my thumb. *Happy Birthday, Mom. Love, Cal.* His office had typed every one.
 
-He'd said it to my face on a rock, with his heart going under my hand. I hadn't said it back.
+He'd told me he loved me on a rock, with his heart going under my hand. I hadn't said it back.
 
-Standing in Janice's office with her tape gun going behind me, I couldn't tell anymore if I'd gotten the man on the rock or his office.
+Standing in Janice's office with her tape gun going behind me, I couldn't tell anymore who had paid off my house, the man on the rock or his office.
 
 I put the clipboard down on Janice's desk.
 
 There was a sheet of paper on the desk, face up, on top of a stack. One page, typed. Twelve lines with a number in front of each one, and a line of small type at the bottom.
 
 ```
-1.  5'8″ or taller
+1.  5′8″ or taller
 2.  Age 30 to 36
 3.  Dresses well
 4.  Athletic. Works out most days
@@ -335,7 +327,7 @@ I'd never seen the list. I'd struck eight of its lines in pencil on the back of 
 
 I didn't pick it up. I'd read line one before I knew what I was reading. After that I couldn't stop.
 
-Seven. *Comfortable being looked after.* The wife in San Carlos was looked after for nineteen years. In April I moved her into a one-bedroom by the freeway and made up her bed.
+Seven. *Comfortable being looked after.* In April I made up the bed for the wife from San Carlos, in a one-bedroom by the freeway.
 
 Eleven. A week ago, on top of Sweeney Ridge with his arms around me, he'd asked me if I really needed to work this much. I'd said my dad still has to work. On Friday afternoon he'd fixed it so my dad didn't.
 
@@ -343,7 +335,7 @@ Eleven. A week ago, on top of Sweeney Ridge with his arms around me, he'd asked 
 
 Twelve. On the log at Carmel, when he asked me what I wanted, I hadn't said. In the margin beside it somebody had checked it off in ink and written my name and a date. *Joanna, May 4.*
 
-Nobody but Dawn Pruitt calls me plain Joanna. May fourth was three days before she sent me to that bar. She'd sent me on one line of his list. She hadn't told me.
+Nobody but Dawn Pruitt calls me plain Joanna. May fourth was three days before she sent me to that bar. She hadn't told me.
 
 I stood there with the pencil in my hand and everything I'd come up here to say to his face.
 
@@ -373,7 +365,7 @@ I didn't turn around yet.
 
 I turned around then. He had his hands at his sides. There was nothing on his desk to square.
 
-“You didn't ask me,” I said. “You knew what I'd say.”
+“You didn't ask me,” I said.
 
 He took his time.
 

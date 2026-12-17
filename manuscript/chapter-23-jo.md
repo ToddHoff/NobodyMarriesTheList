@@ -40,11 +40,7 @@ I looked at his feet. Boat shoes, brown leather and white soles, without a mark 
 
 “Where'd you get those?”
 
-“I bought them for the board retreat in 2014.”
-
-“The one where you sat where they put you.”
-
-“They have been in a box since then.”
+“I bought them last night. A store in Sausalito stayed open for me.”
 
 “Those are the cleanest shoes that have ever been in this marina.”
 
@@ -130,7 +126,7 @@ Cal was still at the mast with both hands on the jib halyard when the first wave
 
 The jib went up. When my father turned us north, the boat leaned over and took off.
 
-Cal came back to the cockpit wet from his hair to the 2014 shoes. They squeaked.
+Cal came back to the cockpit wet from his hair to the Sausalito shoes. They squeaked.
 
 “The water is cold,” he said.
 

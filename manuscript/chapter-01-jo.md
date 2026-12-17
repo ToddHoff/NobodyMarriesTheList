@@ -2,7 +2,7 @@
 
 **Jo**
 
-~~1. 5'8″ or taller~~
+~~1. 5′8″ or taller~~
 
 Dawn Pruitt told me three things about the man at the corner table. He was worth eleven billion dollars. He had a list of what he wanted in a wife. I wasn't on it.
 
@@ -220,13 +220,13 @@ I unzipped the purse again and set the tape measure on the table between us.
 
 “I pay people to check them.”
 
-“Let's measure.”
+“No charge. Let's measure.”
 
 I stood up. He came around the table.
 
 I put the end of the tape under my boot heel and handed him the case. He ran it up my back without touching me. Then he laid his hand on the top of my head to mark the place.
 
-Nobody had put a hand on my head since my father measured me against the garage door frame. This was not like that. He was close enough that I could smell him: a clean shirt and nothing else. I stopped hearing the bar.
+Nobody had put a hand on my head since my father measured me against the garage door frame. This was not like that. He was close enough that I could smell him: a clean shirt and nothing else. I stopped hearing anybody else.
 
 “You are sixty-four inches,” he said, near my ear.
 
@@ -248,7 +248,7 @@ We sat down. My face was warm. I blamed the walk from Minna Street. His ears wer
 
 I'd changed my shirt in the cab thinking this would be the easiest beer I'd had all year. I could still feel where his hand had been. I told myself it was good news he'd be gone at a quarter to nine.
 
-I picked up his card and turned it over. On the back I wrote *5'8″ or taller* in carpenter's pencil. Then I drew a line through it.
+I picked up his card and turned it over. On the back I wrote *5′8″ or taller* in carpenter's pencil. Then I drew a line through it.
 
 He had stopped telling me what I couldn't write on.
 
@@ -360,9 +360,9 @@ It rang a second later. He let it ring.
 
 “It says that so I can leave.”
 
-“Does that get you out of all of them?”
+“Does it work?”
 
-“Every one so far.”
+“Every time so far.”
 
 That was what I had come in for. One beer and a man who would stand up at a quarter to nine and go. I got my purse into my lap, so I'd be the one standing first.
 
@@ -370,7 +370,7 @@ He looked at the phone, then at the folder. Then he looked at me with the look f
 
 He turned the phone face down.
 
-I have stood in a lot of living rooms while somebody's son checked his phone over his mother's things. I put my purse back on the floor. I wanted him to keep looking at me like that. That hadn't happened since Kevin.
+I put my purse back on the floor. I wanted him to keep looking at me like that. That hadn't happened since Kevin.
 
 “I will have another,” he told the bartender.
 

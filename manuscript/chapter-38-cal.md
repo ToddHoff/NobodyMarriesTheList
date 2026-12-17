@@ -4,17 +4,19 @@
 
 The sixteen-footer was free on the twenty-third of October.
 
-Denise found the date in June. She ran her finger down every Saturday in the book from July to Christmas and stopped at the one with only a three-bedroom in Hillsborough on it. She wrote WEDDING across it in pen. Then she called the family and moved them to the Friday. Jo found out in September and did not speak to her until lunch.
+Denise found the date in June. She ran her finger down every Saturday in the book from July to Christmas and stopped at the one with only a three-bedroom in Hillsborough on it. She wrote WEDDING across it in pen. Then she called the Hillsborough family and moved them to the Friday. Jo found out in September and did not speak to her until lunch.
 
-At 7:10 that morning Vili backed the truck down my drive in Woodside for the piano.
+Abby had asked for my mother's piano on a Sunday in September. She calls at ten on Sundays now, from her room in San Luis Obispo. I answer it myself.
 
-Abby had asked for it on a Sunday in September. She calls at ten on Sundays now, from her room in San Luis Obispo. I answer it myself.
-
-“Can Grandma's piano come?” she said.
+“I want Grandma's piano at the wedding,” she said.
 
 “Do you still play?”
 
-“You'll find out.”
+“I hear you're good at gambling. Want to bet?”
+
+“I am bad at gambling,” I said. “That piano is how I learned. We will move the piano.”
+
+At 7:10 on our wedding day Vili backed the truck down my drive in Woodside for the piano.
 
 Vili and Manny walked it out of the front room on the four-wheel dolly, with every pad on the truck around it. I took the low end with Vili. At the foot of the ramp he looked at me and waited.
 
@@ -82,7 +84,7 @@ Frank ate it in four bites and held out his hand for another. Jo headed inside f
 
 At eleven I drove to Sunnyvale for Pat Dolan. She was on her step in a navy dress with a corsage she had bought for herself. She talked about my mother from Remington Drive to the San Bruno exit. In 1981 my mother had fixed Pat's garbage disposal with a broom handle. In 1994 she had won forty dollars on a scratcher and given half of it to the church, and told nobody but Pat. I had known neither of these things. I drove in the slow lane so there would be time for more.
 
-Janice came at one, with her glasses in her hand. She had not been my assistant for fourteen months. She sat down in the second row beside Pat, because that was the chair that was empty.
+Janice arrived at one, with her glasses in her hand. She had not been my assistant for fourteen months. There was a rose pinned to her jacket. I knew which bush it came from. She sat down in the second row beside Pat, because that was the chair that was empty.
 
 They talked for twenty minutes. Then they both looked up at me at once.
 
@@ -90,11 +92,11 @@ Pat had carried in the last three boxes my office sent my mother, the ones that 
 
 Kevin came at two with a folding table from his garage. Nobody had asked him to. He set it up beside the garage door, put a salt and pepper on it and went to stand at the back. Jo saw the salt and laughed out loud, by herself, at the screen door. I never asked her why.
 
-Then the street came down with the food.
+Then the street turned out with the food.
 
-It came in glass dishes and foil pans and a slow cooker with its cord wrapped around it. There was a lasagna from across the street, and a ham, and four kinds of rice. Vili's mother sent lu pulu, taro leaves folded around corned beef and coconut cream, in two foil trays. It took two of Vili's cousins to carry them. Every dish had a strip of masking tape on the bottom with a name on it. In August, on my mother's floor, Jo had told me why.
+Every house brought something, in glass dishes and foil pans and a slow cooker with its cord wrapped around it. There was a lasagna, and a ham, and four kinds of rice. Vili's mother sent lu pulu, taro leaves folded around corned beef and coconut cream, in two foil trays. It took two of Vili's cousins to carry them. Every dish had a strip of masking tape on the bottom with a name on it. In August, on my mother's floor, Jo had told me why.
 
-I watched her walk the table. She walks a table the way she walks a house, one end to the other, touching things. She picked up the lasagna and tipped it toward her to read the bottom. She stopped halfway. She set it down level. She did that all the way down the table.
+I watched Jo walk the table. She walks a table the way she walks a house, one end to the other, touching things. She picked up the lasagna and tipped it toward her to read the bottom. She stopped halfway. She set it down level. She did that all the way down the table.
 
 Then she came to mine.
 
@@ -110,17 +112,17 @@ She cut the first corner piece herself and ate it.
 
 ***
 
-Dawn Pruitt had been sworn in as a deputy marriage commissioner for one day. She drove to the county clerk to do it. She arrived at half past three in a suit and running shoes, carrying a folder and a thermos, and asked for a chair she could put the thermos on.
+Dawn Pruitt had been sworn in as a deputy marriage commissioner for one day. She drove to the county clerk to do it. She arrived at half past three in a suit and running shoes, carrying a folder.
 
-At ten to four Stephanie came and sat in the last row on the end, with her sleeves turned back twice.
+At ten to four Stephanie came and sat in the last row on the end, where she could leave without anyone standing up.
 
 At four o'clock Abby sat down at the piano.
 
-It stood in the mouth of the garage on its dolly, with the door run all the way up. She had her grandmother's book open on the stand. She did not look at it. She played the bridal chorus from *Lohengrin*. Wagner wrote it for an opera first performed in 1850. In the opera the bride asks the one question he has told her never to ask. He leaves her. I did not mention this to anyone.
+It stood in the mouth of the garage on its dolly, with the door run all the way up. She had her grandmother's book open on the stand. She did not look at it. She played the bridal chorus from *Lohengrin*. That was another bet I would have lost. Wagner wrote it for an opera first performed in 1850. In the opera the bride asks the one question he has told her never to ask. He leaves her. I did not mention this to anyone.
 
 She played it at about two-thirds of the tempo on the page. I shivered. I felt my mother in the music. With every note Abby played I felt her more. I missed her.
 
-Jo came out the front door on her father's arm. It was 4:03. On the first night she had been twenty minutes late.
+Jo came out the front door on her father's arm. It was 4:03. On our first night she had been twenty minutes late.
 
 She had on a long silk dress I had never seen, with her shoulders bare and her hair down. It was green, the green of her tape. Green goes with you. Denise had wanted white. Over the summer she lost that argument and the one about the boots. The glass was on the outside, on its chain. My ring was on her hand. She had both hands on Frank.
 
@@ -128,7 +130,7 @@ Frank came down the ramp one step at a time with his other hand on the rail. Pan
 
 Behind me Vili whistled his two notes.
 
-My watch tapped against my wrist.
+She was the most beautiful woman I have ever seen. I have stood on the rim of Kīlauea at night with the lava under me. I remembered to breathe there. Here I did not. I wanted to run up the drive and kiss her. My watch tapped against my wrist.
 
 She came down the driveway between a hundred and twenty church chairs and stopped in front of me. She looked at my wrist. She reached over and turned my watch face in, and kept hold of my hand.
 
@@ -178,7 +180,7 @@ Jo put her hand on the back of my neck and pulled my head down. She kissed me in
 
 ***
 
-The license had two lines for witnesses. Denise signed the first in her good pen, pressing hard. Abby signed the second. Dawn poured herself half a cup. Then she signed at the bottom and put the license in her folder.
+The license had two lines for witnesses. Denise signed the first in her good pen, pressing hard. Abby signed the second. Dawn signed at the bottom and put the license in her folder.
 
 Jo went to her father's barbecue.
 

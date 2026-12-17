@@ -118,9 +118,9 @@ He came back that afternoon, after Kevin's car had gone, and told my son in my f
 
 “This kind pours.”
 
-“Nobody in Pompeii knew theirs was a volcano,” Owen said. “We did it in third grade.” He thought about it. “I'll decide when I see it.”
+“Nobody in Pompeii knew theirs was a volcano,” Owen said. “We did Pompeii in third grade.” He thought for a second. “I'll decide when I see the lava.”
 
-Cal said that was fair. Owen asked whether the zeppelin had a bathroom. It did. It had a window in it. Owen went to his room and shut the door. Through it I could hear a woman explaining lava. He'd found every video Dr. Helen Okamura ever made.
+Cal said that was fair. Owen asked whether the zeppelin had a bathroom. It did. With a window. Owen went to his room and shut the door. From the hall I could hear a woman explaining lava. He'd found every video Dr. Helen Okamura ever made.
 
 After bedtime I could hear him in there saying one word over and over. It was mostly vowels.
 
@@ -138,13 +138,13 @@ The plane had eight seats and a woman whose whole job was the three of us. Owen 
 
 Coming in over Maui, the ocean under us changed color. It went from the dark blue we'd had since San Francisco to a green I'd only ever seen in the fish tank at a dentist's office, so clear that the reef showed through it in brown and gold patches, with a white line of surf drawn around the edge of everything. Owen and I had our foreheads on the same window.
 
-Then a mountain filled it. It rose straight from the water, green at the bottom and rust red above the green, with a cloud sitting on its top. It kept going up after I thought it had to stop.
+Then a mountain filled the window. Green slopes came straight up out of the water and turned rust red higher up, with a cloud sitting on the peak. I tipped my head back against the glass and still couldn't see the top.
 
 “That is Haleakalā,” Cal said. “It is ten thousand and twenty-three feet.”
 
-Owen studied it. “When did it go last?”
+Owen searched the cloud on the peak for smoke. “When did the volcano last go?”
 
-“It last went about five hundred years ago.”
+“About five hundred years ago,” Cal said. “Sometime between 1480 and 1600.”
 
 “Asleep,” Owen said, and sat back.
 
@@ -152,21 +152,21 @@ Cal looked at me. I couldn't help him.
 
 ***
 
-The house was on the south side of the island, past the hotels, at the end of a road with a gate. Gil opened the gate. He was about sixty-five, in a pressed aloha shirt. He called Cal Mr. Brennan twice before we were out of the car. Cal shook his hand and asked him his last name.
+The house was on the south side of the island, past the hotels, at the end of a road behind a gate. Gil opened the gate. He was about sixty-five, in a pressed aloha shirt. He called Cal Mr. Brennan twice before we were out of the car. Cal shook his hand and asked him his last name.
 
 I got out and looked for the front door. There wasn't one.
 
-There was a roof, wide and low, with dark wood under it and black stone walls on both sides. Between the walls was a gap twenty feet across with the ocean in it. Somebody had built it so that would be the first thing you saw.
+There was a roof, wide and low, with dark wood under it and black stone walls on both sides. Between the walls was a gap twenty feet across with the ocean in it. Whoever built the house had put the ocean where the front door should be.
 
-A wind came off the water through the gap, warm and salty, and lifted my hair off my neck on its way out to the gate. I've never been in a house that let the weather walk through it.
+A wind came off the water through the gap, warm and salty, and lifted my hair off my neck on its way out to the gate. I've never been in a house that lets the weather walk straight through.
 
-The floor was koa, a gold wood with the grain running through it in waves. The boards were a foot wide and twenty feet long. Each board was most of a tree. The living room ran sixty feet. On the ocean side it had no wall. The doors were pocket doors, twelve feet high. Every one of them was slid back into the wall. The room went straight out onto a stone terrace. The terrace went out to a lawn. The lawn went down to a strip of white sand. The sand went into water so clear I could see the rocks on the bottom from the house. Past the rocks the water turned blue, then a blue so dark it was nearly purple. Out in the purple a little island lay in a half circle, like a bangle somebody had taken off and left on a dresser. Behind it was a big brown island with nothing on it at all.
+The floor was koa, a gold wood with the grain running through in waves. The boards were a foot wide and twenty feet long. The living room ran sixty feet. On the ocean side there was no wall. The doors were pocket doors, twelve feet high. Every one of them was slid back into the wall. The room went straight out onto a stone terrace. The terrace went out to a lawn. The lawn went down to a strip of white sand. The sand went into water so clear I could see the rocks on the bottom from the house. Past the rocks the water turned blue, then a blue so dark it was nearly purple. Out in the purple a little island lay in a half circle, like a bangle somebody had taken off and left on a dresser. Behind the bangle, a long brown island lay low on the water with red dust swirling off the top.
 
 My bag slid off my shoulder onto the koa. I didn't check the floor for a scratch.
 
-Cal stood beside me with his hands behind his back. He looked at his own living room like a client on a walk-through. It was the first time he'd seen it too.
+Cal stood beside me with his hands behind his back. He looked at his own living room like a client on a walk-through. He'd never stood in that room before either.
 
-Owen didn't look at the room at all. He looked at the water.
+Owen didn't look at the room. He looked at the water.
 
 “Sunscreen,” I said. “Then go.”
 
@@ -174,57 +174,57 @@ He did his face and arms and was gone before I could check his back, with Cal's 
 
 Gil looked at me.
 
-“You want to see it?” he said.
+“You want the tour?” he said.
 
-“All of it.”
+“Every room.”
 
-It was my first day off in nine years. I walked his house like I was going to quote it.
+It was the first day I'd taken off for myself in nine years. I took off my boots and walked his house barefoot.
 
 ***
 
-I opened every door. I do that before I give back keys.
+I opened every door with no tape in my hand, green or blue. Imagine that.
 
 Five bedrooms, every bed made with the corners tucked. Nobody had ever sat on one to take off a shoe. A closet of beach towels folded in thirds. Good towels in every bathroom. Not one of them had ever been wet. He had a house of them.
 
 “This one's his,” Gil said, at the last door.
 
-The big bedroom had no wall on the ocean side either. The bed faced the water. The pillows had never had a head on them. The closet was bigger than my kitchen. The only thing hanging in it was a white robe, with the belt tied in a bow at the front the way a hotel leaves it.
+The big bedroom was open to the ocean too. Light came up off the water and wobbled on the ceiling over the bed. A green gecko no longer than my thumb held still on the wall above the headboard. The closet was bigger than my kitchen. Two white robes hung there, the belts tied in hotel bows.
 
-A library. Floor to ceiling, with a ladder on a rail. I took a book down and opened it an inch. The glue in the spine crackled. Nobody had ever opened one of them. I put it back.
+A library. Floor to ceiling, with a ladder on a rail. I took a book down and opened it. The glue in the spine crackled. Never opened. I put it back.
 
 Out on the lanai a bed hung from the beams on four ropes, facing the water, made up with a white cover.
 
-“Nobody's been in it,” Gil said.
+“Climb in,” Gil said. “You'd be the first.”
 
 An infinity pool. The water ran to a stone lip and went over. Past the lip was the ocean, so from the house it looked like one water.
 
-“Where's it go?” I said.
+“Where's the water go?” I said.
 
 “Trough underneath. Gets pumped back around.”
 
-I looked over the lip. There was the trough, and a grate, and the pump housing tucked in under the lawn where you'd never see it. Whoever built it had thought about where the water went. I'd have liked to shake his hand.
+I looked over the lip. There was the trough, and a grate, and the pump housing tucked in under the lawn where you'd never see it. Whoever built it had thought about where the water went. I'd have liked to shake their hand.
 
 I've moved houses in Atherton that yell at you about what they cost. This one didn't say a word. Somebody with taste had built it. Then nobody had come.
 
 The refrigerator was stocked for five people. Two gallons of milk with a Thursday date. Two dozen eggs. A ham, steaks in butcher paper, a whole fish wrapped in paper. Cheese, butter, juice in glass bottles. Papaya, pineapple and mango, cut and under plastic. Portuguese sausage. At home we call it linguiça. A loaf of Portuguese sweet bread in the drawer, the same kind my father buys.
 
-“They stock it Thursday,” Gil said behind me.
+“A truck comes up from Kahului every Thursday and fills the refrigerator,” Gil said behind me.
 
 “And?”
 
-“The old goes to the food bank. Six years. We keep it ready.”
+“Unused food goes to the food bank. Six years. We keep it ready.”
 
 “Six years of milk. And you?”
 
-“Six of us. He keeps us on. Full pay.”
+“Me, my wife, and my two nephews on the yard. He keeps us on. Full pay.”
 
 He looked after this house the way he'd looked after his mother. The night I met him he'd told me, *I sent things.*
 
-Off the kitchen was a little office with Gil's desk in it, his schedules taped up in rows, and over the desk a picture of Cal printed off the computer. It was the billboard. I drive under it on 101.
+Off the kitchen was a little office. Gil's desk held a coffee can of pens and a two-way radio, and his schedules were taped to the wall in rows, every square filled in by hand. Over the desk, curling at the corners, was a printout of the billboard: the gray shirt, forty-eight feet of Cal shrunk to a sheet of paper, CALL YOUR MOTHER across the bottom. I drive under the real billboard every morning on 101.
 
 “So everybody'd know him if he came,” Gil said.
 
-He was smiling in it. It was the smile he does for a room. I'd seen the other one on Saturday night, in my bed, when I told him he was presenting.
+In the printout he wore the smile he uses on a stage. For six years Gil started every morning under that smile.
 
 On my way back through the house I checked the back of the bathroom door. I always do.
 
@@ -232,7 +232,7 @@ On my way back through the house I checked the back of the bathroom door. I alwa
 
 “Names and lines,” I said.
 
-There was nothing written on it. Nobody had ever stood against it to be measured.
+The paint was clean to the hinges. Nobody had ever stood a kid against that door, drawn a line over their head, and written their name and age beside it.
 
 ***
 
@@ -252,9 +252,9 @@ The dots went for a long time.
 
 I put the phone in my back pocket.
 
-I'd known since May that he had eleven billion dollars. I'd known it the way you know how far away the moon is. Standing on that lanai I found out what it was. It was a place kept ready every day for six years, so that the day you showed up, it was already yours.
+I'd known since May that he had eleven billion dollars, the way you know how far away the moon is. On that lanai I saw what that money meant. A zeppelin, because Owen had told him about a volcano. A private plane, with eight seats and nobody else in them. A family on full pay, keeping one house ready for one man. And every week for six years, a truck had come up with fresh milk, in case he walked in.
 
-His money hadn't crossed my mind since May. I'd been too busy not owing him for things.
+His money hadn't crossed my mind since May. I'd been too busy not owing him for things. I never stopped to think every twenty I put on a counter so I wouldn't owe him had only ever meant something to me.
 
 So I let myself have one minute.
 
@@ -274,13 +274,13 @@ I knew what this one would cost. For one minute I'd wanted it anyway, handcuffs 
 
 I walked down the lawn to the water anyway. I'm not stupid.
 
-Gil had left masks and fins on the sand, and a stack of vests. Cal's wet shoes were side by side on the lawn with his shirt folded next to them. He still had the pants on. He put on a vest and buckled it. It was orange.
+Gil had left masks and fins on the sand, and a stack of vests, and a pair of navy swim trunks. Cal carried his wet shoes and shirt up to the house. He came back down the lawn barefoot, in the trunks. He had shoulders like Vili's and a stomach flat enough to set a level on. Men who sit behind desks aren't built like that. He put on a vest and buckled it, which was a shame. It was orange.
 
 “First color I've ever seen on you,” I said.
 
 “I am a buoy. That is the idea.”
 
-The ocean at home is as cold as a San Francisco summer. It's a deep blue-green, dark enough to hide sea monsters and other nightmares. This one was warm all the way down. I put my face in it. The whole reef was crackling, like bacon in a pan. Light came down through the water and lay on the sand in nets that moved. There were yellow fish, hundreds of them, turning all at once. There was a black one with a white stripe that came right up to my mask and looked in.
+The ocean at home is as cold as a San Francisco summer. It's a deep blue-green, dark enough to hide sea monsters. Maui water was warm all the way down. I pulled on a mask and put my face under. The whole reef was crackling, like bacon in a pan. Light came down through the water and lay on the sand in nets that moved. There were yellow fish, hundreds of them, turning all at once. There was a black one with a white stripe that came right up to my mask and looked in.
 
 Owen came up next to me, pulled his snorkel out and said a word. It was the one from Sunday night. It had twelve vowels. He got through every one of them.
 
@@ -290,15 +290,15 @@ Past the reef the sand went down in a long slope until there wasn't any bottom. 
 
 Owen grabbed my arm.
 
-The turtle came up out of the blue, slow and level. Its shell was the size of a card table, brown and gold, with a few barnacles on one edge. It went to a rock and put its face against it and started eating. I could hear it scrape.
+The turtle came up out of the blue, slow and level. Its shell was the size of a card table, brown and gold, with a few barnacles on one edge. The turtle went to a rock and started eating the green off a stone. I could hear its beak scraping.
 
 Owen backed off. He kicked backward, with his hands up.
 
 “Ten feet,” he said into his snorkel. “It's the law.”
 
-The turtle didn't know the law. It finished its rock and turned and came straight at him. Owen tucked his arms in and went still. He made himself into a rock. The turtle went under him so close he could have counted the plates on its back. He didn't touch it. Cal hung in his vest a few yards off with his face in the water and didn't move a finger.
+The turtle didn't know the law. When the rock was scraped clean, the turtle swung around and came straight at Owen. Owen tucked his arms in and went still. He made himself into a rock. The turtle went under him so close he could have counted the plates on its back. He didn't touch it. Cal hung in his vest a few yards off with his face in the water and didn't move a finger.
 
-The turtle came up for air a yard from my head. It put its face out and breathed once, a big wet puff I could feel on my mask. It looked at me with an old eye. Then it went down again, into the blue. It didn't hurry.
+The turtle came up for air a yard from my head. The beak broke the water and breathed once, a big wet puff I felt on my mask. One old black eye looked me over. I didn't back off. I keep a truck door between me and every dog in San Mateo County, and I floated there with an animal bigger than Pancake close enough to touch. Then the shell tipped down into the blue, in no hurry.
 
 None of us said anything when we came up. Owen took his mask off and looked at the water where it had been.
 
@@ -316,19 +316,19 @@ Late that afternoon Owen drew a pufferfish nest in the wet sand.
 
 He paced it first, heel to toe. Six and a half feet across. He drew the circle with a stick. Then he showed Cal how to make the ridges, from the edge in toward the middle, all the way around, like the spokes on a wheel.
 
-“It's as long as your hand,” Owen said. “It works a whole week on one. It's for one girl fish.”
+“The fish is as long as your hand,” Owen said. “He works a whole week on the nest, for one girl fish. She swims down and checks the ridges. If they're not good enough, she leaves.”
 
-Cal made his ridges the same distance apart all the way around. I didn't ask if he was measuring. He was on his knees in the sand in his good pants. He'd given up on the pants around three.
+Cal made his ridges the same distance apart all the way around. I didn't ask if he was measuring. He was on his knees in the sand in Gil's trunks, his back already going pink.
 
 They were two ridges from done when a wave came up farther than the others and took half.
 
 Cal sat back on his heels and looked at what was left.
 
-“Do we fix it?”
+“Do we fix the nest?”
 
-“No,” Owen said. “It makes a new one every time. That's the rule.”
+“No,” Owen said. “He builds a new nest every time. That's the rule.”
 
-“It makes a new one every time,” Cal said.
+“A new nest every time,” Cal said. He smoothed the sand flat with both hands and started over.
 
 I went and stood in the water up to my knees for a while and looked at the little island instead of him.
 
@@ -344,7 +344,7 @@ We ate at the kitchen counter, sausage and eggs on sweet bread, because nobody w
 
 Then we went out on the lawn in the dark, on beach towels, and looked up.
 
-I'm from San Bruno. We have planes. I'd heard about the Milky Way. I'd never seen it. There it was, across the whole sky, thick, like somebody had spilled sugar on a black counter and not wiped it up. There were so many stars I couldn't find the ones I knew.
+I'm from San Bruno. We have planes. I'd heard about the Milky Way. I'd never seen it. There it was, across the whole sky, thick, like somebody had spilled sugar on a black counter. There were so many stars I couldn't find the ones I knew.
 
 “Which one's that?” Owen said, pointing.
 
@@ -380,7 +380,7 @@ He'd been working on a volcano that whole week. He could have led with it. I'd h
 
 I've got four good towels in my hall closet at home. They were a wedding present. They've never been wet either. I was saving them. I couldn't have told you for what.
 
-I didn't say that. I rolled over and kissed him on a lawn somebody mows every Tuesday for nobody. He put his hand in my hair. It was a while before either of us looked at the sky again.
+I didn't say that. I rolled onto my elbow so my hair came down around both our faces and shut out the stars, and I kissed him. He still tasted like salt from the afternoon. His hand came up into my hair and stayed. Neither of us looked at the sky again for a long time.
 
 Owen was across the hall. I slept in my room and Cal slept in his.
 
@@ -612,7 +612,7 @@ I did it in my head. Almost six of our zeppelin, stood on its nose.
 
 Down on the crater floor the lava had found the low ground. It went out from the bottom of the fountains in rivers, red and gold, splitting and joining up again, all going the same way. It looked like 101 from the top of my street at night, all the taillights going south. It went that slow. It didn't stop.
 
-Down the rim from us a woman started to chant. She was older, with gray hair down her back. Her voice carried over the roar and held there. I didn't know the words. They weren't for us. Nobody along that rope said anything while she did it.
+Down the rim from us a woman started to chant. She was older, with gray hair down her back. Her voice carried over the roar and held there. I didn't know the words. They weren't for us. Nobody along that rope said anything while she sang.
 
 Something came down out of the air and landed on Owen's sleeve.
 
@@ -624,9 +624,9 @@ Owen held his arm out in front of him and didn't move it.
 
 “Grandpa's was gray,” he said. “At Mount St. Helens. It was like flour.”
 
-“This one's hers,” Dr. Okamura said. “People don't take it.”
+“This one's hers,” Dr. Okamura said. “We don't take it.”
 
-Owen looked at it a while longer. Then he turned his arm over and let the wind have it.
+Owen looked at the gold thread on his sleeve a long time, the way he looks at a dog he isn't allowed to pet. Then he turned his arm over. The wind took Pele's hair back toward the fire.
 
 I don't take anything home from a job. I've never told Owen that. He knew it anyway.
 
@@ -654,13 +654,13 @@ Owen looked out at it with his hood up.
 
 ***
 
-We flew back to Maui after midnight. Owen slept the whole way. Cal carried him in again and found the right door on the first try.
+We flew back to Maui after midnight. Owen slept the whole way. Cal carried him in again. This time he found the right door on the first try.
 
 On Wednesday I woke up and the room was full of light. I looked at my watch. It was past seven.
 
 I've never done that. Not when Owen was a baby. Not on Christmas. I lay there for a while and let it be past seven.
 
-I took my coffee down to the beach. Gil was on the sand with his. Cal and Owen were out in the water up to their chests. Cal had been up since four. His body thought Pancake was waiting.
+I took my coffee down to the beach. Gil was on the sand with his. Cal and Owen were out in the water up to their chests. Cal had been up since two. In Woodside it was five, and his body thought Pancake was waiting at the door.
 
 “You have to put your ears in,” Owen was saying. “You keep holding your head up.”
 
@@ -694,7 +694,7 @@ I went to strip the beds. Gil stopped me in the hall.
 
 ***
 
-On the plane home Owen had Remy write a song about Pancake. Remy had it done before Owen finished asking. It rhymed *Pancake* with *make no mistake*. By the second time through, the woman who looked after the cabin was humming it. By the third time Cal knew the words. He didn't want to. I'll have it in my head until I die.
+On the plane home Owen had Remy write a song about Pancake. Remy had it done before Owen finished asking. It rhymed *Pancake* with *make no mistake*. The chorus had Janice's line about Pancake leaning, with one word changed. By the second time through, the woman who looked after the cabin was humming it. By the third time Cal knew the words. He didn't want to. I'll have it in my head until I die.
 
 Somewhere over the ocean Owen fell asleep on Cal's arm with his mouth open.
 

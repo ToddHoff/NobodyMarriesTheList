@@ -36,7 +36,7 @@ I had read that one to Vili at a red light on Grand Avenue. I had thought about 
 
 The one about Pancake I didn't read out loud. I had read it three times in my kitchen the first night. *He leans on the people he intends to keep.* I'd thought that was about me. A woman I met an hour ago wrote it.
 
-I said “Hers” anyway. I made myself.
+I said “Hers” anyway.
 
 He had told me that nine were his. I counted nine. They were short, every one with a number or a time in it. Not one of them was nice. I read the nine again.
 
@@ -98,7 +98,7 @@ My father sits on a cushion on the dock now because one of Cal's messages said h
 
 “What did he say?”
 
-“He said, ‘All right.’ In twenty-three years I've heard a man say that about four times.”
+“He didn't argue. In twenty-three years I've seen a man do that about four times.”
 
 I remembered it. He'd been on the sidewalk in suede shoes with his back to his mother's house when he said he wouldn't ask again. He hadn't since. I had stood on that wet lawn wanting him to argue, so that I'd have something to push on.
 
@@ -160,7 +160,7 @@ Her face did what I had known it would.
 
 I don't know why I said it. Kevin's texts said what time he'd be home Thursday.
 
-“Kevin's fine,” Denise said. “Kevin's been fine for eleven years. Ask anybody. Did Kevin ever notice that Dad needed a cushion?”
+“Kevin's fine,” Denise said. “Kevin's been fine for years. Ask anybody. Did Kevin ever notice that Dad needed a cushion?”
 
 “The cushion was her idea.”
 

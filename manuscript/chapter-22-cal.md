@@ -118,7 +118,7 @@ Before she got in she looked at the front fender. It was still the way she had l
 
 “You never fixed it,” she said.
 
-“I did not want to.”
+“I look at that dent every morning.”
 
 She looked at me over the roof of the car for a second. Then she got in and put her seat back two notches and her boots up on the dash. I did not say anything about the boots. Pancake put his head between the seats. He had not eaten breakfast. I keep a box of biscuits in the console. I gave him one at a time until he stopped asking. Then he laid his chin on her shoulder. She went still. I waited for her to tell me to call him back. After a mile she put her own head back against the seat.
 
@@ -134,7 +134,7 @@ She had been going to pay me for the gas.
 
 ***
 
-The present was on the table in my front hall where Janice had left it on Friday. It was the size of a shoebox, in good paper, with ABBY on the envelope in my handwriting.
+The present was on the table in my front hall where Janice had left it. It was the size of a shoebox, in good paper, with ABBY on the envelope in my handwriting.
 
 I opened the envelope. It was a good card. It said what I would have said if I had thought of it a day early. The present was a lamp for a drafting table.
 
@@ -166,7 +166,7 @@ The lamp was in my trunk.
 
 On 280 she asked how many times I had been inside X's house.
 
-“I was inside it four times.”
+“I have been inside four times.”
 
 “In how many years?”
 
@@ -270,7 +270,7 @@ Abby looked up at me.
 
 “See, that wasn't so bad, was it?” she said.
 
-Both ends of the table had heard it. When I sat down, Jo did not say anything. She moved her chair two inches closer to mine.
+I expected her name to stick in my throat. I never once thought X sounded like a curse to Abby. When I sat down, Jo did not say anything. She moved her chair two inches closer to mine.
 
 ***
 
@@ -312,7 +312,7 @@ She had been seven in 2015. She had thanked me for every card since, with an exc
 
 She put her fork down.
 
-“You weren't a bad dad,” she said. “You were a really good account manager.”
+“You weren't a bad dad,” she said. “You sent a lot of things.”
 
 Jo's hand came under the table and took mine.
 
@@ -408,7 +408,7 @@ She turned her head.
 
 I knew why. The reason was across the street from my mother's house. I had walked past it with Pancake that morning.
 
-“I cannot tell you,” I said. “Yet.”
+“Ask me at my mother's house,” I said.
 
 She looked at me in the dark for a long time. The card stayed in my shirt pocket.
 
@@ -420,11 +420,11 @@ At the San Bruno exit she said, “My father's taking his boat out tomorrow.”
 
 I knew how to have two men who race sailboats on a dock at Oyster Point by five in the morning. I had the call half made before she finished the sentence. It was her father's boat. If I asked anyone, I would ask him.
 
-“I was on a sailboat once,” I said. “It was a board retreat in 2014. I sat where they put me.”
+“I have never sailed,” I said. Strictly, I had been on a sailboat once, at a board retreat in 2014. All I did was sit.
 
-“Not on this one.”
+“No worries. You know him,” she said. “He likes to teach.”
 
-“What time should I be there?”
+“I fold an excellent pad,” I said. “Your father said so. What time should I be there?”
 
 “Five-thirty. Oyster Point. Shoes that grip.”
 

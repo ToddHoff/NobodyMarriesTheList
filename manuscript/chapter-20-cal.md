@@ -4,11 +4,11 @@
 
 At 4:58 on Thursday morning I turned my watch face up. It had been face in since the Saturday before, when Jo turned it over in her bed. The watch had my staff meeting at nine.
 
-Pancake was waiting at the door. Rita had walked him for three days. He took me down the drive to the gate at a pace that made his position on that clear. While he inspected the bottom of his post, I nearly asked Owen what time it was. On Maui Owen had told me to the minute, with the minutes left until we could go back in the water. On the Big Island the time had been whatever the volcano was doing.
+Pancake was waiting at the door. Rita had walked him for three days. He took me down the drive to the gate at a pace that made his position on that clear. While he inspected the bottom of his post, I nearly asked Owen what time it was. On Maui Owen had told me to the minute, with the minutes left until the sun went down and the green flash. On the Big Island the time had been whatever the volcano was doing.
 
 I had slept four hours and fifty minutes. I did not need the watch to tell me. My body was still on a lanai with the doors open to the water.
 
-It was Thursday. On Maui Gil would be carrying last week's food out to his truck for the food bank. I knew which drawer the sweet bread went in.
+It was Thursday. On Maui Gil would be carrying last week's food out to his truck for the food bank. I now knew which drawer the sweet bread went in.
 
 At 6:10 I opened my laptop at the kitchen counter. There were 1,904 unread messages. Janice had flagged eleven and numbered them in the order she wanted them answered. The first was the caterer, asking whether we wanted the salmon again. The eleventh was from Janice. It said *Welcome back.* None of the eleven needed me. I answered them in her order anyway.
 
@@ -288,7 +288,7 @@ At 11:45 I walked Denise to her car. She put the tote on the passenger seat and 
 
 “Two more Saturdays after this one,” she said.
 
-“Correct.”
+“That is what the contract says.”
 
 “Then what?”
 
@@ -354,7 +354,7 @@ It sounded like a number that was too good. I could not find what was wrong with
 
 I ran the seven. I could not see their faces. Every one of them was the same weekend in Napa. Remy had chosen the boxes. I approved them in about a second each. Each of the seven wrote to thank me for them. I approved the replies.
 
-“What do I do with that?” I said.
+“What do I make of that?” I said.
 
 “You don't have to do anything with it. You asked me what they said. Let me ask you one. What does Joanna do when you're wrong?”
 

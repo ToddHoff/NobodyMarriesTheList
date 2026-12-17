@@ -40,7 +40,7 @@ She put both hands on my hips and walked me backward across the kitchen until a 
 
 “Stay there,” she said.
 
-I am not used to being ordered around. I sat. I could still feel each of her thumbs through my shirt, one on either side.
+I am not used to being ordered around. I sat. I could still feel each of her thumbs.
 
 The chair put my shoulder against the frame of the back door. There was pencil on it.
 
